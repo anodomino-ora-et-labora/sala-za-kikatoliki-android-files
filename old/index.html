@@ -1,0 +1,1745 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Catholic Prayer App</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <script src="capacitor.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body class="ordinary-light">
+  <header>
+    <h1 data-en="Catholic Daily Prayers." data-sw="Sala za Kikatoliki.">Catholic Daily Prayers.</h1>
+    
+    <div id="liturgical-info" style="text-align: center; font-size: 1.1em; margin: 0.5em 0; font-weight: bold; color: inherit; text-shadow: 0 1px 2px rgba(0,0,0,0.2);">
+        <span id="lit-feast">Loading Calendar...</span> 
+        <span id="lit-color-dot" style="display:inline-block; width:12px; height:12px; border-radius:50%; margin-left:8px; border:2px solid white;"></span>
+    </div>
+
+    <div class="header-buttons">
+      <input type="text" id="searchInput" placeholder data-en="Search..." data-sw="Tafuta sala..." />
+      <div style="display:flex;flex-direction:column;align-items:center;">
+        <button id="aboutBtn" title="About">ℹ️</button>
+        <span id="aboutLabel" data-en="About" data-sw="Kuhusu">About</span>
+      </div>
+    </div>
+</header>
+
+  <div id="setupModal" class="setupmodal">
+    <div class="setupmodal-content">
+      <h2>Karibu Sala za Kikatoliki.</h2>
+      <p>Tafadhali Chagua lugha yako na andika jina lako \ Please select your preferred language and enter your name:</p>
+      <label for="languageSelectSetup">Lugha\Language:</label>
+      <select id="languageSelectSetup">
+         <option value="sw">Swahili</option>
+         <option value="en">English</option>
+      </select>
+      <label for="userNameInput">Jina Lako / Your Name:</label>
+      <input type="text" id="userNameInput" placeholder="Ingiza Jina Lako./Enter your name." />
+      <button id="saveUserDetailsBtn">Save</button>
+      <p style="font-size: smaller; font-weight: bold;">©AnoDomino-2025</p>
+    </div>
+  </div>
+  <!-- About Modal -->
+  <div id="aboutModal" class="modal" >
+    <div class="about-content">
+      <button id="closeAbout">✖️</button>
+      <h2 id="aboutTitle" data-en="About This App" data-sw="Kuhusu App Hii"></h2>
+      <p class="break" id="aboutText" data-en="All Glory Be To God ,
+        AnoDomino Company presents a digital sanctuary for prayer, spiritual growth,  scripture, and designed in both Kiswahili and English languages, following the Catholic Liturgy. The app aims at helping users draw closer to God. It is our prayer that it will fulfill that aim.
+
+        This app makes use of prayers from the website of Radio Maria and EWTN, and also “Chuo Kidogo cha Sala”.
+        The Scriptures are taken from The African Bible (St Paul Communications/Daughters of St Paul, 1999) for English, and from Biblia Takatifu (T.M.P. Book Department, Tabora, 1967;) for Swahili.
+        
+        Launched 2025, the app was developed  by Anollian Mushi and Samantha George, and our sincere acknoledgements to; 
+        •	Padri Pamphilius Ngowi.
+        •	Padri James Nwauzor.
+        •	Frateri Sibusiso Ndaba.
+        •	Sister Hermania.
+        •	Tijmen de Brouwer.
+
+        And to everyone else who contributed in one way or another to the development of this app.
+
+        May the Lord bless you all.
+        -Anollian Mushi." data-sw="Utukufu wote ni wa Mungu,
+        AnoDomino Company inawasilisha hekalu la kidijitali kwa ajili ya sala, ukuaji wa kiroho, maandiko, na iliyoundwa kwa lugha zote Kiswahili na Kingereza, ikifuata utaratibu wa Kikatoliki. Programu hii inalenga kusaidia watumiaji kujiweka karibu na Mungu. Ni sala yetu kwamba itafanikiwa kufikia lengo hilo.
+
+        Program hii imetumia sala kutoka katika tovuti za Radio Maria Tanzania na EWTN pamoja na “Chuo Kidogo cha Sala”.
+        Maadiko Matakatifu yamechukuliwa kutoka Bibilia ya The African Bible (St Paul Communications/Daughters of St Paul, 1999) kwa lugha ya Kiingereza na kutoka Biblia Takatifu (T.M.P. Book Department, Tabora, 1967;) kwa lugha ya Kiswahili.
+        
+        Ilizinduliwa mwaka 2025, programu hii iliandaliwa na Anollian Mushi na Samantha George, na tunatoa shukrani zetu za dhati kwa;
+        •	Padri Pamphilius Ngowi.
+        •	Padri James Nwauzor.  
+        •	Frateri Sibusiso Ndaba.
+        •	Sista Hermania.
+        •	Tijmen de Brouwer.
+
+        Na kwa watu wote waliochangia kwa njia moja au nyingine katika maendeleo ya programu hii.
+
+        Mungu awabariki nyote.
+        -Anollian Mushi"></p>
+              <p style="font-size: smaller; font-weight: bold;">©AnoDomino Company-2025</p>
+    </div>
+  </div>
+
+  <!-- Feast Modal -->
+  <div id="feastModal" class="modal">
+    <div class="modal-content" style="text-align: left; max-height: 70vh; overflow-y: auto;">
+      <span id="closeFeast" style="float:right; font-size:1.5em; cursor:pointer;">&times;</span>
+      <h2 id="feastPopupTitle" style="color: var(--header-bg); border-bottom: 2px solid #ccc; padding-bottom: 10px;"></h2>
+      <p id="feastPopupDesc" style="white-space: pre-wrap; line-height: 1.6; margin-top: 15px;"></p>
+    </div>
+  </div>
+
+  </div>
+  
+    <nav class="categories">
+    <button class="category" data-category-id="home"><span class="icon" role="img" aria-label="Prayer hands">🙏</span><span data-en="Home" data-sw="Nyumbani">Home</span></button>
+    <button class="category" data-category-id="Basic Prayers"><span data-en="Basic Prayers" data-sw="Sala Muhimu">Basic Prayers</span></button>
+    <button class="category" data-category-id="Special prayers"><span data-en="Special prayers" data-sw="Sala Maalumu">Special prayers</span></button>
+    <button class="category" data-category-id="Prayers for Saints"><span data-en="Prayers for Saints"data-sw="Sala za Watakatifu.">Sala za Watakatifu.</span></button>
+    <button class="category" data-category-id="Rosary"><span data-en="Rosary" data-sw="Rozari">Rosary</span></button>
+  </nav>
+
+  <main id="prayer-content">
+    <section id="home" class="section active">
+      <div id="welcome-message" class="welcome-message">
+        <h2 id="personalizedGreeting" data-en="Welcome to the Digital Sanctuary" data-sw="Karibu kwenye Hekalu la Kidijitali">
+          Welcome to the Digital Sanctuary
+        </h2>
+        <p data-en="May peace be with you as you pray today." data-sw="Amani iwe nawe wakati unaposali leo.">
+          May peace be with you as you pray today.
+        </p>
+      </div>
+
+    <section id="daily-verse" class="daily-verse">
+      <h3 data-en="Verse of the Day" data-sw="Mstari wa Bibilia Siku ya Leo.">Verse of the Day</h3>
+
+      <div class="verse-panel">
+        <div id="todaysVerse" class="verse-block">
+          <p id="verseText" data-en="" data-sw="" style="font-style: italic;"></p>
+          <p id="verseReference" data-en="" data-sw="" style="text-align: right; font-weight: bold;"></p>
+        </div>
+
+        <div class="verse-theme-selector">
+          <button class="verse-theme" data-theme="hope" data-en="Hope" data-sw="Tumaini">Hope</button>
+          <button class="verse-theme" data-theme="comfort" data-en="Comfort" data-sw="Faraja">Comfort</button>
+          <button class="verse-theme" data-theme="wisdom" data-en="Wisdom" data-sw="Hekima">Wisdom</button>
+          <button class="verse-theme" data-theme="faith" data-en="Faith" data-sw="Imani">Faith</button>
+        </div>
+
+        <div class="back-to-today-wrapper">
+          <button id="backToToday" class="verse-theme" data-en="Back to Today's Verse" data-sw="Rudi Mstari wa Leo">Rudi Mstari wa Leo</button>
+        </div>
+      </div>
+    </section>
+
+    </section>
+
+    <section id="Basic Prayers" class="section">
+      <article class="prayer">
+        
+        <h4 data-en="† In the Name of the Father and of the Son and the Holy Spirit. Amen." data-sw="† Kwa Jina la Baba na la Mwana na la Roho Mtakatifu. Amina">† Kwa Jina la Baba na la Mwana na la Roho Mtakatifu. Amina</h4>
+        
+      </article>
+      <article class="prayer">
+        <button class="prayer-button">
+          <span data-en="Our Father." data-sw="Baba Yetu">Our Father.</span>
+          <span class="toggle-icon">▼</span>
+        </button>
+        <div class="content">
+          <p data-en="Our Father, who art in heaven, hallowed be thy name; thy kingdom come; thy will be done; on earth as it is in heaven. Give us this day our daily bread.
+          And forgive us our trespasses, as we forgive those who trespass against us.
+          And lead us not into temptation, but deliver us from evil. Amen." data-sw="Baba yetu uliye mbinguni, jina lako litukuzwe, ufalme wako ufike, utakalo lifanyike dunian kama
+           huko mbinguni, utupe leo mkate wetu wa kila siku, utusamehe makosa yetu kama nasi tunavyowasamehe wale waliotukosea usitutie katika vishawishi
+            lakini utuopoe maovuni. Amina">Baba yetu uliye mbinguni, jina lako litukuzwe, ufalme wako ufike, utakalo lifanyike dunian kama
+           huko mbinguni, utupe leo mkate wetu wa kila siku, utusamehe makosa yetu kama nasi tunavyowasamehe wale waliotukosea usitutie katika vishawishi
+            lakini utuopoe maovuni. Amina</p>
+        </div>
+      </article>
+
+      <article class="prayer">
+        <button class="prayer-button">
+          <span data-en="Hail Mary." data-sw="Salamu Maria.">Hail Mary</span>
+          <span class="toggle-icon">▼</span>
+        </button>
+        <div class="content">
+          <p data-en="Hail Mary, full of grace, the Lord is with thee, blessed art thou among women, and blessed is the fruit of thy womb, Jesus.
+          Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen." data-sw="Salamu Maria, umejaa neema Bwana yu nawe,
+          umebarikiwa kuliko wanawake wote na uzao wa tumbo lako amebarikiwa, Maria mtakatifu Mama wa Mungu utuombee sisi wakosefu kama tunavowasamehe na sisi waliotukosea
+          usitutie katika vishawishi lakini utuopoe maovuni. Amina.">Salamu Maria, umejaa neema Bwana yu nawe,
+          umebarikiwa kuliko wanawake wote na uzao wa tumbo lako amebarikiwa, Maria mtakatifu Mama wa Mungu utuombee sisi wakosefu kama tunavowasamehe na sisi waliotukosea
+          usitutie katika vishawishi lakini utuopoe maovuni. Amina.</p>
+        </div>
+      </article>
+
+      <article class="prayer">
+        <button class="prayer-button">
+          <span data-en="Glory be..." data-sw="Atukuzwe Baba...">Atukuzwe Baba...</span>
+          <span class="toggle-icon">▼</span>
+        </button>
+        <div class="content">
+          <p data-en="Glory be to the Father,
+          and to the Son,
+          and to the Holy Spirit.
+          As it was in the beginning, is now,
+          and ever shall be,
+          world without end." data-sw=" Atukuzwe baba na mwana na roho mtakatifu kama mwanzo
+          na sasa na Siku zote na milele Amina">Atukuzwe baba na mwana na roho mtakatifu kama
+           mwanzo na sasa na Siku zote na milele Amina</p>
+      </article>
+
+
+      <article class="prayer">
+        <button class="prayer-button">
+          <span data-en="Morning Prayer" data-sw="Sala ya Asubuhi">Sala ya Asubuhi</span>
+          <span class="toggle-icon">▼</span>
+        </button>
+        <div class="content">
+          <p class="break" data-en="O my God! I offer Thee all my actions of this day for the intentions and for the glory of the Sacred Heart of Jesus. I desire to sanctify every beat of my heart, my every thought, my simplest works, by uniting them to Its infinite merits; and I wish to make reparation for my sins by casting them into the furnace of Its Merciful Love.
+
+          O my God! I ask of Thee for myself and for those whom I hold dear, the grace to fulfill perfectly Thy Holy Will, to accept for love of Thee the joys and sorrows of this passing life, so that we may one day be united together in heaven for all Eternity.
+
+          Amen." 
+          data-sw="Ee Baba yetu Mungu mkuu,
+          Umenilinda usiku huu.
+          Nakushukuru kwa moyo,
+          Ee Baba, Mwana na Roho.
+          Nilinde tena siku hii,
+          Niache dhambi, nikutii.
+          Naomba sana Baba wee,
+          Baraka zako nipokee.
+          Bikira safi, Ee Maria
+          Nisipotee nisimamie.
+          Mlinzi mkuu malaika wee,
+          Kwa Mungu wetu niombee
+          Nitake nitende mema tu,
+          Na mwisho nije kwako juu. Amina.
+
+          •NIA NJEMA.
+          Kumheshimu Mungu wangu
+          Namtolea roho yangu,
+          Nifanye kazi nipumzike Amri zake tu nishike
+          Wazo, neno, tendo lote Namtolea Mungu pote
+          Roho, mwili chote changu, Pendo na uzima wangu
+          Mungu wangu nitampenda, Wala dhambi sitatenda.
+          Jina lako nasifia, Utakalo hutimia.
+          Kwa utii navumilia Teso na matata pia.
+          Nipe, Bwana, neema zako Niongeze sifa yako. Amina.
+
+          •SALA YA MATOLEO.
+          Ee Yesu, kwa mikono ya Bikira Maria, na kwa maungano na sadaka yako kuu, ninakutolea sala, matendo, masumbuko na furaha zangu zote za leo. Ee Yesu, ufalme wako utufikie."></p>...</p>
+        </div>
+      </article>
+
+      <article class="prayer">
+        <button class="prayer-button">
+          <span data-en="Evening Prayer" data-sw="Sala za Jioni">Sala za Jioni</span>
+          <span class="toggle-icon">▼</span>
+        </button>
+        <div class="content">
+          <p class="break" data-en="O my God, at the end of this day I thank You most heartily for all the graces I have received from You. I am sorry that I have not made a better use of them. I am sorry for all the sins I have committed against You. Forgive me, O my God, and graciously protect me this night. Blessed Virgin Mary, my dear heavenly mother, take me under your protection. St. Joseph, my dear Guardian Angel, and all you saints of God, pray for me. Sweet Jesus, have pity on all poor sinners, and save them from hell. Have mercy on the suffering souls in purgatory... (followed by an Act of Contrition)" 
+          data-sw="Kwa jina la Baba na la Mwana na la Roho Mtakatifu, Amina.
+          Tunakushukuru ee Mungu kwa mema yote uliyotujalia sikuu hii ya leo.
+          BABA YETU...
+          SALAMU MARIA...
+
+          SALA YA IMANI...
+          SALA YA MATUMAINI...
+          SALA YA MAPENDO...
+
+          UNGAMO LA DHAMBI...
+          Na tuwaze katika moyo makoda yote ya leo tuliyomkosea Mungu, kwa mawazo, kwa maneno na kwa matendo(………………………)
+          Namuungamia Mungu Mwenyezi, nanyi ndugu zangu, kwani nimekosa mno, kwa mawazo, kwa maneno, kwa vitendo na kwa kutokutimiza wajibu, nimekosa mimi, nimekosa mimi, nimekosa sana. Ndio maana nakuomba Maria mwenyeheri, Bikira daima, malaika na watakatifu wote, nanyi ndugu zangu, niombeeni kwa Bwana Mungu wetu.
+          +Mungu Mwenyezi atuhurumie, atusamehe dhambi zetu na atufukishe kwenye uzima wa milele, Amina.
+
+          SALA YA KUTUBU...
+          SALA KWA MALAIKA MLINZI.
+          Malaika mlinzi wangu, unilinde katika hatari zote, za roho na za mwili. Amina.
+          Atukuzwe Baba na Mwana na Roho Mtakatifu. Kama mwanzo na sasa na siku zote na milele. Amina">
+          Kwa jina la Baba na la Mwana na la Roho Mtakatifu, Amina.
+          Tunakushukuru ee Mungu kwa mema yote uliyotujalia sikuu hii ya leo.
+          BABA YETU...
+          SALAMU MARIA...
+
+          SALA YA IMANI...
+          SALA YA MATUMAINI...
+          SALA YA MAPENDO...
+
+          UNGAMO LA DHAMBI...
+          Na tuwaze katika moyo makoda yote ya leo tuliyomkosea Mungu, kwa mawazo, kwa maneno na kwa matendo(………………………)
+          Namuungamia Mungu Mwenyezi, nanyi ndugu zangu, kwani nimekosa mno, kwa mawazo, kwa maneno, kwa vitendo na kwa kutokutimiza wajibu, nimekosa mimi, nimekosa mimi, nimekosa sana. Ndio maana nakuomba Maria mwenyeheri, Bikira daima, malaika na watakatifu wote, nanyi ndugu zangu, niombeeni kwa Bwana Mungu wetu.
+          +Mungu Mwenyezi atuhurumie, atusamehe dhambi zetu na atufukishe kwenye uzima wa milele, Amina.
+
+          SALA YA KUTUBU...
+          SALA KWA MALAIKA MLINZI.
+          Malaika mlinzi wangu, unilinde katika hatari zote, za roho na za mwili. Amina.
+          Atukuzwe Baba na Mwana na Roho Mtakatifu. Kama mwanzo na sasa na siku zote na milele. Amina</p>
+        </div>
+      </article>
+
+      <article class="prayer">
+        <button class="prayer-button">
+          <span data-en="The Angelus Prayer." data-sw="Malaika wa Bwana.">Malaika wa Bwana</span>
+          <span class="toggle-icon">▼</span>
+        </button>
+        <div class="content">
+          <p class="break" data-en="V. The Angel of the Lord declared unto Mary.
+          R. And she conceived of the Holy Spirit.
+          Hail Mary, full of grace,
+          the Lord is with you!
+          Blessed are you among women, and blessed is the fruit of your womb, Jesus.
+          Holy Mary, Mother of God,
+          pray for us sinners,
+          now and at the hour of our death.
+          V. Behold the handmaid of the Lord.
+          R. Be it done unto me according to your word.
+          Hail Mary . . .
+          V. And the Word was made Flesh. R. And dwelt among us.
+          Hail Mary . . .
+          V. Pray for us, O holy Mother of God.
+          R. That we may be made worthy of the promises of Christ.
+          Let us pray:
+          Pour forth we beseech you, O Lord, your grace into our hearts, that we, to whom the incarnation of Christ your Son was made known by the message of an angel, may by his passion and cross be brought to the glory of his resurrection.
+          Through the same Christ Our Lord.
+          Amen" data-sw="Malaika wa Bwana alimpasha habari Maria.
+          Naye akapata mimba kwa uwezo wa Roho Mtakatifu.
+          Salamu, Maria.....
+          Ndimi mtumishi wa Bwana. Nitendewe ulivyonena.
+          Salamu, Maria....
+          Neno la Mungu akatwaa mwili. Akakaa kwetu.
+          Salamu, Maria....
+          Utuombee, Mzazi mtakatifu wa Mungu. Tujaliwe ahadi za Kristu.
+          Tuombe
+          Tunakuomba, Ee Bwana, utie neema yako mioyon mwetu, ili sisi tuliojua kwa maelezo ya Malaika kwamba Mwanao amejifanya mtu kwa mateso na msalaba wake tufikishwe kwenye utukufu na ufufuko. Tunaomba hayo kwa njia ya Kristu Bwana wetu.
+          Amina">"Malaika wa Bwana alimpasha habari Maria.
+          Naye akapata mimba kwa uwezo wa Roho Mtakatifu.
+          Salamu, Maria.....
+          Ndimi mtumishi wa Bwana. Nitendewe ulivyonena.
+          Salamu, Maria....
+          Neno la Mungu akatwaa mwili. Akakaa kwetu.
+          Salamu, Maria....
+          Utuombee, Mzazi mtakatifu wa Mungu. Tujaliwe ahadi za Kristu.
+          Tuombe
+          Tunakuomba, Ee Bwana, utie neema yako mioyon mwetu, ili sisi tuliojua kwa maelezo ya Malaika kwamba Mwanao amejifanya mtu kwa mateso na msalaba wake tufikishwe kwenye utukufu na ufufuko. Tunaomba hayo kwa njia ya Kristu Bwana wetu.
+          Amina"</p>
+        </div>
+      </article>
+
+      <article class="prayer" >
+        <button class="prayer-button">
+          <span data-en="Queen of Heaven." data-sw="Malkia wa Mbingu.">Malkia wa Mbingu.</span>
+          <span class="toggle-icon">▼</span>
+        </button>
+        <div class="content">
+          <p class="break" data-en="Queen of heaven, rejoice, alleluia.
+          For he whom you did merit to bear, alleluia.
+          Has risen, as he said, alleluia.
+          Pray for us to God, alleluia.
+          Rejoice and be glad, O virgin Mary, alleluia.
+          For the Lord has truly risen, alleluia.
+
+          Let us pray. 
+          O God, who gave joy to the world through the resurrection of thy son, our Lord Jesus Christ, grant we beseech thee, that through the intercession of the virgin Mary, his mother, we may obtain the joys of everlasting life. Through the same Christ our Lord.
+          Amen." data-sw="Malkia wa mbingu, furahi Aleluya,
+          Kwani uliyestahili kumchukua Aleluya,
+          Amefufuka alivyosema Aleluya,
+          Utuombee kwa Mungu Aleluya,
+          Furahi, shangilia, Ee Bikira Maria Aleluya,
+          Kwani hakika Bwana amefufuka Aleluya.
+          Tuombe:
+          Ee Mungu uliyependa kuifurahisha dunia kwa kufufuka kwake Bwana wetu Yesu Kristu, Mwanao; fanyiza twakuomba, kwa ajili ya Bikira Maria, tupate nasi furaha za uzima wa milele. Tunaomba hayo kwa njia ya Kristu Bwana wetu. Amina.
+          ">Malkia wa mbingu, furahi Aleluya,
+              Kwani uliyestahili kumchukua Aleluya,
+              Amefufuka alivyosema Aleluya
+              Utuombee kwa Mungu Aleluya
+              Furahi, shangilia, Ee Bikira Maria Aleluya,
+              Kwani hakika Bwana amefufuka Aleluya.
+              Tuombe:
+              Ee Mungu uliyependa kuifurahisha dunia kwa kufufuka kwake Bwana wetu Yesu Kristu, Mwanao; fanyiza twakuomba, kwa ajili ya Bikira Maria, tupate nasi furaha za uzima wa milele. Tunaomba hayo kwa njia ya Kristu Bwana wetu. Amina.
+              </p>
+        </div>
+      </article>
+
+      <article class="prayer">
+        <button class="prayer-button">
+          <span data-en="Apostle's Creed."
+           data-sw="Kanuni ya Imani.">Kanuni ya Imani.</span>
+          <span class="toggle-icon">▼</span>
+        </button>
+        <div class="content">
+          <p data-en="I believe in God, the Father Almighty, Creator of Heaven and earth;
+          and in Jesus Christ, His only Son Our Lord,
+          Who was conceived by the Holy Spirit, born of the Virgin Mary, suffered under Pontius Pilate, was crucified, died, and was buried.
+          He descended into Hell; the third day He rose again from the dead;
+          He ascended into Heaven, and sitteth at the right hand of God, the Father almighty; from thence He shall come to judge the living and the dead.
+          I believe in the Holy Spirit, the holy Catholic Church, the communion of saints, the forgiveness of sins, the resurrection of the body and life everlasting."
+          data-sw="Nasadiki kwa Mungu, Baba Mwenyezi, muumba mbingu na dunia.
+          Na kwa Yesu Kristu, Mwanaye wa pekee, Bwana wetu; aliyetungwa kwa uwezo wa Roho Mtakatifu,
+          akazaliwa na Bikira Maria,
+          akateswa kwa mamlaka ya Ponsyo Pilato,
+          akasulubiwa, akafa, akazikwa, akashukia kuzimu;
+          siku ya tatu akafufuka katika wafu;
+          akapaa mbinguni; amekaa kuume kwa Mungu Baba Mwenyezi;
+          toka huko atakuja kuwahukumu wazima na wafu.
+          Nasadiki kwa Roho Mtakatifu,
+          Kanisa takatifu katoliki,
+          ushirika wa Watakatifu,
+          maondoleo ya dhambi,
+          ufufuko wa miili na uzima wa milele.
+          Amina.">Nasadiki kwa Mungu, Baba Mwenyezi, muumba mbingu na dunia.
+          Na kwa Yesu Kristu, Mwanaye wa pekee, Bwana wetu; aliyetungwa kwa uwezo wa Roho Mtakatifu,
+          akazaliwa na Bikira Maria,
+          akateswa kwa mamlaka ya Ponsyo Pilato,
+          akasulubiwa, akafa, akazikwa, akashukia kuzimu;
+          siku ya tatu akafufuka katika wafu;
+          akapaa mbinguni; amekaa kuume kwa Mungu Baba Mwenyezi;
+          toka huko atakuja kuwahukumu wazima na wafu.
+          Nasadiki kwa Roho Mtakatifu,
+          Kanisa takatifu katoliki,
+          ushirika wa Watakatifu,
+          maondoleo ya dhambi,
+          ufufuko wa miili na uzima wa milele.
+          Amina.</p>
+        </div>
+      </article>
+
+
+      <article class="prayer">
+        <button class="prayer-button">
+          <span data-en="Evening Prayer" data-sw="Sala za Jioni">Sala za Jioni</span>
+          <span class="toggle-icon">▼</span>
+        </button>
+        <div class="content">
+          <p class="break" data-en="O my God, at the end of this day I thank You most heartily for all the graces I have received from You. I am sorry that I have not made a better use of them. I am sorry for all the sins I have committed against You. Forgive me, O my God, and graciously protect me this night. Blessed Virgin Mary, my dear heavenly mother, take me under your protection. St. Joseph, my dear Guardian Angel, and all you saints of God, pray for me. Sweet Jesus, have pity on all poor sinners, and save them from hell. Have mercy on the suffering souls in purgatory... (followed by an Act of Contrition)" 
+          data-sw="Kwa jina la Baba na la Mwana na la Roho Mtakatifu, Amina.
+          Tunakushukuru ee Mungu kwa mema yote uliyotujalia sikuu hii ya leo.
+          BABA YETU...
+          SALAMU MARIA...
+
+          SALA YA IMANI...
+          SALA YA MATUMAINI...
+          SALA YA MAPENDO...
+
+          UNGAMO LA DHAMBI...
+          Na tuwaze katika moyo makoda yote ya leo tuliyomkosea Mungu, kwa mawazo, kwa maneno na kwa matendo(………………………)
+          Namuungamia Mungu Mwenyezi, nanyi ndugu zangu, kwani nimekosa mno, kwa mawazo, kwa maneno, kwa vitendo na kwa kutokutimiza wajibu, nimekosa mimi, nimekosa mimi, nimekosa sana. Ndio maana nakuomba Maria mwenyeheri, Bikira daima, malaika na watakatifu wote, nanyi ndugu zangu, niombeeni kwa Bwana Mungu wetu.
+          +Mungu Mwenyezi atuhurumie, atusamehe dhambi zetu na atufukishe kwenye uzima wa milele, Amina.
+
+          SALA YA KUTUBU...
+          SALA KWA MALAIKA MLINZI.
+          Malaika mlinzi wangu, unilinde katika hatari zote, za roho na za mwili. Amina.
+          Atukuzwe Baba na Mwana na Roho Mtakatifu. Kama mwanzo na sasa na siku zote na milele. Amina">
+          Kwa jina la Baba na la Mwana na la Roho Mtakatifu, Amina.
+          Tunakushukuru ee Mungu kwa mema yote uliyotujalia sikuu hii ya leo.
+          BABA YETU...
+          SALAMU MARIA...
+
+          SALA YA IMANI...
+          SALA YA MATUMAINI...
+          SALA YA MAPENDO...
+
+          UNGAMO LA DHAMBI...
+          Na tuwaze katika moyo makoda yote ya leo tuliyomkosea Mungu, kwa mawazo, kwa maneno na kwa matendo(………………………)
+          Namuungamia Mungu Mwenyezi, nanyi ndugu zangu, kwani nimekosa mno, kwa mawazo, kwa maneno, kwa vitendo na kwa kutokutimiza wajibu, nimekosa mimi, nimekosa mimi, nimekosa sana. Ndio maana nakuomba Maria mwenyeheri, Bikira daima, malaika na watakatifu wote, nanyi ndugu zangu, niombeeni kwa Bwana Mungu wetu.
+          +Mungu Mwenyezi atuhurumie, atusamehe dhambi zetu na atufukishe kwenye uzima wa milele, Amina.
+
+          SALA YA KUTUBU...
+          SALA KWA MALAIKA MLINZI.
+          Malaika mlinzi wangu, unilinde katika hatari zote, za roho na za mwili. Amina.
+          Atukuzwe Baba na Mwana na Roho Mtakatifu. Kama mwanzo na sasa na siku zote na milele. Amina</p>
+        </div>
+      </article>
+      <article class="prayer">
+        <button class="prayer-button">
+          <span data-en="Act of Faith." data-sw="Sala ya Imani.">Sala ya Imani.</span>
+          <span class="toggle-icon">▼</span>
+        </button>
+        <div class="content">
+          <p data-en="O my God, I firmly believe that Thou art one God, in three Divine Persons, the Father, the Son and the Holy Ghost; I believe that Thy Divine Son became man and died for our sins and that He will come to judge the living and the dead. I believe these and all the truths which the holy Catholic Church teaches, because Thou hast revealed them,
+          Who canst neither deceive nor be deceived. " data-sw=" Mungu wangu, nasadiki maneno yote linalosadiki na linalofundisha kanisa katoliki la Roma; Kwani ndiwe uliyefundisha hayo, wala hudanganyiki, wala hudanganyi.
+          Amina">Mungu wangu, nasadiki maneno yote linalosadiki na linalofundisha kanisa katoliki la Roma; Kwani ndiwe uliyefundisha hayo, wala hudanganyiki, wala hudanganyi.
+          Amina</p>
+      </article>
+
+      <article class="prayer">
+        <button class="prayer-button">
+          <span data-en="Act of Hope." data-sw=" Sala ya matumaini.">Sala ya matumaini.</span>
+          <span class="toggle-icon">▼</span>
+        </button>
+        <div class="content">
+          <p data-en="O My God, relying on Thy infinite goodness and promises, I hope to obtain pardon of my sins, the help of Thy grace and life everlasting,
+           through the merits of Jesus Christ, my Lord and Redeemer. " data-sw="Mungu wangu, natumaini kwako nitapewa kwa njia ya Yesu Kristu, neema zako duniani na utukufu mbinguni, kwani ndiwe uliyeagana hayo nasi, nawe mwamini.
+           Amina ">Mungu wangu, natumaini kwako nitapewa kwa njia ya Yesu Kristu, neema zako duniani na utukufu mbinguni, kwani ndiwe uliyeagana hayo nasi, nawe mwamini.
+           Amina</p>
+        </article>
+
+        <article class="prayer">
+          <button class="prayer-button">
+            <span data-en="Act of Love." data-sw="Sala ya mapendo">Sala ya mapendo.</span>
+            <span class="toggle-icon">▼</span>
+          </button>
+          <div class="content">
+            <p data-en="O Lord God, I love you above all things
+            and I love my neighbor for your sake
+            because you are the highest, infinite and perfect
+            good, worthy of all my love.
+            In this love I intend to live and die.
+            Amen." data-sw=" Mungu wangu, nakupenda zaidi ya cho chote, kwani ndiwe mwema, ndiwe mwenye kupendeza.
+              Nampenda na jirani yangu kama nafsi yangu, kwa ajili yako. Amina">Mungu wangu, nakupenda zaidi ya cho chote, kwani ndiwe mwema, ndiwe mwenye kupendeza.
+              Nampenda na jirani yangu kama nafsi yangu, kwa ajili yako. Amina</p>
+        </article>
+
+        <article class="prayer">
+          <button class="prayer-button">
+            <span data-en="Confession of sin." data-sw="Ungamo la dhambi.">Ungamo la dhambi.</span>
+            <span class="toggle-icon">▼</span>
+          </button>
+          <div class="content">
+            <p class="break" data-en="Let us consider in our hearts all the times today that we have offended God, in thoughts, words and deeds...
+            I confess to Almighty God, and to you, my brothers, that I have sinned greatly, in thought, in word, in deed, and in failing to fulfill my duty, I have sinned, I have sinned, I have sinned greatly. That is why I ask you, Blessed Mary, ever Virgin, the angels and all the saints, and to you, my brothers, pray for me to the Lord our God.
+            +May Almighty God have mercy on us, forgive us our sins and bring us to eternal life, Amina.
+
+            DO THE GROWTH.
+            My God, I have greatly repented of my sins against you. For you are good, you are pleasant. You are disgusted with sin, so I do not want to sin again. I will repent, I ask for your grace so that I may return. Amina.
+            O merciful God, send down your blessings upon our Holy Father {name of the Pope} and upon the bishops, priests, deacons, farmers, all workers, students and the entire community that you make your people. Save the savages, comfort the sick, guide the fainting to see the eternal light, Amina."
+
+            data-sw="Na tuwaze katika moyo makosa yote ya leo tuliyomkosea Mungu,
+            Namuungamia Mungu Mwenyezi, nanyi ndugu zangu, kwani nimekosa mno, kwa mawazo, kwa maneno, kwa vitendo na kwa kutokutimiza wajibu, nimekosa mimi, nimekosa mimi, nimekosa sana. Ndio maana nakuomba Maria mwenyeheri, Bikira daima, Malaika na Watakatifu wote, nanyi ndugu zangu, niombeeni kwa Bwana Mungu wetu.
+
+            +Mungu Mwenyezi atuhurumie, atusamehe dhambi zetu na atufukishe kwenye uzima wa milele, Amina.
+
+            SALA YA KUTUBU.
+            Mungu wangu, nimetubu sana niliyokosa kwako. Kwani ndiwe mwema, ndiwe mwenye kupendeza. Wachukizwa na dhambi, basi sitaki kukosa tena. Nitafanya kitubio, naomba neema yako nipate kurudi. Amina.
+
+            Ee Mungu mwenye huruma, uwashushie baraka zako, Baba Mtakatifu wetu {Jina la Papa} na maaskofu, na mapadre, na mashemasi, wakulima, wafanyakazi wote, wanafunzi na jamii yote unaowafanya kuwa watu wako . Uwaokoe washenzi, uwafariji wagonjwa, waelekee wanaozimia waweze kuona mwanga wa milele, Amina.
+            ">"Na tuwaze katika moyo makosa yote ya leo tuliyomkosea Mungu,
+            Namuungamia Mungu Mwenyezi, nanyi ndugu zangu, kwani nimekosa mno, kwa mawazo, kwa maneno, kwa vitendo na kwa kutokutimiza wajibu, nimekosa mimi, nimekosa mimi, nimekosa sana. Ndio maana nakuomba Maria mwenyeheri, Bikira daima, Malaika na Watakatifu wote, nanyi ndugu zangu, niombeeni kwa Bwana Mungu wetu.
+
+            +Mungu Mwenyezi atuhurumie, atusamehe dhambi zetu na atufukishe kwenye uzima wa milele, Amina.
+
+            SALA YA KUTUBU.
+            Mungu wangu, nimetubu sana niliyokosa kwako. Kwani ndiwe mwema, ndiwe mwenye kupendeza. Wachukizwa na dhambi, basi sitaki kukosa tena. Nitafanya kitubio, naomba neema yako nipate kurudi. Amina.
+            
+            Ee Mungu mwenye huruma, uwashushie baraka zako, Baba Mtakatifu wetu {Jina la Papa} na maaskofu, na mapadre, na mashemasi, wakulima, wafanyakazi wote, wanafunzi na jamii yote unaowafanya kuwa watu wako . Uwaokoe washenzi, uwafariji wagonjwa, waelekee wanaozimia waweze kuona mwanga wa milele, Amina.
+            </p>
+          </div>
+        </article>
+
+      <article class="prayer">
+        <button class="prayer-button">
+          <span data-en="Guardian Angel Prayer"
+          data-sw="Sala kwa Malaika mlinzi ">Sala kwa Malaika mlinzi</span>
+          <span class="toggle-icon">▼</span>
+        </button>
+        <div class="content">
+          <p data-en="Angel of God,
+          my guardian dear,
+          To whom God's love
+          commits me here,
+          Ever this day,
+          be at my side,
+          To light and guard,Rule and guide."
+           data-sw=" Malaika mlinzi wangu, unilinde katika hatari zote, za roho na za mwili. Amina.
+           Atukuzwe Baba na Mwana na Roho Mtakatifu. Kama mwanzo na sasa na siku zote na milele. Amina">Malaika mlinzi wangu, unilinde katika hatari zote,
+           za roho na za mwili. Amina. Atukuzwe Baba na Mwana na Roho Mtakatifu. Kama mwanzo na sasa na siku zote na milele. Amina</p>
+      </article>
+
+      <article class="prayer">
+        <button class="prayer-button">
+          <span data-en="Prayer before meal." data-sw="Sala kabla ya kula.">Sala kabla ya kula.</span>
+          <span class="toggle-icon">▼</span>
+        </button>
+        <div class="content">
+          <p data-en=" Bless us, O Lord! and these Thy gifts, which we are about to receive from Thy bounty, through Christ our Lord.
+          Amen." data-sw="Tubariki Mungu wetu, sisi na chakula chetu tupate nguvu za kukutumikia vyema. Amina. "> Tubariki Mungu wetu, sisi na chakula chetu tupate nguvu za kukutumikia vyema. Amina. </p>
+      </article>
+
+      <article class="prayer">
+        <button class="prayer-button">
+          <span data-en="Prayer after meal." data-sw="Sala baada ya kula.">Sala baada ya kula.</span>
+          <span class="toggle-icon">▼</span>
+        </button>
+        <div class="content">
+          <p data-en="  We give Thee thanks for all Thy benefits, O Almighty God, who livest and reignest world without end. Amen.
+          May the souls of the faithful departed, through the mercy of God, rest in peace. Amen" data-sw="Nakushukuru Mungu wangu, mimi na chakula ulichonijalia, nipate nguvu za kukutumikia vyema. Amina.  ">Nakushukuru Mungu wangu, mimi na chakula ulichonijalia, nipate nguvu za kukutumikia vema. Amina. </p>
+      </article>
+
+    </section>
+
+    <section id="Prayers for Saints" class="section">
+
+      <article class="prayer">
+        
+        <h4 data-en="† In the Name of the Father and of the Son and the Holy Spirit. Amen." data-sw="† Kwa Jina la Baba na la Mwana na la Roho Mtakatifu. Amina">† Kwa Jina la Baba na la Mwana na la Roho Mtakatifu. Amina</h4>
+        
+        </article>
+
+       <article class="prayer">
+            <button class="prayer-button">
+              <span data-en="Prayer to Saint Joseph." data-sw="Sala kwa Mt.Yosefu.">Sala kwa Mt.Joseph.</span>
+              <span class="toggle-icon">▼</span>
+            </button>
+            <div class="content">
+              <p data-en="O God, in Your wonderful providence You were pleased to choose Blessed Joseph to be the
+              spouse of Your most holy Mother. Grant, we beg You, that we may be worthy to have him for
+              our intercessor in heaven whom we venerate on earth as our protector. You who live and reign
+              forever and ever. Amen." data-sw="Ee Yosefu mwenye heri, tunakimbilia kwako katika masumbuko yetu; na kisha omba shime ya mchumba wako mtakatifu tunaomba pia kwa matumaini usimamizi wako. Kwa ajili ya mapendo uliyompenda Bikira Mtakatifu mzazi wa Mungu, na kwa ajili ya kumtunza mtoto Yesu, twakuomba sana, utuangalie 
+              kwa wema siye tuliokuwa fungu lake Yesu Kristu, tukakombolewa kwa damu yake. Tusimamie katika masumbuko yetu kwa enzi na shime yako. Ee mlinzi amini wa jamaa takatifu, uwakinge watoto
+              wateule wa Yesu Kristu. Ee Baba uliyetupemda mno tuepushe na kilema chochote cha madanganyo na upotevu. Ee kinga yetu mwezaji, utusimamie huko juu Mbinguni ulipo, tunaposhindana na wenye nguvu wakaao gizani.
+              Kama vile siku za kale ukamwopoa mtoto Yesu katika hatari ya kuuawa na leo hivi likinge Kanisa Takatifu la Mungu katika mitego ya adui, na katika shida zote. Mtunze daima kila mmoja wetu kwa mfano wako, ili tupate na msaada wako, kukaa na utakatifu maisha, kufa kifo chema, na kupata 
+              Mbinguni makao ya raha Milele. Amina.
+              ">Ee Yosefu mwenye heri, tunakimbilia kwako katika masumbuko yetu; na kisha omba shime ya mchumba wako mtakatifu tunaomba pia kwa matumaini usimamizi wako. Kwa ajili ya mapendo uliyompenda Bikira Mtakatifu mzazi wa Mungu, na kwa ajili ya kumtunza mtoto Yesu, twakuomba sana, utuangalie 
+              kwa wema siye tuliokuwa fungu lake Yesu Kristu, tukakombolewa kwa damu yake. Tusimamie katika masumbuko yetu kwa enzi na shime yako. Ee mlinzi amini wa jamaa takatifu, uwakinge watoto
+              wateule wa Yesu Kristu. Ee Baba uliyetupemda mno tuepushe na kilema chochote cha madanganyo na upotevu. Ee kinga yetu mwezaji, utusimamie huko juu Mbinguni ulipo, tunaposhindana na wenye nguvu wakaao gizani.
+              Kama vile siku za kale ukamwopoa mtoto Yesu katika hatari ya kuuawa na leo hivi likinge Kanisa Takatifu la Mungu katika mitego ya adui, na katika shida zote. Mtunze daima kila mmoja wetu kwa mfano wako, ili tupate na msaada wako, kukaa na utakatifu maisha, kufa kifo chema, na kupata 
+              Mbinguni makao ya raha Milele. Amina.
+            </p>
+          </article>
+
+          <article class="prayer">
+            <button class="prayer-button">
+              <span data-en="Prayer to Saint Michael, the Archangel." data-sw="Sala kwa Mt.Mikaeli Malaika Mkuu.">Sala kwa Mt.Mikaeli Malaika Mkuu.</span>
+              <span class="toggle-icon">▼</span>
+            </button>
+            <div class="content">
+              <p data-en="Saint Michael the Archangel, defend us in battle.
+              Be our protection against the wickedness and snares of the devil;
+              may God rebuke him, we humbly pray.
+              O Prince of the heavenly host, by the power of God,
+              thrust into hell Satan and all the evil spirits who wander
+              through the world for ruin of souls. Amen." data-sw="Mtakatifu Mikaeli Malaika Mkuu, utulinde katika vita, uwe kinga yetu 
+              katika maovu na maoteo ya shetani, Mungu amtiishe tunaomba sana, nawe Mkuu wa Majeshi ya Mbinguni, kwa nguvu ya Mungu, uwaangushe motoni
+              shetani na pepo wabaya wengine wote, wanaozunguka duniani, ili kuzipoteza roho za watu. AMINA.">
+              Mtakatifu Mikaeli Malaika Mkuu, utulinde katika vita, uwe
+              kinga yetu katika maovu na maoteo ya shetani, Mungu amtiishe tunaomba sana, nawe Mkuu wa Majeshi ya Mbinguni, kwa nguvu ya Mungu, uwaangushe motoni
+              shetani na pepo wabaya wengine wote, wanaozunguka duniani, ili kuzipoteza roho za watu. AMINA.
+               </p>
+          </article>
+
+        <article class="prayer">
+            <button class="prayer-button">
+              <span data-en="Prayer of Saint Francis of Assisi." data-sw="Sala ya Mt. Fransisko wa Assizi.">Sala ya Mt. Fransisko wa Assizi.</span>
+              <span class="toggle-icon">▼</span>
+            </button>
+            <div class="content">
+              <p class="break" data-en="Lord, make me an instrument of Your peace.
+              Where there is hatred, let me sow love.
+              Where there is injury, pardon;
+              Where there is doubt, faith.
+              Where there is despair, hope;
+              Where there is darkness, light;
+              and where there is sadness, joy.
+              O Divine Master, grant that I may not so much seek to be consoled as to console; 
+              to be understood as to understand; 
+              to be loved as to love. 
+              For it is in giving that we receive, 
+              it is in pardoning that we are pardoned, 
+              and it is in dying that we are born to eternal life. Amen.
+              " data-sw="Ee Bwana unifanye kuwa chombo cha amani yako.
+              Palipo chuki unifanye nieneze mapendo.
+              Palipo na mashaka pawe na amani.
+              Palipo na tuamini pawe na matumaini.
+              Palipo na giza pawe na mwanga. 
+              Palipo na huzuni pawe na furaha.
+              
+              Ee Bwana Mungu,unijalie nisitafute kufarijiwa,bali kufariji,
+              kupendwa bali kupenda, 
+              kwani ni kwa kutoa ndipo tunapokea,
+              ni kwa kusamehe ndipo tunasamehewa 
+              na ni kwa kufa ndipo tunapokea uzima wa Milele. AMINA.
+               ">Ee Bwana unifanye kuwa chombo cha amani yako.
+              Palipo chuki unifanye nieneze mapendo.
+              Palipo na mashaka pawe na amani.
+              Palipo na tuamini pawe na matumaini.
+              Palipo na giza pawe na mwanga. 
+              Palipo na huzuni pawe na furaha.
+
+              Ee Bwana Mungu,unijalie nisitafute kufarijiwa,bali kufariji,
+              kupendwa bali kupenda, 
+              kwani ni kwa kutoa ndipo tunapokea,
+              ni kwa kusamehe ndipo tunasamehewa 
+              na ni kwa kufa ndipo tunapokea uzima wa Milele. AMINA.</p>
+          </article>
+
+          
+
+          <article class="prayer">
+            <button class="prayer-button">
+              <span data-en="Prayer to Saint Anthony of Padua." data-sw="Sala kwa Mt.Antoni wa Padua.">Sala kwa Mt.Antoni wa Padua.</span>
+              <span class="toggle-icon">▼</span>
+            </button>
+            <div class="content">
+              <p data-en="Glorious Saint Anthony of Padua, you renounced every earthly ambition when yet very young.
+              You gave yourself wholly and perpetually to God’s service. Hence, I beg of you to secure for me
+              the means to respond readily to God's purpose for me. Grant me the favor I now seek if it is
+              God’s will. Please do not forget the prayers and merits of our missionaries, and the many needs
+              of their people." data-sw=" Ee Mtakatifu Antoni wa Padua, uliye mpole kati ya watakatifu wote.Upendo wako kwa Mungu na kwa binadamu wakati ulipoishi hapa duniani, umetustahilia uwezo wa kutenda miujiza mingi kwa ajili ya wale wenye shida.
+              Kwa hiyo sisi pia tunapata moyo wa kukimbilia kwako na kuomba msaada wako. Labda ombi letu haliwezi kutimizwa bila mwujiza. Hata hivyo huitwa Mtakatifu wa miujiza?
+              Kwa hiyo Mtakatifu Antoni wa Padua mwenye upole na huruma sana kwa watu wenye shida, sikiliza maombi yetu na kuyapeleka mbele ya Mtoto Yesu aliyependa kukaa mikononi mwako.Nasi tutakuonyesha shukrani kubwa katika maisha yetu yote.
+              Amina.">Ee Mtakatifu Antoni wa Padua, uliye mpole kati ya watakatifu wote.Upendo wako kwa Mungu na kwa binadamu wakati ulipoishi hapa duniani, umetustahilia uwezo wa kutenda miujiza mingi kwa ajili ya wale wenye shida.
+              Kwa hiyo sisi pia tunapata moyo wa kukimbilia kwako na kuomba msaada wako. Labda ombi letu haliwezi kutimizwa bila mwujiza. Hata hivyo huitwi Mtakatifu wa miujiza?
+              Kwa hiyo Mtakatifu Antoni wa Padua mwenye upole na huruma sana kwa watu wenye shida, sikiliza maombi yetu na kuyapeleka mbele ya Mtoto Yesu aliyependa kukaa mikononi mwako.Nasi tutakuonyesha shukrani kubwa katika maisha yetu yote.
+              Amina.</p>
+          </article>
+          
+          <article class="prayer">
+            <button class="prayer-button">
+              <span data-en="Prayer to Saint Padre Pio." data-sw="Sala kwa Padre Pio.">Sala kwa Mt.Antoni wa Padua.</span>
+              <span class="toggle-icon">▼</span>
+            </button>
+            <div class="content">
+              <p class="break" data-en="O God,
+              You gave Saint Pio of Pietrelcina, Capuchin priest, the great privilege of participating in a unique way in the passion of Your Son, grant me through his intercession the grace of (.... your need) which I ardently desire; and above all grant me the grace of living in conformity with the death of Jesus, to arrive at the Glory of the resurrection.
+
+              Glory be to the Father... (three times)" data-sw=" Ee Yesu, uliyejaa neema na upendo, ukijitoa sadaka kwetu, hata kufa msalabani. Nakusihi kwa unyenyekevu unijalie neema zako kwa maombezi ya mtumishi wako, Mt. Pio wa Pietrelcina. Alishiriki kwa ukarimu mateso yako, akakupenda sana na kufanya kazi kwa uaminifu kabisa kwa ajili ya utukufu wa Baba yako wa Mbinguni na kwa ajili ya wokovu wa watu. Kwa hiyo nakusihi kwa matumaini, unijalie kwa maombezi yake, neema ya {....} ambayo naihitaji Sana.
+              
+              Atukuzwe Baba...(Mara 3).">Ee Yesu, uliyejaa neema na upendo, ukijitoa sadaka kwetu, hata kufa msalabani. Nakusihi kwa unyenyekevu unijalie neema zako kwa maombezi ya mtumishi wako, Mt. Pio wa Pietrelcina. Alishiriki kwa ukarimu mateso yako, akakupenda sana na kufanya kazi kwa uaminifu kabisa kwa ajili ya utukufu wa Baba yako wa Mbinguni na kwa ajili ya wokovu wa watu. Kwa hiyo nakusihi kwa matumaini, unijalie kwa maombezi yake, neema ya {....} ambayo naihitaji Sana.
+              
+              Atukuzwe Baba...(Mara 3).</p>
+          </article>
+
+          <article class="prayer">
+            <button class="prayer-button">
+              <span data-en="Prayer to Saint Rita" data-sw="Sala kwa Mt. Rita">Sala kwa Mt. Rita</span>
+              <span class="toggle-icon">▼</span>
+            </button>
+            <div class="content">
+              <p class="break" data-en="O powerful St. Rita, rightly called Saint of the Impossible, I come to you with confidence in my great need. You know well my trials, for you yourself were many times burdened in this life. 
+               Come to my help, speak for me, pray with me, intercede on my behalf before the Father. I know that God has a most generous heart and that he is a most loving Father.Join your prayers to mine and obtain for me the grace I desire 
+               
+               (here mention your request). 
+
+               You who were so very pleasing to God on earth and are so much so now in heaven, I promise to use this favor, when granted, to better my life, to proclaim God's mercy, and to make you more widely known and loved.
+               Amen." data-sw="Ee Mtakatifu Rita wa mambo yaliyoshindikana na mwombezi wa waliokata tamaa, nakuja kwako kuomba unisikilize na kunisaidia katika shida yangu hii kubwa. Najua kuwa wewe ni mwombezi wa shida kubwa na msaada wa waliokata tamaa,basi nakuomba dhihirisha uwezo na nguvu yako kwa kunijalia toka kwa Mungu hitaji langu
+                *(hapa omba hitaji unalotaka Mungu akujalie kupitia maombezi ya Mt Rita wa Kashia).*
+                Wewe unajua mahangaiko na maumivu yangu ,njoo hima,Ee Rita unisaidie.Ninaamini kuwa ombi langu litapata suluhisho na shida yangu itakwisha kabisa kupitia maombezi yako yenye nguvu. Ee Mtakatifu Rita wa Kashia mwombezi wa shida kubwa, uniombee. 
+              Amina.">...</p>
+            </div>
+         </article>
+
+
+         
+          <article class="prayer">
+            <button class="prayer-button">
+              <span data-en="Prayer to Saint Agatha." data-sw="Sala kwa Mt.Agatha.">Sala kwa Mt.Agatha.</span>
+              <span class="toggle-icon">▼</span>
+            </button>
+            <div class="content">
+              <p data-en="O glorious Saint Agatha, through whose intercession in Christ I hope for the restored health of
+              body and soul, hasten to lead me to the true Good, God alone. By your intercession, O blessed
+              Agatha, may I ever enjoy your protection by faithfully witnessing to Christ. You invite all who
+              come to you to enjoy the treasure of communion with the Holy Trinity. Moreover, if it be for
+              God’s greater glory and the good of my person, please intercede for me with the request of
+              (mention request here).
+              Saint Agatha, you found favor with God by your chastity and by your courage in suffering death
+              for the gospel. Teach me how to suffer with cheerfulness, uniting myself to Christ crucified with
+              a simplicity and purity of heart. Amen" data-sw=" Mtakatifu Agatha, Bikira aliyebarikiwa na Mungu.
+              Unaheshimiwa kama mlinzi wa Saratani ya matiti.
+              Ulipata maumivu na kuteswa katika kujitolea kwako kwa Bwana.
+              Nilinde kutokana na Saratani ya matiti
+              na kuingilia kati mbele ya Mungu Mwenyezi,
+              Na niombee ili nipate kuponywa.
+              Niponye na unifariji na kwa rehema,
+              Nipe ulinzi kutoka kwa saratani yote.
+              Mtakatifu Agatha, uniombee.
+              AMINA.">Mtakatifu Agatha, Bikira aliyebarikiwa na Mungu.
+              Unaheshimiwa kama mlinzi wa Saratani ya matiti.
+              Ulipata maumivu na kuteswa katika kujitolea kwako kwa Bwana.
+              Nilinde kutokana na Saratani ya matiti
+              na kuingilia kati mbele ya Mungu Mwenyezi,
+              Na niombee ili nipate kuponywa.
+              Niponye na unifariji na kwa rehema,
+              Nipe ulinzi kutoka kwa saratani yote.
+              Mtakatifu Agatha, uniombee.
+              AMINA.</p>
+          </article>
+
+          <article class="prayer">
+            <button class="prayer-button">
+              <span data-en="Prayer to Saint Teresa of Avila." data-sw="Sala kwa Mt.Theresia wa Mtoto Yesu">Sala kwa Mt.Theresia wa Mtoto Yesu</span>
+              <span class="toggle-icon">▼</span>
+            </button>
+            <div class="content">
+              <p data-en="O God, who by your Holy Spirit moved Teresa of Avila to manifest to your Church the way of
+              perfection: Grant us, we pray, to be nourished by her excellent teaching, and enkindle within us a
+              keen and unquenchable longing for true holiness.
+              Almighty God, who, when the hearts of your people have grown cold, send your Holy Spirit to
+              relight the flame of your love in their hearts, and raise up faithful ministers to recall your people
+              to their former devotion and service. Mercifully grant that we, following the teaching and
+              example of Teresa of Avila, may be filled with your Holy Spirit, may be aflame with zeal for
+              your glory and love for your goodness and hunger for your love, and that our feet may be set
+              upon the path that leads to true holiness. We ask through Jesus Christ our Lord. Amen." data-sw=" Ee Mtakatifu Theresia wa Mtoto Yesu, ulistahili kuitwa  Msimamizi wa Misioni Katoliki za dunia yote.
+              Kumbuka ile tamaa yako kuu uliyoonyesha huku duniani ya kusimika Msalaba wa Yesu Kristu, katika nchi zote, na kuhubiri Injili mpaka mwisho wa dunia.
+              Twakuomba kwa ajili ya maagano yako, wasaidie mapadre,wamisionari, na Kanisa zima.
+              Ee Mtakatifu Theresia wa Mtoto Yesu 'Msimamizi wa misioni'---
+              Utuombee.Amina">Ee Mtakatifu Theresia wa Mtoto Yesu, ulistahili kuitwa  Msimamizi wa Misioni Katoliki za dunia yote.
+              Kumbuka ile tamaa yako kuu uliyoonyesha huku duniani ya kusimika Msalaba wa Yesu Kristu, katika nchi zote, na kuhubiri Injili mpaka mwisho wa dunia.
+              Twakuomba kwa ajili ya maagano yako, wasaidie mapadre,wamisionari, na Kanisa zima.
+              Ee Mtakatifu Theresia wa Mtoto Yesu "Msimamizi wa misioni"---
+              Utuombee.Amina</p>
+          </article>
+
+          <article class="prayer">
+            <button class="prayer-button">
+              <span data-en="Prayer to Saint Jude." data-sw="Sala kwa Mt.Yuda.">Sala kwa Mt.Yuda.</span>
+              <span class="toggle-icon">▼</span>
+            </button>
+            <div class="content">
+              <p class="break" data-en="Saint Jude, glorious Apostle, faithful servant and friend of Jesus: The name of the traitor has caused you to be forgotten by many, but the true Church invokes you universally as the Patron of things despaired of. Pray for me, that finally I may receive the consolations and the succor of Heaven in all my necessities, tribulations and sufferings, particularly (here make your request), and that I may bless God with the Elect throughout eternity. Amen.
+              Saint Jude, Apostle, martyr and relative of our Lord Jesus Christ, of Mary and of Joseph, intercede for us."
+              data-sw=" Ee Mtakatifu Yuda,mtume na shahidi,uliye mkuu katika fadhila natajiri wa miujiza,jamaa wa karibu wa Yesu Kristo,mwombezi mwaminifu wa wale wote waombao msaada wako nyakati za shida.Ninakukimbilia wewe na kukusihi unisaidie,wewe uliyepewa uwezo mkubwa na Mungu. Unisaidie katika shida yangu hii....(Taja ombi lako).
+              Nami ninaahidi kukufanya ili ujulikane na watu wakuombe.
+              Sali
+              ·         Baba yetu tatu, x3
+              ·         Saalamu Maria x3
+              ·         Atukuzwe x3
+              Mtakatifu Yuda,utuombee wote tuombao msaada wako. AMINA
+              ">Ee Mtakatifu Yuda,mtume na shahidi,uliye mkuu katika fadhila natajiri wa miujiza,jamaa wa karibu wa Yesu Kristo,mwombezi mwaminifu wa wale wote waombao msaada wako nyakati za shida.Ninakukimbilia wewe na kukusihi unisaidie,wewe uliyepewa uwezo mkubwa na Mungu. Unisaidie katika shida yangu hii....(Taja ombi lako).
+              Nami ninaahidi kukufanya ili ujulikane na watu wakuombe.
+              Sali<br>
+              ·         Baba yetu tatu, x3<br>
+              ·         Saalamu Maria x3<br>
+              ·         Atukuzwe x3<br>
+              Mtakatifu Yuda,utuombee wote tuombao msaada wako. AMINA
+              </p>
+          </article>
+
+          <article class="prayer">
+            <button class="prayer-button">
+              <span data-en="Prayer to Saint Ann." data-sw="Sala kwa Mt.Anna.">Sala kwa MT.Anna.</span>
+              <span class="toggle-icon">▼</span>
+            </button>
+            <div class="content">
+              <p class="break" data-en="O Glorious Saint Ann, filled with compassion for those who invoke you and with love for those
+              who suffer, heavily laden with the weight of my troubles, I cast myself at your feet and humbly
+              beg of you to take the present affair which I recommend to you under your special protection
+              (here make your request).
+              Please recommend it to your daughter the Blessed Virgin Mary and lay it before the Throne of
+              Jesus so that He may bring it to a happy issue. Please continue to intercede for me until my
+              request is granted. Above all, obtain for me the grace of one day beholding my God face to face
+              and with you and Mary and all the Saints praising and blessing Him for all eternity. Amen.
+              Good Saint Ann, Mother of Her who is our life, our sweetness and our hope, pray to Her for us
+              and obtain our requests. (repeat three times)" data-sw=" Mtukufu Mt.Anna,uliyejawa huruma kwa waote wakuombao,na upendo kwa wale watesekao,nikielemewa na uzito wa matatizo yangu,ninajitupa miguuni pako na kukuomba unisaidie haja yangu ninayoileta kwako chini ya ukingaji wako wa pekee. Upende kuifikisha kwa binti yako Bikira Maria na kuiweka mbele ya kiti cha enzi cha Yesu,ili apate kuikubali.Usiache kuniombea hadi ombi langu litakapokubaliwa.Juu ya yote unipatie neema ya kumtazama siku moja Mungu uso kwa uso,nami pamoja nawe na Maria na watakatifu wote tumsifu na kumtukuza kwa milele yote.
+
+              Ee mwema Mt. Ana, mama wa yule aliye uzima,tulizo na matumaini yetu,utuombee na kutupatia ombi letu.(x3)">Mtukufu Mt.Anna,uliyejawa huruma kwa waote wakuombao,na upendo kwa wale watesekao,nikielemewa na uzito wa matatizo yangu,ninajitupa miguuni pako na kukuomba unisaidie haja yangu ninayoileta kwako chini ya ukingaji wako wa pekee. Upende kuifikisha kwa binti yako Bikira Maria na kuiweka mbele ya kiti cha enzi cha Yesu,ili apate kuikubali.Usiache kuniombea hadi ombi langu litakapokubaliwa.Juu ya yote unipatie neema ya kumtazama siku moja Mungu uso kwa uso,nami pamoja nawe na Maria na watakatifu wote tumsifu na kumtukuza kwa milele yote.
+
+              Ee mwema Mt. Ana, mama wa yule aliye uzima,tulizo na matumaini yetu,utuombee na kutupatia ombi letu.(x3)</p>
+          </article>
+    </section>
+
+    <section id="Special prayers" class="section">
+
+      <article class="prayer">
+        
+        <h4 data-en="† In the Name of the Father and of the Son and the Holy Spirit. Amen." data-sw="† Kwa Jina la Baba na la Mwana na la Roho Mtakatifu. Amina">† Kwa Jina la Baba na la Mwana na la Roho Mtakatifu. Amina</h4>
+        
+        </article>
+      
+      
+      <article class="prayer">
+        <button class="prayer-button">
+          <span data-en="Prayer for the sick." data-sw="Sala ya kuwaombea wagonjwa.">Sala ya kuwaombea wagonjwa.</span>
+          <span class="toggle-icon">▼</span>
+        </button>
+        <div class="content">
+          <p data-en="Lord, look upon me with the eyes of your mercy.  May your healing hand rest upon me, may your life-giving powers flow into every cell of my body and into the depths of my soul, cleansing, purifying, restoring me to wholeness and strength for service in your kingdom.  O God, grant to me a deep awareness of your surrounding presence so that I may permit you to give me health and strength and peace,
+           through Christ our Lord. " data-sw=" Ee Bwana Yesu Kristo, ulishiriki ubinadamu wetu kwa hiari yako upate kuwaponya wagonjwa na kuwaokoa wanadamu.
+          Sikiliza kwa huruma sala zetu, umjalie afya ya mwili na roho (Taja jina la mgonjwa) yetu.Mfariji kwa kinga yako, mpe nafuu kwa nguvu yako.
+          Msaidie atumaini kuokoka kwa njia ya mateso, kama ulivyotufundisha kutumaini hapo ulipoteswa kwa ajili yako.
+          Utujalie sisi sote amani na furaha zote za ufalme wako huko unakoishi daima na milele.Amina">Ee Bwana Yesu Kristo, ulishiriki ubinadamu wetu kwa hiari yako upate kuwaponya wagonjwa na kuwaokoa wanadamu.
+          Sikiliza kwa huruma sala zetu, umjalie afya ya mwili na roho (Taja jina la mgonjwa) yetu.Mfariji kwa kinga yako, mpe nafuu kwa nguvu yako.
+          Msaidie atumaini kuokoka kwa njia ya mateso, kama ulivyotufundisha kutumaini hapo ulipoteswa kwa ajili yako.
+          Utujalie sisi sote amani na furaha zote za ufalme wako huko unakoishi daima na milele.Amina</p>
+      </article>
+
+      <article class="prayer">
+            <button class="prayer-button">
+              <span data-en="Prayer for Vocations" data-sw="Sala kuombea Miito">Sala kuombea Miito</span>
+              <span class="toggle-icon">▼</span>
+            </button>
+            <div class="content">
+              <p class= "break" data-en="O Holy Spirit, Spirit of wisdom and divine love, impart Your knowledge, understanding, and counsel to youth that they may know the vocation wherein they can best serve God. Give them courage and strength to follow God's holy will. Guide their uncertain steps, strengthen their resolutions, shield their chastity, fashion their minds, conquer their hearts, and lead them to the vineyards where they will labor in God's holy service. 
+                Amen." data-sw="Ee Yesu mpole, uvumilie mateso makali mpaka kufa kwa ajili ya kutuokoa sisi binadamu, tunakuomba utujalie tupate mapadri, mabruda, masista na makatekista wengi walio watakatifu.
+                Tunawahitaji sana katika Parokia zetu, jimbo letu, Nchini mwetu na katika Kanisa lote.
+                Uwajalie vijana wetu, wavulana na wasichana, neema ya kuitikia wito wako mtakatifu.
+                Uwajalie pia neema ya kuwa wasikivu wakati wa malezi yao katika seminari, katika nyumba za kitawa na mahali popote watakapoishi hatimaye waufikie wito wao. Amina.">Ee Yesu mpole, uvumilie mateso makali mpaka kufa kwa ajili ya kutuokoa sisi binadamu, tunakuomba utujalie tupate mapadri, mabruda, masista na makatekista wengi walio watakatifu.
+                Tunawahitaji sana katika Parokia zetu, jimbo letu, Nchini mwetu na katika Kanisa lote.
+                Uwajalie vijana wetu, wavulana na wasichana, neema ya kuitikia wito wako mtakatifu.
+                Uwajalie pia neema ya kuwa wasikivu wakati wa malezi yao katika seminari, katika nyumba za kitawa na mahali popote watakapoishi hatimaye waufikie wito wao. Amina.</p>
+            </div>
+      </article>
+
+      <article class="prayer">
+        <button class="prayer-button">
+          <span data-en="Prayer before Examination." data-sw="Sala kabla ya Mitihani.">Sala kabla ya Mitihani</span>
+          <span class="toggle-icon">▼</span>
+        </button>
+        <div class="content">
+          <p data-en=" Dear Lord, as I take this exam, I thank you that my value
+          Is not based on my performance, but on your great love for me.
+          Come into my heart so that we can walk through this time together.
+          Help me, not only with this test, but the many tests of life that are sure to come my way.
+
+          As I take this exam, bring back to my mind everything I studied
+          and be gracious with what I have overlooked.
+          Help me to remain focused and calm, confident in the facts and in my ability,
+          and firm in the knowledge that no matter what happens today you are there with me." data-sw="Ee Mungu wa milele usiyezeeka, uliyeumba kila kitu kwa utaratibu, Wewe ambaye ni chanzo cha ufahamu na busara yetu, unayeangaza akili zetu kwa mwanga wa imani. Tia ndani ya akili yangu tone la busara na maarifa yako; ondoa giza la kutofahamu kwangu. Unipe uwezo wa kuongea kwa ufasaha; uweke maneno yako mdomoni mwangu, unijalie uwezo wa kuandika na kufikiri kwa hekima, unijalie kipawa cha kukumbuka yote ninayojifunza na kipawa cha kufafanua sawasawa  yote ninayosoma.
+          Nawe Mama yangu imakulata, kikao cha hekima ya Mungu, uwe Mwombezi wangu kwa mwanao Yesu Kristo.  Ee mpendwa Mtakatifu Rita, uniombee ili nipate zaidi ya yote mwanzo wa hekima ambayo ni kumcha Mungu, na toka hapo niwe Mkristo mwema.
+          Ninaomba hayo yote kwa njia ya Kristo Bwana wetu aliye hekima na ufahamu wa milele, AMINA. ">Ee Mungu wa milele usiyezeeka, uliyeumba kila kitu kwa utaratibu, Wewe ambaye ni chanzo cha ufahamu na busara yetu, unayeangaza akili zetu kwa mwanga wa imani. Tia ndani ya akili yangu tone la busara na maarifa yako; ondoa giza la kutofahamu kwangu. Unipe uwezo wa kuongea kwa ufasaha; uweke maneno yako mdomoni mwangu, unijalie uwezo wa kuandika na kufikiri kwa hekima, unijalie kipawa cha kukumbuka yote ninayojifunza na kipawa cha kufafanua sawasawa  yote ninayosoma.
+          Nawe Mama yangu imakulata, kikao cha hekima ya Mungu, uwe Mwombezi wangu kwa mwanao Yesu Kristo.  Ee mpendwa Mtakatifu Rita, uniombee ili nipate zaidi ya yote mwanzo wa hekima ambayo ni kumcha Mungu, na toka hapo niwe Mkristo mwema.
+          Ninaomba hayo yote kwa njia ya Kristo Bwana wetu aliye hekima na ufahamu wa milele, AMINA.</p>
+      </article>
+
+      <article class="prayer">
+        <button class="prayer-button">
+          <span data-en="Prayers for work success." data-sw="Sala ya kuitakatifuza kazi.">Sala ya kuitakatifuza kazi.</span>
+          <span class="toggle-icon">▼</span>
+        </button>
+        <div class="content">
+          <p data-en="O Glorious Saint Joseph, model of all those who are devoted to labor, obtain for me the grace to work in a spirit of penance for the expiation of my many sins; to work conscientiously, putting the call of duty above my natural inclinations; to work with thankfulness and joy, considering it an honor to employ and develop by means of labor the gifts received from God; to work with order, peace, moderation and patience, never shrinking from weariness and trials; to work above all with purity of intention and detachment from self, keeping unceasingly before my eyes death and the account that I must give of time lost, talents unused, good omitted, and vain complacency in success, so fatal to the work of God.
+
+          All for Jesus, all through Mary, all after thy example, O Patriarch, Saint Joseph. Such shall be my watch-word in life and in death. Amen. " data-sw=" Ee Mt. Yosefu,Mtukufu mfano wa wafanyakazi wote, uniombee nipate neema ya kufanya kazi katika roho ya toba kwa ajili ya kufidia dhambi zangu nyingi, ili nifanye kazi kwa uaminifu nikithamini zaidi hisia ya wajibu kuliko upendeleo binafsi, ili nifanye kazi kwa furaha na shukrani nikihesabu kuwa ni fahari uwezo wa kuvitumia na kuvikuza kwa njia ya kazi vipaji nilivyopata kutoka kwa Mungu.
+          Nifanye kazi kwa utaratibu, amani, kiasi na uvumilivu kutokubali kushindwa na uchovu na matatizo, ili zaidi ya yote nifanye kazi kwa nia safi na kujisahau mwenyewe nikikumbuka wakati wote juu ya kifo na bili ambayo itanibidi niilipe kwa ajili ya muda niliopoteza, vipaji nisivyotumia, kupuuza nafasi ya kutenda mema na upendeleo mtupu wa mafanikio wenye kuleta madhara katika kazi ya Mungu.
+          Yote kwa ajili ya Yesu, yote kwa njia ya Maria, Yote kwa mfano wako, Ee Baba Mt. Yosefu. Huu uwe wito wangu katika maisha na saa ya kufa kwangu. Amina.">Ee Mt. Yosefu,Mtukufu mfano wa wafanyakazi wote, uniombee nipate neema ya kufanya kazi katika roho ya toba kwa ajili ya kufidia dhambi zangu nyingi, ili nifanye kazi kwa uaminifu nikithamini zaidi hisia ya wajibu kuliko upendeleo binafsi, ili nifanye kazi kwa furaha na shukrani nikihesabu kuwa ni fahari uwezo wa kuvitumia na kuvikuza kwa njia ya kazi vipaji nilivyopata kutoka kwa Mungu.
+          Nifanye kazi kwa utaratibu, amani, kiasi na uvumilivu kutokubali kushindwa na uchovu na matatizo, ili zaidi ya yote nifanye kazi kwa nia safi na kujisahau mwenyewe nikikumbuka wakati wote juu ya kifo na bili ambayo itanibidi niilipe kwa ajili ya muda niliopoteza, vipaji nisivyotumia, kupuuza nafasi ya kutenda mema na upendeleo mtupu wa mafanikio wenye kuleta madhara katika kazi ya Mungu.
+          Yote kwa ajili ya Yesu, yote kwa njia ya Maria, Yote kwa mfano wako, Ee Baba Mt. Yosefu. Huu uwe wito wangu katika maisha na saa ya kufa kwangu. Amina.</p>
+      </article>
+
+       <article class="prayer">
+        <button class="prayer-button">
+          <span data-en="Prayer for a our Parents." data-sw="Sala ya kuwaombea Wazazi">Sala ya kuombea Wazazi</span>
+          <span class="toggle-icon">▼</span>
+        </button>
+        <div class="content">
+          <p class= "break" data-en="O Almighty God,
+            you gave us the commandment
+            to honour our father and mother.
+            In your loving kindness
+            hear my prayer for my parents.
+            Give them long lives
+            and keep them well in body and spirit.
+            Bless their labours;
+            keep them always in your care.
+            Bless them generously for their loving care for me.
+            Grant that, through your grace,
+            I may always be their support
+            and comfort, and that,
+            after our life together on earth,
+            we may experience the joy together praising you forever.
+          " data-sw="Mungu wetu uliyetoa amri tuwapende, tuwaheshimu, tuwatil na kuwasaidia Wazazi na Walezi wetu, usikilize Sala tunazokutolea, kwa kuombea Wazazi na Walezi wetu, wanatufanyia mema mengi hata hatuwezi kabisa kuwalipa sawa. Tangu Utoto wetu wanatulinda, wanatutunza wanatupatia Chakula na Mavazi, wanatuangalia Mchana na Usiku. Wanachoka wanakosa usingizi wapate kutulinda na kututuliza, wanahangaika sana na hata kupata uchungu kwa ajili yetu.
+            Ee Mungu, uwarudishie mema yote wanayotufanyia uwabariki na kuwalinda Roho na Mwili. Uwasaidie katika kazi zao zipate kuwafaa sana. Uwatulize uchungu wa roho wapate kufurahiwa siku zote. Uwakinge na hatari zote za Roho na za Mwili. Uwalinde waone uzee mzima na mwema, wakafurahiwe na kuona mwenendo mwema wa Watoto wao. Utusaidie nasi tuwapende sana, tuwatil siku zote, tuwafurahishe mioyo yao kwa kuwatunza na kuwaheshimu. Uwalinde siku zote za Uzee wao, wakidumu katika urafiki nawe, hatimae ukatupokee wote, pamoja Mbinguni, tupate kupendana na kufurahi katika Utukufu wako
+            Milele. Amina.">Mungu wetu uliyetoa amri tuwapende, tuwaheshimu, tuwatii na kuwasaidia Wazazi na Walezi wetu, usikilize Sala tunazokutolea, kwa kuombea Wazazi na Walezi wetu, wanatufanyia mema mengi hata hatuwezi kabisa kuwalipa sawa. Tangu Utoto wetu wanatulinda, wanatutunza wanatupatia Chakula na Mavazi, wanatuangalia Mchana na Usiku. Wanachoka wanakosa usingizi wapate kutulinda na kututuliza, wanahangaika sana na hata kupata uchungu kwa ajili yetu.
+            Ee Mungu, uwarudishie mema yote wanayotufanyia uwabariki na kuwalinda Roho na Mwili. Uwasaidie katika kazi zao zipate kuwafaa sana. Uwatulize uchungu wa roho wapate kufurahiwa siku zote. Uwakinge na hatari zote za Roho na za Mwili. Uwalinde waone uzee mzima na mwema, wakafurahiwe na kuona mwenendo mwema wa Watoto wao. Utusaidie nasi tuwapende sana, tuwatil siku zote, tuwafurahishe mioyo yao kwa kuwatunza na kuwaheshimu. Uwalinde siku zote za Uzee wao, wakidumu katika urafiki nawe, hatimae ukatupokee wote, pamoja Mbinguni, tupate kupendana na kufurahi katika Utukufu wako
+            Milele. Amina.</p>
+      </article>
+
+                <article class="prayer">
+        <button class="prayer-button">
+          <span data-en="Prayer for marriage." data-sw="Sala ya kuombea Ndoa.">Sala ya kuombea Ndoa.</span>
+          <span class="toggle-icon">▼</span>
+        </button>
+        <div class="content">
+          <p data-en="O God, who in creating the human race
+          willed that man and wife should be one,
+          keep, we pray, in a bond of inseparable love
+          those who are united in the covenant of Marriage,
+          so that, as you make their love fruitful,
+          they may become, by your grace, witnesses to charity itself.
+          Through Christ our Lord
+          Amen." data-sw="Ee Mungu, ambaye ulipoumba binadamu
+          uliweka kwamba mume na mke wawe mmoja,
+          tunaomba uwabariki, katika kiungo cha upendo usiotengana,
+          wale waliounganishwa katika agano la Ndoa,
+          ili, kama unavyozaa matunda ya upendo wao,
+          wawe, kwa neema yako, mashahidi wa upendo wenyewe.
+          Kupitia Kristo Bwana wetu.
+          Amina.">Ee Mungu, ambaye ulipoumba binadamu
+          uliweka kwamba mume na mke wawe mmoja,
+          tunaomba uwabariki, katika kiungo cha upendo usiotengana,
+          wale waliounganishwa katika agano la Ndoa,
+          ili, kama unavyozaa matunda ya upendo wao,
+          wawe, kwa neema yako, mashahidi wa upendo wenyewe.
+          Kupitia Kristo Bwana wetu.
+          Amina.</p>
+      </article>
+
+      <article class="prayer">
+        <button class="prayer-button">
+          <span data-en="Prayer for our Children" data-sw="Sala ya kuwaombea watoto.">Sala ya kuombea watoto.</span>
+          <span class="toggle-icon">▼</span>
+        </button>
+        <div class="content">
+          <p data-en="O God the Father of mankind, who hast given unto me these my children, and committed them to my charge to bring them up for Thee, and to prepare them for eternal life: help me with Thy heavenly grace, that I may be able to fulfil this most sacred duty and stewardship. Teach me both what to give and what to withhold; when to reprove and when to forbear; make me to be gentle, yet firm; considerate and watchful; and deliver me equally from the weakness of indulgence, and the excess of severity; and grant that, both by word and example, I may be careful to lead them in the ways of wisdom and true piety, so that at last I may, with them, be admitted to the unspeakable joys of our true home in heaven, in the company of the blessed Angels and Saints. Amen.
+
+            O Heavenly Father, I commend my children to Thy care. Be Thou their God and Father; and mercifully supply whatever is lacking in me through frailty or negligence. Strengthen them to overcome the corruptions of the world, whether from within or without; and deliver them from the secret snares of the enemy. Pour Thy grace into their hearts, and strengthen and multiply in them the gifts of Thy Holy Spirit, that they may daily grow in grace and in knowledge of our Lord Jesus Christ; and so, faithfully serving Thee here, may come to rejoice in Thy presence hereafter. Amen." 
+            data-sw="Mungu Baba yetu, umetubariki sisi kwa zawadi ya Watoto, tunakushukuru kwa Lulu hizi za thamani zinazopamba nyumba yetu, kicheko chao kinatupatia sisi furaha na kuyang’arisha Maisha yetu, wenyewe ni Mwelezo wa uwepo wako katika nyumba yetu, kukua kwao kunaonyesha mafumbo ya upendo wako, wawezeshe kuonja uwepo wa upendo wako na kukomaa jatika Hekima na kukua katika upendo wako, Maisha yajayo ya Watoto wetu yapo mikononi mwako, japokuwa nasi tuna jukumu katika kuelekeza mwelekeo wao wa baadae, Tusaidie kuwa waaminifu katika jukumu ketu ili kwamba tuweze kuwasaidia katika kuitikia Neema zako na hivyo wawe kama vile unavyotaka wawe. Amina.
+            #TuwaleenaTuwalindeWatoto
+            #SalaniSilaha
+            #RadioMariaTz">Mungu Baba yetu, umetubariki sisi kwa zawadi ya Watoto, tunakushukuru kwa Lulu hizi za thamani zinazopamba nyumba yetu, kicheko chao kinatupatia sisi furaha na kuyang’arisha Maisha yetu, wenyewe ni Mwelezo wa uwepo wako katika nyumba yetu, kukua kwao kunaonyesha mafumbo ya upendo wako, wawezeshe kuonja uwepo wa upendo wako na kukomaa jatika Hekima na kukua katika upendo wako, Maisha yajayo ya Watoto wetu yapo mikononi mwako, japokuwa nasi tuna jukumu katika kuelekeza mwelekeo wao wa baadae, Tusaidie kuwa waaminifu katika jukumu ketu ili kwamba tuweze kuwasaidia katika kuitikia Neema zako na hivyo wawe kama vile unavyotaka wawe. Amina.
+            #TuwaleenaTuwalindeWatoto
+            #SalaniSilaha
+            #RadioMariaTz</p>
+          </article>
+
+      <article class="prayer">
+        <button class="prayer-button">
+          <span data-en="Prayer for a better spouse." data-sw="Sala ya kuomba Mchumba Mwema.">Sala ya kuomba Mchumba Mwema.</span>
+          <span class="toggle-icon">▼</span>
+        </button>
+        <div class="content">
+          <p data-en="O Jesus, lover of the young, the dearest Friend I have, in all confidence I open my heart to You to beg Your light and assistance in the important task of planning my future. Give me the light of Your grace, that I may decide wisely concerning the person who is to be my partner through life. Dearest Jesus, send me such a one whom in Your divine wisdom You judge best suited to be united with me in marriage. May her/his character reflect some of the traits of Your own Sacred Heart. May s/he be upright, loyal, pure, sincere and noble, so that with united efforts and with pure and unselfish love we both may strive to perfect ourselves in soul and body, as well as the children it may please You to entrust to our care. Bless our friendship before marriage, that sin may have no part in it. May our mutual love bind us so closely, that our future home may ever be most like Your own at Nazareth.
+
+          O Mary Immaculate, sweet Mother of the young, to your special care I entrust the decision I am to make as to my future wife/husband. You are my guiding Star! Direct me to the person with whom I can best cooperate in doing God's Holy Will, with whom I can live in peace, love and harmony in this life, and attain to eternal joys in the next.
+          Amen. " data-sw="Ee mwumba wetu, umewaunganisha watu katika ndoa Takatifu, nami natumaini kupokea Sakramenti hiyo na kushirikiana na mwenzangu wa ndoa maisha yangu yote.
+          Kwa hiyo nakuomba Ee Bwana unisaidie kuchagua kwa hekima, nipate mchumba mwema, safi na mwaminifu, nifuate zaidi uzuri wa roho kuliko wa uso, zaidi tabia njema kuliko umaridadi.
+          Mioyo yetu iwe ya kulingana na nia zetu zipatane, tupate kuishi pamoja na amani na kulea jamaa zetu kwa kukuheshimu wewe na baraka zako. Amina. ">Ee mwumba wetu, umewaunganisha watu katika ndoa Takatifu, nami natumaini kupokea Sakramenti hiyo na kushirikiana na mwenzangu wa ndoa maisha yangu yote.
+            Kwa hiyo nakuomba Ee Bwana unisaidie kuchagua kwa hekima, nipate mchumba mwema, safi na mwaminifu, nifuate zaidi uzuri wa roho kuliko wa uso, zaidi tabia njema kuliko umaridadi.
+            Mioyo yetu iwe ya kulingana na nia zetu zipatane, tupate kuishi pamoja na amani na kulea jamaa zetu kwa kukuheshimu wewe na baraka zako. Amina.</p>
+      </article>
+
+
+
+    </section>
+
+  <section id="Rosary" class="section">
+
+    <nav class="categories rosary-categories">
+    <button class="category" data-category-id="Maria"><span data-en="Blessed Virgin Mary" data-sw="Ya Bikira Maria">Ya Bikira Maria</span></button>
+    <button class="category" data-category-id="Huruma ya Mungu"><span data-en="Chaplet of Divine Mercy" data-sw="Ya Huruma ya Mungu">Ya Huruma ya Mungu</span></button>
+    </nav>
+    
+
+    <section id="Maria" class="sub-section">
+       <article class="prayer">
+        
+        <h4 data-en="† In the Name of the Father and of the Son and the Holy Spirit. Amen." data-sw="† Kwa Jina la Baba na la Mwana na la Roho Mtakatifu. Amina">† Kwa Jina la Baba na la Mwana na la Roho Mtakatifu. Amina</h4>
+        
+      </article>
+     <article class="prayer">
+      <button class="prayer-button">
+        <span data-en="The beginning of the Rosary" data-sw="Mwanzo wa Rozari">Mwanzo wa Rozari</span>
+        <span class="toggle-icon">▼</span>
+      </button>
+
+        <div class="content">
+            <p class ="break" 
+          data-en="1. The Apostel's Creed...
+          2. Our Father...
+          3. O lord Grant Us Faith--- Haily Mary...
+          4. O Lord Grand Us Hope--- Haily Mary...
+          5. O Lord Grant Us Charity--- Haily Mary...
+          
+          Then Follows the Rosary Mysteries..."
+          data-sw="1. Kanuni ya Imani...
+          2. Baba Yetu...
+          3. Ee Bwana Utujalie Imani--- Salamu Maria...
+          4. Ee Bwana Utujalie Matumaini--- Salamu Maria...
+          5. Ee Bwana Utujalie Mapendo--- Salamu Maria...
+          
+          Inafwata Matendo ya Rozari hapo chini....">1. Kanuni ya Imani...
+          2. Baba Yetu...
+          3. Ee Bwana Utujalie Imani--- Salamu Maria...
+          4. Ee Bwana Utujalie Matumaini--- Salamu Maria...
+          5. Ee Bwana Utujalie Mapendo--- Salamu Maria...
+      
+          Inafwata Matendo ya Rozari hapo chini....</p>
+        </div>
+      </article>
+
+    <article class="prayer" id="rosary-mysteries">
+      <button class="prayer-button" id="rosary-mysteries-toggle">
+        <span id="mystery-label" data-en="Rosary Mysteries" data-sw="Mafungu ya Rozari">Rosary Mysteries</span>
+        <span class="toggle-icon">▼</span>
+      </button>
+      <div class="content" id="mysteries-content">
+        <div class="mystery-set-selector">
+          <button data-set="Furaha" data-en="Joyful" data-sw="Furaha">Furaha</button>
+          <button data-set="Uchungu" data-en="Sorrowful" data-sw="Uchungu">Uchungu</button>
+          <button data-set="Utukufu" data-en="Glorious" data-sw="Utukufu">Utukufu</button>
+          <button data-set="Mwanga" data-en="Luminous" data-sw="Mwanga">Mwanga</button>
+          <button data-set="Today" data-en="Today's" data-sw="Ya Leo">Ya Leo</button>
+        </div>
+        <div id="dynamicMysteries"></div>
+      </div>
+    </article>
+
+    <article class="prayer">
+      <button class="prayer-button">
+        <span data-en="The Memorare." data-sw="Kumbuka ee Bikira mwenye rehema...">Kumbuka ee Bikira mwenye rehema...</span>
+        <span class="toggle-icon">▼</span>
+      </button>
+      <div class="content">
+        <p data-en="Remember, O most gracious Virgin Mary, that never was it known that anyone who came to your protection, implored your help, or sought your intercession was left unaided.  Inspired by this confidence, I come to you, O Virgin or virgins, my mother. 
+        To you I come, before you I stand, sinful and sorrowful.
+        O Mother of the Word Incarnate, do not reject my prayer but in your mercy hear and answer me. " data-sw="Kumbuka ee Bikira mwenye rehema,haijasikika kamwe
+        kwamba ulimwacha mtu aliyekimbilia ulinzi wako, akiomba msaada wako,akitaka umwombe.Nami kwa matumaini hayo nakukimbilia ee mama,mkuu wa mabikira,ninakuja kwako,ninasimama mbele yako,nikilalamika mimi mkosefu ewe mama wa neno la Mungu,
+        usiyakatae maneno yangu,mbali uyasikilize kwa wema na unitimizie Amina.">Kumbuka ee Bikira mwenye rehema,haijasikika kamwe kwamba ulimwacha mtu aliyekimbilia ulinzi wako, akiomba msaada wako,akitaka umwombe.Nami kwa matumaini hayo nakukimbilia ee mama,mkuu wa mabikira,ninakuja kwako,ninasimama mbele yako,nikilalamika mimi mkosefu ewe mama wa neno la Mungu,usiyakatae maneno yangu,mbali uyasikilize kwa wema na unitimizie Amina.</p>
+      </div>
+    </article>
+
+    <article class="prayer">
+      <button class="prayer-button">
+        <span data-en="Litany of the Blessed Virgin Mary" data-sw="Litania Ya Mama Bikira Maria">Litania Ya Mama Bikira Maria</span>
+        <span class="toggle-icon">▼</span>
+      </button>
+      <div class="content">
+        <p class ="break" data-en="Lord, have mercy on us,
+            R/. Lord, have mercy on us.
+
+            Christ, have mercy on Us,
+            R/. Christ, have mercy on us.
+
+            Lord, have mercy on us,
+            R/. Lord, have mercy on us.
+
+            Christ, hear us,
+            R/. Christ, hear us.
+
+            Christ graciously hear us,
+            R/. Christ graciously hear us.
+
+            God the Father of Heaven,
+            R/. Have mercy on us.
+
+            God the Son, Redeemer of the world,
+            R/. Have mercy on us.
+
+            God the Holy spirit,
+            R/. Have mercy on us.
+
+            Holy Trinity, One God,
+            R/. Have mercy on us.
+
+            Holy Mary
+            R/. Pray for us.(It repeats...)
+
+            Holy Mother of God, 
+            Holy Virgin of Virgins, 
+            Mother of Christ, 
+            Mother of Church, 
+            Mother of Mercy, 
+            Mother of divine grace,
+            Mother of Hope, 
+            Mother most pure,
+            Mother most chaste,
+            Mother inviolate,
+            Mother undefiled,
+            Mother most amiable,
+            Mother most admirable,
+            Mother of good counsel, 
+            Mother of our Creator, 
+            Mother of our Saviour, 
+            Virgin most prudent,
+            Virgin most venerable,
+            Virgin most renowned,
+            Virgin most powerful,
+            Virgin most merciful,
+            Virgin most faithful,
+            Mirror of justice,
+            Seat of wisdom,
+            Cause of our joy, 
+            Spiritual vessel,
+            Vessel of honour,
+            Singular vessel of devotion,
+            Mystical rose,
+            Tower of David, 
+            Tower of ivory,
+            House of gold,
+            Ark of the covenant,
+            Gate of heaven,
+            Morning star,
+            Health of the sick, 
+            Refuge of sinners,
+            Solace of migrants,
+            Comfort of the afflicted,
+            Help of Christians, 
+            Queen of Angels, 
+            Queen of Patriarchs, 
+            Queen of Prophets, 
+            Queen of Apostles, 
+            Queen of Martyrs, 
+            Queen of Confessors, 
+            Queen of Virgins, 
+            Queen of all Saints, 
+            Queen conceived without original sin,
+            Queen assumed into heaven
+            Queen of the most holy Rosary, 
+            Queen of the families,
+            Queen of peace,
+            Lamb of God, who takes away the sins of the world,
+            R/. Spare us, O Lord.
+
+            Lamb of God, who takes away the sins of the world,
+            R/. Graciously hear us, O Lord.
+            
+            Lamb of God, who takes away the sins of the world:
+            R/. Have mercy on us.
+
+            V/. We fly to your patronage, O Holy Mother of God; despise not our petitions in our necessities but deliver us always from all dangers, O glorious and Blessed Virgin.
+            V/. Pray of us, O Holy Mother of God,
+            R/. That we may be made worthy of the promises of Christ.
+            V/. Let us pray: Grant we beseech you O Lord, God, that we your servants may enjoy the perpetual health both of mind and body, and by the glorious intercession of Blessed Mary ever Virgin, may be delivered from present sorrow and attain to eternal joy, through Christ our Lord.
+            Amen." data-sw="Bwana utuhurumie.
+            Bwana utuhurumie.
+
+            Kristo utuhurumie.
+            Kristo utuhurumie.
+
+            Bwana utuhurumie.
+            Bwana utuhurumie.
+
+            Kristo utusikie.
+            Kristo utusikilize
+
+            Baba wa mbinguni, Mungu, utuhurumie.
+            Mwana Mkombozi wa dunia, Mungu, utuhurumie.
+            Roho Mtakatifu, Mungu, utuhurumie.
+            Utatu Mtakatifu, Mungu mmoja, utuhurumie.
+
+            KIITIKIO: Utuombee
+
+            Maria Mtakatifu,
+            Mzazi Mtakatifu wa Mungu,
+            Bikira Mtakatifu, Mkuu wa mabikira,
+            Mama wa Kristu,
+            Mama wa neema ya Mungu,
+            Mama mtakatifu sana,
+            Mama mwenye usafi wa moyo,
+            Mama usiye na doa,
+            Mama usiye na dhambi,
+            Mama mpendelevu,
+            Mama mstaajabivu,
+            Mama wa shauri jema,
+            Mama wa Mwumba,
+            Mama wa Mkombozi,
+            Bikira mwenye utaratibu,
+            Bikira mwenye heshima,
+            Bikira mwenye sifa,
+            Bikira mwenye enzi,
+            Bikira mwenye huruma,
+            Bikira amini,
+            Kikao cha haki,
+            Kikao cha hekima,
+            Sababu ya furaha yetu,
+            Chombo cha neema,
+            Chombo cha heshima,
+            Chombo bora cha ibada,
+            Waridi lenye fumbo,
+            Mnara wa Daudi,
+            Mnara wa pembe,
+            Nyumba ya dhahabu,
+            Sanduku la Agano,
+            Mlango wa mbingu,
+            Nyota ya asubuhi,
+            Afya ya wagonjwa,
+            Makimbilio ya wakosefu,
+            Mfariji wa wenye uchungu,
+            Msaada wa Wakristu,
+            Malkia wa Malaika,
+            Malkia wa Mababu,
+            Malkia wa Manabii,
+            Malkia wa Mitume,
+            Malkia wa Mashaidi,
+            Malkia wa Waungama,
+            Malkia wa Mabikira,
+            Malkia wa Watakatifu wote,
+            Malkia uliyeumbwa, pasipo dhambi ya asili,
+            Malkia uliyepalizwa mbinguni,
+            Malkia wa Rozari takatifu,
+            Malkia wa amani.
+
+            Mwanakondoo wa Mungu uondoaye dhambi za ulimwengu, utusamehe, Bwana.
+            Mwanakondoo wa Mungu uondoaye dhambi za Ulimwengu, utusikilize, Bwana.
+            Mwanakondoo wa Mungu uondoaye dhambi za ulimwengu, utuhurumie.
+            K. Utuombee, Mzazi Mtakatifu wa Mungu.
+            W. Tujaliwe ahadi za Kristu.
+            
+            TUOMBE:
+            Ee Bwana Mungu, utujalie sisi watumishi wako afya ya roho na ya mwili sikuzote. Tuopolewe na mashaka ya sasa kwa maombezi ya Maria mtakatifu, Bikira daima, ili tupate na furaha ya milele.
+            Tunaomba hayo kwa njia ya Kristu Bwana wetu. Amina.">Bwana utuhurumie.
+            Bwana utuhurumie.
+
+            Kristo utuhurumie.
+            Kristo utuhurumie.
+
+            Bwana utuhurumie.
+            Bwana utuhurumie.
+
+            Kristo utusikie.
+            Kristo utusikilize
+
+            Baba wa mbinguni, Mungu, utuhurumie.
+            Mwana Mkombozi wa dunia, Mungu, utuhurumie.
+            Roho Mtakatifu, Mungu, utuhurumie.
+            Utatu Mtakatifu, Mungu mmoja, utuhurumie.
+
+            KIITIKIO: Utuombee
+
+            Maria Mtakatifu,
+            Mzazi Mtakatifu wa Mungu,
+            Bikira Mtakatifu, Mkuu wa mabikira,
+            Mama wa Kristu,
+            Mama wa neema ya Mungu,
+            Mama mtakatifu sana,
+            Mama mwenye usafi wa moyo,
+            Mama usiye na doa,
+            Mama usiye na dhambi,
+            Mama mpendelevu,
+            Mama mstaajabivu,
+            Mama wa shauri jema,
+            Mama wa Mwumba,
+            Mama wa Mkombozi,
+            Bikira mwenye utaratibu,
+            Bikira mwenye heshima,
+            Bikira mwenye sifa,
+            Bikira mwenye enzi,
+            Bikira mwenye huruma,
+            Bikira amini,
+            Kikao cha haki,
+            Kikao cha hekima,
+            Sababu ya furaha yetu,
+            Chombo cha neema,
+            Chombo cha heshima,
+            Chombo bora cha ibada,
+            Waridi lenye fumbo,
+            Mnara wa Daudi,
+            Mnara wa pembe,
+            Nyumba ya dhahabu,
+            Sanduku la Agano,
+            Mlango wa mbingu,
+            Nyota ya asubuhi,
+            Afya ya wagonjwa,
+            Makimbilio ya wakosefu,
+            Mfariji wa wenye uchungu,
+            Msaada wa Wakristu,
+            Malkia wa Malaika,
+            Malkia wa Mababu,
+            Malkia wa Manabii,
+            Malkia wa Mitume,
+            Malkia wa Mashaidi,
+            Malkia wa Waungama,
+            Malkia wa Mabikira,
+            Malkia wa Watakatifu wote,
+            Malkia uliyeumbwa, pasipo dhambi ya asili,
+            Malkia uliyepalizwa mbinguni,
+            Malkia wa Rozari takatifu,
+            Malkia wa amani.
+
+            Mwanakondoo wa Mungu uondoaye dhambi za ulimwengu, utusamehe, Bwana.
+            Mwanakondoo wa Mungu uondoaye dhambi za Ulimwengu, utusikilize, Bwana.
+            Mwanakondoo wa Mungu uondoaye dhambi za ulimwengu, utuhurumie.
+            K. Utuombee, Mzazi Mtakatifu wa Mungu.
+            W. Tujaliwe ahadi za Kristu.
+            
+            TUOMBE:
+            Ee Bwana Mungu, utujalie sisi watumishi wako afya ya roho na ya mwili sikuzote. Tuopolewe na mashaka ya sasa kwa maombezi ya Maria mtakatifu, Bikira daima, ili tupate na furaha ya milele.
+            Tunaomba hayo kwa njia ya Kristu Bwana wetu. Amina.</p>
+      </div>
+    </article>
+    </section>
+
+    <section id="Huruma ya Mungu" class="sub-section">
+
+      <article class="prayer">
+        
+        <h4 data-en="† In the Name of the Father and of the Son and the Holy Spirit. Amen." data-sw="† Kwa Jina la Baba na la Mwana na la Roho Mtakatifu. Amina">† Kwa Jina la Baba na la Mwana na la Roho Mtakatifu. Amina</h4>
+        
+      </article>
+
+      <article class="prayer">
+      <button class="prayer-button">
+        <span data-en="The beginning of the Rosary" data-sw="Mwanzo wa Rozari">Mwanzo wa Rozari</span>
+        <span class="toggle-icon">▼</span>
+      </button>
+
+      <div class="content">
+        <p class ="break" 
+        data-en="Optional Opening Prayers
+        St. Faustina’s Prayer for Sinners
+        O Jesus, eternal Truth, our Life, I call upon You and I beg Your mercy for poor sinners. O sweetest Heart of my Lord, full of pity and unfathomable mercy, I plead with You for poor sinners. O Most Sacred Heart, Fount of Mercy from which gush forth rays of inconceivable graces upon the entire human race, I beg of You light for poor sinners. O Jesus, be mindful of Your own bitter Passion and do not permit the loss of souls redeemed at so dear a price of Your most precious Blood. O Jesus, when I consider the great price of Your Blood, I rejoice at its immensity, for one drop alone would have been enough for the salvation of all sinners. Although sin is an abyss of wickedness and ingratitude, the price paid for us can never be equalled. Therefore, let every soul trust in the Passion of the Lord, and place its hope in His mercy. God will not deny His mercy to anyone. Heaven and earth may change, but God's mercy will never be exhausted. Oh, what immense joy burns in my heart when I contemplate Your incomprehensible goodness, O Jesus! I desire to bring all sinners to Your feet that they may glorify Your mercy throughout endless ages (Diary of Saint Maria Faustina Kowalska, 72).
+
+        You expired, Jesus, but the source of life gushed forth for souls, and the ocean of mercy opened up for the whole world. O Fount of Life, unfathomable Divine Mercy, envelop the whole world and empty Yourself out upon us.
+        (Repeat three times)
+        O Blood and Water, which gushed forth from the Heart of Jesus as a fount of mercy for us, I trust in You!
+
+
+        1. Our Father...
+        2. O lord Grant Us Faith--- Haily Mary...
+        3. O Lord Grand Us Hope--- Haily Mary...
+        4. O Lord Grant Us Charity--- Haily Mary...
+        5. The Apostel's Creed...
+        
+        
+        Then Follows the Rosary Beads..."
+        data-sw="1. Baba Yetu...
+        2. Ee Bwana Utujalie Imani--- Salamu Maria...
+        3. Ee Bwana Utujalie Matumaini--- Salamu Maria...
+        4. Ee Bwana Utujalie Mapendo--- Salamu Maria...
+        5. Kanuni ya Imani...
+        
+        Zinafwata Punje za Rozari hapo chini....">1. Baba Yetu...
+        2. Ee Bwana Utujalie Imani--- Salamu Maria...
+        3. Ee Bwana Utujalie Matumaini--- Salamu Maria...
+        4. Ee Bwana Utujalie Mapendo--- Salamu Maria...
+        5. Kanuni ya Imani...
+        
+        Zinafwata Punje za Rozari hapo chini....</p>
+      </div>
+      </article>
+
+      <article class="prayer">
+      <button class="prayer-button">
+        <span data-en="The beginning of the Rosary" data-sw="Mwanzo wa Rozari">Mwanzo wa Rozari</span>
+        <span class="toggle-icon">▼</span>
+      </button>
+
+      <div class="content">
+        <p class ="break" 
+        data-en="On the large Beads(instead of Our Father) in each Decade:
+        Eternal Father, I offer You the Body and Blood, Soul and Divinity of Your Dearly Beloved Son, Our Lord, Jesus Christ, in atonement for our sins and those of the whole world.
+
+        On the small Beads (instead of Hail Mary) 10 each Decade:
+        For the sake of His sorrowful Passion, have mercy on us and on the whole world.
+
+        Conclude with Holy God (Repeat three times):
+        Holy God, Holy Mighty One, Holy Immortal One, have mercy on us and on the whole world.
+        
+        Closing Prayer (optional)
+        (Diary, 950)
+        Eternal God, in whom mercy is endless and the treasury of compassion inexhaustible, look kindly upon us and increase your mercy in us, that in difficult moments we might not despair nor become despondent, but with great confidence submit ourselves to your holy will, which is Love and Mercy itself. Amen.
+
+        Or:
+
+        (Roman Missal, Votive Mass of the Mercy of God)
+        O God, whose mercies are without number and whose treasure of goodness is infinite, graciously increase the faith of the people consecrated to you, that all may grasp and rightly understand by whose love they have been created, through whose Blood they have been redeemed, and by whose Spirit they have been reborn. Through Christ our Lord. Amen."
+
+        data-sw="Kwenye Punje Kubwa (badala ya Baba Yetu):
+        Baba wa Milele, ninakutolea Mwili na Damu, Roho na Umungu, wa Mwanao Mpenzi sana Bwana wetu Yesu Kristo, kwa malipizi ya dhambi zetu, na dhambi za dunia nzima.
+        +
+        Kila penye punje ndogo (badala ya Salamu Maria):
+        Kwa ajili ya mateso makali ya Bwana Wetu Yesu Kristo...
+        Utuhurumie sisi na dunia nzima.
+
+        Mwisho wa Rozari sali mara tatu (3)sala ifuatayo :
+        Mungu Mtakatifu, Mtakatifu mwenye Enzi, Mtakatifu Usiyeweza kufa,
+        Utuhurumie sisi na dunia nzima.">Kwenye Punje Kubwa (badala ya Baba Yetu):
+        Baba wa Milele, ninakutolea Mwili na Damu, Roho na Umungu, wa Mwanao Mpenzi sana Bwana wetu Yesu Kristo, kwa malipizi ya dhambi zetu, na dhambi za dunia nzima.
+        +
+        Kila penye punje ndogo (badala ya Salamu Maria):
+        Kwa ajili ya mateso makali ya Bwana Wetu Yesu Kristo...
+        Utuhurumie sisi na dunia nzima.
+
+        Mwisho wa Rozari sali mara tatu (3)sala ifuatayo :
+        Mungu Mtakatifu, Mtakatifu mwenye Enzi, Mtakatifu Usiyeweza kufa,
+        Utuhurumie sisi na dunia nzima.</p>
+      </div>
+      </article>
+
+      <article class="prayer">
+      <button class="prayer-button">
+        <span data-en="Litany to the Divine Mercy" data-sw="Litania Ya Huruma ya Mungu">Litania Ya Huruma ya Mungu</span>
+        <span class="toggle-icon">▼</span>
+      </button>
+      <div class="content">
+        <p class ="break" data-en="[From St. Faustina Kowalska's Diary]
+            Divine Mercy, gushing forth from the bosom of the Father,
+            I trust in You.
+
+            Divine Mercy, greatest attribute of God,
+            I trust in You.
+
+            Divine Mercy, incomprehensible mystery,
+            I trust in You.
+
+            Divine Mercy, fountain gushing forth from the mystery of the Most Blessed Trinity,
+            I trust in You.
+
+            Divine Mercy, unfathomed by any intellect, human or angelic,
+            I trust in You.
+
+            Divine Mercy, from which wells forth all life and happiness,
+            I trust in You.
+
+            Divine Mercy, better than the heavens,
+            I trust in You.
+
+            Divine Mercy, source of miracles and wonders,
+            I trust in You.
+
+            Divine Mercy, encompassing the whole universe,
+            I trust in You.
+
+            Divine Mercy, descending to earth in the Person of the Incarnate Word,
+            I trust in You.
+
+            Divine Mercy, which flowed out from the open wound of the Heart of Jesus,
+            I trust in You.
+
+            Divine Mercy, enclosed in the Heart of Jesus for us, and especially for sinners,
+            I trust in You.
+
+            Divine Mercy, unfathomed in the institution of the Sacred Host,
+            I trust in You.
+
+            Divine Mercy, in the founding of the Holy Church,
+            I trust in You.
+
+            Divine Mercy, in the Sacrament of Holy Baptism,
+            I trust in You.
+
+            Divine Mercy, in our justification through Jesus Christ,
+            I trust in You.
+
+            Divine Mercy, accompanying us through our whole life,
+            I trust in You.
+
+            Divine Mercy, embracing us especially at the hour of death,
+            I trust in You.
+
+            Divine Mercy, endowing us with immortal life,
+            I trust in You.
+
+            Divine Mercy, accompanying us every moment of our life,
+            I trust in You.
+
+            Divine Mercy, shielding us from the fire of hell,
+            I trust in You.
+
+            Divine Mercy, in the conversion of hardened sinners,
+            I trust in You.
+
+            Divine Mercy, astonishment for Angels, incomprehensible to Saints,
+            I trust in You.
+
+            Divine Mercy, unfathomed in all the mysteries of God,
+            I trust in You.
+
+            Divine Mercy, lifting us out of every misery,
+            I trust in You.
+
+            Divine Mercy, source of our happiness and joy,
+            I trust in You.
+
+            Divine Mercy, in calling us forth from nothingness to existence,
+            I trust in You.
+
+            Divine Mercy, embracing all the works of His hands,
+            I trust in You.
+
+            Divine Mercy, crown of all God's handiwork,
+            I trust in You.
+
+            Divine Mercy, in which we are all immersed,
+            I trust in You.
+
+            Divine Mercy, sweet relief for anguished hearts,
+            I trust in You.
+
+            Divine Mercy, only hope of despairing souls,
+            I trust in You.
+
+            Divine Mercy, repose of hearts, peace amidst fear,
+            I trust in You.
+
+            Divine Mercy, delight and ecstasy of holy souls,
+            I trust in You.
+
+            Divine Mercy, inspiring hope against all hope,
+            I trust in You.
+
+            Let us pray:
+            Eternal God, in whom mercy is endless and the treasury of compassion inexhaustible, look kindly upon us and increase Your mercy in us, that in difficult moments we might not despair nor become despondent, but with great confidence submit ourselves to Your holy will, which is Love and Mercy itself. Amen."
+
+            data-sw="Bwana utuhurumie – Bwana utuhurumie.
+            Kristu utuhurumie – Kristu utuhurumie.
+            Bwana utuhurumie – Bwana utuhurumie.
+            Kristu utusikie – Kristu utusikilize.
+
+            Baba wa mbinguni Mungu – utuhurumie
+            Mwana Mkombozi wa dunia Mungu – utuhurumie
+            Roho Mtakatifu Mungu – utuhurumie
+            Utatu Mtakatifu Mungu mmoja –utuhurumie.
+
+            Huruma ya Mungu iliyo sifa kuu ya Muumba wetu ~Tunakutumainia 
+
+            [KIITIKIO: Tunakutumainia]
+
+            Huruma ya Mungu iliyo kilele cha ukamilifu wa Mwokozi wetu.
+            Huruma ya Mungu iliyo upendo usiopimika wa Roho Mtakasa.
+            Huruma ya Mungu fumbo lisilofahamika la Utatu Mtakatifu
+            Huruma ya Mungu iliyo ishara ya uwezo mkuu wa Mungu Mwenyezi.
+            Huruma ya Mungu iliyofumbuliwa katika kuziumba Roho za Malaika wa mbinguni.
+            Huruma ya Mungu iliyotuumba na kutuamuru tuwepo bila kutokana na chochote.
+            Huruma ya Mungu inayotujalia maisha ya kutokufa.
+            Huruma ya Mungu inayotukinga na adhabu tunazostahili.
+            Huruma ya Mungu inayotuinua tutoke katika taabu, unyonge na maumivu ya dhambi zetu.
+            Huruma ya Mungu inayotufanya wenye haki katika Neno aliyejifanya Mtu.
+            Huruma ya Mungu inayofurika kutoka katika majeraha ya Kristu.
+            Huruma ya Mungu inayobubujika kutoka ndani ya Moyo Mtakatifu wa Yesu.
+            Huruma ya Mungu iliyotupatia Bikira Maria Mtukufu awe kwetu Mama wa Huruma.
+            Huruma ya Mungu iliyoonyeshwa katika kuanzishwa Kanisa Katoliki.
+            Huruma ya Mungu inayopatikana katika mafumbo ya Sakramenti Takatifu.
+            Huruma ya Mungu inayotolewa kwa wanadamu wote kwa njia ya Sakramenti ya Ubatizo na Kitubio.
+            Huruma ya Mungu inayotolewa katika Sakramenti ya Ekaristi na Upadrisho.
+            Huruma ya Mungu inayoonyeshwa kwetu pale inapotuita na kutuingiza katika kuwatakatifuza wenye haki.
+            Huruma ya Mungu inayotimilika katika ukamilifu wa watu watakatifu.
+            Huruma ya Mungu chemchemi ya afya kwa wagonjwa na wote wanaoteseka.
+            Huruma ya Mungu iliyo faraja ya wote wenye uchungu moyoni.
+            Huruma ya Mungu iliyo tumaini la roho zinazosumbuliwa na mkato wa tamaa.
+            Huruma ya Mungu iliyo mwenzi wa daima na popote wa watu wote.
+            Huruma ya Mungu inayowahi kutuletea neema zake.
+            Huruma ya Mungu iliyo amani yao wanaokufa.
+            Huruma ya Mungu iliyo burudisho na faraja yao marehemu wa toharani.
+            Huruma ya Mungu iliyo furaha ya mbinguni kwa watakatifu wote.
+            Huruma ya Mungu iliyo taji la watakatifu wote.
+            Huruma ya Mungu chemchemi ya miujiza isiyokauka.
+
+            Mwanakondoo wa Mungu uliyetuonyesha huruma yako kuu katika kuikomboa dunia kwa msalaba wako mtakatifu, ~ Utusamehe Ee Bwana.
+            Mwanakondoo wa Mungu unayejitolea kwetu kwa mapendo na huruma katika kila adhimisho la Sadaka ya Misa Takatifu, ~ Utusikilize Ee Bwana.
+            Mwanakondoo wa Mungu anayeondoa dhambi za dunia kwa njia ya huruma yako isiyo na mwisho ~ Utuhurumie.
+
+            Kiongozi: Bwana utuhurumie –
+            Wote: Kristu utuhurumie, Bwana utuhurumie.
+            Kiongozi: Huruma anana za Bwana zi juu ya kazi zake zote –
+            Wote: Huruma za Bwana nitaziimba milele.
+
+            Tuombe:
+            Ee Mungu uliye na huruma isiyo na mwisho, na hazina za wema na upendo wako hazina mipaka. Tunakusihi ututazame sisi watu wako huku duniani na kutuongezea huruma yako tena na tena, ili itusaidie tusije tukakata tamaa hata mara moja, haidhuru tukumbane na majaribu makubwa kiasi gani, bali tuweze daima kuzielekea na kuzishika amri zako, kwa matumaini na kutimiza mapenzi yako matakatifu, ambayo ndiyo huruma yenyewe. Tunaomba hayo kwa njia ya Bwana wetu Yesu Kristu Mwanao, Mfalme wa Amani na Huruma, aishiye na kutawala nawe, na Roho Mtakatifu, kwa pamoja mkituonyesha huruma, daima na milele. Amina.">
+            Bwana utuhurumie – Bwana utuhurumie.
+            Kristu utuhurumie – Kristu utuhurumie.
+            Bwana utuhurumie – Bwana utuhurumie.
+            Kristu utusikie – Kristu utusikilize.
+
+            Baba wa mbinguni Mungu – utuhurumie
+            Mwana Mkombozi wa dunia Mungu – utuhurumie
+            Roho Mtakatifu Mungu – utuhurumie
+            Utatu Mtakatifu Mungu mmoja –utuhurumie.
+
+            Huruma ya Mungu iliyo sifa kuu ya Muumba wetu ~Tunakutumainia 
+
+            [KIITIKIO: Tunakutumainia]
+
+            Huruma ya Mungu iliyo kilele cha ukamilifu wa Mwokozi wetu.
+            Huruma ya Mungu iliyo upendo usiopimika wa Roho Mtakasa.
+            Huruma ya Mungu fumbo lisilofahamika la Utatu Mtakatifu
+            Huruma ya Mungu iliyo ishara ya uwezo mkuu wa Mungu Mwenyezi.
+            Huruma ya Mungu iliyofumbuliwa katika kuziumba Roho za Malaika wa mbinguni.
+            Huruma ya Mungu iliyotuumba na kutuamuru tuwepo bila kutokana na chochote.
+            Huruma ya Mungu inayotujalia maisha ya kutokufa.
+            Huruma ya Mungu inayotukinga na adhabu tunazostahili.
+            Huruma ya Mungu inayotuinua tutoke katika taabu, unyonge na maumivu ya dhambi zetu.
+            Huruma ya Mungu inayotufanya wenye haki katika Neno aliyejifanya Mtu.
+            Huruma ya Mungu inayofurika kutoka katika majeraha ya Kristu.
+            Huruma ya Mungu inayobubujika kutoka ndani ya Moyo Mtakatifu wa Yesu.
+            Huruma ya Mungu iliyotupatia Bikira Maria Mtukufu awe kwetu Mama wa Huruma.
+            Huruma ya Mungu iliyoonyeshwa katika kuanzishwa Kanisa Katoliki.
+            Huruma ya Mungu inayopatikana katika mafumbo ya Sakramenti Takatifu.
+            Huruma ya Mungu inayotolewa kwa wanadamu wote kwa njia ya Sakramenti ya Ubatizo na Kitubio.
+            Huruma ya Mungu inayotolewa katika Sakramenti ya Ekaristi na Upadrisho.
+            Huruma ya Mungu inayoonyeshwa kwetu pale inapotuita na kutuingiza katika kuwatakatifuza wenye haki.
+            Huruma ya Mungu inayotimilika katika ukamilifu wa watu watakatifu.
+            Huruma ya Mungu chemchemi ya afya kwa wagonjwa na wote wanaoteseka.
+            Huruma ya Mungu iliyo faraja ya wote wenye uchungu moyoni.
+            Huruma ya Mungu iliyo tumaini la roho zinazosumbuliwa na mkato wa tamaa.
+            Huruma ya Mungu iliyo mwenzi wa daima na popote wa watu wote.
+            Huruma ya Mungu inayowahi kutuletea neema zake.
+            Huruma ya Mungu iliyo amani yao wanaokufa.
+            Huruma ya Mungu iliyo burudisho na faraja yao marehemu wa toharani.
+            Huruma ya Mungu iliyo furaha ya mbinguni kwa watakatifu wote.
+            Huruma ya Mungu iliyo taji la watakatifu wote.
+            Huruma ya Mungu chemchemi ya miujiza isiyokauka.
+
+            Mwanakondoo wa Mungu uliyetuonyesha huruma yako kuu katika kuikomboa dunia kwa msalaba wako mtakatifu, ~ Utusamehe Ee Bwana.
+            Mwanakondoo wa Mungu unayejitolea kwetu kwa mapendo na huruma katika kila adhimisho la Sadaka ya Misa Takatifu, ~ Utusikilize Ee Bwana.
+            Mwanakondoo wa Mungu anayeondoa dhambi za dunia kwa njia ya huruma yako isiyo na mwisho ~ Utuhurumie.
+
+            Kiongozi: Bwana utuhurumie –
+            Wote: Kristu utuhurumie, Bwana utuhurumie.
+            Kiongozi: Huruma anana za Bwana zi juu ya kazi zake zote –
+            Wote: Huruma za Bwana nitaziimba milele.
+
+            Tuombe:
+            Ee Mungu uliye na huruma isiyo na mwisho, na hazina za wema na upendo wako hazina mipaka. Tunakusihi ututazame sisi watu wako huku duniani na kutuongezea huruma yako tena na tena, ili itusaidie tusije tukakata tamaa hata mara moja, haidhuru tukumbane na majaribu makubwa kiasi gani, bali tuweze daima kuzielekea na kuzishika amri zako, kwa matumaini na kutimiza mapenzi yako matakatifu, ambayo ndiyo huruma yenyewe. 
+            Tunaomba hayo kwa njia ya Bwana wetu Yesu Kristu Mwanao, Mfalme wa Amani na Huruma, aishiye na kutawala nawe, na Roho Mtakatifu, kwa pamoja mkituonyesha huruma, daima na milele. Amina.</p>
+      </div>
+      </article>
+    </section>
+
+  </section>
+
+  </main>
+
+  <div id="settings">
+    <label for="languageSelect" data-en="Language:" data-sw="Lugha:">Language:</label>
+    <select id="languageSelect">
+      <option value="sw">Swahili</option>
+      <option value="en">English</option>
+    </select>
+
+    <label for="theme" data-en="Theme:" data-sw="Mandhari:">Theme:</label>
+    <select id="theme">
+      <option value="ordinary" data-en="Ordinary Time" data-sw="Kipindi cha kawaida">Ordinary Time</option>
+      <option value="Christmas"data-en="Christmas" data-sw="Krismasi">Christmas</option>
+      <option value="lent" data-en="Lent" data-sw="Kwaresima">Lent</option>
+      <option value="advent" data-en="Advent" data-sw="Majilio">Advent</option>
+      <option value="easter"data-en="Easter" data-sw="Pasaka">Easter</option>
+      <option value="red" data-en="Martyrs" data-sw="Wafiadini">Red</option>
+    </select>
+    <div>
+    <label for="darkMode" data-en="Dark Mode:" data-sw="Muonekano wa Giza:">Dark Mode:</label>
+    <input type="checkbox" id="darkMode">
+    </div>
+    <label for="fontSizeSlider" data-en="Font Size:" data-sw="Kubadilisha Ukubwa wa Herufi:">Font Size:</label>
+    <input type="range" id="fontSizeSlider" min="14" max="24" value="16">
+    <button id="notificationSettingsBtn" data-en="🔔 Notifications" data-sw="🔔 Arifa">🔔 Notifications</button>
+  </div>
+
+  <!-- Notification Settings Modal -->
+  <div id="notificationModal" class="modal">
+    <div class="modal-content">
+      <span id="closeNotification">&times;</span>
+      <h2 id="notificationTitle" data-en="Notification Settings" data-sw="Mipango ya Arifa">Notification Settings</h2>
+      
+      <div class="notification-setting">
+        <label for="notificationMorning" data-en="🌅 Angelus (Morning)" data-sw="🌅 Malkia wa Bwana...(Asubuhi)">🌅 Angelus (Morning)</label>
+        <input type="checkbox" id="notificationMorning" checked class="notification-toggle">
+      </div>
+
+      <div class="notification-setting">
+        <label for="notificationMidday" data-en="☀️ Angelus (Noon)" data-sw="☀️ Malkia wa Bwana... (Mchana)">☀️ Angelus (Noon)</label>
+        <input type="checkbox" id="notificationMidday" checked class="notification-toggle">
+      </div>
+
+      <div class="notification-setting">
+        <label for="notificationAfternoon" data-en="🕊️ Afternoon Prayer (3:00 PM)" data-sw="🕊️ Sala ya Alasiri (9:00)">🕊️ Afternoon Prayer (3:00 PM)</label>
+        <input type="checkbox" id="notificationAfternoon" checked class="notification-toggle">
+      </div>
+
+      <div class="notification-setting">
+        <label for="notificationEvening" data-en="🌆 Angelus (Evening)" data-sw="🌆 Malkia wa Bwana... (Jioni)">🌆 Angelus (Evening)</label>
+        <input type="checkbox" id="notificationEvening" checked class="notification-toggle">
+      </div>
+
+      <div class="notification-setting">
+        <label for="notificationNight" data-en="🌙 Night Prayer" data-sw="🌙 Sala ya Usiku">🌙 Night Prayer (9:00 PM)</label>
+        <input type="checkbox" id="notificationNight" checked class="notification-toggle">
+      </div>
+
+      <div class="notification-setting">
+        <label for="notificationSaints" data-en="🎉 Feast/Saint Days" data-sw="🎉 Sikukuu/Watakatifu">🎉 Feast/Saint Days</label>
+        <input type="checkbox" id="notificationSaints" checked class="notification-toggle">
+      </div>
+
+      <button id="saveNotificationSettingsBtn" data-en="Save Settings" data-sw="Hifadhi Mipango">Save Settings</button>
+    </div>
+  </div>
+
+  <button id="settingsBtn">⚙️</button>
+
+  <div id="searchResults" class="hidden"></div>
+  
+</body>
+</html>

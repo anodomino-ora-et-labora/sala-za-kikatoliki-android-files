@@ -1,0 +1,28 @@
+{
+  "name": "salazakikatolikiv02",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "copy": "cap copy android",
+    "sync": "cap sync android",
+    "build:android": "node scripts/gradle.js assembleDebug",
+    "install:android": "node scripts/gradle.js installDebug",
+    "build:release": "node scripts/gradle.js bundleRelease",
+    "run:android": "cap run android",
+    "open:android": "cap open android",
+    "live": "cap run android --livereload --external",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@capacitor/android": "^8.1.0",
+    "@capacitor/cli": "^8.1.0",
+    "@capacitor/core": "^8.1.0",
+    "@capacitor/local-notifications": "^8.0.1"
+  }
+}
