@@ -575,13 +575,11 @@
         });
         const titleEl = document.querySelector(".dr-title");
         if (titleEl) titleEl.textContent = isSw
-          ? "\uD83D\uDCD6 Masomo ya Misa ya Leo"
-          : "\uD83D\uDCD6 Daily Mass Readings";
-        if (drIsOpen) {
-          const { sunday, weekday } = drGetCycles(drCurrentDate);
-          const cycle = drCurrentDate.getDay() === 0 ? sunday : weekday;
-          drSetMeta(drCurrentDate, cycle);
-        }
+          ? "Masomo ya Misa ya Leo"
+          : "Daily Mass Readings";
+        const { sunday, weekday } = drGetCycles(drCurrentDate);
+        const cycle = drCurrentDate.getDay() === 0 ? sunday : weekday;
+        drSetMeta(drCurrentDate, cycle);
       });
     }
   }

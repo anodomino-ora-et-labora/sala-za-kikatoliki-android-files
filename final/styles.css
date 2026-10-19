@@ -683,7 +683,7 @@ body.easter-dark .category.active {
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
 
-  overflow: hidden;
+  overflow: visible;
   opacity: 0;
   visibility: hidden;
   transform: translateY(16px) scale(0.96);
@@ -727,30 +727,157 @@ body.easter-dark .category.active {
   letter-spacing: 0.01em;
 }
 
-/* Full-width controls */
-#settings select {
+/* App-styled select controls */
+#settings .app-select {
   display: block;
   width: calc(100% - 2.2rem);
   margin: 0 1.1rem 0.1rem;
-  padding: 0.55em 0.75em;
-  font-size: 0.95em;
-  color: var(--settings-text);
-  background: rgba(128, 128, 128, 0.12);
-  border: 1.5px solid rgba(128, 128, 128, 0.18);
-  border-radius: 10px;
-  cursor: pointer;
-  appearance: auto;
-  transition: border-color 0.2s ease, background 0.2s ease;
 }
 
-#settings select:focus {
-  outline: none;
+.app-select {
+  position: relative;
+  color: var(--settings-text);
+}
+
+.app-select-source {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  clip-path: inset(50%) !important;
+  border: 0 !important;
+}
+
+.app-select-button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  width: 100%;
+  min-height: 2.8rem;
+  padding: 0.55em 0.75em;
+  font-size: 0.95em;
+  font-family: inherit;
+  font-weight: 600;
+  text-align: left;
+  color: var(--settings-text, var(--text-color));
+  background: color-mix(in srgb, var(--settings-text, var(--text-color)) 7%, var(--settings-bg, var(--primary-bg)));
+  border: 1px solid color-mix(in srgb, var(--settings-text, var(--text-color)) 16%, transparent);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.app-select-button:hover,
+.app-select-button[aria-expanded="true"] {
   border-color: var(--verse-theme-active-bg, #3d803b);
-  background: rgba(128, 128, 128, 0.18);
+  background: color-mix(in srgb, var(--settings-text, var(--text-color)) 11%, var(--settings-bg, var(--primary-bg)));
+}
+
+.app-select-button:focus-visible,
+.app-select-option:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--verse-theme-active-bg, #3d803b) 65%, transparent);
+  outline-offset: 2px;
+}
+
+.app-select-value {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.app-select-chevron {
+  flex: 0 0 auto;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  opacity: 0.65;
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform 0.18s ease;
+}
+
+.app-select-button[aria-expanded="true"] .app-select-chevron {
+  transform: translateY(2px) rotate(225deg);
+}
+
+.app-select-menu {
+  position: absolute;
+  top: calc(100% + 0.4rem);
+  right: 0;
+  left: 0;
+  z-index: 1300;
+  display: grid;
+  gap: 0.2rem;
+  max-height: min(15rem, 45vh);
+  padding: 0.35rem;
+  overflow-y: auto;
+  border: 1px solid color-mix(in srgb, var(--verse-theme-active-bg, #3d803b) 25%, transparent);
+  border-radius: 14px;
+  background: var(--settings-bg, var(--primary-bg));
+  color: var(--settings-text, var(--text-color));
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+}
+
+.app-select-menu[hidden] {
+  display: none;
+}
+
+.app-select-menu.opens-up {
+  top: auto;
+  bottom: calc(100% + 0.4rem);
+}
+
+.app-select-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  width: 100%;
+  min-height: 2.65rem;
+  padding: 0.55rem 0.7rem;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.app-select-option:hover,
+.app-select-option[aria-selected="true"] {
+  background: color-mix(in srgb, var(--verse-theme-active-bg, #3d803b) 16%, transparent);
+}
+
+.app-select-option[aria-selected="true"] {
+  font-weight: 700;
+}
+
+.app-select-check {
+  min-width: 1rem;
+  color: var(--verse-theme-active-bg, #3d803b);
+  text-align: right;
+}
+
+#setupModal .app-select {
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+#setupModal .app-select-button {
+  min-height: 2.9rem;
+  padding: 0.6rem 0.75rem;
+  font-size: 1rem;
 }
 
 /* Dark mode toggle row — special inline layout */
-#settings div {
+#settings > div {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1985,9 +2112,10 @@ body.easter-dark .saints-categories .category.active {
 
 /* ── Daily readings: a prominent companion to the verse of the day ── */
 #daily-readings-section {
-  border: 1px solid color-mix(in srgb, var(--verse-theme-active-bg) 30%, transparent);
-  box-shadow: 0 8px 24px color-mix(in srgb, var(--verse-theme-active-bg) 12%, transparent);
-  background: linear-gradient(135deg, var(--daily-verse-bg), var(--verse-panel-bg));
+  padding: 0;
+  border: 0;
+  box-shadow: none;
+  background: transparent;
 }
 
 #daily-readings-section .dr-header {

@@ -1289,6 +1289,144 @@ const translations = {
 // PART 4: UI UTILITY FUNCTIONS
 // ==========================================
 
+function syncAppSelect(select) {
+  const button = document.getElementById(`${select.id}DropdownButton`);
+  const menu = document.getElementById(`${select.id}DropdownMenu`);
+  if (!button || !menu) return;
+
+  const selectedOption = select.options[select.selectedIndex];
+  button.querySelector(".app-select-value").textContent = selectedOption?.textContent.trim() || "";
+  const label = document.querySelector(`label[for="${button.id}"]`);
+  if (label) button.setAttribute("aria-label", label.textContent.trim());
+
+  menu.querySelectorAll("[role='option']").forEach(option => {
+    const selected = option.dataset.value === select.value;
+    const sourceOption = Array.from(select.options).find(item => item.value === option.dataset.value);
+    option.setAttribute("aria-selected", String(selected));
+    option.querySelector(".app-select-option-label").textContent = sourceOption?.textContent.trim() || "";
+    option.querySelector(".app-select-check").textContent = selected ? "✓" : "";
+  });
+}
+
+function closeAppSelect(wrapper, restoreFocus = false) {
+  const button = wrapper.querySelector(".app-select-button");
+  const menu = wrapper.querySelector(".app-select-menu");
+  if (!button || !menu || menu.hidden) return;
+
+  menu.hidden = true;
+  button.setAttribute("aria-expanded", "false");
+  if (restoreFocus) button.focus();
+}
+
+function initializeAppSelects() {
+  document.querySelectorAll("select").forEach(select => {
+    const wrapper = document.createElement("div");
+    wrapper.className = "app-select";
+
+    const button = document.createElement("button");
+    button.type = "button";
+    button.id = `${select.id}DropdownButton`;
+    button.className = "app-select-button";
+    button.setAttribute("aria-haspopup", "listbox");
+    button.setAttribute("aria-expanded", "false");
+    button.setAttribute("aria-controls", `${select.id}DropdownMenu`);
+    button.setAttribute("aria-label", select.labels?.[0]?.textContent.trim() || select.id);
+    button.innerHTML = '<span class="app-select-value"></span><span class="app-select-chevron" aria-hidden="true"></span>';
+
+    const menu = document.createElement("div");
+    menu.id = `${select.id}DropdownMenu`;
+    menu.className = "app-select-menu";
+    menu.setAttribute("role", "listbox");
+    menu.hidden = true;
+
+    Array.from(select.options).forEach(option => {
+      const item = document.createElement("button");
+      item.type = "button";
+      item.className = "app-select-option";
+      item.tabIndex = -1;
+      item.setAttribute("role", "option");
+      item.dataset.value = option.value;
+      item.innerHTML = '<span class="app-select-option-label"></span><span class="app-select-check" aria-hidden="true"></span>';
+      item.querySelector(".app-select-option-label").textContent = option.textContent.trim();
+
+      item.addEventListener("click", () => {
+        select.value = option.value;
+        select.dispatchEvent(new Event("change", { bubbles: true }));
+        syncAppSelect(select);
+        closeAppSelect(wrapper, true);
+      });
+
+      item.addEventListener("keydown", event => {
+        const items = Array.from(menu.querySelectorAll(".app-select-option"));
+        const index = items.indexOf(item);
+        let nextIndex;
+
+        if (event.key === "ArrowDown") nextIndex = (index + 1) % items.length;
+        else if (event.key === "ArrowUp") nextIndex = (index - 1 + items.length) % items.length;
+        else if (event.key === "Home") nextIndex = 0;
+        else if (event.key === "End") nextIndex = items.length - 1;
+        else if (event.key === "Escape") {
+          event.preventDefault();
+          closeAppSelect(wrapper, true);
+          return;
+        } else {
+          return;
+        }
+
+        event.preventDefault();
+        items[nextIndex].focus();
+      });
+
+      menu.appendChild(item);
+    });
+
+    button.addEventListener("click", () => {
+      const opening = menu.hidden;
+      document.querySelectorAll(".app-select-menu:not([hidden])").forEach(openMenu => {
+        closeAppSelect(openMenu.closest(".app-select"));
+      });
+      menu.hidden = !opening;
+      button.setAttribute("aria-expanded", String(opening));
+      if (opening) {
+        const buttonRect = button.getBoundingClientRect();
+        const expectedHeight = Math.min(menu.querySelectorAll(".app-select-option").length * 45 + 12, window.innerHeight * 0.45);
+        const spaceBelow = window.innerHeight - buttonRect.bottom;
+        const spaceAbove = buttonRect.top;
+        menu.classList.toggle("opens-up", spaceBelow < expectedHeight + 12 && spaceAbove > spaceBelow);
+        const selected = menu.querySelector("[aria-selected='true']") || menu.querySelector(".app-select-option");
+        selected?.focus();
+      }
+    });
+
+    button.addEventListener("keydown", event => {
+      if (event.key !== "ArrowDown" && event.key !== "ArrowUp") return;
+      event.preventDefault();
+      if (menu.hidden) button.click();
+      if (event.key === "ArrowUp") {
+        const options = menu.querySelectorAll(".app-select-option");
+        options[options.length - 1]?.focus();
+      }
+    });
+
+    select.classList.add("app-select-source");
+    select.setAttribute("aria-hidden", "true");
+    select.tabIndex = -1;
+    select.insertAdjacentElement("afterend", wrapper);
+    wrapper.append(button, menu);
+
+    const label = document.querySelector(`label[for="${select.id}"]`);
+    if (label) label.htmlFor = button.id;
+    syncAppSelect(select);
+  });
+
+  document.addEventListener("click", event => {
+    document.querySelectorAll(".app-select-menu:not([hidden])").forEach(menu => {
+      const wrapper = menu.closest(".app-select");
+      if (wrapper && !wrapper.contains(event.target)) closeAppSelect(wrapper);
+    });
+  });
+}
+
 // === 4.1 THEME & APPEARANCE UTILITIES ===
 function getCurrentThemeBase() {
   const theme = document.getElementById("theme").value;
@@ -1297,7 +1435,9 @@ function getCurrentThemeBase() {
 }
 
 function changeTheme(theme) {
-  document.getElementById("theme").value = theme;
+  const select = document.getElementById("theme");
+  select.value = theme;
+  syncAppSelect(select);
   document.body.className = getCurrentThemeBase();
   localStorage.setItem("theme", theme);
 }
@@ -1316,8 +1456,12 @@ function updateLanguage(lang) {
       el.textContent = el.dataset[lang];
     }
   });
-  document.getElementById("languageSelectSetup").value = lang;
-  document.getElementById("languageSelect").value = lang;
+  const setupLanguage = document.getElementById("languageSelectSetup");
+  const settingsLanguage = document.getElementById("languageSelect");
+  setupLanguage.value = lang;
+  settingsLanguage.value = lang;
+  syncAppSelect(setupLanguage);
+  syncAppSelect(settingsLanguage);
 }
 
 function changeLanguage(lang) {
@@ -2082,8 +2226,8 @@ async function refreshAlarmPermissionButton() {
     // Browser preview / build without the plugin.
     setAlarmPermissionLabel(
       button,
-      '⏰ Enable notifications (Android app only)',
-      '⏰ Washa arifa (programu ya Android pekee)',
+      '⏰ Enable notifications',
+      '⏰ Washa arifa',
       true
     );
     return;
@@ -2155,6 +2299,8 @@ document.addEventListener("visibilitychange", () => {
 });
 
 document.addEventListener("DOMContentLoaded", async () => {
+  initializeAppSelects();
+
   // Arm/re-arm the reminders (permission + channel + alarms). The nested
   // setupNotificationChannels() that used to live here never ran: Capacitor 8 does not
   // expose a bare `LocalNotifications` global, so the channel was never created and
