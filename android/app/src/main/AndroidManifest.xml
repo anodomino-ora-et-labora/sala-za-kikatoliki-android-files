@@ -39,5 +39,14 @@
 
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
-    
+    <!-- Prayer reminders are alarms. Without SCHEDULE_EXACT_ALARM (denied by default
+         on Android 14+ for apps that target 34+) AlarmManager degrades every alarm to
+         an inexact one that Doze / App Standby may defer for hours - the reminders then
+         arrive late and in a single batch when the app is opened. -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <!-- Wake the device for the reminder and re-arm the alarms after a reboot
+         (the local-notifications plugin ships the receivers that use these). -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
 </manifest>

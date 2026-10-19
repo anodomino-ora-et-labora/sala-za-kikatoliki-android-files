@@ -159,44 +159,38 @@
           </div>
         </div>
       </section>
-      <!-- ═══════════════════════════════════════════════════════════
-          DAILY READINGS SECTION  (new — inserted before </section>)
-          ═══════════════════════════════════════════════════════════ -->
       <section id="daily-readings-section" class="daily-verse dr-section">
+        <button class="dr-header" id="drToggleBtn" type="button" aria-expanded="false" aria-controls="drPanel">
+          <span class="dr-heading">
+            <span class="dr-eyebrow" data-en="GROW IN THE WORD" data-sw="KUKUA KATIKA NENO">GROW IN THE WORD</span>
+            <span class="dr-title" data-en="Daily Mass Readings" data-sw="Masomo ya Misa ya Leo">Masomo ya Misa ya Leo</span>
+            <span class="dr-summary" data-en="First Reading · Psalm · Gospel" data-sw="Somo la Kwanza · Zaburi · Injili">
+              Somo la Kwanza · Zaburi · Injili
+            </span>
+          </span>
+          <span class="dr-header-side">
+            <span id="drDateDisplay" class="dr-date dr-header-date"></span>
+            <span class="dr-chevron" aria-hidden="true">⌄</span>
+          </span>
+        </button>
 
-        <!-- Header row: title + toggle chevron -->
-        <div class="dr-header" id="drToggleBtn" role="button" aria-expanded="false" aria-controls="drPanel"
-          tabindex="0">
-          <h3 class="dr-title" data-en="📖 Daily Mass Readings In Swahili" data-sw="📖 Masomo ya Misa ya Leo">📖 Masomo ya Misa ya
-            Leo</h3>
-          <span class="dr-chevron" aria-hidden="true">▼</span>
-        </div>
-
-        <!-- Collapsible panel -->
         <div class="dr-panel verse-panel" id="drPanel" aria-hidden="true">
-
-          <!-- Sub-header: date, feast name, cycle info -->
           <div class="dr-meta" id="drMeta">
-            <span id="drDateDisplay" class="dr-date"></span>
             <span id="drFeastName" class="dr-feast"></span>
             <span id="drCycleInfo" class="dr-cycle"></span>
           </div>
 
-          <!-- Readings output -->
           <div id="drReadingsContainer" class="dr-readings-container">
             <p class="dr-loading" data-en="Loading readings…" data-sw="Inapakia masomo…">Inapakia masomo…</p>
           </div>
 
-          <!-- Date navigation -->
           <div class="dr-nav">
             <button class="verse-theme dr-nav-btn" id="drPrevBtn" data-en="← Yesterday" data-sw="← Jana">← Jana</button>
             <button class="verse-theme dr-nav-btn" id="drTodayBtn" data-en="Today" data-sw="Leo">Leo</button>
             <button class="verse-theme dr-nav-btn" id="drNextBtn" data-en="Tomorrow →" data-sw="Kesho →">Kesho
               →</button>
           </div>
-
-        </div><!-- /dr-panel -->
-
+        </div>
       </section>
     </section>
 
@@ -1959,6 +1953,9 @@
         <input type="checkbox" id="notificationSaints" checked class="notification-toggle">
       </div>
 
+      <button id="alarmPermissionBtn" type="button" data-en="⏰ Enable notifications - allow alarms &amp; reminders"
+        data-sw="⏰ Washa arifa - ruhusu kengele na vikumbusho">⏰ Enable notifications - allow alarms &amp; reminders</button>
+
       <button id="saveNotificationSettingsBtn" data-en="Save Settings" data-sw="Hifadhi Mipango">Save Settings</button>
     </div>
   </div>
@@ -1970,4 +1967,3 @@
 </body>
 
 </html>
-

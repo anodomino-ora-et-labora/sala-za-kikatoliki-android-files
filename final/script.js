@@ -1330,7 +1330,11 @@ function changeLanguage(lang) {
     if (currentSetButton) renderMysteries(currentSetButton.dataset.set === 'Today' ? getTodaySet() : currentSetButton.dataset.set);
   }
   updateLiturgicalDisplay(); // Refresh feast name on lang change
-  scheduleDailyPrayerNotifications();
+  // Reminder texts follow the language, so only re-arm them when it really changed
+  // (this used to cancel + reschedule every notification on every language toggle).
+  if (localStorage.getItem("prayerScheduleLanguage") !== lang) {
+    initNotifications();
+  }
 }
 
 function updateGreeting(name, lang) {
@@ -1663,10 +1667,135 @@ function updateLiturgicalDisplay() {
 // PART 6.5: PRAYER NOTIFICATIONS
 // ==========================================
 
+// One Android notification channel for every reminder. Android freezes a channel's
+// importance/sound when it is created, so the version is part of the id - bump the
+// suffix whenever the settings below change (the old 'prayer_reminders_v1' channel
+// was never actually created, see getLocalNotifications()).
+const PRAYER_CHANNEL_ID = 'prayer_reminders_v2';
+// Group key: keeps the reminders in a single stack instead of a long list.
+const PRAYER_GROUP = 'prayer_reminders';
+// Notification ids are <slot> * PRAYER_ID_BASE + <days since epoch>, so slots 1..5 are
+// the daily prayers and slot 6 is the saint/feast of the day.
+const PRAYER_ID_BASE = 1000000;
+const PRAYER_SUMMARY_ID = 7000000;
+const SAINT_SLOT = 6;
+const SAINT_HOUR = 8;
+const SAINT_MINUTE = 0;
+// How many days of reminders are pre-scheduled; opening the app rolls the window on.
+const PRAYER_DAYS_AHEAD = 14;
+// Ids used by earlier versions of this file (repeating "on" alarms + saint ids).
+const LEGACY_PRAYER_IDS = [1, 2, 3, 4, 5, 100, 101, 102, 103, 104, 105, 106];
+// Minimum interval between automatic re-schedules (app resumes can be frequent).
+const PRAYER_RESYNC_MS = 6 * 60 * 60 * 1000;
+
+const PRAYER_SLOTS = [
+  { key: 'notifyMorning', slot: 1, index: 0, hour: 6, minute: 0 },
+  { key: 'notifyMidday', slot: 2, index: 1, hour: 12, minute: 0 },
+  { key: 'notifyAfternoon', slot: 3, index: 2, hour: 15, minute: 0 },
+  { key: 'notifyEvening', slot: 4, index: 3, hour: 18, minute: 0 },
+  { key: 'notifyNight', slot: 5, index: 4, hour: 21, minute: 0 }
+];
+
+// Capacitor 8 exposes plugins only on Capacitor.Plugins.*, so the bare global
+// `LocalNotifications` that the older code guarded for never existed and every
+// `typeof LocalNotifications === 'undefined'` check below was dead code.
+function getLocalNotifications() {
+  try {
+    if (typeof Capacitor === 'undefined' || !Capacitor.Plugins) return null;
+    return Capacitor.Plugins.LocalNotifications || null;
+  } catch (e) {
+    return null;
+  }
+}
+
+function prayerDayNumber(date) {
+  return Math.floor(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / 86400000);
+}
+
+function prayerNotificationId(slot, date) {
+  return slot * PRAYER_ID_BASE + (prayerDayNumber(date) % PRAYER_ID_BASE);
+}
+
+// Inverse of prayerNotificationId(). days-since-epoch stays far below PRAYER_ID_BASE
+// (1e6 days is ~2700 years), so the day can always be recovered from the id.
+function prayerTriggerFromId(id) {
+  const slot = Math.floor(id / PRAYER_ID_BASE);
+  const dayNumber = id % PRAYER_ID_BASE;
+  let hour;
+  let minute;
+  if (slot === SAINT_SLOT) {
+    hour = SAINT_HOUR;
+    minute = SAINT_MINUTE;
+  } else {
+    const def = PRAYER_SLOTS.find((entry) => entry.slot === slot);
+    if (!def) return null;
+    hour = def.hour;
+    minute = def.minute;
+  }
+  const utcMidnight = new Date(dayNumber * 86400000);
+  return new Date(utcMidnight.getUTCFullYear(), utcMidnight.getUTCMonth(), utcMidnight.getUTCDate(), hour, minute, 0, 0);
+}
+
+function isPrayerNotificationId(id) {
+  return Number.isInteger(id) && id >= PRAYER_ID_BASE && id <= PRAYER_SUMMARY_ID;
+}
+
+// The slots the user currently wants: prayer slots 1..5 plus slot 6 for the feast day.
+function enabledPrayerSlots() {
+  const slots = new Set();
+  for (const def of PRAYER_SLOTS) {
+    if (localStorage.getItem(def.key) !== 'false') slots.add(def.slot);
+  }
+  if (localStorage.getItem('notifySaints') !== 'false') slots.add(SAINT_SLOT);
+  return slots;
+}
+
+function prayerNotificationPayload(slot, date, title, body) {
+  return {
+    id: prayerNotificationId(slot, date),
+    title: title,
+    body: body,
+    channelId: PRAYER_CHANNEL_ID,
+    group: PRAYER_GROUP,
+    schedule: { at: date, allowWhileIdle: true },
+    smallIcon: 'notification_icon',
+    largeIcon: 'ic_launcher_foreground'
+  };
+}
+
 async function requestNotificationPermission() {
-  const permission = await LocalNotifications.requestPermissions();
-  if (permission.display !== 'granted') {
-    console.log("Notification permission not granted");
+  const LocalNotifications = getLocalNotifications();
+  if (!LocalNotifications) return false;
+  try {
+    const current = await LocalNotifications.checkPermissions();
+    if (current && current.display === 'granted') return true;
+    const permission = await LocalNotifications.requestPermissions();
+    return !!(permission && permission.display === 'granted');
+  } catch (error) {
+    console.warn('Notification permission request failed:', error);
+    return false;
+  }
+}
+
+// Android 12+ needs the "Alarms & reminders" permission for an alarm to fire on
+// time (targetSdk 34+ revokes it by default). Without it the plugin falls back to
+// setAndAllowWhileIdle/set - an inexact alarm that Doze and App Standby can defer
+// for hours, which is why reminders arrived late and then in one batch.
+async function ensureExactAlarmPermission(force) {
+  const LocalNotifications = getLocalNotifications();
+  if (!LocalNotifications) return false;
+  try {
+    const state = await LocalNotifications.checkExactNotificationSetting();
+    if (state && state.exact_alarm === 'granted') return true;
+    // Ask automatically only once, or when the caller knows the app is in the
+    // foreground and the user just interacted with the notification settings.
+    if (!force && localStorage.getItem('exactAlarmAsked') === 'true') return false;
+    localStorage.setItem('exactAlarmAsked', 'true');
+    const after = await LocalNotifications.changeExactNotificationSetting();
+    return !!(after && after.exact_alarm === 'granted');
+  } catch (error) {
+    console.warn('Exact alarm permission check failed:', error);
+    return false;
   }
 }
 function getPrayerNotificationContent(language) {
@@ -1690,161 +1819,231 @@ function getPrayerNotificationContent(language) {
 
   return content[language] || content.en;
 }
-async function scheduleDailyPrayerNotifications() {
+async function scheduleDailyPrayerNotifications(options) {
+  const opts = options || {};
+  const LocalNotifications = getLocalNotifications();
+  if (!LocalNotifications) {
+    console.log("LocalNotifications plugin not found on Capacitor.Plugins");
+    return false;
+  }
+
   try {
-    // 1. Correctly get the plugin from Capacitor
-    const LocalNotifications = Capacitor.Plugins.LocalNotifications;
-
-    // 2. Check if it exists properly
-    if (!LocalNotifications) {
-      console.log("LocalNotifications plugin not found on Capacitor.Plugins");
-      return;
-    }
-
     const language = localStorage.getItem("language") || "sw";
     const engine = new LiturgicalEngine();
     const prayers = getPrayerNotificationContent(language);
+    const now = new Date();
     
-    // Add this inside scheduleDailyPrayerNotifications() to get the saint of the day
-    // Use 'result' to get the name of the saint/feast for the notification
-    const today = new Date();
-    const anchors = engine.getAnchors(today.getFullYear());
-    const key = `${today.getMonth() + 1}-${today.getDate()}`;
-    const fixed = LIT_FIXED_DATA[key];
-    const result = engine.getPrecedence(today, anchors, fixed);
-    const saintName = language === 'sw' ? result.name_sw : result.name_en;
-
-    // Get notification settings
-    const morningEnabled = localStorage.getItem("notifyMorning") !== "false";
-    const middayEnabled = localStorage.getItem("notifyMidday") !== "false";
-    const afternoonEnabled = localStorage.getItem("notifyAfternoon") !== "false";
-    const eveningEnabled = localStorage.getItem("notifyEvening") !== "false";
-    const nightEnabled = localStorage.getItem("notifyNight") !== "false";
-    const saintsEnabled = localStorage.getItem("notifySaints") !== "false";
-
-    // Check if LocalNotifications is available (Capacitor)
-    if (typeof LocalNotifications === 'undefined') {
-      console.log("LocalNotifications not available, skipping scheduling");
-      return;
-    }
-
-    // 1. Get all pending notifications (including the new Saint IDs 100, 101, etc.)
-    const pending = await LocalNotifications.getPending();
-
-    // 2. If there are any, cancel them all
-    if (pending.notifications.length > 0) {
-      await LocalNotifications.cancel({
-        notifications: [{ id: 1 }, { id: 2 }, { id: 3 }, { id: 4 }, { id: 5 }]
-      });
-    }
+    // Drop the ids used by earlier versions plus any of our own alarms that are
+    // already overdue, so the OS cannot replay a backlog when the app is opened.
+    await setupNotificationChannels();
+    await pruneStalePrayerNotifications(LocalNotifications);
 
     const notificationsToSchedule = [];
+    const enabledSlots = enabledPrayerSlots();
 
-    if (morningEnabled) {
-      notificationsToSchedule.push({
-        id: 1,
-        title: prayers[0].title,
-        body: prayers[0].body,
-        schedule: { on: { hour: 6, minute: 0 }, repeats: true, allowWhileIdle: true },
-        smallIcon: 'notification_icon',
-        largeIcon: 'ic_launcher_foreground'
-      });
-    }
-
-    if (middayEnabled) {
-      notificationsToSchedule.push({
-        id: 2,
-        title: prayers[1].title,
-        body: prayers[1].body,
-        schedule: { on: { hour: 12, minute: 0 }, repeats: true, allowWhileIdle: true },
-        smallIcon: 'notification_icon',
-        largeIcon: 'ic_launcher_foreground'
-      });
-    }
-
-    if (afternoonEnabled) {
-      notificationsToSchedule.push({
-        id: 3,
-        title: prayers[2].title,
-        body: prayers[2].body,
-        schedule: { on: { hour: 15, minute: 0 }, repeats: true, allowWhileIdle: true },
-        smallIcon: 'notification_icon',
-        largeIcon: 'ic_launcher_foreground'
-      });
-    }
-
-    if (eveningEnabled) {
-      notificationsToSchedule.push({
-        id: 4,
-        title: prayers[3].title,
-        body: prayers[3].body,
-        schedule: { on: { hour: 18, minute: 0 }, repeats: true, allowWhileIdle: true },
-        smallIcon: 'notification_icon',
-        largeIcon: 'ic_launcher_foreground'
-      });
-    }
-
-    if (nightEnabled) {
-      notificationsToSchedule.push({
-        id: 5,
-        title: prayers[4].title,
-        body: prayers[4].body,
-        schedule: { on: { hour: 21, minute: 0 }, repeats: true, allowWhileIdle: true },
-        smallIcon: 'notification_icon',
-        largeIcon: 'ic_launcher_foreground'
-      });
-    }
-
-    // ... inside scheduleDailyPrayerNotifications ...
-
-    // schedule saint/feast notification if requested
-    if (saintsEnabled) {
-      if (typeof engine !== 'undefined' && typeof LIT_FIXED_DATA !== 'undefined') {
-        try {
-          for (let i = 0; i < 7; i++) {
-            const futureDate = new Date();
-            futureDate.setDate(futureDate.getDate() + i);
-            
-            const anchors = engine.getAnchors(futureDate.getFullYear());
-            const key = `${futureDate.getMonth() + 1}-${futureDate.getDate()}`;
-            const fixed = LIT_FIXED_DATA[key];
-            
-            // Get whatever the "winner" for that day is (Fixed or Moveable)
-            const feast = engine.getPrecedence(futureDate, anchors, fixed);
-
-            if (feast) {
-              let notifyTime = new Date(futureDate);
-              notifyTime.setHours(8, 0, 0, 0);
-
-              // Don't schedule for today if 8:00 AM has already passed
-              if (i === 0 && notifyTime <= new Date()) continue;
-
-              notificationsToSchedule.push({
-                id: 100 + i,
-                title: language === 'sw' ? "Mtakatifu wa Leo 🕊️" : "Saint of the Day 🕊️",
-                body: language === 'sw' ? feast.name_sw : feast.name_en,
-                schedule: { at: notifyTime, allowWhileIdle: true },
-                smallIcon: 'notification_icon', // Keep icon name consistent
-                largeIcon: 'ic_launcher_foreground'
-              });
-            }
-          }
-        } catch (err) {
-          console.error("Liturgical calculation error:", err);
-        }
+    // 1. The five daily prayers, pre-scheduled as individual one-shot alarms.
+    //    One-shot alarms keep the allowWhileIdle exemption, while the plugin drops
+    //    it when it re-arms a repeating ("on") notification in
+    //    TimedNotificationPublisher - the reason Doze used to hold them for hours.
+    for (const slot of PRAYER_SLOTS) {
+      if (!enabledSlots.has(slot.slot)) continue;
+      const content = prayers[slot.index];
+      if (!content) continue;
+      for (let dayOffset = 0; dayOffset < PRAYER_DAYS_AHEAD; dayOffset++) {
+        const when = new Date(now.getFullYear(), now.getMonth(), now.getDate() + dayOffset, slot.hour, slot.minute, 0, 0);
+        if (when <= now) continue; // never replay a reminder whose time already passed
+        notificationsToSchedule.push(prayerNotificationPayload(slot.slot, when, content.title, content.body));
       }
     }
 
-    // 2. Final Schedule Call (Ensure this is OUTSIDE the if blocks)
+    // 2. Saint / feast of the day, one alarm per day over the same rolling window.
+    if (enabledSlots.has(SAINT_SLOT) && typeof LIT_FIXED_DATA !== 'undefined') {
+      try {
+        for (let dayOffset = 0; dayOffset < PRAYER_DAYS_AHEAD; dayOffset++) {
+          const when = new Date(now.getFullYear(), now.getMonth(), now.getDate() + dayOffset, SAINT_HOUR, SAINT_MINUTE, 0, 0);
+          if (when <= now) continue; // today's 8:00 AM has already passed
+          const anchors = engine.getAnchors(when.getFullYear());
+          const key = `${when.getMonth() + 1}-${when.getDate()}`;
+          const feast = engine.getPrecedence(when, anchors, LIT_FIXED_DATA[key]);
+          if (!feast) continue;
+          notificationsToSchedule.push(prayerNotificationPayload(
+            SAINT_SLOT,
+            when,
+            language === 'sw' ? "Mtakatifu wa Leo 🕊️" : "Saint of the Day 🕊️",
+            language === 'sw' ? feast.name_sw : feast.name_en
+          ));
+        }
+      } catch (err) {
+        console.error("Liturgical calculation error:", err);
+      }
+    }
+
     if (notificationsToSchedule.length > 0) {
       await LocalNotifications.schedule({
         notifications: notificationsToSchedule
       });
-      console.log("Daily prayers scheduled successfully!");
     }
+
+    // A backlog the OS deferred during Doze / App Standby re-appears as a pile of
+    // "missed" reminders the moment the app is opened - collapse it into one summary.
+    if (opts.collapse !== false) {
+      await collapseDeferredPrayerBurst(LocalNotifications, language);
+    }
+
+    localStorage.setItem('prayerScheduleSyncedAt', String(Date.now()));
+    localStorage.setItem('prayerScheduleLanguage', language);
+    console.log(`Prayer notifications scheduled (${notificationsToSchedule.length} alarms).`);
+    return true;
   } catch (error) {
     console.error("Error scheduling notifications:", error);
+    return false;
   }
+}
+
+// Creates the reminder channel. Importance 5 (IMPORTANCE_HIGH) is what allows the
+// heads-up banner plus sound, and on Android 8+ the *channel* decides this - without
+// it every reminder landed on the plugin's IMPORTANCE_DEFAULT "default" channel.
+async function setupNotificationChannels() {
+  const LocalNotifications = getLocalNotifications();
+  if (!LocalNotifications) {
+    console.log("LocalNotifications plugin not available, skipping channel setup");
+    return false;
+  }
+  try {
+    await LocalNotifications.createChannel({
+      id: PRAYER_CHANNEL_ID,
+      name: 'Prayer & Feast Reminders',
+      description: 'Daily Angelus, prayer times and feast day reminders',
+      importance: 5, // 5 = IMPORTANCE_HIGH (sound + heads-up)
+      visibility: 1, // 1 = public (visible on the lock screen)
+      vibration: true,
+      lights: true,
+      lightColor: '#FFC107'
+    });
+    return true;
+  } catch (error) {
+    console.warn("Could not create the prayer notification channel:", error);
+    return false;
+  }
+}
+
+// Removes the id layout of older versions, the alarms of slots the user switched off,
+// plus any of our own alarms whose trigger time has already passed - a past alarm
+// can only ever come back as a late batch.
+async function pruneStalePrayerNotifications(LocalNotifications) {
+  try {
+    const { notifications } = await LocalNotifications.getPending();
+    if (!notifications || notifications.length === 0) return;
+    const now = Date.now();
+    const enabledSlots = enabledPrayerSlots();
+    const stale = [];
+    for (const pending of notifications) {
+      if (LEGACY_PRAYER_IDS.indexOf(pending.id) !== -1) {
+        stale.push({ id: pending.id });
+        continue;
+      }
+      if (!isPrayerNotificationId(pending.id) || pending.id === PRAYER_SUMMARY_ID) continue;
+      // A slot that has just been switched off in the settings.
+      if (!enabledSlots.has(Math.floor(pending.id / PRAYER_ID_BASE))) {
+        stale.push({ id: pending.id });
+        continue;
+      }
+      // The trigger time is derived from the id itself, so this does not depend on how
+      // the native side serialises dates: an overdue alarm can only come back as a
+      // late batch, and it is re-created by the schedule() call below when still wanted.
+      const expected = prayerTriggerFromId(pending.id);
+      if (!expected || expected.getTime() <= now) stale.push({ id: pending.id });
+    }
+    if (stale.length > 0) {
+      await LocalNotifications.cancel({ notifications: stale });
+    }
+  } catch (error) {
+    console.warn("Could not prune stale prayer notifications:", error);
+  }
+}
+
+// When Doze / App Standby has deferred a batch, the user meets several "missed"
+// reminders at once on open. Replace that pile with a single summary notification.
+async function collapseDeferredPrayerBurst(LocalNotifications, language) {
+  try {
+    const { notifications } = await LocalNotifications.getDeliveredNotifications();
+    if (!notifications || notifications.length === 0) return;
+    const mine = notifications.filter((n) =>
+      n.id !== PRAYER_SUMMARY_ID &&
+      !n.groupSummary &&
+      (isPrayerNotificationId(n.id) || LEGACY_PRAYER_IDS.indexOf(n.id) !== -1)
+    );
+    if (mine.length < 3) return;
+    const titles = mine.map((n) => n.title).filter(Boolean);
+    await LocalNotifications.removeDeliveredNotifications({ notifications: mine.map((n) => ({ id: n.id })) });
+    await LocalNotifications.schedule({
+      notifications: [
+        {
+          id: PRAYER_SUMMARY_ID,
+          title: language === 'sw' ? `Sala ${titles.length} zilizopita` : `${titles.length} missed reminders`,
+          body: titles.join(' • '),
+          largeBody: titles.join('\n'),
+          channelId: PRAYER_CHANNEL_ID,
+          smallIcon: 'notification_icon',
+          largeIcon: 'ic_launcher_foreground'
+        }
+      ]
+    });
+  } catch (error) {
+    console.warn("Could not collapse the deferred prayer burst:", error);
+  }
+}
+
+// Single entry point for arming reminders: permission -> exact-alarm permission ->
+// channel -> schedule. Returns true when the reminders are actually scheduled.
+let prayerNotificationsBusy = false;
+
+async function initNotifications(options) {
+  if (prayerNotificationsBusy) return false;
+  prayerNotificationsBusy = true;
+  try {
+    const LocalNotifications = getLocalNotifications();
+    if (!LocalNotifications) return false;
+    // Recorded either way so the resume handler below cannot turn into a loop.
+    localStorage.setItem('prayerScheduleSyncedAt', String(Date.now()));
+    const granted = await requestNotificationPermission();
+    if (!granted) {
+      console.log("Notifications are disabled for this app, skipping scheduling");
+      return false;
+    }
+    await ensureExactAlarmPermission(!!(options && options.forceExactAlarm));
+    // Baseline for the resume handler, which re-arms when the permission is granted
+    // from system settings while the app is in the background.
+    localStorage.setItem('prayerExactAlarmState', await getExactAlarmState());
+    return await scheduleDailyPrayerNotifications(options);
+  } finally {
+    prayerNotificationsBusy = false;
+  }
+}
+
+// Rolling one-shot alarms cover a finite window, so re-arm them when the app is
+// opened again - but not on every resume, that would be pointless churn.
+async function refreshPrayerNotificationsIfStale() {
+  const last = parseInt(localStorage.getItem('prayerScheduleSyncedAt') || '0', 10);
+  if (last && Date.now() - last < PRAYER_RESYNC_MS) return false;
+  return initNotifications();
+}
+
+function getExactAlarmState() {
+  const LocalNotifications = getLocalNotifications();
+  if (!LocalNotifications) return Promise.resolve('unavailable');
+  return LocalNotifications.checkExactNotificationSetting()
+    .then((state) => (state && state.exact_alarm) || 'denied')
+    .catch(() => 'denied');
+}
+
+// AlarmManager cancels an app's exact alarms when the permission is revoked, and it
+// does NOT upgrade the alarms that were armed *while* it was denied - they stay
+// inexact. So a fresh grant must be followed by a re-arm, otherwise the reminders
+// already in the pipeline keep the old batched timing for the rest of the window.
+async function rearmPrayerNotifications() {
+  localStorage.removeItem('prayerScheduleSyncedAt');
+  return initNotifications({ forceExactAlarm: false });
 }
 
 // ===========================
@@ -1859,6 +2058,46 @@ function loadNotificationSettings() {
   document.getElementById('notificationEvening').checked = localStorage.getItem("notifyEvening") !== "false";
   document.getElementById('notificationNight').checked = localStorage.getItem("notifyNight") !== "false";
   document.getElementById('notificationSaints').checked = localStorage.getItem("notifySaints") !== "false";
+  refreshAlarmPermissionButton();
+}
+
+// Android 14+ ships with "Alarms & reminders" denied, and without it every reminder
+// becomes an inexact alarm that Doze may hold for hours. The row is always visible so
+// the user can see the current state (and turn it on) instead of the button silently
+// disappearing - a build without the plugin, or an unknown state, must not hide it.
+function setAlarmPermissionLabel(button, en, sw, disabled) {
+  button.dataset.en = en;
+  button.dataset.sw = sw;
+  const lang = localStorage.getItem("language") || "sw";
+  button.textContent = lang === 'sw' ? sw : en;
+  button.disabled = !!disabled;
+  button.style.cursor = disabled ? 'default' : 'pointer';
+}
+
+async function refreshAlarmPermissionButton() {
+  const button = document.getElementById('alarmPermissionBtn');
+  if (!button) return;
+  const LocalNotifications = getLocalNotifications();
+  if (!LocalNotifications) {
+    // Browser preview / build without the plugin.
+    setAlarmPermissionLabel(
+      button,
+      '⏰ Enable notifications (Android app only)',
+      '⏰ Washa arifa (programu ya Android pekee)',
+      true
+    );
+    return;
+  }
+  try {
+    const state = await LocalNotifications.checkExactNotificationSetting();
+    if (state && state.exact_alarm === 'granted') {
+      setAlarmPermissionLabel(button, '✔ Notifications are on - alarms & reminders allowed', '✔ Arifa zimewashwa - kengele na vikumbusho zimeruhusiwa', true);
+    } else {
+      setAlarmPermissionLabel(button, '⏰ Enable notifications - allow alarms & reminders', '⏰ Washa arifa - ruhusu kengele na vikumbusho', false);
+    }
+  } catch (error) {
+    setAlarmPermissionLabel(button, '⏰ Enable notifications - allow alarms & reminders', '⏰ Washa arifa - ruhusu kengele na vikumbusho', false);
+  }
 }
 
 async function saveNotificationSettings() {
@@ -1871,8 +2110,20 @@ async function saveNotificationSettings() {
     localStorage.setItem("notifyNight", document.getElementById('notificationNight').checked);
     localStorage.setItem("notifySaints", document.getElementById('notificationSaints').checked);
 
-    // Re-schedule notifications with new settings
-    await scheduleDailyPrayerNotifications();
+    // Re-schedule notifications with new settings (asks for the OS permission
+    // if it is still missing - sidestepping the alarm permission used to be silent).
+    const scheduled = await initNotifications();
+
+    if (!scheduled) {
+      // Keep the modal open: the preferences were stored, but the reminders are NOT
+      // active, and the old code closed the window without saying so.
+      refreshAlarmPermissionButton();
+      const lang = localStorage.getItem("language") || "sw";
+      alert(lang === 'sw'
+        ? "Mipango imehifadhiwa, lakini arifa za programu hii zimezuiwa. Washa arifa katika Mipangilio ya simu → Programu → Sala Za Kikatoliki → Arifa."
+        : "Settings saved, but notifications are blocked for this app. Enable them in your phone's Settings → Apps → Sala Za Kikatoliki → Notifications.");
+      return;
+    }
 
     // Close the modal
     document.getElementById('notificationModal').classList.remove('show');
@@ -1885,22 +2136,34 @@ async function saveNotificationSettings() {
 // PART 7: APPLICATION INITIALIZATION
 // ==========================================
 
-document.addEventListener("DOMContentLoaded", async () => {
-  await setupNotificationChannels();
-  // Add this in your App Init section
-  scheduleDailyPrayerNotifications();
-  async function setupNotificationChannels() {
-  if (typeof LocalNotifications === 'undefined') return;
-
-  await LocalNotifications.createChannel({
-    id: 'prayer_reminders_v1',
-    name: 'Prayer Reminders',
-    description: 'Daily Angelus and Prayer notifications',
-    importance: 4, // 5 = Highest (Sound + Popup)
-    visibility: 1, // 1 = Public (Visible on lock screen) // Optional: put a custom sound in android/app/src/main/res/raw
-    vibration: true,
+// Rolling one-shot alarms cover a finite window and Android clears them on reboot, so
+// re-arm them every time the app comes back to the foreground (throttled to 6 hours).
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState !== "visible") return;
+  // If the user granted "Alarms & reminders" in system settings while the app was in
+  // the background (AlarmManager broadcasts
+  // ACTION_SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED for that), the alarms already
+  // armed stay inexact - so that transition has to bypass the 6h throttle and re-arm.
+  getExactAlarmState().then((state) => {
+    const previous = localStorage.getItem('prayerExactAlarmState');
+    localStorage.setItem('prayerExactAlarmState', state);
+    if (state === 'granted' && previous && previous !== 'granted') {
+      return rearmPrayerNotifications();
+    }
+    return refreshPrayerNotificationsIfStale();
   });
-}
+});
+
+document.addEventListener("DOMContentLoaded", async () => {
+  // Arm/re-arm the reminders (permission + channel + alarms). The nested
+  // setupNotificationChannels() that used to live here never ran: Capacitor 8 does not
+  // expose a bare `LocalNotifications` global, so the channel was never created and
+  // every reminder fell back to the plugin's IMPORTANCE_DEFAULT "default" channel.
+  // Skipped on first run while the setup modal is open - the save handler arms them.
+  if (localStorage.getItem("userName") && localStorage.getItem("language")) {
+    initNotifications();
+  }
+
   // === 7.1 RESTORE USER SETTINGS ===
   const isDark = localStorage.getItem("darkMode") === "true";
   const savedSize = localStorage.getItem("fontSize");
@@ -1974,7 +2237,11 @@ document.addEventListener("DOMContentLoaded", async () => {
       updateGreeting(name, language);
       setupModal.style.display = "none";
       updateLiturgicalDisplay();
-      await scheduleDailyPrayerNotifications();
+
+      // === SCHEDULE NOTIFICATIONS AFTER USER SETUP ===
+      // Permission is requested here (a fresh install has no permission yet), then the
+      // reminders are armed while the app is in the foreground.
+      const remindersScheduled = await initNotifications({ forceExactAlarm: true });
 
       // Show the small in-app welcome modal (only selected language) after setup
       try {
@@ -2001,9 +2268,16 @@ document.addEventListener("DOMContentLoaded", async () => {
       } catch (e) { console.warn('welcome modal show failed', e); }
 
       // === SCHEDULE NOTIFICATIONS AFTER USER SETUP ===
-      const { LocalNotifications } = Capacitor.Plugins;
-      await LocalNotifications.requestPermissions();
-      
+      const LocalNotifications = getLocalNotifications();
+      if (!LocalNotifications) {
+        console.warn('LocalNotifications plugin unavailable, skipping welcome notification');
+        return;
+      }
+      if (!remindersScheduled) {
+        console.log('Reminders not scheduled (permission denied?), skipping welcome notification');
+        return;
+      }
+
       // Schedule welcome notification
       const now = new Date();
       now.setSeconds(now.getSeconds() + 3);
@@ -2027,15 +2301,13 @@ document.addEventListener("DOMContentLoaded", async () => {
             id: 999,
             title: msg.title,
             body: msg.body,
-            schedule: { at: now, allowWhileIdle: true},
+            channelId: PRAYER_CHANNEL_ID,
+            schedule: { at: now, allowWhileIdle: true },
             smallIcon: 'notification_icon',
             largeIcon: 'ic_launcher_foreground'
           }
         ]
       });
-      
-      // Schedule daily prayer notifications
-      await scheduleDailyPrayerNotifications();
     } else {
       alert("Tafadhali jaza Jina Lako / Please enter your name.");
     }
@@ -2091,6 +2363,19 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   // Save Notification Settings
   document.getElementById('saveNotificationSettingsBtn').addEventListener('click', saveNotificationSettings);
+  document.getElementById('alarmPermissionBtn').addEventListener('click', async () => {
+    // Ask for "Alarms & reminders" again on demand - the system screen only opens
+    // while the app is in the foreground, i.e. exactly here.
+    const before = await getExactAlarmState();
+    await ensureExactAlarmPermission(true);
+    const after = await getExactAlarmState();
+    refreshAlarmPermissionButton();
+    if (after === 'granted' && before !== 'granted') {
+      // The alarms armed while it was denied are still inexact - rebuild them.
+      await rearmPrayerNotifications();
+      refreshAlarmPermissionButton();
+    }
+  });
 
   // Close notification modal when clicking outside
   document.getElementById('notificationModal').addEventListener('click', (e) => {

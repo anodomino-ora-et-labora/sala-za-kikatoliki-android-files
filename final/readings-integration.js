@@ -546,10 +546,10 @@
     const toggleBtn = document.getElementById("drToggleBtn");
     if (!toggleBtn) return;
 
+    const { sunday, weekday } = drGetCycles(drCurrentDate);
+    drSetMeta(drCurrentDate, drCurrentDate.getDay() === 0 ? sunday : weekday);
+
     toggleBtn.addEventListener("click",   drToggle);
-    toggleBtn.addEventListener("keydown", function (e) {
-      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); drToggle(); }
-    });
 
     const prevBtn  = document.getElementById("drPrevBtn");
     const todayBtn = document.getElementById("drTodayBtn");
