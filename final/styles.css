@@ -807,9 +807,9 @@ body.easter-dark .category.active {
   left: 0;
   z-index: 1300;
   display: grid;
-  gap: 0.2rem;
+  gap: 0.1rem;
   max-height: min(15rem, 45vh);
-  padding: 0.35rem;
+  padding: 0.25rem;
   overflow-y: auto;
   border: 1px solid color-mix(in srgb, var(--verse-theme-active-bg, #3d803b) 25%, transparent);
   border-radius: 14px;
@@ -833,8 +833,8 @@ body.easter-dark .category.active {
   justify-content: space-between;
   gap: 0.75rem;
   width: 100%;
-  min-height: 2.65rem;
-  padding: 0.55rem 0.7rem;
+  min-height: 2rem;
+  padding: 0.3rem 0.65rem;
   border: 0;
   border-radius: 10px;
   background: transparent;
@@ -872,7 +872,7 @@ body.easter-dark .category.active {
 }
 
 /* Dark mode toggle row — special inline layout */
-#settings > div {
+#settings #darkModeSetting {
   display: flex;
   align-items: center;
   justify-content: space-between;

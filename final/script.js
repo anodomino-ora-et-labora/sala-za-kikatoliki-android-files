@@ -1392,7 +1392,11 @@ function initializeAppSelects() {
         const expectedHeight = Math.min(menu.querySelectorAll(".app-select-option").length * 45 + 12, window.innerHeight * 0.45);
         const spaceBelow = window.innerHeight - buttonRect.bottom;
         const spaceAbove = buttonRect.top;
-        menu.classList.toggle("opens-up", spaceBelow < expectedHeight + 12 && spaceAbove > spaceBelow);
+        const opensUp = select.id !== "theme" && spaceBelow < expectedHeight + 12 && spaceAbove > spaceBelow;
+        menu.classList.toggle("opens-up", opensUp);
+        menu.style.maxHeight = select.id === "theme"
+          ? `${Math.max(120, Math.min(window.innerHeight * 0.45, spaceBelow - 12))}px`
+          : "";
         const selected = menu.querySelector("[aria-selected='true']") || menu.querySelector(".app-select-option");
         selected?.focus();
       }
@@ -1511,7 +1515,7 @@ function showCategory(categoryId) {
       }
     }
     // "Sala za Watakatifu" now has its own sub-nav: default to the Novena pane.
-    if (categoryId === 'Prayers for Saints') {
+    if (categoryId === 'Saints') {
       const novenaSection = document.getElementById('Novena');
       const novenaButton = document.querySelector('.saints-categories .category[data-category-id="Novena"]');
       if (novenaSection && novenaButton) {

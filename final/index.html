@@ -120,8 +120,8 @@
         Prayers</span></button>
     <button class="category" data-category-id="Special prayers"><span data-en="Special prayers"
         data-sw="Sala Maalumu">Special prayers</span></button>
-    <button class="category" data-category-id="Prayers for Saints"><span data-en="Prayers for Saints"
-        data-sw="Sala za Watakatifu.">Sala za Watakatifu.</span></button>
+    <button class="category" data-category-id="Saints"><span data-en="Saints' Prayers and Novenas"
+        data-sw="Sala na Novena za Watakatifu">Sala na Novena za Watakatifu</span></button>
     <button class="category" data-category-id="Rosary"><span data-en="Rosary" data-sw="Rozari">Rosary</span></button>
   </nav>
 
@@ -652,10 +652,10 @@
 
     </section>
 
-    <section id="Prayers for Saints" class="section">
+    <section id="Saints" class="section">
 
       <!-- L1 sub-navigation: Sala (existing prayers) + Novena (new list) -->
-      <nav class="categories saints-categories" aria-label="Nyenzo za Sala za Watakatifu">
+      <nav class="categories saints-categories" aria-label="Sala za Watakatifu">
         <button class="category" data-category-id="Novena"><span data-en="Novenas"
             data-sw="Novena">Novena</span></button>
         <button class="category" data-category-id="Sala"><span data-en="Prayers"
@@ -968,7 +968,7 @@
         <div id="novenaList"></div>
       </section><!-- /Novena sub-section -->
 
-    </section><!-- /Prayers for Saints -->
+    </section><!-- /Saints -->
 
     <!-- Novena detail view: ONE reusable view, filled on demand by novenas.js -->
     <section id="novena-detail" class="section">
@@ -1901,7 +1901,7 @@
       <option value="easter" data-en="Easter" data-sw="Pasaka">Easter</option>
       <option value="red" data-en="Martyrs" data-sw="Wafiadini">Martyrs</option>
     </select>
-    <div>
+    <div id="darkModeSetting">
       <label for="darkMode" data-en="Dark Mode:" data-sw="Muonekano wa Giza:">Dark Mode:</label>
       <input type="checkbox" id="darkMode">
     </div>

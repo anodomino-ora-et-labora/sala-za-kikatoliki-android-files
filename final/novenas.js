@@ -3653,7 +3653,7 @@ window.Novenas = (function () {
     // keep the L0 category and the "Novena" sub-button highlighted
     var cats = document.querySelectorAll('.category');
     for (var k = 0; k < cats.length; k++) cats[k].classList.remove('active');
-    var l0 = document.querySelector('.category[data-category-id="Prayers for Saints"]');
+    var l0 = document.querySelector('.category[data-category-id="Saints"]');
     if (l0) l0.classList.add('active');
     var sub = document.querySelector('.saints-categories .category[data-category-id="Novena"]');
     if (sub) sub.classList.add('active');
@@ -3663,10 +3663,10 @@ window.Novenas = (function () {
 
   // Back to the Novena list, "Novena" still active, L0 still highlighted.
   function back() {
-    if (typeof showCategory === 'function') showCategory('Prayers for Saints');
+    if (typeof showCategory === 'function') showCategory('Saints');
     var navBtns = document.querySelectorAll('.saints-categories .category');
     for (var i = 0; i < navBtns.length; i++) navBtns[i].classList.remove('active');
-    var sec = document.getElementById('Prayers for Saints');
+    var sec = document.getElementById('Saints');
     if (sec) {
       var subs = sec.querySelectorAll('.sub-section');
       for (var j = 0; j < subs.length; j++) subs[j].classList.remove('active');
