@@ -19,7 +19,7 @@ const NOVENAS = [
  {
   "id": "10",
   "slug": "novena-to-the-holy-spirit-10",
-  "title_sw": "NOVENA YA ROHO MTAKATIFU",
+  "title_sw": "Novena ya Roho Mtakatifu",
   "title_en": "Novena to the Holy Spirit",
   "meta": "upper",
   "days": [
@@ -250,7 +250,7 @@ const NOVENAS = [
  {
   "id": "29",
   "slug": "divine-mercy-novena-29",
-  "title_sw": "NOVENA YA HURUMA YA MUNGU",
+  "title_sw": "Novena ya Huruma ya Mungu",
   "title_en": "Divine Mercy Novena",
   "meta": null,
   "days": [
@@ -507,7 +507,7 @@ const NOVENAS = [
  {
   "id": "26",
   "slug": "novena-before-christmas-26",
-  "title_sw": "NOVENA KABLA YA NOELI",
+  "title_sw": "Novena kabla ya Noeli",
   "title_en": "Novena Before Christmas",
   "meta": "date_named",
   "days": [
@@ -847,7 +847,7 @@ const NOVENAS = [
  {
   "id": "12",
   "slug": "novena-to-the-holy-eucharist-12",
-  "title_sw": "NOVENA YA EKARISTI TAKATIFU - MWILI NA DAMU",
+  "title_sw": "Novena ya Ekaristi Takatifu - Mwili na Damu",
   "title_en": "Novena to the Holy Eucharist",
   "meta": "upper",
   "days": [
@@ -1103,7 +1103,7 @@ const NOVENAS = [
  {
   "id": "28",
   "slug": "novena-to-st-rita-of-cascia-28",
-  "title_sw": "NOVENA KWA MTAKATIFU RITA WA KASHIA",
+  "title_sw": "Novena kwa Mtakatifu Rita wa Kashia",
   "title_en": "Novena to St. Rita of Cascia",
   "meta": null,
   "days": [
@@ -1435,7 +1435,7 @@ const NOVENAS = [
  {
   "id": "27",
   "slug": "novena-to-st-padre-pio-of-pietrelcina-27",
-  "title_sw": "NOVENA YA MTAKATIFU PADRE PIO WA PIETRELCINA",
+  "title_sw": "Novena ya Mtakatifu Padre Pio wa Pietrelcina",
   "title_en": "Novena to St. Padre Pio of Pietrelcina",
   "meta": null,
   "days": [
@@ -1687,7 +1687,7 @@ const NOVENAS = [
  {
   "id": "16",
   "slug": "novena-to-our-lady-undoer-of-knots-16",
-  "title_sw": "NOVENA YA BIKIRA MARIA MFUNGUA MAFUNDO",
+  "title_sw": "Novena ya Bikira Maria Mfungua Mafundo",
   "title_en": "Novena to Our Lady Undoer of Knots",
   "meta": "upper",
   "days": [
@@ -1941,7 +1941,7 @@ const NOVENAS = [
  {
   "id": "06",
   "slug": "novena-to-st-joseph-spouse-of-the-virgin-mary-06",
-  "title_sw": "NOVENA KWA MT. YOSEFU MUME WA BIKIRA MARIA",
+  "title_sw": "Novena kwa Mt. Yosefu Mume wa Bikira Maria",
   "title_en": "Novena to St. Joseph, Spouse of the Virgin Mary",
   "meta": "upper",
   "days": [
@@ -2131,7 +2131,7 @@ const NOVENAS = [
  {
   "id": "08",
   "slug": "workers-novena-to-st-joseph-the-worker-08",
-  "title_sw": "NOVENA YA WAFANYAKAZI KWA MT. YOSEFU MFANYAKAZI",
+  "title_sw": "Novena ya Wafanyakazi kwa Mt. Yosefu Mfanyakazi",
   "title_en": "Workers' Novena to St. Joseph the Worker",
   "meta": "upper",
   "days": [
@@ -2274,7 +2274,7 @@ const NOVENAS = [
  {
   "id": "21",
   "slug": "novena-to-the-exaltation-of-the-cross-21",
-  "title_sw": "NOVENA YA KUTUKUKA KWA MSALABA",
+  "title_sw": "Novena ya Kutukuka kwa Msalaba",
   "title_en": "Novena to the Exaltation of the Cross",
   "meta": "upper",
   "days": [
@@ -2412,7 +2412,7 @@ const NOVENAS = [
  {
   "id": "05",
   "slug": "novena-to-our-lady-of-lourdes-05",
-  "title_sw": "NOVENA KWA MAMA YETU WA LURDI",
+  "title_sw": "Novena kwa Mama Yetu wa Lurdi",
   "title_en": "Novena to Our Lady of Lourdes",
   "meta": null,
   "days": [
@@ -2544,7 +2544,7 @@ const NOVENAS = [
  {
   "id": "09",
   "slug": "novena-to-our-lady-of-fatima-09",
-  "title_sw": "NOVENA YA BIBI YETU WA FATIMA",
+  "title_sw": "Novena ya Bibi Yetu wa Fatima",
   "title_en": "Novena to Our Lady of Fatima",
   "meta": "upper",
   "days": [
@@ -2687,7 +2687,7 @@ const NOVENAS = [
  {
   "id": "17",
   "slug": "novena-to-mary-assumed-into-heaven-17",
-  "title_sw": "NOVENA YA BIKIRA MARIA MPALIZWA MBINGUNI",
+  "title_sw": "Novena ya Bikira Maria Mpalizwa Mbinguni",
   "title_en": "Novena to Mary Assumed into Heaven",
   "meta": "word",
   "days": [
@@ -2852,7 +2852,7 @@ const NOVENAS = [
  {
   "id": "25",
   "slug": "novena-to-mary-immaculate-25",
-  "title_sw": "NOVENA KWA BIKIRA MARIA MKINGIWA DHAMBI YA ASILI",
+  "title_sw": "Novena kwa Bikira Maria Mkingiwa Dhambi ya Asili",
   "title_en": "Novena to Mary Immaculate",
   "meta": "word",
   "days": [
@@ -3006,7 +3006,7 @@ const NOVENAS = [
  {
   "id": "23",
   "slug": "novena-to-st-jude-thaddeus-23",
-  "title_sw": "NOVENA KWA MTAKATIFU YUDA TADE",
+  "title_sw": "Novena kwa Mtakatifu Yuda Tade",
   "title_en": "Novena to St. Jude Thaddeus",
   "meta": "none",
   "days": [],
@@ -3047,7 +3047,7 @@ const NOVENAS = [
  {
   "id": "13",
   "slug": "novena-to-the-sacred-heart-of-jesus-13",
-  "title_sw": "NOVENA KWA MOYO MTAKATIFU WA YESU",
+  "title_sw": "Novena kwa Moyo Mtakatifu wa Yesu",
   "title_en": "Novena to the Sacred Heart of Jesus",
   "meta": "none",
   "days": [],
@@ -3094,7 +3094,7 @@ const NOVENAS = [
  {
   "id": "01",
   "slug": "novena-to-st-philomena-01",
-  "title_sw": "NOVENA YA KWANZA KWA MT. FILOMENA",
+  "title_sw": "Novena ya Kwanza kwa Mt.Filomena",
   "title_en": "Novena to St. Philomena",
   "meta": null,
   "days": [
@@ -3226,7 +3226,7 @@ const NOVENAS = [
  {
   "id": "02",
   "slug": "novena-to-blessed-pauline-marie-jaricot-02",
-  "title_sw": "NOVENA KWA MWENYEHERI PAULINA MARIE JARICOT",
+  "title_sw": "Novena kwa Mwenyeheri Paulina Marie Jaricot",
   "title_en": "Novena to Blessed Pauline Marie Jaricot",
   "meta": null,
   "days": [],
@@ -3247,7 +3247,7 @@ const NOVENAS = [
  {
   "id": "04",
   "slug": "novena-to-st-peregrine-for-cancer-patients-04",
-  "title_sw": "NOVENA YA MTAKATIFU PEREGRINE KWA AJILI YA KUWAOMBEA WAGONJWA WA KANSA",
+  "title_sw": "Novena ya Mtakatifu Peregrine kwa Ajili ya Kuwaombea Wagonjwa wa Kansa",
   "title_en": "Novena to St. Peregrine for Cancer Patients",
   "meta": null,
   "days": [
@@ -3403,7 +3403,7 @@ const NOVENAS = [
  {
   "id": "15",
   "slug": "novena-to-our-lady-of-mount-carmel-15",
-  "title_sw": "NOVENA YA BIKIRA MARIA WA MLIMA KARMELI",
+  "title_sw": "Novena ya Bikira Maria wa Mlima Karmeli",
   "title_en": "Novena to Our Lady of Mount Carmel",
   "meta": "none",
   "days": [],
@@ -3444,7 +3444,7 @@ const NOVENAS = [
  {
   "id": "19",
   "slug": "novena-to-mary-the-holy-infant-19",
-  "title_sw": "NOVENA KWA BIKIRA MARIA KICHANGA KITAKATIFU",
+  "title_sw": "Novena kwa Bikira Maria Kichanga Kitakatifu",
   "title_en": "Novena to Mary, the Holy Infant",
   "meta": "none",
   "days": [],
@@ -3469,7 +3469,7 @@ const NOVENAS = [
  {
   "id": "24",
   "slug": "novena-to-the-miraculous-medal-24",
-  "title_sw": "NOVENA KWA MEDALI YA MIUJIZA",
+  "title_sw": "Novena kwa Medali ya Miujiza",
   "title_en": "Novena to the Miraculous Medal",
   "meta": "none",
   "days": [],
@@ -3686,7 +3686,7 @@ window.Novenas = (function () {
     var html = '';
     for (var i = 0; i < NOVENAS.length; i++) {
       var n = NOVENAS[i];
-      var label = (l === 'sw') ? n.title_sw : n.title_en;
+      var label = l === 'sw' ? n.title_sw : n.title_en;
       html += '<article class="prayer">' +
         '<button type="button" class="prayer-button novena-nav" data-novena="' + n.id + '"' +
         ' aria-label="Fungua ' + esc(n.title_sw) + '">' +
