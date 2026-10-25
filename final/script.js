@@ -1823,10 +1823,11 @@ const PRAYER_CHANNEL_ID = 'prayer_reminders_v2';
 // Group key: keeps the reminders in a single stack instead of a long list.
 const PRAYER_GROUP = 'prayer_reminders';
 // Notification ids are <slot> * PRAYER_ID_BASE + <days since epoch>, so slots 1..5 are
-// the daily prayers and slot 6 is the saint/feast of the day.
+// the daily reminders and slot 6 is the saint/feast of the day.
 const PRAYER_ID_BASE = 1000000;
 const PRAYER_SUMMARY_ID = 7000000;
 const SAINT_SLOT = 6;
+const READINGS_SLOT = 3;
 const SAINT_HOUR = 8;
 const SAINT_MINUTE = 0;
 // How many days of reminders are pre-scheduled; opening the app rolls the window on.
@@ -1839,7 +1840,7 @@ const PRAYER_RESYNC_MS = 6 * 60 * 60 * 1000;
 const PRAYER_SLOTS = [
   { key: 'notifyMorning', slot: 1, index: 0, hour: 6, minute: 0 },
   { key: 'notifyMidday', slot: 2, index: 1, hour: 12, minute: 0 },
-  { key: 'notifyAfternoon', slot: 3, index: 2, hour: 15, minute: 0 },
+  { key: 'notifyReadings', slot: READINGS_SLOT, index: 2, hour: 7, minute: 0 },
   { key: 'notifyEvening', slot: 4, index: 3, hour: 18, minute: 0 },
   { key: 'notifyNight', slot: 5, index: 4, hour: 21, minute: 0 }
 ];
@@ -1888,8 +1889,15 @@ function isPrayerNotificationId(id) {
   return Number.isInteger(id) && id >= PRAYER_ID_BASE && id <= PRAYER_SUMMARY_ID;
 }
 
-// The slots the user currently wants: prayer slots 1..5 plus slot 6 for the feast day.
+// The slots the user currently wants: daily reminders 1..5 plus slot 6 for the feast day.
+function migrateReadingsNotificationSetting() {
+  if (localStorage.getItem("notifyReadings") === null && localStorage.getItem("notifyAfternoon") === "false") {
+    localStorage.setItem("notifyReadings", "false");
+  }
+}
+
 function enabledPrayerSlots() {
+  migrateReadingsNotificationSetting();
   const slots = new Set();
   for (const def of PRAYER_SLOTS) {
     if (localStorage.getItem(def.key) !== 'false') slots.add(def.slot);
@@ -1899,7 +1907,7 @@ function enabledPrayerSlots() {
 }
 
 function prayerNotificationPayload(slot, date, title, body) {
-  return {
+  const payload = {
     id: prayerNotificationId(slot, date),
     title: title,
     body: body,
@@ -1909,6 +1917,10 @@ function prayerNotificationPayload(slot, date, title, body) {
     smallIcon: 'notification_icon',
     largeIcon: 'ic_launcher_foreground'
   };
+  if (slot === READINGS_SLOT) {
+    payload.extra = { destination: 'daily-readings' };
+  }
+  return payload;
 }
 
 async function requestNotificationPermission() {
@@ -1952,14 +1964,14 @@ function getPrayerNotificationContent(language) {
     en: [
       { title: "Morning Prayer 🌅", body: "6:00 AM - Time for Angelus." },
       { title: "Midday Prayer ☀️", body: "12:00 PM - Time for Angelus." },
-      { title: "Afternoon Prayer 🕊️", body: "3:00 PM - Offer your afternoon prayer." },
+      { title: "Daily Mass Readings 📖", body: "7:00 AM - Read today's Mass readings." },
       { title: "Evening Prayer 🌆", body: "6:00 PM - Time for Angelus." },
       { title: "Night Prayer 🌙", body: "9:00 PM - Pray Compline before rest." }
     ],
     sw: [
       { title: "Sala ya Asubuhi 🌅", body: "Saa 12:00 Asubuhi - Ni wakati wa kusali Malaika wa Bwana." },
       { title: "Sala ya Mchana ☀️", body: "Saa 6:00 Mchana - Ni wakati wa kusali Malaika wa Bwana." },
-      { title: "Sala ya Alasiri 🕊️", body: "Saa 9:00 Alasiri - Sala sala yako ya mchana." },
+      { title: "Masomo ya Misa ya Kila Siku 📖", body: "Saa 1:00 Asubuhi - Soma masomo ya Misa ya leo." },
       { title: "Sala ya Jioni 🌆", body: "Saa 12:00 Jioni - Ni wakati wa kusali Malaika wa Bwana." },
       { title: "Sala ya Usiku 🌙", body: "Saa 3:00 Usiku - Sali ya Mwisho kabla ya kulala." }
     ]
@@ -1989,7 +2001,7 @@ async function scheduleDailyPrayerNotifications(options) {
     const notificationsToSchedule = [];
     const enabledSlots = enabledPrayerSlots();
 
-    // 1. The five daily prayers, pre-scheduled as individual one-shot alarms.
+    // 1. Daily reminders, pre-scheduled as individual one-shot alarms.
     //    One-shot alarms keep the allowWhileIdle exemption, while the plugin drops
     //    it when it re-arms a repeating ("on") notification in
     //    TimedNotificationPublisher - the reason Doze used to hold them for hours.
@@ -2061,7 +2073,7 @@ async function setupNotificationChannels() {
     await LocalNotifications.createChannel({
       id: PRAYER_CHANNEL_ID,
       name: 'Prayer & Feast Reminders',
-      description: 'Daily Angelus, prayer times and feast day reminders',
+      description: 'Daily readings, Angelus, prayer times and feast day reminders',
       importance: 5, // 5 = IMPORTANCE_HIGH (sound + heads-up)
       visibility: 1, // 1 = public (visible on the lock screen)
       vibration: true,
@@ -2200,9 +2212,10 @@ async function rearmPrayerNotifications() {
 
 function loadNotificationSettings() {
   // Load stored notification settings, default to true if not set
+  migrateReadingsNotificationSetting();
   document.getElementById('notificationMorning').checked = localStorage.getItem("notifyMorning") !== "false";
   document.getElementById('notificationMidday').checked = localStorage.getItem("notifyMidday") !== "false";
-  document.getElementById('notificationAfternoon').checked = localStorage.getItem("notifyAfternoon") !== "false";
+  document.getElementById('notificationReadings').checked = localStorage.getItem("notifyReadings") !== "false";
   document.getElementById('notificationEvening').checked = localStorage.getItem("notifyEvening") !== "false";
   document.getElementById('notificationNight').checked = localStorage.getItem("notifyNight") !== "false";
   document.getElementById('notificationSaints').checked = localStorage.getItem("notifySaints") !== "false";
@@ -2253,7 +2266,7 @@ async function saveNotificationSettings() {
     // Save notification preferences to localStorage
     localStorage.setItem("notifyMorning", document.getElementById('notificationMorning').checked);
     localStorage.setItem("notifyMidday", document.getElementById('notificationMidday').checked);
-    localStorage.setItem("notifyAfternoon", document.getElementById('notificationAfternoon').checked);
+    localStorage.setItem("notifyReadings", document.getElementById('notificationReadings').checked);
     localStorage.setItem("notifyEvening", document.getElementById('notificationEvening').checked);
     localStorage.setItem("notifyNight", document.getElementById('notificationNight').checked);
     localStorage.setItem("notifySaints", document.getElementById('notificationSaints').checked);
@@ -2304,6 +2317,14 @@ document.addEventListener("visibilitychange", () => {
 
 document.addEventListener("DOMContentLoaded", async () => {
   initializeAppSelects();
+  const LocalNotifications = getLocalNotifications();
+  if (LocalNotifications && typeof LocalNotifications.addListener === 'function') {
+    LocalNotifications.addListener('localNotificationActionPerformed', (action) => {
+      if (action?.notification?.extra?.destination !== 'daily-readings') return;
+      showCategory('home');
+      window.dispatchEvent(new Event('open-daily-readings'));
+    }).catch((error) => console.warn("Could not register notification tap handler:", error));
+  }
 
   // Arm/re-arm the reminders (permission + channel + alarms). The nested
   // setupNotificationChannels() that used to live here never ran: Capacitor 8 does not
