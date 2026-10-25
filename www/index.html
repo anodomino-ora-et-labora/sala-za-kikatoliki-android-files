@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Catholic Prayer App</title>
+  <title>Sala za Kikatoliki - Catholic Prayers</title>
   <link rel="manifest" href="manifest.json">
   <link rel="stylesheet" href="styles.css">
   <script src="capacitor.js"></script>
@@ -16,7 +16,7 @@
 
 <body class="ordinary-light">
   <header>
-    <h1 data-en="Catholic Daily Prayers." data-sw="Sala za Kikatoliki.">Catholic Daily Prayers.</h1>
+    <h1 data-en="Catholic Prayers." data-sw="Sala za Kikatoliki.">Catholic Prayers.</h1>
 
     <div id="liturgical-info"
       style="text-align: center; font-size: 1.1em; margin: 0.5em 0; font-weight: bold; color: inherit; text-shadow: 0 1px 2px rgba(0,0,0,0.2);">
@@ -120,8 +120,8 @@
         Prayers</span></button>
     <button class="category" data-category-id="Special prayers"><span data-en="Special prayers"
         data-sw="Sala Maalumu">Special prayers</span></button>
-    <button class="category" data-category-id="Prayers for Saints"><span data-en="Prayers for Saints"
-        data-sw="Sala za Watakatifu.">Sala za Watakatifu.</span></button>
+    <button class="category" data-category-id="Saints"><span data-en="Saints' Prayers and Novenas"
+        data-sw=" Novena na Sala za Watakatifu">Novena na Sala za Watakatifu</span></button>
     <button class="category" data-category-id="Rosary"><span data-en="Rosary" data-sw="Rozari">Rosary</span></button>
   </nav>
 
@@ -137,8 +137,40 @@
         </p>
       </div>
 
+      <section id="daily-readings-section" class="daily-verse dr-section">
+        <button class="dr-header" id="drToggleBtn" type="button" aria-expanded="false" aria-controls="drPanel">
+          <span class="dr-heading">
+            <span class="dr-title" data-en="Daily Mass Readings (In Swahili)" data-sw="Masomo ya Misa ya Leo">Masomo ya Misa ya Leo</span>
+          </span>
+          <span class="dr-header-side">
+            <span id="drDateDisplay" class="dr-date dr-header-date"></span>
+            <span class="dr-chevron" aria-hidden="true">⌄</span>
+          </span>
+        </button>
+
+        <div class="dr-panel verse-panel" id="drPanel" aria-hidden="true">
+          <div class="dr-meta" id="drMeta">
+            <span id="drFeastName" class="dr-feast"></span>
+            <span id="drCycleInfo" class="dr-cycle"></span>
+          </div>
+
+          <div id="drReadingsContainer" class="dr-readings-container">
+            <p class="dr-loading" data-en="Loading readings…" data-sw="Inapakia masomo…">Inapakia masomo…</p>
+          </div>
+
+          <div class="dr-nav">
+            <button class="verse-theme dr-nav-btn" id="drPrevBtn" data-en="← Yesterday" data-sw="← Jana">← Jana</button>
+            <button class="verse-theme dr-nav-btn" id="drTodayBtn" data-en="Today" data-sw="Leo">Leo</button>
+            <button class="verse-theme dr-nav-btn" id="drNextBtn" data-en="Tomorrow →" data-sw="Kesho →">Kesho
+              →</button>
+          </div>
+        </div>
+      </section>
+
       <section id="daily-verse" class="daily-verse">
-        <h3 data-en="Verse of the Day" data-sw="Mstari wa Bibilia Siku ya Leo.">Verse of the Day</h3>
+        <h3 data-en="Various Bible Verses" data-sw="Nukuu mbalimbali za Mistari ya Bibilia">
+          Mistari mbalimbali ya Bibilia
+        </h3>
 
         <div class="verse-panel">
           <div id="todaysVerse" class="verse-block">
@@ -154,49 +186,10 @@
           </div>
 
           <div class="back-to-today-wrapper">
-            <button id="backToToday" class="verse-theme" data-en="Back to Today's Verse"
-              data-sw="Rudi Mstari wa Leo">Rudi Mstari wa Leo</button>
+            <button id="backToToday" class="verse-theme" data-en="Daily verses"
+              data-sw="Mstari wa leo">Mstari wa Leo</button>
           </div>
         </div>
-      </section>
-      <!-- ═══════════════════════════════════════════════════════════
-          DAILY READINGS SECTION  (new — inserted before </section>)
-          ═══════════════════════════════════════════════════════════ -->
-      <section id="daily-readings-section" class="daily-verse dr-section">
-
-        <!-- Header row: title + toggle chevron -->
-        <div class="dr-header" id="drToggleBtn" role="button" aria-expanded="false" aria-controls="drPanel"
-          tabindex="0">
-          <h3 class="dr-title" data-en="📖 Daily Mass Readings In Swahili" data-sw="📖 Masomo ya Misa ya Leo">📖 Masomo ya Misa ya
-            Leo</h3>
-          <span class="dr-chevron" aria-hidden="true">▼</span>
-        </div>
-
-        <!-- Collapsible panel -->
-        <div class="dr-panel verse-panel" id="drPanel" aria-hidden="true">
-
-          <!-- Sub-header: date, feast name, cycle info -->
-          <div class="dr-meta" id="drMeta">
-            <span id="drDateDisplay" class="dr-date"></span>
-            <span id="drFeastName" class="dr-feast"></span>
-            <span id="drCycleInfo" class="dr-cycle"></span>
-          </div>
-
-          <!-- Readings output -->
-          <div id="drReadingsContainer" class="dr-readings-container">
-            <p class="dr-loading" data-en="Loading readings…" data-sw="Inapakia masomo…">Inapakia masomo…</p>
-          </div>
-
-          <!-- Date navigation -->
-          <div class="dr-nav">
-            <button class="verse-theme dr-nav-btn" id="drPrevBtn" data-en="← Yesterday" data-sw="← Jana">← Jana</button>
-            <button class="verse-theme dr-nav-btn" id="drTodayBtn" data-en="Today" data-sw="Leo">Leo</button>
-            <button class="verse-theme dr-nav-btn" id="drNextBtn" data-en="Tomorrow →" data-sw="Kesho →">Kesho
-              →</button>
-          </div>
-
-        </div><!-- /dr-panel -->
-
       </section>
     </section>
 
@@ -659,10 +652,10 @@
 
     </section>
 
-    <section id="Prayers for Saints" class="section">
+    <section id="Saints" class="section">
 
       <!-- L1 sub-navigation: Sala (existing prayers) + Novena (new list) -->
-      <nav class="categories saints-categories" aria-label="Nyenzo za Sala za Watakatifu">
+      <nav class="categories saints-categories" aria-label="Sala za Watakatifu">
         <button class="category" data-category-id="Novena"><span data-en="Novenas"
             data-sw="Novena">Novena</span></button>
         <button class="category" data-category-id="Sala"><span data-en="Prayers"
@@ -975,7 +968,7 @@
         <div id="novenaList"></div>
       </section><!-- /Novena sub-section -->
 
-    </section><!-- /Prayers for Saints -->
+    </section><!-- /Saints -->
 
     <!-- Novena detail view: ONE reusable view, filled on demand by novenas.js -->
     <section id="novena-detail" class="section">
@@ -1432,7 +1425,7 @@
             Bikira mwenye enzi,
             Bikira mwenye huruma,
             Bikira amini,
-            Kikao cha haki,
+            Kioo cha haki,
             Kikao cha hekima,
             Sababu ya furaha yetu,
             Chombo cha neema,
@@ -1509,7 +1502,7 @@
               Bikira mwenye enzi,
               Bikira mwenye huruma,
               Bikira amini,
-              Kikao cha haki,
+              Kioo cha haki,
               Kikao cha hekima,
               Sababu ya furaha yetu,
               Chombo cha neema,
@@ -1906,9 +1899,9 @@
       <option value="lent" data-en="Lent" data-sw="Kwaresima">Lent</option>
       <option value="advent" data-en="Advent" data-sw="Majilio">Advent</option>
       <option value="easter" data-en="Easter" data-sw="Pasaka">Easter</option>
-      <option value="red" data-en="Martyrs" data-sw="Wafiadini">Red</option>
+      <option value="red" data-en="Martyrs" data-sw="Wafiadini">Martyrs</option>
     </select>
-    <div>
+    <div id="darkModeSetting">
       <label for="darkMode" data-en="Dark Mode:" data-sw="Muonekano wa Giza:">Dark Mode:</label>
       <input type="checkbox" id="darkMode">
     </div>
@@ -1936,9 +1929,9 @@
       </div>
 
       <div class="notification-setting">
-        <label for="notificationAfternoon" data-en="🕊️ Afternoon Prayer (3:00 PM)"
-          data-sw="🕊️ Sala ya Alasiri (9:00)">🕊️ Afternoon Prayer (3:00 PM)</label>
-        <input type="checkbox" id="notificationAfternoon" checked class="notification-toggle">
+        <label for="notificationReadings" data-en="📖 Daily Mass Readings (7:00 AM)"
+          data-sw="📖 Masomo ya Misa ya Kila Siku (7:00)">📖 Daily Mass Readings (7:00 AM)</label>
+        <input type="checkbox" id="notificationReadings" checked class="notification-toggle">
       </div>
 
       <div class="notification-setting">
@@ -1973,4 +1966,3 @@
 </body>
 
 </html>
-

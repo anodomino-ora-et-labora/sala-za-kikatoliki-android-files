@@ -1274,7 +1274,7 @@ const themedVerses = {
   faith: [{ en: "Faith is the realisation of what is hoped for and evidence of things not seen. ", sw: "Basi imani ni kuwa na hakika ya mambo yatarajiwayo, ni bayana ya mambo yasiyoonekana.", ref_en: "Hebrews 11:1", ref_sw: "Waebrania 11:1" }]
 };
 const rosarySets = {
-  Furaha: { en: ["The Annunciation\nOur Father\nHail Mary X10", "The Visitation\nOur Father\nHail Mary X10", "The Nativity\nOur Father\nHail Mary X10", "The Presentation\nOur Father\nHail Mary X10", "The Finding in the Temple\nOur Father\nHail Mary X10"], sw: ["Malaika anampasha habari Maria kama atakua Mama wa Mungu\nTumwombe Mungu atujalie unyenyekevu.\n\nBaba Yetu\nSalamu Maria X10\n", "Maria anakwenda kumtembelea Elizabeti\nTumwombe Mungu atujalie Mapendo ya jirani\n\nBaba Yetu\nSalamu Maria X10", "Yesu anazaliwa Bethlehemu\nTumwombe Mungu atujalie usafi wa moyo.\n\nBaba Yetu\nSalamu Maria X10", "Yesu anatolewa hekaluni\nTumwombe Mungu atujalie usafi wa moyo.\n\nBaba Yetu\nSalamu Maria X10", "Maria anamkuta Yesu hekaluni\nTumwombe Mungu atujalie kuwatii wakubwa wetu\n\nBaba Yetu\nSalamu Maria X10"] },
+  Furaha: { en: ["The Annunciation\nOur Father\nHail Mary X10", "The Visitation\nOur Father\nHail Mary X10", "The Nativity\nOur Father\nHail Mary X10", "The Presentation\nOur Father\nHail Mary X10", "The Finding in the Temple\nOur Father\nHail Mary X10"], sw: ["Malaika anampasha habari Maria kama atakua Mama wa Mungu\nTumwombe Mungu atujalie unyenyekevu.\n\nBaba Yetu\nSalamu Maria X10\n", "Maria anakwenda kumtembelea Elizabeti\nTumwombe Mungu atujalie Mapendo ya jirani\n\nBaba Yetu\nSalamu Maria X10", "Yesu anazaliwa Bethlehemu\nTumwombe Mungu atujalie moyo wa ufukara.\n\nBaba Yetu\nSalamu Maria X10", "Yesu anatolewa hekaluni\nTumwombe Mungu atujalie usafi wa moyo.\n\nBaba Yetu\nSalamu Maria X10", "Maria anamkuta Yesu hekaluni\nTumwombe Mungu atujalie kuwatii wakubwa wetu\n\nBaba Yetu\nSalamu Maria X10"] },
   Uchungu: { en: ["The Agony in the Garden\nOur Father\nHail Mary X10", "The Scourging at the Pillar\nOur Father\nHail Mary X10", "The Crowning with Thorns\nOur Father\nHail Mary X10", "The Carrying of the Cross\nOur Father\nHail Mary X10", "The Crucifixion\nOur Father\nHail Mary X10"], sw: ["Yesu anatoka jasho la damu\nTumwombe Mungu atujalie sikitiko la dhambi.\n\nBaba Yetu\nSalamu Maria X10", "Yesu anapigwa mijeledi.\nTumwombe Mungu atujalie kuacha dhambi za uchafu.\n\nBaba Yetu\nSalamu Maria X10", "Yesu anatiwa miiba kichwani\nTumwombe Mungu atujalie kushinda kiburi.\n\nBaba Yetu\nSalamu Maria X10", "Yesu anachukua msalaba\nTumwombe Mungu atujalie kuvumilia taabu\n\nBaba Yetu\nSalamu Maria X10", "Yesu anakufa msalabani\nTumwombe Mungu atujalie kuwapenda Yesu na Maria.\n\nBaba Yetu\nSalamu Maria X10"] },
   Utukufu: { en: ["The Resurrection\nOur Father\nHail Mary X10", "The Ascension\nOur Father\nHail Mary X10", "The Descent of the Holy Spirit\nOur Father\nHail Mary X10", "The Assumption of Mary\nOur Father\nHail Mary X10", "The Coronation of Mary\nOur Father\nHail Mary X10"], sw: ["Yesu anafufuka\nTumwombe Mungu atujalie kugeuka Watakatifu\n\nBaba Yetu\nSalamu Maria X10", "Yesu anapaa Mbinguni.\nTumwombe Mungu atujalie kwenda Mbinguni.\n\nBaba Yetu\nSalamu Maria X10", "Roho Mtakatifu anawashukia Mitume.\nTumwombe Mungu atujalie bidii katika dini yetu.\n\nBaba Yetu\nSalamu Maria X10", "Bikira Maria anapalizwa Mbinguni.\nTumwombe Mungu atujalie kufa vizuri\n\nBaba Yetu\nSalamu Maria X10", "Bikira Maria anawekwa Malkia Mbinguni\nTumwombe Mungu atujalie kudumu katika njia njema\n\nBaba Yetu\nSalamu Maria X10"] },
   Mwanga: { en: ["The Baptism of Jesus\nOur Father\nHail Mary X10", "The Wedding at Cana\nOur Father\nHail Mary X10", "The Proclamation of the Kingdom\nOur Father\nHail Mary X10", "The Transfiguration\nOur Father\nHail Mary X10", "The Institution of the Eucharist\nOur Father\nHail Mary X10"], sw: ["Ubatizo wa Yesu Mto Yordani\nTumwombe Mungu atujalie uaminifu kwa ahadi zetu za ubatizo.\n\nBaba Yetu\nSalamu Maria X10", "Yesu anageuza maji kuwa divai huko Kana\nTumwombe Mungu atujalie kuukoleza ulimwengu kwa chachu ya Injili\n\nBaba Yetu\nSalamu Maria X10", "Yesu anatangaza Ufalme wa Mungu\nTumwombe Mungu atujalie kupokea Ufalme wake kwa toba ya kweli.\n\nBaba Yetu\nSalamu Maria X10", "Yesu anageuka sura\nTumwombe Mungu atujalie neema ya kuung'arisha ulimwengu kwa uso wa Yesu\n\nBaba Yetu\nSalamu Maria X10", "Kuwekwa kwa Ekaristi.\nTumwombe Mungu atujalie neema ya kujitoa sadaka kwa ajili ya wengine\n\nBaba Yetu\nSalamu Maria X10"] }
@@ -1289,6 +1289,148 @@ const translations = {
 // PART 4: UI UTILITY FUNCTIONS
 // ==========================================
 
+function syncAppSelect(select) {
+  const button = document.getElementById(`${select.id}DropdownButton`);
+  const menu = document.getElementById(`${select.id}DropdownMenu`);
+  if (!button || !menu) return;
+
+  const selectedOption = select.options[select.selectedIndex];
+  button.querySelector(".app-select-value").textContent = selectedOption?.textContent.trim() || "";
+  const label = document.querySelector(`label[for="${button.id}"]`);
+  if (label) button.setAttribute("aria-label", label.textContent.trim());
+
+  menu.querySelectorAll("[role='option']").forEach(option => {
+    const selected = option.dataset.value === select.value;
+    const sourceOption = Array.from(select.options).find(item => item.value === option.dataset.value);
+    option.setAttribute("aria-selected", String(selected));
+    option.querySelector(".app-select-option-label").textContent = sourceOption?.textContent.trim() || "";
+    option.querySelector(".app-select-check").textContent = selected ? "✓" : "";
+  });
+}
+
+function closeAppSelect(wrapper, restoreFocus = false) {
+  const button = wrapper.querySelector(".app-select-button");
+  const menu = wrapper.querySelector(".app-select-menu");
+  if (!button || !menu || menu.hidden) return;
+
+  menu.hidden = true;
+  button.setAttribute("aria-expanded", "false");
+  if (restoreFocus) button.focus();
+}
+
+function initializeAppSelects() {
+  document.querySelectorAll("select").forEach(select => {
+    const wrapper = document.createElement("div");
+    wrapper.className = "app-select";
+
+    const button = document.createElement("button");
+    button.type = "button";
+    button.id = `${select.id}DropdownButton`;
+    button.className = "app-select-button";
+    button.setAttribute("aria-haspopup", "listbox");
+    button.setAttribute("aria-expanded", "false");
+    button.setAttribute("aria-controls", `${select.id}DropdownMenu`);
+    button.setAttribute("aria-label", select.labels?.[0]?.textContent.trim() || select.id);
+    button.innerHTML = '<span class="app-select-value"></span><span class="app-select-chevron" aria-hidden="true"></span>';
+
+    const menu = document.createElement("div");
+    menu.id = `${select.id}DropdownMenu`;
+    menu.className = "app-select-menu";
+    menu.setAttribute("role", "listbox");
+    menu.hidden = true;
+
+    Array.from(select.options).forEach(option => {
+      const item = document.createElement("button");
+      item.type = "button";
+      item.className = "app-select-option";
+      item.tabIndex = -1;
+      item.setAttribute("role", "option");
+      item.dataset.value = option.value;
+      item.innerHTML = '<span class="app-select-option-label"></span><span class="app-select-check" aria-hidden="true"></span>';
+      item.querySelector(".app-select-option-label").textContent = option.textContent.trim();
+
+      item.addEventListener("click", () => {
+        select.value = option.value;
+        select.dispatchEvent(new Event("change", { bubbles: true }));
+        syncAppSelect(select);
+        closeAppSelect(wrapper, true);
+      });
+
+      item.addEventListener("keydown", event => {
+        const items = Array.from(menu.querySelectorAll(".app-select-option"));
+        const index = items.indexOf(item);
+        let nextIndex;
+
+        if (event.key === "ArrowDown") nextIndex = (index + 1) % items.length;
+        else if (event.key === "ArrowUp") nextIndex = (index - 1 + items.length) % items.length;
+        else if (event.key === "Home") nextIndex = 0;
+        else if (event.key === "End") nextIndex = items.length - 1;
+        else if (event.key === "Escape") {
+          event.preventDefault();
+          closeAppSelect(wrapper, true);
+          return;
+        } else {
+          return;
+        }
+
+        event.preventDefault();
+        items[nextIndex].focus();
+      });
+
+      menu.appendChild(item);
+    });
+
+    button.addEventListener("click", () => {
+      const opening = menu.hidden;
+      document.querySelectorAll(".app-select-menu:not([hidden])").forEach(openMenu => {
+        closeAppSelect(openMenu.closest(".app-select"));
+      });
+      menu.hidden = !opening;
+      button.setAttribute("aria-expanded", String(opening));
+      if (opening) {
+        const buttonRect = button.getBoundingClientRect();
+        const expectedHeight = Math.min(menu.querySelectorAll(".app-select-option").length * 45 + 12, window.innerHeight * 0.45);
+        const spaceBelow = window.innerHeight - buttonRect.bottom;
+        const spaceAbove = buttonRect.top;
+        const opensUp = select.id !== "theme" && spaceBelow < expectedHeight + 12 && spaceAbove > spaceBelow;
+        menu.classList.toggle("opens-up", opensUp);
+        menu.style.maxHeight = select.id === "theme"
+          ? `${Math.max(120, Math.min(window.innerHeight * 0.45, spaceBelow - 12))}px`
+          : "";
+        const selected = menu.querySelector("[aria-selected='true']") || menu.querySelector(".app-select-option");
+        selected?.focus();
+      }
+    });
+
+    button.addEventListener("keydown", event => {
+      if (event.key !== "ArrowDown" && event.key !== "ArrowUp") return;
+      event.preventDefault();
+      if (menu.hidden) button.click();
+      if (event.key === "ArrowUp") {
+        const options = menu.querySelectorAll(".app-select-option");
+        options[options.length - 1]?.focus();
+      }
+    });
+
+    select.classList.add("app-select-source");
+    select.setAttribute("aria-hidden", "true");
+    select.tabIndex = -1;
+    select.insertAdjacentElement("afterend", wrapper);
+    wrapper.append(button, menu);
+
+    const label = document.querySelector(`label[for="${select.id}"]`);
+    if (label) label.htmlFor = button.id;
+    syncAppSelect(select);
+  });
+
+  document.addEventListener("click", event => {
+    document.querySelectorAll(".app-select-menu:not([hidden])").forEach(menu => {
+      const wrapper = menu.closest(".app-select");
+      if (wrapper && !wrapper.contains(event.target)) closeAppSelect(wrapper);
+    });
+  });
+}
+
 // === 4.1 THEME & APPEARANCE UTILITIES ===
 function getCurrentThemeBase() {
   const theme = document.getElementById("theme").value;
@@ -1297,7 +1439,9 @@ function getCurrentThemeBase() {
 }
 
 function changeTheme(theme) {
-  document.getElementById("theme").value = theme;
+  const select = document.getElementById("theme");
+  select.value = theme;
+  syncAppSelect(select);
   document.body.className = getCurrentThemeBase();
   localStorage.setItem("theme", theme);
 }
@@ -1316,8 +1460,12 @@ function updateLanguage(lang) {
       el.textContent = el.dataset[lang];
     }
   });
-  document.getElementById("languageSelectSetup").value = lang;
-  document.getElementById("languageSelect").value = lang;
+  const setupLanguage = document.getElementById("languageSelectSetup");
+  const settingsLanguage = document.getElementById("languageSelect");
+  setupLanguage.value = lang;
+  settingsLanguage.value = lang;
+  syncAppSelect(setupLanguage);
+  syncAppSelect(settingsLanguage);
 }
 
 function changeLanguage(lang) {
@@ -1367,7 +1515,7 @@ function showCategory(categoryId) {
       }
     }
     // "Sala za Watakatifu" now has its own sub-nav: default to the Novena pane.
-    if (categoryId === 'Prayers for Saints') {
+    if (categoryId === 'Saints') {
       const novenaSection = document.getElementById('Novena');
       const novenaButton = document.querySelector('.saints-categories .category[data-category-id="Novena"]');
       if (novenaSection && novenaButton) {
@@ -1675,10 +1823,11 @@ const PRAYER_CHANNEL_ID = 'prayer_reminders_v2';
 // Group key: keeps the reminders in a single stack instead of a long list.
 const PRAYER_GROUP = 'prayer_reminders';
 // Notification ids are <slot> * PRAYER_ID_BASE + <days since epoch>, so slots 1..5 are
-// the daily prayers and slot 6 is the saint/feast of the day.
+// the daily reminders and slot 6 is the saint/feast of the day.
 const PRAYER_ID_BASE = 1000000;
 const PRAYER_SUMMARY_ID = 7000000;
 const SAINT_SLOT = 6;
+const READINGS_SLOT = 3;
 const SAINT_HOUR = 8;
 const SAINT_MINUTE = 0;
 // How many days of reminders are pre-scheduled; opening the app rolls the window on.
@@ -1691,7 +1840,7 @@ const PRAYER_RESYNC_MS = 6 * 60 * 60 * 1000;
 const PRAYER_SLOTS = [
   { key: 'notifyMorning', slot: 1, index: 0, hour: 6, minute: 0 },
   { key: 'notifyMidday', slot: 2, index: 1, hour: 12, minute: 0 },
-  { key: 'notifyAfternoon', slot: 3, index: 2, hour: 15, minute: 0 },
+  { key: 'notifyReadings', slot: READINGS_SLOT, index: 2, hour: 7, minute: 0 },
   { key: 'notifyEvening', slot: 4, index: 3, hour: 18, minute: 0 },
   { key: 'notifyNight', slot: 5, index: 4, hour: 21, minute: 0 }
 ];
@@ -1740,8 +1889,15 @@ function isPrayerNotificationId(id) {
   return Number.isInteger(id) && id >= PRAYER_ID_BASE && id <= PRAYER_SUMMARY_ID;
 }
 
-// The slots the user currently wants: prayer slots 1..5 plus slot 6 for the feast day.
+// The slots the user currently wants: daily reminders 1..5 plus slot 6 for the feast day.
+function migrateReadingsNotificationSetting() {
+  if (localStorage.getItem("notifyReadings") === null && localStorage.getItem("notifyAfternoon") === "false") {
+    localStorage.setItem("notifyReadings", "false");
+  }
+}
+
 function enabledPrayerSlots() {
+  migrateReadingsNotificationSetting();
   const slots = new Set();
   for (const def of PRAYER_SLOTS) {
     if (localStorage.getItem(def.key) !== 'false') slots.add(def.slot);
@@ -1751,7 +1907,7 @@ function enabledPrayerSlots() {
 }
 
 function prayerNotificationPayload(slot, date, title, body) {
-  return {
+  const payload = {
     id: prayerNotificationId(slot, date),
     title: title,
     body: body,
@@ -1761,6 +1917,10 @@ function prayerNotificationPayload(slot, date, title, body) {
     smallIcon: 'notification_icon',
     largeIcon: 'ic_launcher_foreground'
   };
+  if (slot === READINGS_SLOT) {
+    payload.extra = { destination: 'daily-readings' };
+  }
+  return payload;
 }
 
 async function requestNotificationPermission() {
@@ -1804,14 +1964,14 @@ function getPrayerNotificationContent(language) {
     en: [
       { title: "Morning Prayer 🌅", body: "6:00 AM - Time for Angelus." },
       { title: "Midday Prayer ☀️", body: "12:00 PM - Time for Angelus." },
-      { title: "Afternoon Prayer 🕊️", body: "3:00 PM - Offer your afternoon prayer." },
+      { title: "Daily Mass Readings 📖", body: "7:00 AM - Read today's Mass readings." },
       { title: "Evening Prayer 🌆", body: "6:00 PM - Time for Angelus." },
       { title: "Night Prayer 🌙", body: "9:00 PM - Pray Compline before rest." }
     ],
     sw: [
       { title: "Sala ya Asubuhi 🌅", body: "Saa 12:00 Asubuhi - Ni wakati wa kusali Malaika wa Bwana." },
       { title: "Sala ya Mchana ☀️", body: "Saa 6:00 Mchana - Ni wakati wa kusali Malaika wa Bwana." },
-      { title: "Sala ya Alasiri 🕊️", body: "Saa 9:00 Alasiri - Sala sala yako ya mchana." },
+      { title: "Masomo ya Misa ya Kila Siku 📖", body: "Saa 1:00 Asubuhi - Soma masomo ya Misa ya leo." },
       { title: "Sala ya Jioni 🌆", body: "Saa 12:00 Jioni - Ni wakati wa kusali Malaika wa Bwana." },
       { title: "Sala ya Usiku 🌙", body: "Saa 3:00 Usiku - Sali ya Mwisho kabla ya kulala." }
     ]
@@ -1841,7 +2001,7 @@ async function scheduleDailyPrayerNotifications(options) {
     const notificationsToSchedule = [];
     const enabledSlots = enabledPrayerSlots();
 
-    // 1. The five daily prayers, pre-scheduled as individual one-shot alarms.
+    // 1. Daily reminders, pre-scheduled as individual one-shot alarms.
     //    One-shot alarms keep the allowWhileIdle exemption, while the plugin drops
     //    it when it re-arms a repeating ("on") notification in
     //    TimedNotificationPublisher - the reason Doze used to hold them for hours.
@@ -1913,7 +2073,7 @@ async function setupNotificationChannels() {
     await LocalNotifications.createChannel({
       id: PRAYER_CHANNEL_ID,
       name: 'Prayer & Feast Reminders',
-      description: 'Daily Angelus, prayer times and feast day reminders',
+      description: 'Daily readings, Angelus, prayer times and feast day reminders',
       importance: 5, // 5 = IMPORTANCE_HIGH (sound + heads-up)
       visibility: 1, // 1 = public (visible on the lock screen)
       vibration: true,
@@ -2052,9 +2212,10 @@ async function rearmPrayerNotifications() {
 
 function loadNotificationSettings() {
   // Load stored notification settings, default to true if not set
+  migrateReadingsNotificationSetting();
   document.getElementById('notificationMorning').checked = localStorage.getItem("notifyMorning") !== "false";
   document.getElementById('notificationMidday').checked = localStorage.getItem("notifyMidday") !== "false";
-  document.getElementById('notificationAfternoon').checked = localStorage.getItem("notifyAfternoon") !== "false";
+  document.getElementById('notificationReadings').checked = localStorage.getItem("notifyReadings") !== "false";
   document.getElementById('notificationEvening').checked = localStorage.getItem("notifyEvening") !== "false";
   document.getElementById('notificationNight').checked = localStorage.getItem("notifyNight") !== "false";
   document.getElementById('notificationSaints').checked = localStorage.getItem("notifySaints") !== "false";
@@ -2082,8 +2243,8 @@ async function refreshAlarmPermissionButton() {
     // Browser preview / build without the plugin.
     setAlarmPermissionLabel(
       button,
-      '⏰ Enable notifications (Android app only)',
-      '⏰ Washa arifa (programu ya Android pekee)',
+      '⏰ Enable notifications',
+      '⏰ Washa arifa',
       true
     );
     return;
@@ -2105,7 +2266,7 @@ async function saveNotificationSettings() {
     // Save notification preferences to localStorage
     localStorage.setItem("notifyMorning", document.getElementById('notificationMorning').checked);
     localStorage.setItem("notifyMidday", document.getElementById('notificationMidday').checked);
-    localStorage.setItem("notifyAfternoon", document.getElementById('notificationAfternoon').checked);
+    localStorage.setItem("notifyReadings", document.getElementById('notificationReadings').checked);
     localStorage.setItem("notifyEvening", document.getElementById('notificationEvening').checked);
     localStorage.setItem("notifyNight", document.getElementById('notificationNight').checked);
     localStorage.setItem("notifySaints", document.getElementById('notificationSaints').checked);
@@ -2155,6 +2316,16 @@ document.addEventListener("visibilitychange", () => {
 });
 
 document.addEventListener("DOMContentLoaded", async () => {
+  initializeAppSelects();
+  const LocalNotifications = getLocalNotifications();
+  if (LocalNotifications && typeof LocalNotifications.addListener === 'function') {
+    LocalNotifications.addListener('localNotificationActionPerformed', (action) => {
+      if (action?.notification?.extra?.destination !== 'daily-readings') return;
+      showCategory('home');
+      window.dispatchEvent(new Event('open-daily-readings'));
+    }).catch((error) => console.warn("Could not register notification tap handler:", error));
+  }
+
   // Arm/re-arm the reminders (permission + channel + alarms). The nested
   // setupNotificationChannels() that used to live here never ran: Capacitor 8 does not
   // expose a bare `LocalNotifications` global, so the channel was never created and

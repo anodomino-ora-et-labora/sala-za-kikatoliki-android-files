@@ -29,7 +29,17 @@
   let drCurrentDate = new Date();
   let drIsOpen      = false;
   let drIsLoading   = false;
+  let drInitialized = false;
+  let drOpenRequested = false;
   const drCache     = {};   // key → readings[]
+
+  window.addEventListener("open-daily-readings", function () {
+    if (!drInitialized) {
+      drOpenRequested = true;
+      return;
+    }
+    drOpenFromNotification();
+  });
 
   /* ── 3. DATE HELPERS (local copies so they never conflict) ────────── */
   function drAddDays(date, n) {
@@ -434,7 +444,7 @@
     const elC   = document.getElementById("drCycleInfo");
     if (elD) elD.textContent = drFormatDate(date);
     if (elF) elF.textContent = feast;
-    if (elC) elC.textContent = drT("Mzunguko " + cycle, "Cycle " + cycle);
+    if (elC) elC.textContent = drT("Mwaka " + cycle, "Year " + cycle);
   }
 
   function drSetLoading(container) {
@@ -541,15 +551,29 @@
     }
   }
 
+  function drOpenFromNotification() {
+    const today = new Date();
+    const dateChanged = drCurrentDate.getFullYear() !== today.getFullYear()
+      || drCurrentDate.getMonth() !== today.getMonth()
+      || drCurrentDate.getDate() !== today.getDate();
+    drCurrentDate = today;
+
+    if (!drIsOpen) {
+      drToggle();
+    } else if (dateChanged || !document.querySelector(".dr-reading-block")) {
+      drUpdate(drCurrentDate);
+    }
+  }
+
   /* ── 15. INIT ─────────────────────────────────────────────────────── */
   function initDailyReadings() {
     const toggleBtn = document.getElementById("drToggleBtn");
     if (!toggleBtn) return;
 
+    const { sunday, weekday } = drGetCycles(drCurrentDate);
+    drSetMeta(drCurrentDate, drCurrentDate.getDay() === 0 ? sunday : weekday);
+
     toggleBtn.addEventListener("click",   drToggle);
-    toggleBtn.addEventListener("keydown", function (e) {
-      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); drToggle(); }
-    });
 
     const prevBtn  = document.getElementById("drPrevBtn");
     const todayBtn = document.getElementById("drTodayBtn");
@@ -575,14 +599,18 @@
         });
         const titleEl = document.querySelector(".dr-title");
         if (titleEl) titleEl.textContent = isSw
-          ? "\uD83D\uDCD6 Masomo ya Misa ya Leo"
-          : "\uD83D\uDCD6 Daily Mass Readings";
-        if (drIsOpen) {
-          const { sunday, weekday } = drGetCycles(drCurrentDate);
-          const cycle = drCurrentDate.getDay() === 0 ? sunday : weekday;
-          drSetMeta(drCurrentDate, cycle);
-        }
+          ? "Masomo ya Misa ya Leo"
+          : "Daily Mass Readings";
+        const { sunday, weekday } = drGetCycles(drCurrentDate);
+        const cycle = drCurrentDate.getDay() === 0 ? sunday : weekday;
+        drSetMeta(drCurrentDate, cycle);
       });
+    }
+
+    drInitialized = true;
+    if (drOpenRequested) {
+      drOpenRequested = false;
+      drOpenFromNotification();
     }
   }
 
