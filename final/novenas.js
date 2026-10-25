@@ -224,8 +224,8 @@ const NOVENAS = [
    },
    {
     "order": 0.5,
-    "label_sw": "Nyimbo baadhi Kwa Roho Mtakatifu",
-    "label_en": "Nyimbo baadhi Kwa Roho Mtakatifu",
+    "label_sw": "Nyimbo Kwa Roho Mtakatifu",
+    "label_en": "Nyimbo Kwa Roho Mtakatifu",
     "blocks": [
      {
       "heading": "NJOO WANGU MFARIJI",
