@@ -1023,7 +1023,7 @@ const LIT_FIXED_DATA = {
     name_sw: "Kumbukumbu ya Watakatifu John de Brébeuf na Isaac Jogues , Mapadre na Wafiadini",
     rank: 40, color: "Red", season: "ordinary",
     info_en: "Jesuit missionaries and martyrs. They were killed while serving among Native Americans.",
-    info_sw: "Wamisionari Mjesuiti na wafiadini. Waliuawa wakitumikia Wamaasai."
+    info_sw: "Wamisionari Mjesuiti na wafiadini. Waliuawa wakitumikia Native Americans."
   },
   "10-20": {
     name_en: "Bl. Daudi Okelo and Jildo Irwa",
@@ -2365,6 +2365,19 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   // === 7.3 SETUP USER & MODAL ===
   const setupModal = document.getElementById("setupModal");
+  const releaseNotesModal = document.getElementById("releaseNotesModal");
+  const releaseNotesSeenKey = "releaseNotesVersion4Seen";
+  const showReleaseNotes = () => {
+    if (releaseNotesModal && localStorage.getItem(releaseNotesSeenKey) !== "true") {
+      releaseNotesModal.classList.add("show");
+    }
+  };
+
+  document.getElementById("dismissReleaseNotesBtn")?.addEventListener("click", () => {
+    localStorage.setItem(releaseNotesSeenKey, "true");
+    releaseNotesModal?.classList.remove("show");
+  });
+
   if (!userName || !language) {
     if (setupModal) setupModal.style.display = "flex";
   } else {
@@ -2372,6 +2385,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     if (langSelect) langSelect.value = language;
     updateLanguage(language);
     updateGreeting(userName, language);
+    showReleaseNotes();
   }
 
   // === 7.4 INITIALIZE UI ELEMENTS ===
@@ -2433,6 +2447,7 @@ document.addEventListener("DOMContentLoaded", async () => {
             welcomeModal.classList.add('closing');
             setTimeout(() => {
               welcomeModal.classList.remove('show', 'closing');
+              showReleaseNotes();
             }, 800); // duration of exit animation
           }, 3000);
         }
