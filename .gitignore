@@ -30,7 +30,6 @@ android/app/release/
 *.p12
 *.keystore
 *.jks
-*sala-za-kikatoliki-key*
 
 # Logs
 *.log
