@@ -1,0 +1,40 @@
+# Dependency directories
+node_modules/
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Build outputs
+android/build/
+android/.gradle/
+android/app/build/
+android/app/release/
+**/intermediates/
+**/build/
+
+# Certificates and keys
+*.pem
+*.p12
+*.keystore
+*.jks
+*sala-za-kikatoliki-key*
+
+# Logs
+*.log
+npm-debug.log*
+
+# Misc
+capacitor.config.json
