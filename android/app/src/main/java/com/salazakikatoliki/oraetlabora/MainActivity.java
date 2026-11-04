@@ -16,6 +16,7 @@ public class MainActivity extends BridgeActivity {
         // edge-to-edge before Capacitor sets its content view. Required for
         // apps targeting SDK 35+ (Android 15+), where system bars are
         // transparent/overlay and content must not be hidden behind them.
+        setTheme(R.style.AppTheme_NoActionBar);
         EdgeToEdge.enable(this);
         super.onCreate(savedInstanceState);
 
