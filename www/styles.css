@@ -723,7 +723,7 @@ body.easter-dark .category.active {
 
 .content.active {
   padding: 1em;
-  max-height: 4000px;
+  max-height: 100000px;
   opacity: 1;
 }
 

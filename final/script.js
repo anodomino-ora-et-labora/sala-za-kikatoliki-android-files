@@ -2319,11 +2319,18 @@ document.addEventListener("DOMContentLoaded", async () => {
   initializeAppSelects();
   const LocalNotifications = getLocalNotifications();
   if (LocalNotifications && typeof LocalNotifications.addListener === 'function') {
-    LocalNotifications.addListener('localNotificationActionPerformed', (action) => {
-      if (action?.notification?.extra?.destination !== 'daily-readings') return;
-      showCategory('home');
-      window.dispatchEvent(new Event('open-daily-readings'));
-    }).catch((error) => console.warn("Could not register notification tap handler:", error));
+    // addListener() does not always return a Promise (it does not in the bundler-less
+    // Capacitor bridge), so never chain .catch on it directly - that threw a TypeError
+    // here and aborted the whole start-up handler ("Loading Calendar..." forever).
+    try {
+      Promise.resolve(LocalNotifications.addListener('localNotificationActionPerformed', (action) => {
+        if (action?.notification?.extra?.destination !== 'daily-readings') return;
+        showCategory('home');
+        window.dispatchEvent(new Event('open-daily-readings'));
+      })).catch((error) => console.warn("Could not register notification tap handler:", error));
+    } catch (error) {
+      console.warn("Could not register notification tap handler:", error);
+    }
   }
 
   // Arm/re-arm the reminders (permission + channel + alarms). The nested

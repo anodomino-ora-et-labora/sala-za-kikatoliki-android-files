@@ -1208,6 +1208,8 @@ body.easter-dark .category.active {
   text-align: center;
   animation: popInWelcome 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
   max-width: 380px;
+  max-height: 85vh;
+  overflow-y: auto;
 }
 
 .release-notes-list {

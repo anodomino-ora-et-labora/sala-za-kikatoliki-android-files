@@ -269,18 +269,20 @@
     return drExtractReadings(node);
   }
 
-  /* ── 8. HELPER: CHECK IF DATE IS A NAMED FEAST (SAINT'S DAY) ──────────– */
-  function drIsSantoralFeast(date) {
-    // Check script.js's LIT_FIXED_DATA to see if this date has a named feast (saint's day)
-    try {
-      const key = (date.getMonth() + 1) + "-" + date.getDate();
-      const fixed = (typeof LIT_FIXED_DATA !== "undefined") ? LIT_FIXED_DATA[key] : null;
-      
-      // If there's a fixed feast definition for this date, it's a saint's day
-      return fixed !== null && typeof fixed === "object" && (fixed.name_en || fixed.name_sw);
-    } catch (e) {
-      return false;
-    }
+  /* ── 8. FIXED FEAST PRECEDENCE ────────────────────────────────────── */
+  function drGetFixedFeast(date) {
+    if (typeof LIT_FIXED_DATA === "undefined") return null;
+    const key = (date.getMonth() + 1) + "-" + date.getDate();
+    const fixed = LIT_FIXED_DATA[key];
+    return fixed && typeof fixed === "object" ? fixed : null;
+  }
+
+  function drIsFixedFeastHigherThanSunday(date, fixed) {
+    if (typeof LiturgicalEngine === "undefined") return false;
+    const eng = new LiturgicalEngine();
+    if (typeof eng.getPrecedence !== "function") return false;
+    const anchors = eng.getAnchors(date.getFullYear());
+    return eng.getPrecedence(date, anchors, fixed) === fixed;
   }
 
   /* ── 8. PRIMARY LOCAL LOOKUP ──────────────────────────────────────── */
@@ -288,59 +290,30 @@
     if (typeof LITURGICAL_DATA === "undefined") return null;
 
     try {
-      // Priority order (matching user's requirements):
-      // 1. Sundays → ALWAYS use temporal cycle
-      // 2. Weekdays:
-      //    a. Check script.js: is this date a saint's day (sanctoral feast)?
-      //    b. If YES → check if readings.json has readings for this saint's day
-      //    c. If readings exist → use them
-      //    d. If NO readings or NOT a saint's day → fall back to temporal weekday readings
-
-      const wd = date.getDay();
-      const isSun = wd === 0;
+      const isSun = date.getDay() === 0;
       const pathInfo = drBuildPath(date);
+      const fixed = drGetFixedFeast(date);
+      const isNamedFeast = fixed && (fixed.name_en || fixed.name_sw);
+      const useSanctoral = isNamedFeast &&
+        (!isSun || drIsFixedFeastHigherThanSunday(date, fixed));
 
-      // -- Step 1: Sundays ALWAYS use temporal
-      if (isSun) {
-        if (pathInfo) {
-          const node     = drNavigate(LITURGICAL_DATA[pathInfo.section], pathInfo.path);
-          const readings = drExtractReadings(node);
-          if (readings && readings.length > 0) return readings;
+      if (useSanctoral) {
+        const sanctoral = drGetSantoralReadings(date);
+        if (sanctoral && sanctoral.length > 0) return sanctoral;
+      }
 
-          // If path exists but cycle key is missing, try the other cycle key as fallback
-          if (pathInfo.path.length > 0) {
-            const altCycle = pathInfo.path[pathInfo.path.length - 1] === "I" ? "II" : "I";
-            const altPath  = pathInfo.path.slice(0, -1).concat(altCycle);
-            const altNode  = drNavigate(LITURGICAL_DATA[pathInfo.section], altPath);
-            const altReads = drExtractReadings(altNode);
-            if (altReads && altReads.length > 0) return altReads;
-          }
-        }
-      } else {
-        // -- Step 2a: For weekdays, check if it's a saint's day using script.js
-        const isSanctoral = drIsSantoralFeast(date);
-        
-        if (isSanctoral) {
-          // -- Step 2b: Try to get sanctoral readings from readings.json
-          const sanctoral = drGetSantoralReadings(date);
-          if (sanctoral && sanctoral.length > 0) return sanctoral;
-          // If no sanctoral readings found, fall through to temporal
-        }
+      // Use temporal readings unless a higher-ranking fixed celebration has local readings.
+      if (pathInfo) {
+        const node     = drNavigate(LITURGICAL_DATA[pathInfo.section], pathInfo.path);
+        const readings = drExtractReadings(node);
+        if (readings && readings.length > 0) return readings;
 
-        // -- Step 2d: Fall back to temporal weekday readings
-        if (pathInfo) {
-          const node     = drNavigate(LITURGICAL_DATA[pathInfo.section], pathInfo.path);
-          const readings = drExtractReadings(node);
-          if (readings && readings.length > 0) return readings;
-
-          // If path exists but cycle key is missing, try the other cycle key as fallback
-          if (pathInfo.path.length > 0) {
-            const altCycle = pathInfo.path[pathInfo.path.length - 1] === "I" ? "II" : "I";
-            const altPath  = pathInfo.path.slice(0, -1).concat(altCycle);
-            const altNode  = drNavigate(LITURGICAL_DATA[pathInfo.section], altPath);
-            const altReads = drExtractReadings(altNode);
-            if (altReads && altReads.length > 0) return altReads;
-          }
+        if (pathInfo.path.length > 0) {
+          const altCycle = pathInfo.path[pathInfo.path.length - 1] === "I" ? "II" : "I";
+          const altPath  = pathInfo.path.slice(0, -1).concat(altCycle);
+          const altNode  = drNavigate(LITURGICAL_DATA[pathInfo.section], altPath);
+          const altReads = drExtractReadings(altNode);
+          if (altReads && altReads.length > 0) return altReads;
         }
       }
 
