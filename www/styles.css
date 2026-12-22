@@ -105,7 +105,26 @@ header :focus-visible { outline-color: currentColor; }
 .lit-day { display: block; margin-top: 0.35rem; font-size: 0.9rem; }
 #lit-color-dot { display: inline-block; width: 14px; height: 14px; margin-right: 0.45rem; vertical-align: -2px; border-radius: 50%; border: 2px solid currentColor; }
 .kanga :focus-visible { outline-color: currentColor; }
-.verse-block { min-height: 8.5rem; display: flex; flex-direction: column; justify-content: center; padding: 0.5rem 0.25rem 0.75rem; }
+.verse-block { width: 100%; color: inherit; align-items: center; min-height: 8.5rem; display: flex; flex-direction: column; justify-content: center; padding: 0.5rem 0.25rem 0.75rem; }
+.verse-share { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 36px; margin-top: 0.7rem; padding: 0 0.9rem; border: 1.5px solid currentColor; border-radius: 18px; font-size: 0.85rem; }
+.verse-share .ico { width: 17px; height: 17px; }
+.verse-block:active .verse-share { opacity: 0.7; }
+
+.share-dialog { width: min(92vw, 26rem); max-height: 94vh; margin: auto; padding: 0; border: 0; border-radius: 24px; background: var(--bg); color: var(--ink); overflow: auto; }
+.share-dialog::backdrop { background: rgba(0, 0, 0, 0.6); }
+.share-content { padding: 0.75rem 1.25rem 1.25rem; }
+.share-head { display: flex; align-items: center; justify-content: space-between; }
+.share-head h2 { font-size: 1.25rem; }
+#closeShare { width: 48px; height: 48px; margin-right: -12px; font-size: 1.6rem; line-height: 1; }
+.share-preview { max-width: calc(58vh * 0.8); margin: 0.25rem auto 0; aspect-ratio: 4 / 5; background: var(--tint); }
+.share-preview img { display: block; width: 100%; height: 100%; }
+.share-preview img:not([src]) { visibility: hidden; }
+#shareStatus { min-height: 1.5em; margin: 0.5rem 0; text-align: center; font-size: 0.95rem; }
+.share-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.share-actions button { flex: 1 1 8rem; min-height: 48px; padding: 0.4rem 1rem; border: 1.5px solid var(--strong); border-radius: 24px; font-weight: 700; }
+.share-actions .primary { background: var(--strong); color: var(--on-strong); }
+.share-actions button:disabled { opacity: 0.5; }
+
 /* Christmas: the night of Bethlehem at the foot of the cloth */
 body.Christmas-light .kanga, body.Christmas-dark .kanga { padding-bottom: 134px; background: url(kanga/bethlehem.svg) bottom center / 840px 150px no-repeat padding-box, var(--cloth) border-box; }
 body.Christmas-light .verse-block, body.Christmas-dark .verse-block { min-height: 0; }
