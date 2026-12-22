@@ -1539,6 +1539,8 @@ function togglePrayer(button) {
   const content = button.nextElementSibling;
   content.classList.toggle('active');
   const isOpen = content.classList.contains('active');
+  // In the tile layout an opened prayer moves to its own row; keep it in view
+  if (isOpen && button.closest('[id="Basic Prayers"]')) button.scrollIntoView({ block: 'nearest' });
   button.querySelector('.toggle-icon').style.transform = isOpen ? 'rotate(180deg)' : 'rotate(0deg)';
   // Only buttons that declare the attribute are updated (existing ones don't)
   if (button.hasAttribute('aria-expanded')) button.setAttribute('aria-expanded', isOpen ? 'true' : 'false');

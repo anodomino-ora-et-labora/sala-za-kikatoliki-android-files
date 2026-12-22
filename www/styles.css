@@ -2408,3 +2408,34 @@ body.easter-dark .saints-categories .category.active {
 .existing-user .release-notes-contact {
   display: none !important;
 }
+
+/* Basic Prayers: two tiles per row so the titles fit on one screen.
+   An opened prayer takes the full width. */
+[id="Basic Prayers"].active {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-flow: row dense;
+  align-items: stretch;
+  gap: 0.6em;
+  padding: 0 0.6em;
+}
+
+[id="Basic Prayers"] .prayer {
+  margin: 0;
+}
+
+[id="Basic Prayers"] .prayer-button {
+  height: 100%;
+  gap: 0.4em;
+  padding: 0.8em;
+  font-size: 0.95rem;
+}
+
+[id="Basic Prayers"] .prayer:has(h4),
+[id="Basic Prayers"] .prayer:has(.content.active) {
+  grid-column: 1 / -1;
+}
+
+[id="Basic Prayers"] .prayer:has(.content.active) .prayer-button {
+  height: auto;
+}
