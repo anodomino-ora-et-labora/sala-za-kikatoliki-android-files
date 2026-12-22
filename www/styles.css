@@ -21,29 +21,29 @@
    strong / on-strong : filled buttons      accent : coloured text
    bg, tint, line, ink, muted : the page                              */
 body {
-  --cloth: #17653a; --on-cloth: #ffffff; --kanga: url(kanga/ordinary.svg);
-  --strong: #17653a; --on-strong: #ffffff; --accent: #17653a;
-  --bg: #f7faf7; --tint: #e3efe4; --line: #c3d6c6; --ink: #13251a; --muted: #4c6153;
+  --cloth: linear-gradient(135deg, #3d803b, #2a6d29); --head: var(--cloth); --on-cloth: #ffffff; --kanga: url(kanga/ordinary.svg);
+  --strong: #3d803b; --on-strong: #ffffff; --accent: #2a6d29; --active: var(--strong); --on-active: var(--on-strong);
+  --bg: #f7fff6; --tint: #dff2de; --line: #b4d9b3; --ink: #063a04; --muted: #44633f;
   --ui: Andika, "Noto Sans", sans-serif;
   --read: Gentium, "Noto Serif", serif;
   --nav-h: 64px;
 }
-body.ordinary-dark { --accent: #8fd3a4; --strong: #2c8450; --bg: #0f1c14; --tint: #1b2f22; --line: #345040; --ink: #e8f2ea; --muted: #a5bbab; }
+body.ordinary-dark { --cloth: linear-gradient(135deg, #14560f, #073605); --strong: #3d803b; --accent: #81c784; --bg: #0b1a0a; --tint: #16301a; --line: #2b5a2c; --ink: #e0f0e0; --muted: #a3c2a2; }
 
-body.advent-light { --cloth: #4a2c8a; --strong: #4a2c8a; --accent: #4a2c8a; --kanga: url(kanga/advent.svg); --bg: #f9f8fd; --tint: #e9e4f6; --line: #cdc4e6; --ink: #20163a; --muted: #5d5376; }
-body.advent-dark { --cloth: #452a80; --strong: #6a49b5; --accent: #c5b1f2; --kanga: url(kanga/advent.svg); --bg: #17122a; --tint: #271f42; --line: #453a68; --ink: #efeafb; --muted: #b3a8cf; }
+body.advent-light, body.lent-light { --cloth: linear-gradient(135deg, #9752b3, #7d379c); --strong: #8e44ad; --accent: #7d379c; --bg: #f9f5ff; --tint: #eee0f8; --line: #d5bbe6; --ink: #31004f; --muted: #6c4a83; }
+body.advent-dark, body.lent-dark { --cloth: linear-gradient(135deg, #5b2289, #3d155b); --strong: #8e44ad; --accent: #d3a9ee; --bg: #160a21; --tint: #2c1a3e; --line: #573579; --ink: #f0e2ff; --muted: #bda0d6; }
+body.advent-light, body.advent-dark { --kanga: url(kanga/advent.svg); }
+body.lent-light, body.lent-dark { --kanga: url(kanga/lent.svg); }
 
-body.lent-light { --cloth: #6b1f58; --strong: #6b1f58; --accent: #6b1f58; --kanga: url(kanga/lent.svg); --bg: #fcf8fb; --tint: #f2e3ed; --line: #dfc4d6; --ink: #2f1127; --muted: #6f5066; }
-body.lent-dark { --cloth: #611c50; --strong: #92407c; --accent: #e7abd4; --kanga: url(kanga/lent.svg); --bg: #22101d; --tint: #38202f; --line: #5b3a4f; --ink: #f8ebf4; --muted: #c8a9bd; }
+/* Christmas: red to gold like a sky at dawn, with green text and gold for the chosen button */
+body.Christmas-light { --cloth: linear-gradient(180deg, #c01f1f 0%, #cc2a2a 50%, #e2561c 76%, #f59e0b 100%); --head: linear-gradient(120deg, #b71c1c, #d32f2f 55%, #ec7a16); --strong: #d32f2f; --accent: #b71c1c; --active: #FFD700; --on-active: #8B0000; --kanga: url(kanga/christmas.svg); --bg: #fff8f8; --tint: #ffe3e0; --line: #f3b8b2; --ink: #005000; --muted: #3f6b3c; }
+body.Christmas-dark { --cloth: linear-gradient(180deg, #7f1212 0%, #951a1a 50%, #b0400f 76%, #c97a0c 100%); --head: linear-gradient(120deg, #7f1212, #991b1b 55%, #b45309); --strong: #d32f2f; --accent: #ffd799; --active: #FFD700; --on-active: #8B0000; --kanga: url(kanga/christmas.svg); --bg: #2a0e0e; --tint: #4d1a1a; --line: #7d2d2d; --ink: #fff3e2; --muted: #e2b796; }
 
-body.Christmas-light { --cloth: #14255f; --on-cloth: #ffffff; --strong: #b01c2e; --accent: #a3182a; --kanga: url(kanga/christmas.svg); --bg: #fffaf0; --tint: #fbecc8; --line: #ebd29a; --ink: #2a1a10; --muted: #6d5433; }
-body.Christmas-dark { --cloth: #14255f; --on-cloth: #ffffff; --strong: #c4283b; --accent: #f6c945; --kanga: url(kanga/christmas.svg); --bg: #0b1130; --tint: #1a2450; --line: #354176; --ink: #f7f1e1; --muted: #b9bcd6; }
+body.easter-light { --cloth: linear-gradient(135deg, #ffe033, #FFD000); --on-cloth: #3a2b00; --strong: #FFD700; --on-strong: #2b1f00; --accent: #7b5e00; --kanga: url(kanga/easter.svg); --bg: #fffdf5; --tint: #fff1b8; --line: #f0d873; --ink: #4a3b00; --muted: #6f5a1c; }
+body.easter-dark { --cloth: linear-gradient(135deg, #c39512, #FFD700 50%, #c39512); --on-cloth: #1e1910; --strong: #FFD700; --on-strong: #1e1910; --accent: #FFD700; --kanga: url(kanga/easter.svg); --bg: #1e1910; --tint: #3a2f17; --line: #6b5726; --ink: #fff4d1; --muted: #d3c08a; }
 
-body.easter-light { --cloth: #f2b91d; --on-cloth: #3a2400; --strong: #7a4e00; --accent: #7a4e00; --kanga: url(kanga/easter.svg); --bg: #fffdf6; --tint: #fbefcb; --line: #ead69a; --ink: #2f2002; --muted: #6b5626; }
-body.easter-dark { --cloth: #dfa512; --on-cloth: #2f1d00; --strong: #f2b91d; --on-strong: #2f1d00; --accent: #f7cf5d; --kanga: url(kanga/easter.svg); --bg: #211a0b; --tint: #362b14; --line: #5b4a25; --ink: #fbf3de; --muted: #cbbb93; }
-
-body.red-light { --cloth: #ad1220; --strong: #ad1220; --accent: #a3101d; --kanga: url(kanga/red.svg); --bg: #fdf8f8; --tint: #f8e2e2; --line: #e8c1c2; --ink: #321012; --muted: #744c4e; }
-body.red-dark { --cloth: #9c101d; --strong: #bf2633; --accent: #ffa9a6; --kanga: url(kanga/red.svg); --bg: #240f10; --tint: #3b1d1e; --line: #613637; --ink: #fbecec; --muted: #cfa8a8; }
+body.red-light { --cloth: linear-gradient(135deg, #d32f2f, #b71c1c); --strong: #d32f2f; --accent: #b71c1c; --kanga: url(kanga/red.svg); --bg: #fff5f5; --tint: #ffdde0; --line: #f1b0b5; --ink: #5c0000; --muted: #854347; }
+body.red-dark { --cloth: linear-gradient(135deg, #a30f0f, #6a0000); --strong: #d32f2f; --accent: #ff9e9e; --kanga: url(kanga/red.svg); --bg: #1a0505; --tint: #3a0f0f; --line: #6b2222; --ink: #ffe3e6; --muted: #dba4a8; }
 
 /* ---------- 3 Base ---------- */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -63,20 +63,21 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 700; }
 
 /* ---------- 4 Header and search ----------
    The title scrolls away, the search field stays.                  */
-header { position: sticky; top: -3rem; z-index: 100; background: var(--bg); }
+header { position: sticky; top: -3rem; z-index: 100; margin-bottom: 0.75rem; background: var(--head); color: var(--on-cloth); }
 .header-bar, .header-search { max-width: 44rem; margin: 0 auto; }
 .header-bar { height: 3.5rem; padding: 0 0.5rem 0 1rem; display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
 header h1 { font-size: min(1.25rem, 24px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 #settingsBtn { width: 48px; height: 48px; flex: none; display: grid; place-items: center; border-radius: 50%; }
-#settingsBtn:active { background: var(--tint); }
+#settingsBtn:active { background: rgba(0, 0, 0, 0.15); }
+header :focus-visible { outline-color: currentColor; }
 
 .header-search { position: relative; padding: 0 1rem 0.75rem; }
 .header-search .ico { position: absolute; left: calc(1rem + 14px); top: 12px; color: var(--muted); }
-#searchInput { width: 100%; height: 48px; padding: 0 14px 0 50px; font-size: min(1rem, 18px); border: 1.5px solid var(--line); border-radius: 24px; background: var(--tint); }
+#searchInput { width: 100%; height: 48px; padding: 0 14px 0 50px; font-size: min(1rem, 18px); border: 0; border-radius: 24px; background: var(--bg); color: var(--ink); }
 #searchInput::placeholder { color: var(--muted); opacity: 1; }
-#searchInput:focus { outline: 0; border-color: var(--accent); background: var(--bg); }
+#searchInput:focus { outline: 3px solid var(--on-cloth); outline-offset: -1px; }
 
-#searchResults { position: absolute; top: 52px; left: 1rem; right: 1rem; max-height: 55vh; overflow-y: auto; background: var(--bg); border: 1.5px solid var(--line); border-radius: 16px; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28); }
+#searchResults { color: var(--ink); position: absolute; top: 52px; left: 1rem; right: 1rem; max-height: 55vh; overflow-y: auto; background: var(--bg); border: 1.5px solid var(--line); border-radius: 16px; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28); }
 #searchResults ul { list-style: none; }
 #searchResults li { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 48px; padding: 0.6rem 1rem; cursor: pointer; }
 #searchResults li + li { border-top: 1px solid var(--line); }
@@ -90,7 +91,7 @@ header h1 { font-size: min(1.25rem, 24px); white-space: nowrap; overflow: hidden
 .main-nav .category { flex: 1 1 0; min-width: 0; max-width: 9rem; height: 64px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; font-size: 12px; line-height: 1; color: var(--muted); }
 .main-nav .ico { width: 44px; height: 28px; padding: 2px 0; border-radius: 14px; }
 .main-nav .category.active { color: var(--ink); font-weight: 700; }
-.main-nav .category.active .ico { background: var(--strong); color: var(--on-strong); }
+.main-nav .category.active .ico { background: var(--active); color: var(--on-active); }
 .main-nav .category:focus-visible { outline-offset: -3px; }
 
 /* ---------- 6 Home ---------- */
@@ -98,7 +99,7 @@ header h1 { font-size: min(1.25rem, 24px); white-space: nowrap; overflow: hidden
 #welcome-message h2 { font-size: 1.5rem; }
 #welcome-message p { color: var(--muted); }
 
-.kanga { background: var(--cloth); color: var(--on-cloth); border: 32px solid transparent; border-image: var(--kanga) 32 / 32px round; text-align: center; }
+.kanga { background: var(--cloth) border-box; color: var(--on-cloth); border: 32px solid transparent; border-image: var(--kanga) 32 / 32px round; text-align: center; }
 #liturgical-info { display: block; width: 100%; padding: 0.6rem 0.25rem 0.5rem; }
 #lit-feast { display: block; font-size: 1.4rem; font-weight: 700; line-height: 1.25; }
 .lit-day { display: block; margin-top: 0.35rem; font-size: 0.9rem; }
@@ -106,9 +107,9 @@ header h1 { font-size: min(1.25rem, 24px); white-space: nowrap; overflow: hidden
 .kanga :focus-visible { outline-color: currentColor; }
 .verse-block { min-height: 8.5rem; display: flex; flex-direction: column; justify-content: center; padding: 0.5rem 0.25rem 0.75rem; }
 /* Christmas: the night of Bethlehem at the foot of the cloth */
-body.Christmas-light .kanga, body.Christmas-dark .kanga { padding-bottom: 134px; background: url(kanga/bethlehem.svg) bottom center / 840px 150px no-repeat padding-box, linear-gradient(var(--cloth), var(--cloth)) border-box; }
+body.Christmas-light .kanga, body.Christmas-dark .kanga { padding-bottom: 134px; background: url(kanga/bethlehem.svg) bottom center / 840px 150px no-repeat padding-box, var(--cloth) border-box; }
 body.Christmas-light .verse-block, body.Christmas-dark .verse-block { min-height: 0; }
-body.Christmas-light #lit-feast, body.Christmas-dark #lit-feast { color: #ffd96b; }
+body.Christmas-light #lit-feast, body.Christmas-dark #lit-feast { color: #ffe45c; }
 #verseText { font: italic 400 1.2rem/1.45 var(--read); transition: opacity 0.3s; }
 #verseReference { margin-top: 0.5rem; font-size: 0.9rem; font-weight: 700; transition: opacity 0.3s; }
 
@@ -116,7 +117,7 @@ body.Christmas-light #lit-feast, body.Christmas-dark #lit-feast { color: #ffd96b
 .verse-chips, .verse-theme-selector { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .verse-theme-selector { display: contents; }
 .verse-theme, .mystery-set-selector button { min-height: 44px; padding: 0.4rem 1rem; border-radius: 22px; border: 1.5px solid var(--line); font-size: 0.95rem; }
-.verse-theme.active, .mystery-set-selector button.active { background: var(--strong); border-color: var(--strong); color: var(--on-strong); }
+.verse-theme.active, .mystery-set-selector button.active { background: var(--active); border-color: var(--active); color: var(--on-active); font-weight: 700; }
 
 /* ---------- 7 Prayers ----------
    A list like the index of a prayer book. The open prayer keeps its
