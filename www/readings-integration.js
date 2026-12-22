@@ -324,7 +324,7 @@
     return drExtractReadings(drFindLocalDay(date));
   }
 
-  // Mstari wa Leo: the chorus of the day's psalm (used by script.js)
+  // Mstari wa Leo: the line chosen from the day's readings (used by script.js)
   window.drVerseOfTheDay = function (date) {
     const day = drFindLocalDay(date);
     return (day && day.verse) || null;

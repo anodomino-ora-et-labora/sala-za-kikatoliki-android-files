@@ -1794,7 +1794,7 @@ function setVerseContent(verse) {
 }
 
 function loadTodaysVerse() {
-  // The chorus of the day's psalm, stored with its readings
+  // The line chosen from the day's readings, stored with them
   const today = new Date();
   const verse = typeof window.drVerseOfTheDay === 'function' && window.drVerseOfTheDay(today);
   setVerseContent(verse || todaysVerses[today.getDate() % todaysVerses.length]);

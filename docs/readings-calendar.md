@@ -31,8 +31,14 @@ The Christmas Vigil has no Alleluia verse yet. The 9th Sunday, Year B, does not 
 Every day from 2027 to 2056 was compared with the General Roman Calendar (romcal).
 
 ## Mstari wa Leo (verse of the day)
-Each entry in `www/readings.js` has a `verse`: the chorus (K) of that day's psalm.
-`ref_sw` and `ref_en` give the Bible verse it comes from, in the usual numbering.
-The English is word for word from the Douay-Rheims Bible (1899, public domain),
-cut to the part that matches the chorus. Where the chorus is adapted from a verse,
-the English is the nearest verse, so the two do not always say exactly the same thing.
+Each entry in `www/readings.js` has a `verse`: one line chosen from that day's own
+readings (first reading, psalm, second reading, acclamation or Gospel) because it
+carries the message the readings share. On a feast it speaks about the feast.
+
+- `sw` is word for word from the reading in the app, one unbroken piece. Only capitals,
+  the final mark and plain typing slips differ; the same slips were corrected in the reading.
+- `en` is the same verse, word for word from the Douay-Rheims Bible (1899, public domain).
+- `ref_sw` and `ref_en` use the usual chapter and verse numbers, which are sometimes one
+  or two away from the printed Douay-Rheims.
+- To change a line, keep both languages on the same verse, keep it under about 140
+  characters in Swahili, and make sure it makes sense on its own.

@@ -29,10 +29,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2515/jumatatu-novemba-28-2022",
             "title": "Jumatatu ya 1 ya Majilio",
             "verse": {
-              "sw": "Nalifurahi waliponiambia, na twende nyumbani kwa Bwana.",
-              "ref_sw": "Zaburi 122:1",
-              "en": "I rejoiced at the things that were said to me: We shall go into the house of the Lord.",
-              "ref_en": "Psalm 122:1"
+              "sw": "Wengi watakuja kutoka mashariki na magharibi na wataketi pamoja na Ibrahimu, na Isaka, na Yakobo katika ufalme wa mbinguni.",
+              "ref_sw": "Mathayo 8:11",
+              "en": "Many shall come from the east and the west, and shall sit down with Abraham, and Isaac, and Jacob in the kingdom of heaven.",
+              "ref_en": "Matthew 8:11"
             }
           },
           "II": {
@@ -61,10 +61,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2146/jumatatu-novemba-29-2021",
             "title": "Jumatatu ya 1 ya Majilio",
             "verse": {
-              "sw": "Nalifurahi waliponiambia, na twende nyumbani kwa Bwana.",
-              "ref_sw": "Zaburi 122:1",
-              "en": "I rejoiced at the things that were said to me: We shall go into the house of the Lord.",
-              "ref_en": "Psalm 122:1"
+              "sw": "Wengi watakuja kutoka mashariki na magharibi na wataketi pamoja na Ibrahimu, na Isaka, na Yakobo katika ufalme wa mbinguni.",
+              "ref_sw": "Mathayo 8:11",
+              "en": "Many shall come from the east and the west, and shall sit down with Abraham, and Isaac, and Jacob in the kingdom of heaven.",
+              "ref_en": "Matthew 8:11"
             }
           }
         },
@@ -95,10 +95,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2516/jumanne-novemba-29-2022",
             "title": "Jumanne ya 1 ya Majilio",
             "verse": {
-              "sw": "Siku zake yeye, mtu mwenye haki atasitawi na wingi wa amani kwa milele.",
-              "ref_sw": "Zaburi 72:7",
-              "en": "In his days shall justice spring up, and abundance of peace, till the moon be taken away.",
-              "ref_en": "Psalm 72:7"
+              "sw": "Dunia itajawa na kumjua Bwana, kama vile maji yanavyoifunika bahari.",
+              "ref_sw": "Isaya 11:9",
+              "en": "The earth is filled with the knowledge of the Lord, as the covering waters of the sea.",
+              "ref_en": "Isaiah 11:9"
             }
           },
           "II": {
@@ -127,10 +127,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2891/jumanne-desemba-05-2023",
             "title": "Jumanne ya 1 ya Majilio",
             "verse": {
-              "sw": "Siku zake yeye, mtu mwenye haki atasitawi na wingi wa amani kwa milele.",
-              "ref_sw": "Zaburi 72:7",
-              "en": "In his days shall justice spring up, and abundance of peace, till the moon be taken away.",
-              "ref_en": "Psalm 72:7"
+              "sw": "Dunia itajawa na kumjua Bwana, kama vile maji yanavyoifunika bahari.",
+              "ref_sw": "Isaya 11:9",
+              "en": "The earth is filled with the knowledge of the Lord, as the covering waters of the sea.",
+              "ref_en": "Isaiah 11:9"
             }
           }
         },
@@ -161,10 +161,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3258/jumatano-desemba-04-2024",
             "title": "Jumatano ya 1 ya Majilio",
             "verse": {
-              "sw": "Nitakaa nyumbani mwa Bwana milele.",
-              "ref_sw": "Zaburi 23:6",
-              "en": "That I may dwell in the house of the Lord unto length of days.",
-              "ref_en": "Psalm 23:6"
+              "sw": "Huyu ndiye Bwana tuliyemngoja, na tushangilie na kuufurahia wokovu wake.",
+              "ref_sw": "Isaya 25:9",
+              "en": "This is the Lord, we have patiently waited for him, we shall rejoice and be joyful in his salvation.",
+              "ref_en": "Isaiah 25:9"
             }
           },
           "II": {
@@ -193,10 +193,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2148/jumatano-desemba-01-2021",
             "title": "Jumatano ya 1 ya Majilio",
             "verse": {
-              "sw": "Nitakaa nyumbani mwa Bwana milele.",
-              "ref_sw": "Zaburi 23:6",
-              "en": "That I may dwell in the house of the Lord unto length of days.",
-              "ref_en": "Psalm 23:6"
+              "sw": "Huyu ndiye Bwana tuliyemngoja, na tushangilie na kuufurahia wokovu wake.",
+              "ref_sw": "Isaya 25:9",
+              "en": "This is the Lord, we have patiently waited for him, we shall rejoice and be joyful in his salvation.",
+              "ref_en": "Isaiah 25:9"
             }
           }
         },
@@ -227,10 +227,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2518/alhamisi-desemba-01-2022",
             "title": "Alhamisi ya 1 ya Majilio",
             "verse": {
-              "sw": "Na abarikiwe yeye ajaye kwa jina la Bwana.",
-              "ref_sw": "Zaburi 118:26",
-              "en": "Blessed be he that cometh in the name of the Lord.",
-              "ref_en": "Psalm 118:26"
+              "sw": "Kila asikiaye hayo maneno yangu, na kuyafanya, atafananishwa na mtu mwenye akili, aliyejenga nyumba yake juu ya mwamba.",
+              "ref_sw": "Mathayo 7:24",
+              "en": "Every one therefore that heareth these my words, and doth them, shall be likened to a wise man that built his house upon a rock.",
+              "ref_en": "Matthew 7:24"
             }
           },
           "II": {
@@ -259,10 +259,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2149/alhamisi-desemba-02-2021",
             "title": "Alhamisi ya 1 ya Majilio",
             "verse": {
-              "sw": "Na abarikiwe yeye ajaye kwa jina la Bwana.",
-              "ref_sw": "Zaburi 118:26",
-              "en": "Blessed be he that cometh in the name of the Lord.",
-              "ref_en": "Psalm 118:26"
+              "sw": "Kila asikiaye hayo maneno yangu, na kuyafanya, atafananishwa na mtu mwenye akili, aliyejenga nyumba yake juu ya mwamba.",
+              "ref_sw": "Mathayo 7:24",
+              "en": "Every one therefore that heareth these my words, and doth them, shall be likened to a wise man that built his house upon a rock.",
+              "ref_en": "Matthew 7:24"
             }
           }
         },
@@ -293,7 +293,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2519/ijumaa-desemba-02-2022",
             "title": "Ijumaa ya 1 ya Majilio",
             "verse": {
-              "sw": "Bwana ni nuru ya wokovu wangu.",
+              "sw": "Bwana ni nuru yangu na wokovu wangu, nimwogope nani?",
               "ref_sw": "Zaburi 27:1",
               "en": "The Lord is my light and my salvation, whom shall I fear?",
               "ref_en": "Psalm 27:1"
@@ -325,7 +325,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2150/ijumaa-desemba-03-2021",
             "title": "Ijumaa ya 1 ya Majilio",
             "verse": {
-              "sw": "Bwana ni nuru ya wokovu wangu.",
+              "sw": "Bwana ni nuru yangu na wokovu wangu, nimwogope nani?",
               "ref_sw": "Zaburi 27:1",
               "en": "The Lord is my light and my salvation, whom shall I fear?",
               "ref_en": "Psalm 27:1"
@@ -359,10 +359,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2520/jumamosi-desemba-03-2022",
             "title": "Jumamosi ya 1 ya Majilio",
             "verse": {
-              "sw": "Heri wote wamngojeao Bwana.",
-              "ref_sw": "Isaya 30:18",
-              "en": "Blessed are all they that wait for him.",
-              "ref_en": "Isaiah 30:18"
+              "sw": "Mavuno ni mengi, lakini watenda kazi ni wachache. Basi mwombeni Bwana wa mavuno, apeleke watenda kazi katika mavuno yake.",
+              "ref_sw": "Mathayo 9:37-38",
+              "en": "The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send forth labourers into his harvest.",
+              "ref_en": "Matthew 9:37-38"
             }
           },
           "II": {
@@ -391,10 +391,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2151/jumamosi-desemba-04-2021",
             "title": "Jumamosi ya 1 ya Majilio",
             "verse": {
-              "sw": "Heri wote wamngojeao Bwana.",
-              "ref_sw": "Isaya 30:18",
-              "en": "Blessed are all they that wait for him.",
-              "ref_en": "Isaiah 30:18"
+              "sw": "Mavuno ni mengi, lakini watenda kazi ni wachache. Basi mwombeni Bwana wa mavuno, apeleke watenda kazi katika mavuno yake.",
+              "ref_sw": "Mathayo 9:37-38",
+              "en": "The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send forth labourers into his harvest.",
+              "ref_en": "Matthew 9:37-38"
             }
           }
         },
@@ -430,10 +430,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2514/jumapili-novemba-27-2022",
             "title": "Dominika ya 1 ya Majilio",
             "verse": {
-              "sw": "Nalifurahi waliponiambia, Na twende nyumbani kwa Bwana.",
-              "ref_sw": "Zaburi 122:1",
-              "en": "I rejoiced at the things that were said to me: We shall go into the house of the Lord.",
-              "ref_en": "Psalm 122:1"
+              "sw": "Usiku umeendelea sana, mchana umekaribia, basi na tuyavue matendo ya giza, na kuzivaa silaha za nuru.",
+              "ref_sw": "Warumi 13:12",
+              "en": "The night is passed, and the day is at hand. Let us therefore cast off the works of darkness, and put on the armour of light.",
+              "ref_en": "Romans 13:12"
             }
           },
           "B": {
@@ -467,10 +467,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2889/jumapili-desemba-03-2023",
             "title": "Dominika ya 1 ya Majilio",
             "verse": {
-              "sw": "Ee Mungu, uturudishe, uangazishe uso wako nasi tutaokoka.",
-              "ref_sw": "Zaburi 80:3",
-              "en": "Convert us, O God: and shew us thy face, and we shall be saved.",
-              "ref_en": "Psalm 80:3"
+              "sw": "Hilo niwaambialo ninyi, nawaambia wote, Kesheni.",
+              "ref_sw": "Marko 13:37",
+              "en": "What I say to you, I say to all: Watch.",
+              "ref_en": "Mark 13:37"
             }
           },
           "C": {
@@ -504,10 +504,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2145/jumapili-novemba-28-2021",
             "title": "Dominika ya 1 ya Majilio",
             "verse": {
-              "sw": "Ee Bwana, nakuinulia nafsi yangu.",
-              "ref_sw": "Zaburi 25:1",
-              "en": "To thee, O Lord, have I lifted up my soul.",
-              "ref_en": "Psalm 25:1"
+              "sw": "Changamkeni, mkaviinue vichwa vyenu, kwa kuwa ukombozi wenu umekaribia.",
+              "ref_sw": "Luka 21:28",
+              "en": "Look up, and lift up your heads, because your redemption is at hand.",
+              "ref_en": "Luke 21:28"
             }
           }
         }
@@ -540,10 +540,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2522/jumatatu-desemba-05-2022",
             "title": "Jumatatu ya 2 ya Majilio",
             "verse": {
-              "sw": "Tazama Mungu wetu atakuja na atatuokoa.",
-              "ref_sw": "Isaya 35:4",
-              "en": "God himself will come and will save you.",
-              "ref_en": "Isaiah 35:4"
+              "sw": "Mwana wa Adamu anayo amri duniani ya kusamehe dhambi.",
+              "ref_sw": "Luka 5:24",
+              "en": "The Son of man hath power on earth to forgive sins.",
+              "ref_en": "Luke 5:24"
             }
           },
           "II": {
@@ -572,10 +572,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2153/jumatatu-desemba-06-2021",
             "title": "Jumatatu ya 2 ya Majilio",
             "verse": {
-              "sw": "Tazama Mungu wetu atakuja na atatuokoa.",
-              "ref_sw": "Isaya 35:4",
-              "en": "God himself will come and will save you.",
-              "ref_en": "Isaiah 35:4"
+              "sw": "Mwana wa Adamu anayo amri duniani ya kusamehe dhambi.",
+              "ref_sw": "Luka 5:24",
+              "en": "The Son of man hath power on earth to forgive sins.",
+              "ref_en": "Luke 5:24"
             }
           }
         },
@@ -606,10 +606,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2523/jumanne-desemba-06-2022",
             "title": "Jumanne ya 2 ya Majilio",
             "verse": {
-              "sw": "Tazameni, Bwana Mungu atakuja kama shujaa.",
-              "ref_sw": "Isaya 40:10",
-              "en": "Behold the Lord God shall come with strength, and his arm shall rule.",
-              "ref_en": "Isaiah 40:10"
+              "sw": "Haipendezi mbele za Baba yenu aliye mbinguni kwamba mmoja wa wadogo hawa apotee.",
+              "ref_sw": "Mathayo 18:14",
+              "en": "It is not the will of your Father, who is in heaven, that one of these little ones should perish.",
+              "ref_en": "Matthew 18:14"
             }
           },
           "II": {
@@ -638,10 +638,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2154/jumanne-desemba-07-2021",
             "title": "Jumanne ya 2 ya Majilio",
             "verse": {
-              "sw": "Tazameni, Bwana Mungu atakuja kama shujaa.",
-              "ref_sw": "Isaya 40:10",
-              "en": "Behold the Lord God shall come with strength, and his arm shall rule.",
-              "ref_en": "Isaiah 40:10"
+              "sw": "Haipendezi mbele za Baba yenu aliye mbinguni kwamba mmoja wa wadogo hawa apotee.",
+              "ref_sw": "Mathayo 18:14",
+              "en": "It is not the will of your Father, who is in heaven, that one of these little ones should perish.",
+              "ref_en": "Matthew 18:14"
             }
           }
         },
@@ -672,10 +672,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2524/jumatano-desemba-07-2022",
             "title": "Jumatano ya 2 ya Majilio",
             "verse": {
-              "sw": "Ee nafsi yangu, umhimidi Bwana.",
-              "ref_sw": "Zaburi 103:2",
-              "en": "Bless the Lord, O my soul, and never forget all he hath done for thee.",
-              "ref_en": "Psalm 103:2"
+              "sw": "Wao wamngojeao Bwana watapata nguvu mpya; watapanda juu kwa mbawa kama tai.",
+              "ref_sw": "Isaya 40:31",
+              "en": "They that hope in the Lord shall renew their strength, they shall take wings as eagles.",
+              "ref_en": "Isaiah 40:31"
             }
           },
           "II": {
@@ -704,10 +704,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2898/jumatano-desemba-13-2023",
             "title": "Jumatano ya 2 ya Majilio",
             "verse": {
-              "sw": "Ee nafsi yangu, umhimidi Bwana.",
-              "ref_sw": "Zaburi 103:2",
-              "en": "Bless the Lord, O my soul, and never forget all he hath done for thee.",
-              "ref_en": "Psalm 103:2"
+              "sw": "Wao wamngojeao Bwana watapata nguvu mpya; watapanda juu kwa mbawa kama tai.",
+              "ref_sw": "Isaya 40:31",
+              "en": "They that hope in the Lord shall renew their strength, they shall take wings as eagles.",
+              "ref_en": "Isaiah 40:31"
             }
           }
         },
@@ -738,10 +738,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2156/alhamisi-desemba-09-2021",
             "title": "Alhamisi ya 2 ya Majilio",
             "verse": {
-              "sw": "Bwana ana fadhili, ni mwingi wa huruma, Si mwepesi wa hasira, ni mwingi wa rehema.",
-              "ref_sw": "Zaburi 145:8",
-              "en": "The Lord is gracious and merciful: patient and plenteous in mercy.",
-              "ref_en": "Psalm 145:8"
+              "sw": "Mimi, Bwana, Mungu wako, nitakushika mkono wako wa kuume, nikikuambia, Usiogope; mimi nitakusaidia.",
+              "ref_sw": "Isaya 41:13",
+              "en": "I am the Lord thy God, who take thee by the hand, and say to thee: Fear not, I have helped thee.",
+              "ref_en": "Isaiah 41:13"
             }
           },
           "I": {
@@ -770,10 +770,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2156/alhamisi-desemba-09-2021",
             "title": "Alhamisi ya 2 ya Majilio",
             "verse": {
-              "sw": "Bwana ana fadhili, ni mwingi wa huruma, Si mwepesi wa hasira, ni mwingi wa rehema.",
-              "ref_sw": "Zaburi 145:8",
-              "en": "The Lord is gracious and merciful: patient and plenteous in mercy.",
-              "ref_en": "Psalm 145:8"
+              "sw": "Mimi, Bwana, Mungu wako, nitakushika mkono wako wa kuume, nikikuambia, Usiogope; mimi nitakusaidia.",
+              "ref_sw": "Isaya 41:13",
+              "en": "I am the Lord thy God, who take thee by the hand, and say to thee: Fear not, I have helped thee.",
+              "ref_en": "Isaiah 41:13"
             }
           }
         },
@@ -804,10 +804,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2526/ijumaa-desemba-09-2022",
             "title": "Ijumaa ya 2 ya Majilio",
             "verse": {
-              "sw": "Akufuataye, Bwana, atakuwa na nuru ya uzima.",
-              "ref_sw": "Yohane 8:12",
-              "en": "I am the light of the world: he that followeth me, walketh not in darkness, but shall have the light of life.",
-              "ref_en": "John 8:12"
+              "sw": "Mimi ni Bwana, Mungu wako, nikufundishaye ili upate faida, nikuongozaye kwa njia ikupasayo kuifuata.",
+              "ref_sw": "Isaya 48:17",
+              "en": "I am the Lord thy God that teach thee profitable things, that govern thee in the way that thou walkest.",
+              "ref_en": "Isaiah 48:17"
             }
           },
           "II": {
@@ -836,10 +836,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2157/ijumaa-desemba-10-2021",
             "title": "Ijumaa ya 2 ya Majilio",
             "verse": {
-              "sw": "Akufuataye, Bwana, atakuwa na nuru ya uzima.",
-              "ref_sw": "Yohane 8:12",
-              "en": "I am the light of the world: he that followeth me, walketh not in darkness, but shall have the light of life.",
-              "ref_en": "John 8:12"
+              "sw": "Mimi ni Bwana, Mungu wako, nikufundishaye ili upate faida, nikuongozaye kwa njia ikupasayo kuifuata.",
+              "ref_sw": "Isaya 48:17",
+              "en": "I am the Lord thy God that teach thee profitable things, that govern thee in the way that thou walkest.",
+              "ref_en": "Isaiah 48:17"
             }
           }
         },
@@ -870,7 +870,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2527/jumamosi-desemba-10-2022",
             "title": "Jumamosi ya 2 ya Majilio",
             "verse": {
-              "sw": "Ee Bwana Mungu wetu, uturudishe, Utuangazishe uso wako, nasi tutaokoka.",
+              "sw": "Ee Bwana Mungu wetu, uturudishe, utuangazishe uso wako, nasi tutaokoka.",
               "ref_sw": "Zaburi 80:19",
               "en": "O Lord God of hosts, convert us: and shew thy face, and we shall be saved.",
               "ref_en": "Psalm 80:19"
@@ -902,7 +902,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2158/jumamosi-desemba-11-2021",
             "title": "Jumamosi ya 2 ya Majilio",
             "verse": {
-              "sw": "Ee Bwana Mungu wetu, uturudishe, Utuangazishe uso wako, nasi tutaokoka.",
+              "sw": "Ee Bwana Mungu wetu, uturudishe, utuangazishe uso wako, nasi tutaokoka.",
               "ref_sw": "Zaburi 80:19",
               "en": "O Lord God of hosts, convert us: and shew thy face, and we shall be saved.",
               "ref_en": "Psalm 80:19"
@@ -941,10 +941,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2521/jumapili-desemba-04-2022",
             "title": "Dominika ya 2 ya Majilio",
             "verse": {
-              "sw": "Siku zake yeye, mtu mwenye haki atasitawi, Na wingi wa amani hata mwezi utakapokoma.",
-              "ref_sw": "Zaburi 72:7",
-              "en": "In his days shall justice spring up, and abundance of peace, till the moon be taken away.",
-              "ref_en": "Psalm 72:7"
+              "sw": "Tubuni; kwa maana ufalme wa mbinguni umekaribia.",
+              "ref_sw": "Mathayo 3:2",
+              "en": "Do penance: for the kingdom of heaven is at hand.",
+              "ref_en": "Matthew 3:2"
             }
           },
           "B": {
@@ -978,10 +978,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2896/jumapili-desemba-10-2023",
             "title": "Dominika ya 2 ya Majilio",
             "verse": {
-              "sw": "Ee Bwana, utuonyeshe rehema zako, utupe wokovu wako.",
-              "ref_sw": "Zaburi 85:7",
-              "en": "Shew us, O Lord, thy mercy; and grant us thy salvation.",
-              "ref_en": "Psalm 85:7"
+              "sw": "Itengenezeni njia ya Bwana, yanyosheni mapito yake.",
+              "ref_sw": "Marko 1:3",
+              "en": "Prepare ye the way of the Lord, make straight his paths.",
+              "ref_en": "Mark 1:3"
             }
           },
           "C": {
@@ -1015,10 +1015,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2152/jumapili-desemba-05-2021",
             "title": "Dominika ya 2 ya Majilio",
             "verse": {
-              "sw": "Bwana alitutendea mambo makuu, tulikuwa tukifurahi.",
-              "ref_sw": "Zaburi 126:3",
-              "en": "The Lord hath done great things for us: we are become joyful.",
-              "ref_en": "Psalm 126:3"
+              "sw": "Wote wenye mwili watauona wokovu wa Mungu.",
+              "ref_sw": "Luka 3:6",
+              "en": "All flesh shall see the salvation of God.",
+              "ref_en": "Luke 3:6"
             }
           }
         }
@@ -1051,10 +1051,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2529/jumatatu-desemba-12-2022",
             "title": "Jumatatu ya 3 ya Majilio",
             "verse": {
-              "sw": "Ee Bwana unijulishe njia zako.",
-              "ref_sw": "Zaburi 25:4",
-              "en": "Shew, O Lord, thy ways to me, and teach me thy paths.",
-              "ref_en": "Psalm 25:4"
+              "sw": "Uniongoze katika kweli yako, na kunifundisha. Maana Wewe ndiwe Mungu wa wokovu wangu, nakungoja Wewe mchana kutwa.",
+              "ref_sw": "Zaburi 25:5",
+              "en": "Direct me in thy truth, and teach me; for thou art God my Saviour; and on thee have I waited all the day long.",
+              "ref_en": "Psalm 25:5"
             }
           },
           "II": {
@@ -1083,10 +1083,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2160/jumatatu-desemba-13-2021",
             "title": "Jumatatu ya 3 ya Majilio",
             "verse": {
-              "sw": "Ee Bwana unijulishe njia zako.",
-              "ref_sw": "Zaburi 25:4",
-              "en": "Shew, O Lord, thy ways to me, and teach me thy paths.",
-              "ref_en": "Psalm 25:4"
+              "sw": "Uniongoze katika kweli yako, na kunifundisha. Maana Wewe ndiwe Mungu wa wokovu wangu, nakungoja Wewe mchana kutwa.",
+              "ref_sw": "Zaburi 25:5",
+              "en": "Direct me in thy truth, and teach me; for thou art God my Saviour; and on thee have I waited all the day long.",
+              "ref_en": "Psalm 25:5"
             }
           }
         },
@@ -1117,10 +1117,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2530/jumanne-desemba-13-2022",
             "title": "Jumanne ya 3 ya Majilio",
             "verse": {
-              "sw": "Maskini huyu aliita, Bwana akasikia.",
-              "ref_sw": "Zaburi 34:6",
-              "en": "This poor man cried, and the Lord heard him: and saved him out of all his troubles.",
-              "ref_en": "Psalm 34:6"
+              "sw": "Bwana yu karibu nao waliovunjika moyo, na waliopondeka roho huwaokoa.",
+              "ref_sw": "Zaburi 34:18",
+              "en": "The Lord is nigh unto them that are of a contrite heart: and he will save the humble of spirit.",
+              "ref_en": "Psalm 34:18"
             }
           },
           "II": {
@@ -1149,10 +1149,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2161/jumanne-desemba-14-2021",
             "title": "Jumanne ya 3 ya Majilio",
             "verse": {
-              "sw": "Maskini huyu aliita, Bwana akasikia.",
-              "ref_sw": "Zaburi 34:6",
-              "en": "This poor man cried, and the Lord heard him: and saved him out of all his troubles.",
-              "ref_en": "Psalm 34:6"
+              "sw": "Bwana yu karibu nao waliovunjika moyo, na waliopondeka roho huwaokoa.",
+              "ref_sw": "Zaburi 34:18",
+              "en": "The Lord is nigh unto them that are of a contrite heart: and he will save the humble of spirit.",
+              "ref_en": "Psalm 34:18"
             }
           }
         },
@@ -1183,10 +1183,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2531/jumatano-desemba-14-2022",
             "title": "Jumatano ya 3 ya Majilio",
             "verse": {
-              "sw": "Dondokeni, enyi mbingu, toka juu, Mawingu na yamwage haki.",
-              "ref_sw": "Isaya 45:8",
-              "en": "Drop down dew, ye heavens, from above, and let the clouds rain the just: let the earth be opened, and bud forth a saviour.",
-              "ref_en": "Isaiah 45:8"
+              "sw": "Niangalieni mimi, mkaokolewe, enyi ncha zote za dunia; maana mimi ni Mungu; hapana mwingine.",
+              "ref_sw": "Isaya 45:22",
+              "en": "Be converted to me, and you shall be saved, all ye ends of the earth: for I am God, and there is no other.",
+              "ref_en": "Isaiah 45:22"
             }
           },
           "II": {
@@ -1215,10 +1215,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2162/jumatano-desemba-15-2021",
             "title": "Jumatano ya 3 ya Majilio",
             "verse": {
-              "sw": "Dondokeni, enyi mbingu, toka juu, Mawingu na yamwage haki.",
-              "ref_sw": "Isaya 45:8",
-              "en": "Drop down dew, ye heavens, from above, and let the clouds rain the just: let the earth be opened, and bud forth a saviour.",
-              "ref_en": "Isaiah 45:8"
+              "sw": "Niangalieni mimi, mkaokolewe, enyi ncha zote za dunia; maana mimi ni Mungu; hapana mwingine.",
+              "ref_sw": "Isaya 45:22",
+              "en": "Be converted to me, and you shall be saved, all ye ends of the earth: for I am God, and there is no other.",
+              "ref_en": "Isaiah 45:22"
             }
           }
         },
@@ -1249,10 +1249,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2532/alhamisi-desemba-15-2022",
             "title": "Alhamisi ya 3 ya Majilio",
             "verse": {
-              "sw": "Ee Bwana, nitakutukuza kwa maana umeniinua.",
-              "ref_sw": "Zaburi 30:1",
-              "en": "I will extol thee, O Lord, for thou hast upheld me.",
-              "ref_en": "Psalm 30:1"
+              "sw": "Milima itaondoka, na vilima vitaondolewa; bali wema wangu hautaondoka kwako.",
+              "ref_sw": "Isaya 54:10",
+              "en": "The mountains shall be moved, and the hills shall tremble; but my mercy shall not depart from thee.",
+              "ref_en": "Isaiah 54:10"
             }
           },
           "II": {
@@ -1281,10 +1281,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2163/alhamisi-desemba-16-2021",
             "title": "Alhamisi ya 3 ya Majilio",
             "verse": {
-              "sw": "Ee Bwana, nitakutukuza kwa maana umeniinua.",
-              "ref_sw": "Zaburi 30:1",
-              "en": "I will extol thee, O Lord, for thou hast upheld me.",
-              "ref_en": "Psalm 30:1"
+              "sw": "Milima itaondoka, na vilima vitaondolewa; bali wema wangu hautaondoka kwako.",
+              "ref_sw": "Isaya 54:10",
+              "en": "The mountains shall be moved, and the hills shall tremble; but my mercy shall not depart from thee.",
+              "ref_en": "Isaiah 54:10"
             }
           }
         },
@@ -1315,10 +1315,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2533/ijumaa-desemba-16-2022",
             "title": "Ijumaa ya 3 ya Majilio",
             "verse": {
-              "sw": "Watu na wakushukuru, Ee Mungu, watu wote na wakushukuru.",
-              "ref_sw": "Zaburi 67:3",
-              "en": "Let people confess to thee, O God: let all people give praise to thee.",
-              "ref_en": "Psalm 67:3"
+              "sw": "Shikeni hukumu, mkatende haki; kwa maana wokovu wangu u karibu kuja, na haki yangu kufunuliwa.",
+              "ref_sw": "Isaya 56:1",
+              "en": "Keep ye judgment, and do justice: for my salvation is near to come, and my justice to be revealed.",
+              "ref_en": "Isaiah 56:1"
             }
           },
           "II": {
@@ -1347,10 +1347,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2533/ijumaa-desemba-16-2022",
             "title": "Ijumaa ya 3 ya Majilio",
             "verse": {
-              "sw": "Watu na wakushukuru, Ee Mungu, watu wote na wakushukuru.",
-              "ref_sw": "Zaburi 67:3",
-              "en": "Let people confess to thee, O God: let all people give praise to thee.",
-              "ref_en": "Psalm 67:3"
+              "sw": "Shikeni hukumu, mkatende haki; kwa maana wokovu wangu u karibu kuja, na haki yangu kufunuliwa.",
+              "ref_sw": "Isaya 56:1",
+              "en": "Keep ye judgment, and do justice: for my salvation is near to come, and my justice to be revealed.",
+              "ref_en": "Isaiah 56:1"
             }
           }
         },
@@ -1386,10 +1386,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2528/jumapili-desemba-11-2022",
             "title": "Dominika ya 3 ya Majilio",
             "verse": {
-              "sw": "Uje Bwana kutuokoa.",
-              "ref_sw": "Isaya 35:4",
-              "en": "God himself will come and will save you.",
-              "ref_en": "Isaiah 35:4"
+              "sw": "Nanyi vumilieni, mthibitishe mioyo yenu, kwa maana kuja kwake Bwana kunakaribia.",
+              "ref_sw": "Yakobo 5:8",
+              "en": "Be you therefore also patient, and strengthen your hearts: for the coming of the Lord is at hand.",
+              "ref_en": "James 5:8"
             }
           },
           "B": {
@@ -1423,10 +1423,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2902/jumapili-desemba-17-2023",
             "title": "Dominika ya 3 ya Majilio",
             "verse": {
-              "sw": "Nafsi yangu itashangilia katika Mungu wangu.",
-              "ref_sw": "Isaya 61:10",
-              "en": "I will greatly rejoice in the Lord, and my soul shall be joyful in my God.",
-              "ref_en": "Isaiah 61:10"
+              "sw": "Furahini siku zote; ombeni bila kukoma; shukuruni kwa kila jambo.",
+              "ref_sw": "1 Wathesalonike 5:16-18",
+              "en": "Always rejoice. Pray without ceasing. In all things give thanks.",
+              "ref_en": "1 Thessalonians 5:16-18"
             }
           },
           "C": {
@@ -1460,10 +1460,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2159/jumapili-desemba-12-2021",
             "title": "Dominika ya 3 ya Majilio",
             "verse": {
-              "sw": "Paza sauti, piga kelele maana mtakatifu wa Israeli ni mkuu kati yako.",
-              "ref_sw": "Isaya 12:6",
-              "en": "Great is he that is in the midst of thee, the Holy One of Israel.",
-              "ref_en": "Isaiah 12:6"
+              "sw": "Furahini katika Bwana siku zote; tena nasema, Furahini.",
+              "ref_sw": "Wafilipi 4:4",
+              "en": "Rejoice in the Lord always; again, I say, rejoice.",
+              "ref_en": "Philippians 4:4"
             }
           }
         }
@@ -1501,10 +1501,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2535/jumapili-desemba-18-2022",
             "title": "Dominika ya 4 ya Majilio",
             "verse": {
-              "sw": "Mfalme mtukufu apate kuingia, yeye ndiye Mfalme Mtukufu.",
-              "ref_sw": "Zaburi 24:7",
-              "en": "The King of Glory shall enter in.",
-              "ref_en": "Psalm 24:7"
+              "sw": "Tazama, bikira atachukua mimba, naye atazaa mwana; nao watamwita jina lake Imanueli; Yaani, Mungu pamoja nasi.",
+              "ref_sw": "Mathayo 1:23",
+              "en": "Behold a virgin shall be with child, and bring forth a son, and they shall call his name Emmanuel, which being interpreted is, God with us.",
+              "ref_en": "Matthew 1:23"
             }
           },
           "B": {
@@ -1538,10 +1538,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2910/jumapili-desemba-24-2023",
             "title": "Dominika ya 4 ya Majilio",
             "verse": {
-              "sw": "Fadhili za Bwana nitaziimba milele.",
-              "ref_sw": "Zaburi 89:1",
-              "en": "The mercies of the Lord I will sing for ever.",
-              "ref_en": "Psalm 89:1"
+              "sw": "Tazama, mimi ni mjakazi wa Bwana; na iwe kwangu kama ulivyosema.",
+              "ref_sw": "Luka 1:38",
+              "en": "Behold the handmaid of the Lord; be it done to me according to thy word.",
+              "ref_en": "Luke 1:38"
             }
           },
           "C": {
@@ -1575,10 +1575,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2166/jumapili-desemba-19-2021",
             "title": "Dominika ya 4 ya Majilio",
             "verse": {
-              "sw": "Ee Mungu, uturudishe, uangazishe uso wako nasi tutaokoka.",
-              "ref_sw": "Zaburi 80:3",
-              "en": "Convert us, O God: and shew us thy face, and we shall be saved.",
-              "ref_en": "Psalm 80:3"
+              "sw": "Umebarikiwa wewe katika wanawake, naye mzao wa tumbo lako amebarikiwa.",
+              "ref_sw": "Luka 1:42",
+              "en": "Blessed art thou among women, and blessed is the fruit of thy womb.",
+              "ref_en": "Luke 1:42"
             }
           }
         },
@@ -1604,10 +1604,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2171/ijumaa-desemba-24-2021",
             "title": "Ijumaa ya 4 ya Majilio",
             "verse": {
-              "sw": "Fadhili za Bwana nitaziimba milele.",
-              "ref_sw": "Zaburi 89:1",
-              "en": "The mercies of the Lord I will sing for ever.",
-              "ref_en": "Psalm 89:1"
+              "sw": "Atukuzwe Bwana, Mungu wa Israeli, kwa kuwa amewajia watu wake, na kuwakomboa.",
+              "ref_sw": "Luka 1:68",
+              "en": "Blessed be the Lord God of Israel; because he hath visited and wrought the redemption of his people.",
+              "ref_en": "Luke 1:68"
             }
           }
         }
@@ -1674,10 +1674,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/4003/ijumaa-desemba-18-2026",
             "title": "Ijumaa ya 3 ya Majilio",
             "verse": {
-              "sw": "Siku zake yeye, mtu mwenye haki atasitawi, na wingi wa amani milele.",
-              "ref_sw": "Zaburi 72:7",
-              "en": "In his days shall justice spring up, and abundance of peace, till the moon be taken away.",
-              "ref_en": "Psalm 72:7"
+              "sw": "Utamwita jina lake Yesu, maana, yeye ndiye atakayewaokoa watu wake na dhambi zao.",
+              "ref_sw": "Mathayo 1:21",
+              "en": "Thou shalt call his name JESUS. For he shall save his people from their sins.",
+              "ref_en": "Matthew 1:21"
             }
           }
         },
@@ -1708,10 +1708,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/4004/jumamosi-desemba-19-2026",
             "title": "Jumamosi ya 3 ya Majilio",
             "verse": {
-              "sw": "Kinywa changu kitajazwa sifa zako, na heshima yako mchana kutwa.",
-              "ref_sw": "Zaburi 71:8",
-              "en": "Let my mouth be filled with praise, that I may sing thy glory; thy greatness all the day long.",
-              "ref_en": "Psalm 71:8"
+              "sw": "Usiogope, Zakaria, maana dua yako imesikiwa.",
+              "ref_sw": "Luka 1:13",
+              "en": "Fear not, Zachary, for thy prayer is heard.",
+              "ref_en": "Luke 1:13"
             }
           }
         },
@@ -1737,10 +1737,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3640/jumamosi-desemba-20-2025",
             "title": "Jumamosi ya 3 ya Majilio",
             "verse": {
-              "sw": "Mfalme wa utukufu apate kuingia.",
-              "ref_sw": "Zaburi 24:7",
-              "en": "The King of Glory shall enter in.",
-              "ref_en": "Psalm 24:7"
+              "sw": "Hakuna neno lisilowezekana kwa Mungu.",
+              "ref_sw": "Luka 1:37",
+              "en": "No word shall be impossible with God.",
+              "ref_en": "Luke 1:37"
             }
           }
         },
@@ -1771,10 +1771,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/4006/jumatatu-desemba-21-2026",
             "title": "Jumatatu ya 4 ya Majilio",
             "verse": {
-              "sw": "Mpigieni Bwana vigelegele, enyi wenye haki; Mwimbieni wimbo mpya.",
-              "ref_sw": "Zaburi 33:1",
-              "en": "Rejoice in the Lord, O ye just: praise becometh the upright.",
-              "ref_en": "Psalm 33:1"
+              "sw": "Nafsi zetu zinamngoja Bwana; Yeye ndiye msaada wetu na ngao yetu.",
+              "ref_sw": "Zaburi 33:20",
+              "en": "Our soul waiteth for the Lord: for he is our helper and protector.",
+              "ref_en": "Psalm 33:20"
             }
           }
         },
@@ -1805,10 +1805,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/4007/jumanne-desemba-22-2026",
             "title": "Jumanne ya 4 ya Majilio",
             "verse": {
-              "sw": "Moyo wangu wamshangilia Bwana mwokozi wangu.",
-              "ref_sw": "1 Samweli 2:1",
-              "en": "My heart hath rejoiced in the Lord, and my horn is exalted in my God.",
-              "ref_en": "1 Samuel 2:1"
+              "sw": "Moyo wangu wamwadhimisha Bwana, na roho yangu imemfurahia Mungu, Mwokozi wangu.",
+              "ref_sw": "Luka 1:46-47",
+              "en": "My soul doth magnify the Lord. And my spirit hath rejoiced in God my Saviour.",
+              "ref_en": "Luke 1:46-47"
             }
           }
         },
@@ -1834,10 +1834,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3643/jumanne-desemba-23-2025",
             "title": "Jumanne ya 4 ya Majilio",
             "verse": {
-              "sw": "Changamkeni, mkaviinue vichwa vyenu, kwa kuwa ukombozi wenu unakaribia.",
-              "ref_sw": "Luka 21:28",
-              "en": "Look up, and lift up your heads, because your redemption is at hand.",
-              "ref_en": "Luke 21:28"
+              "sw": "Njia zote za Bwana ni fadhili na kweli, kwao walishikao agano lake na shuhuda zake.",
+              "ref_sw": "Zaburi 25:10",
+              "en": "All the ways of the Lord are mercy and truth, to them that seek after his covenant and his testimonies.",
+              "ref_en": "Psalm 25:10"
             }
           }
         }
@@ -2028,10 +2028,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2176/jumatano-desemba-29-2021",
             "title": "Ijumaa Oktava ya Kuzaliwa Bwana",
             "verse": {
-              "sw": "Mbingu na zifurahi, nchi na ishangilie.",
-              "ref_sw": "Zaburi 96:11",
-              "en": "Let the heavens rejoice, and let the earth be glad.",
-              "ref_en": "Psalm 96:11"
+              "sw": "Yeye ampendaye ndugu yake, akaa katika nuru.",
+              "ref_sw": "1 Yohane 2:10",
+              "en": "He that loveth his brother, abideth in the light.",
+              "ref_en": "1 John 2:10"
             }
           }
         },
@@ -2062,10 +2062,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2177/alhamisi-desemba-30-2021",
             "title": "Alhamisi ya Oktava ya Kuzaliwa Bwana",
             "verse": {
-              "sw": "Mbingu na zifurahi, nchi na ishangilie.",
-              "ref_sw": "Zaburi 96:11",
-              "en": "Let the heavens rejoice, and let the earth be glad.",
-              "ref_en": "Psalm 96:11"
+              "sw": "Yeye afanyaye mapenzi ya Mungu adumu hata milele.",
+              "ref_sw": "1 Yohane 2:17",
+              "en": "He that doth the will of God, abideth for ever.",
+              "ref_en": "1 John 2:17"
             }
           }
         },
@@ -2096,10 +2096,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2178/ijumaa-desemba-31-2021",
             "title": "Ijumaa Oktava ya Kuzaliwa Bwana",
             "verse": {
-              "sw": "Mbingu na zifurahi, nchi na ishangilie.",
-              "ref_sw": "Zaburi 96:11",
-              "en": "Let the heavens rejoice, and let the earth be glad.",
-              "ref_en": "Psalm 96:11"
+              "sw": "Torati ilitolewa kwa mkono wa Musa; neema na kweli zilikuja kwa mkono wa Yesu Kristo.",
+              "ref_sw": "Yohane 1:17",
+              "en": "The law was given by Moses; grace and truth came by Jesus Christ.",
+              "ref_en": "John 1:17"
             }
           }
         }
@@ -2127,10 +2127,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2552/jumanne-januari-03-2023",
             "title": "Jumatatu  Baada ya Noeli",
             "verse": {
-              "sw": "Miisho yote ya dunia imeuona wokovu wa Mungu wetu.",
-              "ref_sw": "Zaburi 98:3",
-              "en": "All the ends of the earth have seen the salvation of our God.",
-              "ref_en": "Psalm 98:3"
+              "sw": "Tazama, Mwana-kondoo wa Mungu, aichukuaye dhambi ya ulimwengu!",
+              "ref_sw": "Yohane 1:29",
+              "en": "Behold the Lamb of God, behold him who taketh away the sin of the world.",
+              "ref_en": "John 1:29"
             }
           },
           "II": {
@@ -2154,10 +2154,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2920/jumatano-januari-03-2024",
             "title": "Jumatatu  Baada ya Noeli",
             "verse": {
-              "sw": "Miisho yote ya dunia imeuona wokovu wa Mungu wetu.",
-              "ref_sw": "Zaburi 98:3",
-              "en": "All the ends of the earth have seen the salvation of our God.",
-              "ref_en": "Psalm 98:3"
+              "sw": "Tazama, Mwana-kondoo wa Mungu, aichukuaye dhambi ya ulimwengu!",
+              "ref_sw": "Yohane 1:29",
+              "en": "Behold the Lamb of God, behold him who taketh away the sin of the world.",
+              "ref_en": "John 1:29"
             }
           }
         },
@@ -2188,10 +2188,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3289/jumamosi-januari-04-2025",
             "title": "Jumamosi ya Kipindi cha Noeli",
             "verse": {
-              "sw": "Miisho yote ya dunia, imeuona Wokovu wa Mungu wetu.",
-              "ref_sw": "Zaburi 98:3",
-              "en": "All the ends of the earth have seen the salvation of our God.",
-              "ref_en": "Psalm 98:3"
+              "sw": "Kwa kusudi hili Mwana wa Mungu alidhihirishwa, ili azivunje kazi za Ibilisi.",
+              "ref_sw": "1 Yohane 3:8",
+              "en": "For this purpose, the Son of God appeared, that he might destroy the works of the devil.",
+              "ref_en": "1 John 3:8"
             }
           },
           "II": {
@@ -2220,10 +2220,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2921/alhamisi-januari-04-2024",
             "title": "Alhamisi ya Kipindi cha Noeli",
             "verse": {
-              "sw": "Miisho yote ya dunia, imeuona Wokovu wa Mungu wetu.",
-              "ref_sw": "Zaburi 98:3",
-              "en": "All the ends of the earth have seen the salvation of our God.",
-              "ref_en": "Psalm 98:3"
+              "sw": "Kwa kusudi hili Mwana wa Mungu alidhihirishwa, ili azivunje kazi za Ibilisi.",
+              "ref_sw": "1 Yohane 3:8",
+              "en": "For this purpose, the Son of God appeared, that he might destroy the works of the devil.",
+              "ref_en": "1 John 3:8"
             }
           }
         },
@@ -2254,10 +2254,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2554/alhamisi-januari-05-2023",
             "title": "Alhamisi ya 2 ya Noeli",
             "verse": {
-              "sw": "Mfanyieni Bwana shangwe, dunia yote.",
-              "ref_sw": "Zaburi 100:1",
-              "en": "Sing joyfully to God, all the earth.",
-              "ref_en": "Psalm 100:1"
+              "sw": "Watoto wadogo, tusipende kwa neno, wala kwa ulimi, bali kwa tendo na kweli.",
+              "ref_sw": "1 Yohane 3:18",
+              "en": "My little children, let us not love in word, nor in tongue, but in deed, and in truth.",
+              "ref_en": "1 John 3:18"
             }
           },
           "II": {
@@ -2281,10 +2281,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2922/ijumaa-januari-05-2024",
             "title": "Ijumaa ya 2 ya Noeli",
             "verse": {
-              "sw": "Mfanyieni Bwana shangwe, dunia yote.",
-              "ref_sw": "Zaburi 100:1",
-              "en": "Sing joyfully to God, all the earth.",
-              "ref_en": "Psalm 100:1"
+              "sw": "Katika hili tumelifahamu pendo, kwa kuwa yeye aliutoa uhai wake kwa ajili yetu.",
+              "ref_sw": "1 Yohane 3:16",
+              "en": "In this we have known the charity of God, because he hath laid down his life for us.",
+              "ref_en": "1 John 3:16"
             }
           }
         },
@@ -2315,10 +2315,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2555/ijumaa-januari-06-2023",
             "title": "Ijumaa ya 2 ya Noeli",
             "verse": {
-              "sw": "Msifu Bwana, Ee Yerusalemu.",
-              "ref_sw": "Zaburi 147:12",
-              "en": "Praise the Lord, O Jerusalem: praise thy God, O Sion.",
-              "ref_en": "Psalm 147:12"
+              "sw": "Mungu alitupa uzima wa milele; na uzima huu umo katika Mwanawe.",
+              "ref_sw": "1 Yohane 5:11",
+              "en": "God hath given to us eternal life. And this life is in his Son.",
+              "ref_en": "1 John 5:11"
             }
           },
           "II": {
@@ -2342,10 +2342,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2923/jumamosi-januari-06-2024",
             "title": "Jumamosi ya 2 ya Noeli",
             "verse": {
-              "sw": "Msifu Bwana, Ee Yerusalemu.",
-              "ref_sw": "Zaburi 147:12",
-              "en": "Praise the Lord, O Jerusalem: praise thy God, O Sion.",
-              "ref_en": "Psalm 147:12"
+              "sw": "Wewe ndiwe Mwanangu, mpendwa wangu; nimependezwa nawe.",
+              "ref_sw": "Marko 1:11",
+              "en": "Thou art my beloved Son; in thee I am well pleased.",
+              "ref_en": "Mark 1:11"
             }
           }
         },
@@ -2376,10 +2376,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2556/jumamosi-januari-07-2023",
             "title": "Jumamosi baada ya Epifania",
             "verse": {
-              "sw": "Kwa kuwa Bwana awaridhia watu wake.",
-              "ref_sw": "Zaburi 149:4",
-              "en": "For the Lord is well pleased with his people: and he will exalt the meek unto salvation.",
-              "ref_en": "Psalm 149:4"
+              "sw": "Twajua kwamba Mwana wa Mungu amekwisha kuja, naye ametupa akili kwamba tumjue yeye aliye wa kweli.",
+              "ref_sw": "1 Yohane 5:20",
+              "en": "We know that the Son of God is come: and he hath given us understanding that we may know the true God.",
+              "ref_en": "1 John 5:20"
             }
           },
           "II": {
@@ -2408,10 +2408,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2556/jumamosi-januari-07-2023",
             "title": "Jumamosi baada ya Epifania",
             "verse": {
-              "sw": "Kwa kuwa Bwana awaridhia watu wake.",
-              "ref_sw": "Zaburi 149:4",
-              "en": "For the Lord is well pleased with his people: and he will exalt the meek unto salvation.",
-              "ref_en": "Psalm 149:4"
+              "sw": "Twajua kwamba Mwana wa Mungu amekwisha kuja, naye ametupa akili kwamba tumjue yeye aliye wa kweli.",
+              "ref_sw": "1 Yohane 5:20",
+              "en": "We know that the Son of God is come: and he hath given us understanding that we may know the true God.",
+              "ref_en": "1 John 5:20"
             }
           }
         }
@@ -2559,10 +2559,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2181/jumatatu-januari-03-2022",
             "title": "JUMATATU BAADA YA EPIFANIA",
             "verse": {
-              "sw": "Nitakupa mataifa kuwa urithi wako.",
-              "ref_sw": "Zaburi 2:8",
-              "en": "Ask of me, and I will give thee the Gentiles for thy inheritance.",
-              "ref_en": "Psalm 2:8"
+              "sw": "Watu wale waliokaa katika giza wameona mwanga mkuu, nao waliokaa katika nchi na uvuli wa mauti mwanga umewazukia.",
+              "ref_sw": "Mathayo 4:16",
+              "en": "The people that sat in darkness, hath seen great light: and to them that sat in the region of the shadow of death, light is sprung up.",
+              "ref_en": "Matthew 4:16"
             }
           }
         },
@@ -2593,10 +2593,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2182/jumanne-januari-04-2022",
             "title": "Jumanne Baada ya Epifania",
             "verse": {
-              "sw": "Mataifa yote ya dunia watakusujudia, Ee Bwana.",
-              "ref_sw": "Zaburi 72:11",
-              "en": "And all kings of the earth shall adore him: all nations shall serve him.",
-              "ref_en": "Psalm 72:11"
+              "sw": "Mungu amemtuma Mwanawe pekee ulimwenguni, ili tupate uzima kwa yeye.",
+              "ref_sw": "1 Yohane 4:9",
+              "en": "God hath sent his only begotten Son into the world, that we may live by him.",
+              "ref_en": "1 John 4:9"
             }
           }
         },
@@ -2606,7 +2606,7 @@ const LITURGICAL_DATA = {
               {
                 "title": "Somo la 1",
                 "reference": "1Yon 4:11-18",
-                "text": "Wapenzi, ikiwa Mungu alitupenda sisi hivi, imetupasa na sisi kupendana. Hakuna mtu aliyemwona Mungu wakati wowote. Tukipendana, Mungu hukaa ndani yetu, na pendo lake limekamilika ndani yetu. Katika hili tunafahamu ya kuwa tunakaa ndani yake, naye ndani yetu, kwa kuwa ametushirikisha Roho wake. Na sisi tumeona na kushuhudia ya kuwa Baba amemtuma Mwana kuwa Mwokozi wa ulimwengu. Kila akiriye ya kuwa Yesu ni Mwana wa Mungu, Mungu hukaa ndani yake, naye ndani ya Mungu. Nasi tumelifahamu pendo alilo nalo Mungu kwetu sisi, na kuliamini. Mungu ni upendo, naye akaaye katika pendo, hukaa ndani ya Mungu, na Mungu hukaa ndani yake. Katika hili pendo limekamilishwa kwetu, ili tuwe na ujasiri katika siku ya hukumu; kwa kuwa, kama yeye alivyo, ndivyo tulivyo na sisi ulimwenguni humu. Katika pendo hamna hofu; lakini pendo lilio kamili huitupa nje hofu, kwa maana hofu ina adhabu; na mwenye hofu hakukamilishwa katika pendo."
+                "text": "Wapenzi, ikiwa Mungu alitupenda sisi hivi, imetupasa na sisi kupendana. Hakuna mtu aliyemwona Mungu wakati wowote. Tukipendana, Mungu hukaa ndani yetu, na pendo lake limekamilika ndani yetu. Katika hili tunafahamu ya kuwa tunakaa ndani yake, naye ndani yetu, kwa kuwa ametushirikisha Roho wake. Na sisi tumeona na kushuhudia ya kuwa Baba amemtuma Mwana kuwa Mwokozi wa ulimwengu. Kila akiriye ya kuwa Yesu ni Mwana wa Mungu, Mungu hukaa ndani yake, naye ndani ya Mungu. Nasi tumelifahamu pendo alilo nalo Mungu kwetu sisi, na kuliamini. Mungu ni upendo, naye akaaye katika pendo, hukaa ndani ya Mungu, na Mungu hukaa ndani yake. Katika hili pendo limekamilishwa kwetu, ili tuwe na ujasiri katika siku ya hukumu; kwa kuwa, kama yeye alivyo, ndivyo tulivyo na sisi ulimwenguni humu. Katika pendo hamna hofu; lakini pendo lililo kamili huitupa nje hofu, kwa maana hofu ina adhabu; na mwenye hofu hakukamilishwa katika pendo."
               },
               {
                 "title": "Wimbo wa Katikati",
@@ -2627,10 +2627,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2183/jumatano-januari-05-2022",
             "title": "Jumatano baada ya Epifania",
             "verse": {
-              "sw": "Mataifa yote ya ulimwengu, watakusujudia, Ee Bwana.",
-              "ref_sw": "Zaburi 72:11",
-              "en": "And all kings of the earth shall adore him: all nations shall serve him.",
-              "ref_en": "Psalm 72:11"
+              "sw": "Katika pendo hamna hofu; lakini pendo lililo kamili huitupa nje hofu.",
+              "ref_sw": "1 Yohane 4:18",
+              "en": "Fear is not in charity: but perfect charity casteth out fear.",
+              "ref_en": "1 John 4:18"
             }
           }
         },
@@ -2661,10 +2661,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2184/alhamisi-januari-06-2022",
             "title": "Alhamisi baada ya Epifania",
             "verse": {
-              "sw": "Mataifa yote ya dunia watakusujudia, Ee Bwana.",
-              "ref_sw": "Zaburi 72:11",
-              "en": "And all kings of the earth shall adore him: all nations shall serve him.",
-              "ref_en": "Psalm 72:11"
+              "sw": "Roho wa Bwana yu juu yangu, kwa maana amenitia mafuta kuwahubiri maskini habari njema.",
+              "ref_sw": "Luka 4:18",
+              "en": "The Spirit of the Lord is upon me. Wherefore he hath anointed me to preach the gospel to the poor.",
+              "ref_en": "Luke 4:18"
             }
           }
         },
@@ -2695,10 +2695,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2185/ijumaa-januari-07-2022",
             "title": "Ijumaa baada ya Epifania",
             "verse": {
-              "sw": "Msifu Bwana, Ee Yerusalemu.",
-              "ref_sw": "Zaburi 147:12",
-              "en": "Praise the Lord, O Jerusalem: praise thy God, O Sion.",
-              "ref_en": "Psalm 147:12"
+              "sw": "Mungu alitupa uzima wa milele; na uzima huu umo katika Mwanawe.",
+              "ref_sw": "1 Yohane 5:11",
+              "en": "God hath given to us eternal life. And this life is in his Son.",
+              "ref_en": "1 John 5:11"
             }
           }
         },
@@ -2729,10 +2729,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2186/jumamosi-januari-08-2022",
             "title": "Jumamosi baada ya Epifania",
             "verse": {
-              "sw": "Kwa kuwa Bwana awaridhia watu wake.",
-              "ref_sw": "Zaburi 149:4",
-              "en": "For the Lord is well pleased with his people: and he will exalt the meek unto salvation.",
-              "ref_en": "Psalm 149:4"
+              "sw": "Hawezi mtu kupokea neno lo lote isipokuwa amepewa kutoka mbinguni.",
+              "ref_sw": "Yohane 3:27",
+              "en": "A man cannot receive any thing, unless it be given him from heaven.",
+              "ref_en": "John 3:27"
             }
           }
         }
@@ -2923,10 +2923,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2242/alhamisi-machi-03-2022",
             "title": "Alhamisi baada ya Majivu",
             "verse": {
-              "sw": "Heri mtu aliyemfanya Bwana kuwa tumaini lake.",
-              "ref_sw": "Zaburi 40:4",
-              "en": "Blessed is the man whose trust is in the name of the Lord.",
-              "ref_en": "Psalm 40:4"
+              "sw": "Chagua uzima, ili uwe hai, wewe na uzao wako.",
+              "ref_sw": "Kumbukumbu la Torati 30:19",
+              "en": "Choose therefore life, that both thou and thy seed may live.",
+              "ref_en": "Deuteronomy 30:19"
             }
           }
         },
@@ -2957,10 +2957,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2243/ijumaa-machi-04-2022",
             "title": "Ijumaa baada ya Majivu",
             "verse": {
-              "sw": "Moyo uliovunjika na kupondeka, Ee Mungu, hutaudharau.",
-              "ref_sw": "Zaburi 51:17",
-              "en": "A contrite and humbled heart, O God, thou wilt not despise.",
-              "ref_en": "Psalm 51:17"
+              "sw": "Saumu niliyoichagua, siyo ya namna hii? Kufungua vifungo vya uovu, kuzilegeza kamba za nira, kuwaacha huru walioonewa.",
+              "ref_sw": "Isaya 58:6",
+              "en": "Is not this rather the fast that I have chosen? loose the bands of wickedness, undo the bundles that oppress, let them that are broken go free.",
+              "ref_en": "Isaiah 58:6"
             }
           }
         },
@@ -2991,10 +2991,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2244/jumamosi-machi-05-2022",
             "title": "Jumamosi baada ya Majivu",
             "verse": {
-              "sw": "Ee Bwana, unifundishe njia yako; Nitakwenda katika kweli yako.",
-              "ref_sw": "Zaburi 86:11",
-              "en": "Conduct me, O Lord, in thy way, and I will walk in thy truth.",
-              "ref_en": "Psalm 86:11"
+              "sw": "Sikuja kuwaita wenye haki, bali wenye dhambi, wapate kutubu.",
+              "ref_sw": "Luka 5:32",
+              "en": "I came not to call the just, but sinners to penance.",
+              "ref_en": "Luke 5:32"
             }
           }
         }
@@ -3137,10 +3137,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2281/jumatatu-aprili-11-2022",
             "title": "Jumatatu ya Juma Kuu",
             "verse": {
-              "sw": "Bwana ni nuru yangu na wokovu wangu.",
-              "ref_sw": "Zaburi 27:1",
-              "en": "The Lord is my light and my salvation, whom shall I fear?",
-              "ref_en": "Psalm 27:1"
+              "sw": "Tazama mtumishi wangu nimtegemezaye; mteule wangu, ambaye nafsi yangu imependezwa naye.",
+              "ref_sw": "Isaya 42:1",
+              "en": "Behold my servant, I will uphold him: my elect, my soul delighteth in him.",
+              "ref_en": "Isaiah 42:1"
             }
           }
         },
@@ -3166,10 +3166,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2282/jumanne-aprili-12-2022",
             "title": "Jumanne ya Juma Kuu",
             "verse": {
-              "sw": "Kinywa changu kitasimulia wokovu wako.",
-              "ref_sw": "Zaburi 71:15",
-              "en": "My mouth shall shew forth thy justice; thy salvation all the day long.",
-              "ref_en": "Psalm 71:15"
+              "sw": "Nitakutoa uwe nuru ya mataifa, upate kuwa wokovu wangu hata miisho ya dunia.",
+              "ref_sw": "Isaya 49:6",
+              "en": "I have given thee to be the light of the Gentiles, that thou mayst be my salvation even to the farthest part of the earth.",
+              "ref_en": "Isaiah 49:6"
             }
           }
         },
@@ -3195,10 +3195,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2283/jumatano-aprili-13-2022",
             "title": "Jumatano ya Juma Kuu",
             "verse": {
-              "sw": "Kwa wingi wa fadhili zako unijibu, Ee Bwana.",
-              "ref_sw": "Zaburi 69:13",
-              "en": "In the multitude of thy mercy hear me, in the truth of thy salvation.",
-              "ref_en": "Psalm 69:13"
+              "sw": "Bwana Mungu atanisaidia; kwa sababu hiyo sikutahayari.",
+              "ref_sw": "Isaya 50:7",
+              "en": "The Lord God is my helper, therefore am I not confounded.",
+              "ref_en": "Isaiah 50:7"
             }
           }
         }
@@ -3231,10 +3231,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2607/jumatatu-februari-27-2023",
             "title": "Jumatatu ya 1 ya Kwaresima",
             "verse": {
-              "sw": "Bwana unayo maneno ya uzima wa milele.",
-              "ref_sw": "Yohane 6:68",
-              "en": "Lord, to whom shall we go? thou hast the words of eternal life.",
-              "ref_en": "John 6:68"
+              "sw": "Kadiri mlivyomtendea mmojawapo wa hao ndugu zangu walio wadogo, mlinitendea mimi.",
+              "ref_sw": "Mathayo 25:40",
+              "en": "As long as you did it to one of these my least brethren, you did it to me.",
+              "ref_en": "Matthew 25:40"
             }
           },
           "II": {
@@ -3263,10 +3263,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2246/jumatatu-machi-07-2022",
             "title": "Jumatatu ya 1 ya Kwaresima",
             "verse": {
-              "sw": "Bwana unayo maneno ya uzima wa milele.",
-              "ref_sw": "Yohane 6:68",
-              "en": "Lord, to whom shall we go? thou hast the words of eternal life.",
-              "ref_en": "John 6:68"
+              "sw": "Kadiri mlivyomtendea mmojawapo wa hao ndugu zangu walio wadogo, mlinitendea mimi.",
+              "ref_sw": "Mathayo 25:40",
+              "en": "As long as you did it to one of these my least brethren, you did it to me.",
+              "ref_en": "Matthew 25:40"
             }
           }
         },
@@ -3297,10 +3297,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2608/jumanne-februari-28-2023",
             "title": "Jumanne ya 1 ya Kwaresima",
             "verse": {
-              "sw": "Wenye haki, Bwana anawaponya na taabu zao zote.",
-              "ref_sw": "Zaburi 34:17",
-              "en": "The just cried, and the Lord heard them.",
-              "ref_en": "Psalm 34:17"
+              "sw": "Baba yenu anajua mnayohitaji kabla ninyi hamjamwomba.",
+              "ref_sw": "Mathayo 6:8",
+              "en": "Your Father knoweth what is needful for you, before you ask him.",
+              "ref_en": "Matthew 6:8"
             }
           },
           "II": {
@@ -3329,10 +3329,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2247/jumanne-machi-08-2022",
             "title": "Jumanne ya 1 ya Kwaresima",
             "verse": {
-              "sw": "Wenye haki, Bwana anawaponya na taabu zao zote.",
-              "ref_sw": "Zaburi 34:17",
-              "en": "The just cried, and the Lord heard them.",
-              "ref_en": "Psalm 34:17"
+              "sw": "Baba yenu anajua mnayohitaji kabla ninyi hamjamwomba.",
+              "ref_sw": "Mathayo 6:8",
+              "en": "Your Father knoweth what is needful for you, before you ask him.",
+              "ref_en": "Matthew 6:8"
             }
           }
         },
@@ -3363,10 +3363,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2609/jumatano-machi-01-2023",
             "title": "Jumatano ya 1 ya Kwaresima",
             "verse": {
-              "sw": "Moyo uliovunjika na kupondeka, Ee Mungu, hutaudharau.",
-              "ref_sw": "Zaburi 51:17",
-              "en": "A contrite and humbled heart, O God, thou wilt not despise.",
-              "ref_en": "Psalm 51:17"
+              "sw": "Ee Mungu, uniumbie moyo safi, uifanye upya roho iliyotulia ndani yangu.",
+              "ref_sw": "Zaburi 51:10",
+              "en": "Create a clean heart in me, O God: and renew a right spirit within my bowels.",
+              "ref_en": "Psalm 51:10"
             }
           },
           "II": {
@@ -3395,10 +3395,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2248/jumatano-machi-09-2022",
             "title": "Jumatano ya 1 ya Kwaresima",
             "verse": {
-              "sw": "Moyo uliovunjika na kupondeka, Ee Mungu, hutaudharau.",
-              "ref_sw": "Zaburi 51:17",
-              "en": "A contrite and humbled heart, O God, thou wilt not despise.",
-              "ref_en": "Psalm 51:17"
+              "sw": "Ee Mungu, uniumbie moyo safi, uifanye upya roho iliyotulia ndani yangu.",
+              "ref_sw": "Zaburi 51:10",
+              "en": "Create a clean heart in me, O God: and renew a right spirit within my bowels.",
+              "ref_en": "Psalm 51:10"
             }
           }
         },
@@ -3429,10 +3429,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2610/alhamisi-machi-02-2023",
             "title": "Alhamisi ya 1 ya Kwaresima",
             "verse": {
-              "sw": "Siku ile niliyokuita uliniitikia, Ukanifariji nafsi kwa kunitia nguvu.",
-              "ref_sw": "Zaburi 138:3",
-              "en": "In what day soever I shall call upon thee, hear me: thou shalt multiply strength in my soul.",
-              "ref_en": "Psalm 138:3"
+              "sw": "Ombeni, nanyi mtapewa; tafuteni, nanyi mtaona; bisheni, nanyi mtafunguliwa.",
+              "ref_sw": "Mathayo 7:7",
+              "en": "Ask, and it shall be given you: seek, and you shall find: knock, and it shall be opened to you.",
+              "ref_en": "Matthew 7:7"
             }
           },
           "II": {
@@ -3461,10 +3461,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2249/alhamisi-machi-10-2022",
             "title": "Alhamisi ya 1 ya Kwaresima",
             "verse": {
-              "sw": "Siku ile niliyokuita uliniitikia, Ukanifariji nafsi kwa kunitia nguvu.",
-              "ref_sw": "Zaburi 138:3",
-              "en": "In what day soever I shall call upon thee, hear me: thou shalt multiply strength in my soul.",
-              "ref_en": "Psalm 138:3"
+              "sw": "Ombeni, nanyi mtapewa; tafuteni, nanyi mtaona; bisheni, nanyi mtafunguliwa.",
+              "ref_sw": "Mathayo 7:7",
+              "en": "Ask, and it shall be given you: seek, and you shall find: knock, and it shall be opened to you.",
+              "ref_en": "Matthew 7:7"
             }
           }
         },
@@ -3495,10 +3495,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2611/ijumaa-machi-03-2023",
             "title": "Ijumaa ya 1 ya Kwaresima",
             "verse": {
-              "sw": "Bwana kama Wewe ungehesabu maovu, Ee Bwana, nani angesimama?",
-              "ref_sw": "Zaburi 130:3",
-              "en": "If thou, O Lord, wilt mark iniquities: Lord, who shall stand it.",
-              "ref_en": "Psalm 130:3"
+              "sw": "Upatane kwanza na ndugu yako, kisha urudi uitoe sadaka yako.",
+              "ref_sw": "Mathayo 5:24",
+              "en": "Go first to be reconciled to thy brother: and then coming thou shalt offer thy gift.",
+              "ref_en": "Matthew 5:24"
             }
           },
           "II": {
@@ -3527,10 +3527,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2250/ijumaa-machi-11-2022",
             "title": "Ijumaa ya 1 ya Kwaresima",
             "verse": {
-              "sw": "Bwana kama Wewe ungehesabu maovu, Ee Bwana, nani angesimama?",
-              "ref_sw": "Zaburi 130:3",
-              "en": "If thou, O Lord, wilt mark iniquities: Lord, who shall stand it.",
-              "ref_en": "Psalm 130:3"
+              "sw": "Upatane kwanza na ndugu yako, kisha urudi uitoe sadaka yako.",
+              "ref_sw": "Mathayo 5:24",
+              "en": "Go first to be reconciled to thy brother: and then coming thou shalt offer thy gift.",
+              "ref_en": "Matthew 5:24"
             }
           }
         },
@@ -3561,10 +3561,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2612/jumamosi-machi-04-2023",
             "title": "Jumamosi ya 1 ya Kwaresima",
             "verse": {
-              "sw": "Heri walio kamili njia zao, Waendao katika sheria ya Bwana.",
-              "ref_sw": "Zaburi 119:1",
-              "en": "Blessed are the undefiled in the way, who walk in the law of the Lord.",
-              "ref_en": "Psalm 119:1"
+              "sw": "Basi ninyi mtakuwa wakamilifu, kama Baba yenu wa mbinguni alivyo mkamilifu.",
+              "ref_sw": "Mathayo 5:48",
+              "en": "Be you therefore perfect, as also your heavenly Father is perfect.",
+              "ref_en": "Matthew 5:48"
             }
           },
           "II": {
@@ -3593,10 +3593,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2251/jumamosi-machi-12-2022",
             "title": "Jumamosi ya 1 ya Kwaresima",
             "verse": {
-              "sw": "Heri walio kamili njia zao, Waendao katika sheria ya Bwana.",
-              "ref_sw": "Zaburi 119:1",
-              "en": "Blessed are the undefiled in the way, who walk in the law of the Lord.",
-              "ref_en": "Psalm 119:1"
+              "sw": "Basi ninyi mtakuwa wakamilifu, kama Baba yenu wa mbinguni alivyo mkamilifu.",
+              "ref_sw": "Mathayo 5:48",
+              "en": "Be you therefore perfect, as also your heavenly Father is perfect.",
+              "ref_en": "Matthew 5:48"
             }
           }
         },
@@ -3632,10 +3632,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2606/jumapili-februari-26-2023",
             "title": "Dominika ya 1 ya Kwaresima",
             "verse": {
-              "sw": "Uturehemu, Ee Bwana, kwa kuwa tumetenda dhambi.",
-              "ref_sw": "Zaburi 51:1",
-              "en": "Have mercy on me, O God, according to thy great mercy.",
-              "ref_en": "Psalm 51:1"
+              "sw": "Mtu hataishi kwa mkate tu, ila kwa kila neno litokalo katika kinywa cha Mungu.",
+              "ref_sw": "Mathayo 4:4",
+              "en": "Not in bread alone doth man live, but in every word that proceedeth from the mouth of God.",
+              "ref_en": "Matthew 4:4"
             }
           },
           "B": {
@@ -3669,10 +3669,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2967/jumapili-februari-18-2024",
             "title": "Dominika ya 1 ya Kwaresima",
             "verse": {
-              "sw": "Njia zote za Bwana ni fadhili na kweli, Kwao walishikao agano lake na shuhuda zake.",
-              "ref_sw": "Zaburi 25:10",
-              "en": "All the ways of the Lord are mercy and truth, to them that seek after his covenant and his testimonies.",
-              "ref_en": "Psalm 25:10"
+              "sw": "Wakati umetimia, na ufalme wa Mungu umekaribia; tubuni, na kuiamini Injili.",
+              "ref_sw": "Marko 1:15",
+              "en": "The time is accomplished, and the kingdom of God is at hand: repent, and believe the gospel.",
+              "ref_en": "Mark 1:15"
             }
           },
           "C": {
@@ -3706,10 +3706,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2245/jumapili-machi-06-2022",
             "title": "Dominika ya 1 ya Kwaresima",
             "verse": {
-              "sw": "Ee Bwana, uwe pamoja nami katika taabu zangu.",
-              "ref_sw": "Zaburi 91:15",
-              "en": "I am with him in tribulation, I will deliver him, and I will glorify him.",
-              "ref_en": "Psalm 91:15"
+              "sw": "Kila atakayeliitia jina la Bwana ataokoka.",
+              "ref_sw": "Warumi 10:13",
+              "en": "Whosoever shall call upon the name of the Lord, shall be saved.",
+              "ref_en": "Romans 10:13"
             }
           }
         }
@@ -3742,10 +3742,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2614/jumatatu-machi-06-2023",
             "title": "Jumatatu ya 2 ya Kwaresima",
             "verse": {
-              "sw": "Usitutende sawasawa na hatia zetu, Ee Bwana.",
-              "ref_sw": "Zaburi 103:10",
-              "en": "He hath not dealt with us according to our sins.",
-              "ref_en": "Psalm 103:10"
+              "sw": "Iweni na huruma, kama Baba yenu alivyo na huruma.",
+              "ref_sw": "Luka 6:36",
+              "en": "Be ye therefore merciful, as your Father also is merciful.",
+              "ref_en": "Luke 6:36"
             }
           },
           "II": {
@@ -3774,10 +3774,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2253/jumatatu-machi-14-2022",
             "title": "Jumatatu ya 2 ya Kwaresima",
             "verse": {
-              "sw": "Usitutende sawasawa na hatia zetu, Ee Bwana.",
-              "ref_sw": "Zaburi 103:10",
-              "en": "He hath not dealt with us according to our sins.",
-              "ref_en": "Psalm 103:10"
+              "sw": "Iweni na huruma, kama Baba yenu alivyo na huruma.",
+              "ref_sw": "Luka 6:36",
+              "en": "Be ye therefore merciful, as your Father also is merciful.",
+              "ref_en": "Luke 6:36"
             }
           }
         },
@@ -3787,7 +3787,7 @@ const LITURGICAL_DATA = {
               {
                 "title": "Somo la 1",
                 "reference": "Isa 1:10, 16-20",
-                "text": "Lisikieni neno la Bwana, enyi waamuzi wa Sodoma; tegeni masikio msikie sheria ya Mungu wetu, enyi watu wa Gomora. Jiosheni, jitakaseni; ondoeni uovu wa matendo yenu usiwe mbele za macho yangu; achene kutenda mabaya; jifunzeni kutenda mema; takeni hukumu na haki; wasaidieni walioonewa; mpatieni yatima haki yake; mteteeni mjane. Haya, njoni, tusemezane, asema Bwana. Dhambi zenu zijapokuwa nyekundu sana, zitakuwa nyeupe kama theluji; zijapokuwa nyekundu kama bendera, zitakuwa kama sufu. Kama mkikubali na kutii mtakula mema ya nchi; bali kama mkikataa na kuasi mtaangamizwa kwa upanga; maana kinywa cha Bwana kimenena haya."
+                "text": "Lisikieni neno la Bwana, enyi waamuzi wa Sodoma; tegeni masikio msikie sheria ya Mungu wetu, enyi watu wa Gomora. Jiosheni, jitakaseni; ondoeni uovu wa matendo yenu usiwe mbele za macho yangu; acheni kutenda mabaya; jifunzeni kutenda mema; takeni hukumu na haki; wasaidieni walioonewa; mpatieni yatima haki yake; mteteeni mjane. Haya, njoni, tusemezane, asema Bwana. Dhambi zenu zijapokuwa nyekundu sana, zitakuwa nyeupe kama theluji; zijapokuwa nyekundu kama bendera, zitakuwa kama sufu. Kama mkikubali na kutii mtakula mema ya nchi; bali kama mkikataa na kuasi mtaangamizwa kwa upanga; maana kinywa cha Bwana kimenena haya."
               },
               {
                 "title": "Wimbo wa Katikati",
@@ -3808,10 +3808,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2615/jumanne-machi-07-2023",
             "title": "Jumanne ya 2 ya Kwaresima",
             "verse": {
-              "sw": "Autengenezaye mwenendo wake, Nitamwonyesha wokovu wangu.",
-              "ref_sw": "Zaburi 50:23",
-              "en": "There is the way by which I will shew him the salvation of God.",
-              "ref_en": "Psalm 50:23"
+              "sw": "Acheni kutenda mabaya; jifunzeni kutenda mema.",
+              "ref_sw": "Isaya 1:16-17",
+              "en": "Cease to do perversely, learn to do well.",
+              "ref_en": "Isaiah 1:16-17"
             }
           },
           "II": {
@@ -3819,7 +3819,7 @@ const LITURGICAL_DATA = {
               {
                 "title": "Somo la 1",
                 "reference": "Isa 1:10, 16-20",
-                "text": "Lisikieni neno la Bwana, enyi waamuzi wa Sodoma; tegeni masikio msikie sheria ya Mungu wetu, enyi watu wa Gomora. Jiosheni, jitakaseni; ondoeni uovu wa matendo yenu usiwe mbele za macho yangu; achene kutenda mabaya; jifunzeni kutenda mema; takeni hukumu na haki; wasaidieni walioonewa; mpatieni yatima haki yake; mteteeni mjane. Haya, njoni, tusemezane, asema Bwana. Dhambi zenu zijapokuwa nyekundu sana, zitakuwa nyeupe kama theluji; zijapokuwa nyekundu kama bendera, zitakuwa kama sufu. Kama mkikubali na kutii mtakula mema ya nchi; bali kama mkikataa na kuasi mtaangamizwa kwa upanga; maana kinywa cha Bwana kimenena haya."
+                "text": "Lisikieni neno la Bwana, enyi waamuzi wa Sodoma; tegeni masikio msikie sheria ya Mungu wetu, enyi watu wa Gomora. Jiosheni, jitakaseni; ondoeni uovu wa matendo yenu usiwe mbele za macho yangu; acheni kutenda mabaya; jifunzeni kutenda mema; takeni hukumu na haki; wasaidieni walioonewa; mpatieni yatima haki yake; mteteeni mjane. Haya, njoni, tusemezane, asema Bwana. Dhambi zenu zijapokuwa nyekundu sana, zitakuwa nyeupe kama theluji; zijapokuwa nyekundu kama bendera, zitakuwa kama sufu. Kama mkikubali na kutii mtakula mema ya nchi; bali kama mkikataa na kuasi mtaangamizwa kwa upanga; maana kinywa cha Bwana kimenena haya."
               },
               {
                 "title": "Wimbo wa Katikati",
@@ -3840,10 +3840,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2254/jumanne-machi-15-2022",
             "title": "Jumanne ya 2 ya Kwaresima",
             "verse": {
-              "sw": "Autengenezaye mwenendo wake, Nitamwonyesha wokovu wangu.",
-              "ref_sw": "Zaburi 50:23",
-              "en": "There is the way by which I will shew him the salvation of God.",
-              "ref_en": "Psalm 50:23"
+              "sw": "Acheni kutenda mabaya; jifunzeni kutenda mema.",
+              "ref_sw": "Isaya 1:16-17",
+              "en": "Cease to do perversely, learn to do well.",
+              "ref_en": "Isaiah 1:16-17"
             }
           }
         },
@@ -3874,10 +3874,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2616/jumatano-machi-08-2023",
             "title": "Jumatano ya 2 ya Kwaresima",
             "verse": {
-              "sw": "Uniokoe kwa ajili ya fadhili zako, Ee Bwana.",
-              "ref_sw": "Zaburi 31:16",
-              "en": "Save me in thy mercy.",
-              "ref_en": "Psalm 31:16"
+              "sw": "Mtu yeyote anayetaka kuwa wa kwanza kwenu na awe mtumwa wenu; kama vile Mwana wa Adamu asivyokuja kutumikiwa, bali kutumikia.",
+              "ref_sw": "Mathayo 20:27-28",
+              "en": "He that will be first among you, shall be your servant. Even as the Son of man is not come to be ministered unto, but to minister.",
+              "ref_en": "Matthew 20:27-28"
             }
           },
           "II": {
@@ -3906,10 +3906,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2255/jumatano-machi-16-2022",
             "title": "Jumatano ya 2 ya Kwaresima",
             "verse": {
-              "sw": "Uniokoe kwa ajili ya fadhili zako, Ee Bwana.",
-              "ref_sw": "Zaburi 31:16",
-              "en": "Save me in thy mercy.",
-              "ref_en": "Psalm 31:16"
+              "sw": "Mtu yeyote anayetaka kuwa wa kwanza kwenu na awe mtumwa wenu; kama vile Mwana wa Adamu asivyokuja kutumikiwa, bali kutumikia.",
+              "ref_sw": "Mathayo 20:27-28",
+              "en": "He that will be first among you, shall be your servant. Even as the Son of man is not come to be ministered unto, but to minister.",
+              "ref_en": "Matthew 20:27-28"
             }
           }
         },
@@ -3940,10 +3940,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2617/alhamisi-machi-09-2023",
             "title": "Alhamisi ya 2 ya Kwaresima",
             "verse": {
-              "sw": "Heri aliyemfanya Bwana kuwa tumaini lake.",
-              "ref_sw": "Zaburi 40:4",
-              "en": "Blessed is the man whose trust is in the name of the Lord.",
-              "ref_en": "Psalm 40:4"
+              "sw": "Amebarikiwa mtu yule anayemtegemea Bwana, ambaye Bwana ni tumaini lake.",
+              "ref_sw": "Yeremia 17:7",
+              "en": "Blessed be the man that trusteth in the Lord, and the Lord shall be his confidence.",
+              "ref_en": "Jeremiah 17:7"
             }
           },
           "II": {
@@ -3972,10 +3972,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2256/alhamisi-machi-17-2022",
             "title": "Alhamisi ya 2 ya Kwaresima",
             "verse": {
-              "sw": "Heri aliyemfanya Bwana kuwa tumaini lake.",
-              "ref_sw": "Zaburi 40:4",
-              "en": "Blessed is the man whose trust is in the name of the Lord.",
-              "ref_en": "Psalm 40:4"
+              "sw": "Amebarikiwa mtu yule anayemtegemea Bwana, ambaye Bwana ni tumaini lake.",
+              "ref_sw": "Yeremia 17:7",
+              "en": "Blessed be the man that trusteth in the Lord, and the Lord shall be his confidence.",
+              "ref_en": "Jeremiah 17:7"
             }
           }
         },
@@ -4006,10 +4006,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2618/ijumaa-machi-10-2023",
             "title": "Ijumaa ya 2 ya Kwaresima",
             "verse": {
-              "sw": "Zikumbukeni ajabu zake Bwana alizozifanya.",
-              "ref_sw": "Zaburi 105:5",
-              "en": "Remember his marvellous works which he hath done.",
-              "ref_en": "Psalm 105:5"
+              "sw": "Jiwe walilolikataa waashi, hilo limekuwa jiwe kuu la pembeni.",
+              "ref_sw": "Mathayo 21:42",
+              "en": "The stone which the builders rejected, the same is become the head of the corner.",
+              "ref_en": "Matthew 21:42"
             }
           },
           "II": {
@@ -4038,10 +4038,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2257/ijumaa-machi-18-2022",
             "title": "Ijumaa ya 2 ya Kwaresima",
             "verse": {
-              "sw": "Zikumbukeni ajabu zake Bwana alizozifanya.",
-              "ref_sw": "Zaburi 105:5",
-              "en": "Remember his marvellous works which he hath done.",
-              "ref_en": "Psalm 105:5"
+              "sw": "Jiwe walilolikataa waashi, hilo limekuwa jiwe kuu la pembeni.",
+              "ref_sw": "Mathayo 21:42",
+              "en": "The stone which the builders rejected, the same is become the head of the corner.",
+              "ref_en": "Matthew 21:42"
             }
           }
         },
@@ -4072,10 +4072,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2619/jumamosi-machi-11-2023",
             "title": "Jumamosi ya 2 ya Kwaresima",
             "verse": {
-              "sw": "Bwana amejaa huruma na neema.",
-              "ref_sw": "Zaburi 103:8",
-              "en": "The Lord is compassionate and merciful: longsuffering and plenteous in mercy.",
-              "ref_en": "Psalm 103:8"
+              "sw": "Kama mashariki ilivyo mbali na magharibi, ndivyo alivyoweka dhambi zetu mbali nasi.",
+              "ref_sw": "Zaburi 103:12",
+              "en": "As far as the east is from the west, so far hath he removed our iniquities from us.",
+              "ref_en": "Psalm 103:12"
             }
           },
           "II": {
@@ -4104,10 +4104,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2980/jumamosi-machi-02-2024",
             "title": "Jumamosi ya 2 ya Kwaresima",
             "verse": {
-              "sw": "Bwana amejaa huruma na neema.",
-              "ref_sw": "Zaburi 103:8",
-              "en": "The Lord is compassionate and merciful: longsuffering and plenteous in mercy.",
-              "ref_en": "Psalm 103:8"
+              "sw": "Kama mashariki ilivyo mbali na magharibi, ndivyo alivyoweka dhambi zetu mbali nasi.",
+              "ref_sw": "Zaburi 103:12",
+              "en": "As far as the east is from the west, so far hath he removed our iniquities from us.",
+              "ref_en": "Psalm 103:12"
             }
           }
         },
@@ -4143,10 +4143,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2613/jumapili-machi-05-2023",
             "title": "Dominika ya 2 ya Kwaresima",
             "verse": {
-              "sw": "Ee Bwana, fadhili zako zikae nasi, kama vile tulivyokungoja Wewe.",
-              "ref_sw": "Zaburi 33:22",
-              "en": "Let thy mercy, O Lord, be upon us, as we have hoped in thee.",
-              "ref_en": "Psalm 33:22"
+              "sw": "Huyu ni Mwanangu, mpendwa wangu, ninayependezwa naye; msikieni yeye.",
+              "ref_sw": "Mathayo 17:5",
+              "en": "This is my beloved Son, in whom I am well pleased: hear ye him.",
+              "ref_en": "Matthew 17:5"
             }
           },
           "B": {
@@ -4180,10 +4180,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2974/jumapili-februari-25-2024",
             "title": "Dominika ya 2 ya Kwaresima",
             "verse": {
-              "sw": "Nitaenenda mbele za Bwana katika nchi za walio hai.",
-              "ref_sw": "Zaburi 116:9",
-              "en": "I will please the Lord in the land of the living.",
-              "ref_en": "Psalm 116:9"
+              "sw": "Yeye asiyemwachilia Mwana wake mwenyewe, bali alimtoa kwa ajili yetu sisi sote, atakosaje kutukirimia na mambo yote pamoja naye?",
+              "ref_sw": "Warumi 8:32",
+              "en": "He that spared not even his own Son, but delivered him up for us all, how hath he not also, with him, given us all things?",
+              "ref_en": "Romans 8:32"
             }
           },
           "C": {
@@ -4217,7 +4217,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2252/jumapili-machi-13-2022",
             "title": "Dominika ya 2 ya Kwaresima",
             "verse": {
-              "sw": "Bwana ni nuru yangu na wokovu wangu.",
+              "sw": "Bwana ni nuru yangu na wokovu wangu, nimwogope nani?",
               "ref_sw": "Zaburi 27:1",
               "en": "The Lord is my light and my salvation, whom shall I fear?",
               "ref_en": "Psalm 27:1"
@@ -4253,9 +4253,9 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2621/jumatatu-machi-13-2023",
             "title": "Jumatatu ya 3 ya Kwaresima",
             "verse": {
-              "sw": "Nafsi yangu inamwonea kiu Mungu, Mungu aliye hai, Lini nitakapokuja nionekane mbele za Mungu.",
+              "sw": "Nafsi yangu inamwonea kiu Mungu, Mungu aliye hai.",
               "ref_sw": "Zaburi 42:2",
-              "en": "My soul hath thirsted after the strong living God; when shall I come and appear before the face of God?",
+              "en": "My soul hath thirsted after the strong living God.",
               "ref_en": "Psalm 42:2"
             }
           },
@@ -4285,9 +4285,9 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2260/jumatatu-machi-21-2022",
             "title": "Jumatatu ya 3 ya Kwaresima",
             "verse": {
-              "sw": "Nafsi yangu inamwonea kiu Mungu, Mungu aliye hai, Lini nitakapokuja nionekane mbele za Mungu.",
+              "sw": "Nafsi yangu inamwonea kiu Mungu, Mungu aliye hai.",
               "ref_sw": "Zaburi 42:2",
-              "en": "My soul hath thirsted after the strong living God; when shall I come and appear before the face of God?",
+              "en": "My soul hath thirsted after the strong living God.",
               "ref_en": "Psalm 42:2"
             }
           }
@@ -4319,10 +4319,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2622/jumanne-machi-14-2023",
             "title": "Jumanne ya 3 ya Kwaresima",
             "verse": {
-              "sw": "Ee Bwana, kumbuka rehema zako na fadhili zako.",
-              "ref_sw": "Zaburi 25:6",
-              "en": "According to thy mercy remember thou me.",
-              "ref_en": "Psalm 25:7"
+              "sw": "Nawe pia haikukupasa kumrehemu mjoli wako, kama mimi nilivyokurehemu wewe?",
+              "ref_sw": "Mathayo 18:33",
+              "en": "Shouldst not thou then have had compassion also on thy fellow servant, even as I had compassion on thee?",
+              "ref_en": "Matthew 18:33"
             }
           },
           "II": {
@@ -4351,10 +4351,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2261/jumanne-machi-22-2022",
             "title": "Jumanne ya 3 ya Kwaresima",
             "verse": {
-              "sw": "Ee Bwana, kumbuka rehema zako na fadhili zako.",
-              "ref_sw": "Zaburi 25:6",
-              "en": "According to thy mercy remember thou me.",
-              "ref_en": "Psalm 25:7"
+              "sw": "Nawe pia haikukupasa kumrehemu mjoli wako, kama mimi nilivyokurehemu wewe?",
+              "ref_sw": "Mathayo 18:33",
+              "en": "Shouldst not thou then have had compassion also on thy fellow servant, even as I had compassion on thee?",
+              "ref_en": "Matthew 18:33"
             }
           }
         },
@@ -4385,10 +4385,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2623/jumatano-machi-15-2023",
             "title": "Jumatano ya 3 ya Kwaresima",
             "verse": {
-              "sw": "Msifu Bwana, Ee Yerusalemu.",
-              "ref_sw": "Zaburi 147:12",
-              "en": "Praise the Lord, O Jerusalem: praise thy God, O Sion.",
-              "ref_en": "Psalm 147:12"
+              "sw": "Msidhani kuwa nalikuja kuitangua torati au manabii; la, sikuja kutangua, bali kutimiliza.",
+              "ref_sw": "Mathayo 5:17",
+              "en": "Do not think that I am come to destroy the law, or the prophets. I am not come to destroy, but to fulfill.",
+              "ref_en": "Matthew 5:17"
             }
           },
           "II": {
@@ -4417,10 +4417,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2262/jumatano-machi-23-2022",
             "title": "Jumatano ya 3 ya Kwaresima",
             "verse": {
-              "sw": "Msifu Bwana, Ee Yerusalemu.",
-              "ref_sw": "Zaburi 147:12",
-              "en": "Praise the Lord, O Jerusalem: praise thy God, O Sion.",
-              "ref_en": "Psalm 147:12"
+              "sw": "Msidhani kuwa nalikuja kuitangua torati au manabii; la, sikuja kutangua, bali kutimiliza.",
+              "ref_sw": "Mathayo 5:17",
+              "en": "Do not think that I am come to destroy the law, or the prophets. I am not come to destroy, but to fulfill.",
+              "ref_en": "Matthew 5:17"
             }
           }
         },
@@ -4451,10 +4451,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2624/alhamisi-machi-16-2023",
             "title": "Alhamisi ya 3 ya Kwaresima",
             "verse": {
-              "sw": "Ingekuwa heri leo msikie sauti yake! Msifanye migumu mioyo yenu.",
-              "ref_sw": "Zaburi 95:7",
-              "en": "Today if you shall hear his voice, harden not your hearts.",
-              "ref_en": "Psalm 95:7"
+              "sw": "Sikilizeni sauti yangu, nami nitakuwa Mungu wenu, nanyi mtakuwa watu wangu.",
+              "ref_sw": "Yeremia 7:23",
+              "en": "Hearken to my voice, and I will be your God, and you shall be my people.",
+              "ref_en": "Jeremiah 7:23"
             }
           },
           "II": {
@@ -4483,10 +4483,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2263/alhamisi-machi-24-2022",
             "title": "Alhamisi ya 3 ya Kwaresima",
             "verse": {
-              "sw": "Ingekuwa heri leo msikie sauti yake! Msifanye migumu mioyo yenu.",
-              "ref_sw": "Zaburi 95:7",
-              "en": "Today if you shall hear his voice, harden not your hearts.",
-              "ref_en": "Psalm 95:7"
+              "sw": "Sikilizeni sauti yangu, nami nitakuwa Mungu wenu, nanyi mtakuwa watu wangu.",
+              "ref_sw": "Yeremia 7:23",
+              "en": "Hearken to my voice, and I will be your God, and you shall be my people.",
+              "ref_en": "Jeremiah 7:23"
             }
           }
         },
@@ -4517,10 +4517,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2625/ijumaa-machi-17-2023",
             "title": "Ijumaa ya 3 ya Kwaresima",
             "verse": {
-              "sw": "Mimi ndimi Bwana Mungu wako, Sikiliza sauti yangu.",
-              "ref_sw": "Zaburi 81:10",
-              "en": "For I am the Lord thy God, who brought thee out of the land of Egypt.",
-              "ref_en": "Psalm 81:10"
+              "sw": "Mpende Bwana Mungu wako kwa moyo wako wote, na kwa roho yako yote, na kwa akili zako zote, na kwa nguvu zako zote.",
+              "ref_sw": "Marko 12:30",
+              "en": "Thou shalt love the Lord thy God, with thy whole heart, and with thy whole soul, and with thy whole mind, and with thy whole strength.",
+              "ref_en": "Mark 12:30"
             }
           },
           "II": {
@@ -4549,10 +4549,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2986/ijumaa-machi-08-2024",
             "title": "Ijumaa ya 3 ya Kwaresima",
             "verse": {
-              "sw": "Mimi ndimi Bwana Mungu wako, Sikiliza sauti yangu.",
-              "ref_sw": "Zaburi 81:10",
-              "en": "For I am the Lord thy God, who brought thee out of the land of Egypt.",
-              "ref_en": "Psalm 81:10"
+              "sw": "Mpende Bwana Mungu wako kwa moyo wako wote, na kwa roho yako yote, na kwa akili zako zote, na kwa nguvu zako zote.",
+              "ref_sw": "Marko 12:30",
+              "en": "Thou shalt love the Lord thy God, with thy whole heart, and with thy whole soul, and with thy whole mind, and with thy whole strength.",
+              "ref_en": "Mark 12:30"
             }
           }
         },
@@ -4583,10 +4583,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2626/jumamosi-machi-18-2023",
             "title": "Jumamosi ya 3 ya Kwaresima",
             "verse": {
-              "sw": "Ninavyotaka ni fadhili, na si sadaka.",
-              "ref_sw": "Hosea 6:6",
-              "en": "For I desired mercy, and not sacrifice.",
-              "ref_en": "Hosea 6:6"
+              "sw": "Dhabihu za Mungu ni roho iliyovunjika; moyo uliovunjika na kupondeka, Ee Mungu, hutaudharau.",
+              "ref_sw": "Zaburi 51:17",
+              "en": "A sacrifice to God is an afflicted spirit: a contrite and humbled heart, O God, thou wilt not despise.",
+              "ref_en": "Psalm 51:17"
             }
           },
           "II": {
@@ -4615,10 +4615,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2265/jumamosi-machi-26-2022",
             "title": "Jumamosi ya 3 ya Kwaresima",
             "verse": {
-              "sw": "Ninavyotaka ni fadhili, na si sadaka.",
-              "ref_sw": "Hosea 6:6",
-              "en": "For I desired mercy, and not sacrifice.",
-              "ref_en": "Hosea 6:6"
+              "sw": "Dhabihu za Mungu ni roho iliyovunjika; moyo uliovunjika na kupondeka, Ee Mungu, hutaudharau.",
+              "ref_sw": "Zaburi 51:17",
+              "en": "A sacrifice to God is an afflicted spirit: a contrite and humbled heart, O God, thou wilt not despise.",
+              "ref_en": "Psalm 51:17"
             }
           }
         },
@@ -4654,10 +4654,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2620/jumapili-machi-12-2023",
             "title": "Dominika ya 3 ya Kwaresima",
             "verse": {
-              "sw": "Ingekuwa heri leo msikie sauti yake! Msifanye migumu mioyo yenu.",
-              "ref_sw": "Zaburi 95:7",
-              "en": "Today if you shall hear his voice, harden not your hearts.",
-              "ref_en": "Psalm 95:7"
+              "sw": "Ye yote atakayekunywa maji yale nitakayompa mimi hataona kiu milele.",
+              "ref_sw": "Yohane 4:14",
+              "en": "He that shall drink of the water that I will give him, shall not thirst for ever.",
+              "ref_en": "John 4:14"
             }
           },
           "B": {
@@ -4691,10 +4691,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2981/jumapili-machi-03-2024",
             "title": "Dominika ya 3 ya Kwaresima",
             "verse": {
-              "sw": "Wewe, Bwana, ndiwe Mtakatifu wa Mungu.",
-              "ref_sw": "Yohane 6:69",
-              "en": "We have believed and have known, that thou art the Christ, the Son of God.",
-              "ref_en": "John 6:69"
+              "sw": "Amri ya Bwana ni safi, huyatia macho nuru.",
+              "ref_sw": "Zaburi 19:8",
+              "en": "The commandment of the Lord is lightsome, enlightening the eyes.",
+              "ref_en": "Psalm 19:8"
             }
           },
           "C": {
@@ -4728,10 +4728,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2259/jumapili-machi-20-2022",
             "title": "Dominika ya 3 ya Kwaresima",
             "verse": {
-              "sw": "Bwana amejaa huruma na neema.",
-              "ref_sw": "Zaburi 103:8",
-              "en": "The Lord is compassionate and merciful: longsuffering and plenteous in mercy.",
-              "ref_en": "Psalm 103:8"
+              "sw": "Anayejidhania kuwa amesimama na aangalie asianguke.",
+              "ref_sw": "1 Wakorintho 10:12",
+              "en": "He that thinketh himself to stand, let him take heed lest he fall.",
+              "ref_en": "1 Corinthians 10:12"
             }
           }
         }
@@ -4764,10 +4764,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3375/jumatatu-machi-31-2025",
             "title": "Jumatatu ya 4 ya Kwaresima",
             "verse": {
-              "sw": "Nitakutukuza, Ee Bwana, kwa maana umeniinua.",
-              "ref_sw": "Zaburi 30:1",
-              "en": "I will extol thee, O Lord, for thou hast upheld me.",
-              "ref_en": "Psalm 30:1"
+              "sw": "Huenda kilio huja kukaa usiku, lakini asubuhi huwa furaha.",
+              "ref_sw": "Zaburi 30:5",
+              "en": "In the evening weeping shall have place, and in the morning gladness.",
+              "ref_en": "Psalm 30:5"
             }
           },
           "II": {
@@ -4796,10 +4796,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2267/jumatatu-machi-28-2022",
             "title": "Jumatatu ya 4 ya Kwaresima",
             "verse": {
-              "sw": "Nitakutukuza, Ee Bwana, kwa maana umeniinua.",
-              "ref_sw": "Zaburi 30:1",
-              "en": "I will extol thee, O Lord, for thou hast upheld me.",
-              "ref_en": "Psalm 30:1"
+              "sw": "Huenda kilio huja kukaa usiku, lakini asubuhi huwa furaha.",
+              "ref_sw": "Zaburi 30:5",
+              "en": "In the evening weeping shall have place, and in the morning gladness.",
+              "ref_en": "Psalm 30:5"
             }
           }
         },
@@ -4830,10 +4830,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2629/jumanne-machi-21-2023",
             "title": "Jumanne ya 4 ya Kwaresima",
             "verse": {
-              "sw": "Bwana wa majeshi yu pamoja nasi, Mungu wa Yakobo ni ngome yetu.",
-              "ref_sw": "Zaburi 46:7",
-              "en": "The Lord of armies is with us: the God of Jacob is our protector.",
-              "ref_en": "Psalm 46:7"
+              "sw": "Angalia, umekuwa mzima; usitende dhambi tena.",
+              "ref_sw": "Yohane 5:14",
+              "en": "Behold thou art made whole: sin no more.",
+              "ref_en": "John 5:14"
             }
           },
           "II": {
@@ -4862,10 +4862,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2268/jumanne-machi-29-2022",
             "title": "Jumanne ya 4 ya Kwaresima",
             "verse": {
-              "sw": "Bwana wa majeshi yu pamoja nasi, Mungu wa Yakobo ni ngome yetu.",
-              "ref_sw": "Zaburi 46:7",
-              "en": "The Lord of armies is with us: the God of Jacob is our protector.",
-              "ref_en": "Psalm 46:7"
+              "sw": "Angalia, umekuwa mzima; usitende dhambi tena.",
+              "ref_sw": "Yohane 5:14",
+              "en": "Behold thou art made whole: sin no more.",
+              "ref_en": "John 5:14"
             }
           }
         },
@@ -4896,10 +4896,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2630/jumatano-machi-22-2023",
             "title": "Jumatano ya 4 ya Kwaresima",
             "verse": {
-              "sw": "Bwana ana fadhili, ni mwingi wa huruma.",
-              "ref_sw": "Zaburi 145:8",
-              "en": "The Lord is gracious and merciful: patient and plenteous in mercy.",
-              "ref_en": "Psalm 145:8"
+              "sw": "Mwanamke aweza kumsahau mtoto wake anyonyaye, hata asimhurumie mwana wa tumbo lake? Naam, hawa waweza kusahau, lakini mimi sitakusahau wewe.",
+              "ref_sw": "Isaya 49:15",
+              "en": "Can a woman forget her infant, so as not to have pity on the son of her womb? and if she should forget, yet will not I forget thee.",
+              "ref_en": "Isaiah 49:15"
             }
           },
           "II": {
@@ -4928,10 +4928,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2269/jumatano-machi-30-2022",
             "title": "Jumatano ya 4 ya Kwaresima",
             "verse": {
-              "sw": "Bwana ana fadhili, ni mwingi wa huruma.",
-              "ref_sw": "Zaburi 145:8",
-              "en": "The Lord is gracious and merciful: patient and plenteous in mercy.",
-              "ref_en": "Psalm 145:8"
+              "sw": "Mwanamke aweza kumsahau mtoto wake anyonyaye, hata asimhurumie mwana wa tumbo lake? Naam, hawa waweza kusahau, lakini mimi sitakusahau wewe.",
+              "ref_sw": "Isaya 49:15",
+              "en": "Can a woman forget her infant, so as not to have pity on the son of her womb? and if she should forget, yet will not I forget thee.",
+              "ref_en": "Isaiah 49:15"
             }
           }
         },
@@ -4964,7 +4964,7 @@ const LITURGICAL_DATA = {
             "verse": {
               "sw": "Ee Bwana unikumbuke mimi, kwa kibali uliyonayo kwa watu wako.",
               "ref_sw": "Zaburi 106:4",
-              "en": "Remember us, O Lord, in the favour of thy people: visit us with thy salvation.",
+              "en": "Remember us, O Lord, in the favour of thy people.",
               "ref_en": "Psalm 106:4"
             }
           },
@@ -4996,7 +4996,7 @@ const LITURGICAL_DATA = {
             "verse": {
               "sw": "Ee Bwana unikumbuke mimi, kwa kibali uliyonayo kwa watu wako.",
               "ref_sw": "Zaburi 106:4",
-              "en": "Remember us, O Lord, in the favour of thy people: visit us with thy salvation.",
+              "en": "Remember us, O Lord, in the favour of thy people.",
               "ref_en": "Psalm 106:4"
             }
           }
@@ -5028,10 +5028,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2632/ijumaa-machi-24-2023",
             "title": "Ijumaa ya 4 ya Kwaresima",
             "verse": {
-              "sw": "Bwana yu karibu nao waliovunjika moyo.",
-              "ref_sw": "Zaburi 34:18",
-              "en": "The Lord is nigh unto them that are of a contrite heart: and he will save the humble of spirit.",
-              "ref_en": "Psalm 34:18"
+              "sw": "Mateso ya mwenye haki ni mengi, lakini Bwana humponya nayo yote.",
+              "ref_sw": "Zaburi 34:19",
+              "en": "Many are the afflictions of the just; but out of them all will the Lord deliver them.",
+              "ref_en": "Psalm 34:19"
             }
           },
           "II": {
@@ -5060,10 +5060,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2271/ijumaa-aprili-01-2022",
             "title": "Ijumaa ya 4 ya Kwaresima",
             "verse": {
-              "sw": "Bwana yu karibu nao waliovunjika moyo.",
-              "ref_sw": "Zaburi 34:18",
-              "en": "The Lord is nigh unto them that are of a contrite heart: and he will save the humble of spirit.",
-              "ref_en": "Psalm 34:18"
+              "sw": "Mateso ya mwenye haki ni mengi, lakini Bwana humponya nayo yote.",
+              "ref_sw": "Zaburi 34:19",
+              "en": "Many are the afflictions of the just; but out of them all will the Lord deliver them.",
+              "ref_en": "Psalm 34:19"
             }
           }
         },
@@ -5094,7 +5094,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3380/jumamosi-aprili-05-2025",
             "title": "Jumamosi ya 4 ya Kwaresima",
             "verse": {
-              "sw": "Bwana, Mungu wangu, nimekukimbilia Wewe.",
+              "sw": "Bwana, Mungu wangu, nimekukimbilia Wewe, uniokoe na wote wanaonifuatia, uniponye.",
               "ref_sw": "Zaburi 7:1",
               "en": "O Lord my God, in thee have I put my trust: save me from all them that persecute me, and deliver me.",
               "ref_en": "Psalm 7:1"
@@ -5126,7 +5126,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2272/jumamosi-aprili-02-2022",
             "title": "Jumamosi ya 4 ya Kwaresima",
             "verse": {
-              "sw": "Bwana, Mungu wangu, nimekukimbilia Wewe.",
+              "sw": "Bwana, Mungu wangu, nimekukimbilia Wewe, uniokoe na wote wanaonifuatia, uniponye.",
               "ref_sw": "Zaburi 7:1",
               "en": "O Lord my God, in thee have I put my trust: save me from all them that persecute me, and deliver me.",
               "ref_en": "Psalm 7:1"
@@ -5165,10 +5165,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2627/jumapili-machi-19-2023",
             "title": "Dominika ya 4 ya Kwaresima",
             "verse": {
-              "sw": "Bwana ndiye mchungaji wangu, Sitapungukiwa na kitu.",
-              "ref_sw": "Zaburi 23:1",
-              "en": "The Lord ruleth me: and I shall want nothing.",
-              "ref_en": "Psalm 23:1"
+              "sw": "Zamani ninyi mlikuwa giza, bali sasa mmekuwa nuru katika Bwana; enendeni kama watoto wa nuru.",
+              "ref_sw": "Waefeso 5:8",
+              "en": "You were heretofore darkness, but now light in the Lord. Walk then as children of the light.",
+              "ref_en": "Ephesians 5:8"
             }
           },
           "B": {
@@ -5202,10 +5202,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2988/jumapili-machi-10-2024",
             "title": "Dominika ya 4 ya Kwaresima",
             "verse": {
-              "sw": "Ulimi wangu na ugandamane Na kaakaa la kinywa changu, nisipokukumbuka.",
-              "ref_sw": "Zaburi 137:6",
-              "en": "Let my tongue cleave to my jaws, if I do not remember thee.",
-              "ref_en": "Psalm 137:6"
+              "sw": "Jinsi hii Mungu aliupenda ulimwengu, hata akamtoa Mwanawe pekee, ili kila mtu amwaminiye asipotee, bali awe na uzima wa milele.",
+              "ref_sw": "Yohane 3:16",
+              "en": "God so loved the world, as to give his only begotten Son; that whosoever believeth in him, may not perish, but may have life everlasting.",
+              "ref_en": "John 3:16"
             }
           },
           "C": {
@@ -5239,10 +5239,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2266/jumapili-machi-27-2022",
             "title": "Dominika ya 4 ya Kwaresima",
             "verse": {
-              "sw": "Onjeni mwone ya kuwa Bwana yu mwema.",
-              "ref_sw": "Zaburi 34:8",
-              "en": "O taste, and see that the Lord is sweet.",
-              "ref_en": "Psalm 34:8"
+              "sw": "Twawaomba ninyi kwa ajili ya Kristo mpatanishwe na Mungu.",
+              "ref_sw": "2 Wakorintho 5:20",
+              "en": "For Christ, we beseech you, be reconciled to God.",
+              "ref_en": "2 Corinthians 5:20"
             }
           }
         }
@@ -5275,10 +5275,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2635/jumatatu-machi-27-2023",
             "title": "Jumatatu ya 5 ya Kwaresima",
             "verse": {
-              "sw": "Nijapopita katika bonde la uvuli wa mauti, Sitaogopa mabaya; Kwa maana Wewe upo pamoja nami.",
-              "ref_sw": "Zaburi 23:4",
-              "en": "For though I should walk in the midst of the shadow of death, I will fear no evils, for thou art with me.",
-              "ref_en": "Psalm 23:4"
+              "sw": "Wala mimi sikuhukumu. Enenda zako; wala usitende dhambi tena.",
+              "ref_sw": "Yohane 8:11",
+              "en": "Neither will I condemn thee. Go, and now sin no more.",
+              "ref_en": "John 8:11"
             }
           },
           "II": {
@@ -5307,10 +5307,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2274/jumatatu-aprili-04-2022",
             "title": "Jumatatu ya 5 ya Kwaresima",
             "verse": {
-              "sw": "Nijapopita katika bonde la uvuli wa mauti, Sitaogopa mabaya; Kwa maana Wewe upo pamoja nami.",
-              "ref_sw": "Zaburi 23:4",
-              "en": "For though I should walk in the midst of the shadow of death, I will fear no evils, for thou art with me.",
-              "ref_en": "Psalm 23:4"
+              "sw": "Wala mimi sikuhukumu. Enenda zako; wala usitende dhambi tena.",
+              "ref_sw": "Yohane 8:11",
+              "en": "Neither will I condemn thee. Go, and now sin no more.",
+              "ref_en": "John 8:11"
             }
           }
         },
@@ -5341,10 +5341,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2636/jumanne-machi-28-2023",
             "title": "Jumanne ya 5 ya Kwaresima",
             "verse": {
-              "sw": "Ee Bwana, usikie kuomba kwangu, kilio changu kikufikie.",
-              "ref_sw": "Zaburi 102:1",
-              "en": "Hear, O Lord, my prayer: and let my cry come to thee.",
-              "ref_en": "Psalm 102:1"
+              "sw": "Mtakapokuwa mmekwisha kumwinua Mwana wa Adamu, ndipo mtakapofahamu ya kuwa mimi ndiye.",
+              "ref_sw": "Yohane 8:28",
+              "en": "When you shall have lifted up the Son of man, then shall you know, that I am he.",
+              "ref_en": "John 8:28"
             }
           },
           "II": {
@@ -5373,10 +5373,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2275/jumanne-aprili-05-2022",
             "title": "Jumanne ya 5 ya Kwaresima",
             "verse": {
-              "sw": "Ee Bwana, usikie kuomba kwangu, kilio changu kikufikie.",
-              "ref_sw": "Zaburi 102:1",
-              "en": "Hear, O Lord, my prayer: and let my cry come to thee.",
-              "ref_en": "Psalm 102:1"
+              "sw": "Mtakapokuwa mmekwisha kumwinua Mwana wa Adamu, ndipo mtakapofahamu ya kuwa mimi ndiye.",
+              "ref_sw": "Yohane 8:28",
+              "en": "When you shall have lifted up the Son of man, then shall you know, that I am he.",
+              "ref_en": "John 8:28"
             }
           }
         },
@@ -5407,10 +5407,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2637/jumatano-machi-29-2023",
             "title": "Jumatano ya 5 ya Kwaresima",
             "verse": {
-              "sw": "Wastahili kusifiwa na kutukuzwa milele.",
-              "ref_sw": "Danieli 3:52",
-              "en": "Blessed art thou, O Lord the God of our fathers: and worthy to be praised, and glorified, and exalted above all for ever.",
-              "ref_en": "Daniel 3:52"
+              "sw": "Mkikaa katika neno langu, mmekuwa wanafunzi wangu kweli kweli; tena mtaifahamu kweli, nayo hiyo kweli itawaweka huru.",
+              "ref_sw": "Yohane 8:31-32",
+              "en": "If you continue in my word, you shall be my disciples indeed. And you shall know the truth, and the truth shall make you free.",
+              "ref_en": "John 8:31-32"
             }
           },
           "II": {
@@ -5439,10 +5439,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2276/jumatano-aprili-06-2022",
             "title": "Jumatano ya 5 ya Kwaresima",
             "verse": {
-              "sw": "Wastahili kusifiwa na kutukuzwa milele.",
-              "ref_sw": "Danieli 3:52",
-              "en": "Blessed art thou, O Lord the God of our fathers: and worthy to be praised, and glorified, and exalted above all for ever.",
-              "ref_en": "Daniel 3:52"
+              "sw": "Mkikaa katika neno langu, mmekuwa wanafunzi wangu kweli kweli; tena mtaifahamu kweli, nayo hiyo kweli itawaweka huru.",
+              "ref_sw": "Yohane 8:31-32",
+              "en": "If you continue in my word, you shall be my disciples indeed. And you shall know the truth, and the truth shall make you free.",
+              "ref_en": "John 8:31-32"
             }
           }
         },
@@ -5473,10 +5473,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2638/alhamisi-machi-30-2023",
             "title": "Alhamisi ya 5 ya Kwaresima",
             "verse": {
-              "sw": "Analikumbuka agano lake milele.",
-              "ref_sw": "Zaburi 105:8",
-              "en": "He hath remembered his covenant for ever.",
-              "ref_en": "Psalm 105:8"
+              "sw": "Mtu akilishika neno langu, hataona mauti milele.",
+              "ref_sw": "Yohane 8:51",
+              "en": "If any man keep my word, he shall not see death for ever.",
+              "ref_en": "John 8:51"
             }
           },
           "II": {
@@ -5505,10 +5505,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2277/alhamisi-aprili-07-2022",
             "title": "Alhamisi ya 5 ya Kwaresima",
             "verse": {
-              "sw": "Analikumbuka agano lake milele.",
-              "ref_sw": "Zaburi 105:8",
-              "en": "He hath remembered his covenant for ever.",
-              "ref_en": "Psalm 105:8"
+              "sw": "Mtu akilishika neno langu, hataona mauti milele.",
+              "ref_sw": "Yohane 8:51",
+              "en": "If any man keep my word, he shall not see death for ever.",
+              "ref_en": "John 8:51"
             }
           }
         },
@@ -5539,10 +5539,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2639/ijumaa-machi-31-2023",
             "title": "Ijumaa ya 5 ya Kwaresima",
             "verse": {
-              "sw": "Katika shida yangu nalimwita Bwana, akaisikia sauti yangu.",
-              "ref_sw": "Zaburi 18:6",
-              "en": "In my affliction I called upon the Lord.",
-              "ref_en": "Psalm 18:6"
+              "sw": "Bwana yu pamoja nami, mfano wa shujaa mwenye kutisha.",
+              "ref_sw": "Yeremia 20:11",
+              "en": "The Lord is with me as a strong warrior.",
+              "ref_en": "Jeremiah 20:11"
             }
           },
           "II": {
@@ -5571,10 +5571,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2278/ijumaa-aprili-08-2022",
             "title": "Ijumaa ya 5 ya Kwaresima",
             "verse": {
-              "sw": "Katika shida yangu nalimwita Bwana, akaisikia sauti yangu.",
-              "ref_sw": "Zaburi 18:6",
-              "en": "In my affliction I called upon the Lord.",
-              "ref_en": "Psalm 18:6"
+              "sw": "Bwana yu pamoja nami, mfano wa shujaa mwenye kutisha.",
+              "ref_sw": "Yeremia 20:11",
+              "en": "The Lord is with me as a strong warrior.",
+              "ref_en": "Jeremiah 20:11"
             }
           }
         },
@@ -5605,7 +5605,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2640/jumamosi-aprili-01-2023",
             "title": "Jumamosi ya 5 ya Kwaresima",
             "verse": {
-              "sw": "Bwana anatulinda kama mchungaji alindavyo kundi lake.",
+              "sw": "Aliyemtawanya Israeli atamkusanya, na kumlinda kama mchungaji alindavyo kundi lake.",
               "ref_sw": "Yeremia 31:10",
               "en": "He that scattered Israel will gather him: and he will keep him as the shepherd doth his flock.",
               "ref_en": "Jeremiah 31:10"
@@ -5637,7 +5637,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2279/jumamosi-aprili-09-2022",
             "title": "Jumamosi ya 5 ya Kwaresima",
             "verse": {
-              "sw": "Bwana anatulinda kama mchungaji alindavyo kundi lake.",
+              "sw": "Aliyemtawanya Israeli atamkusanya, na kumlinda kama mchungaji alindavyo kundi lake.",
               "ref_sw": "Yeremia 31:10",
               "en": "He that scattered Israel will gather him: and he will keep him as the shepherd doth his flock.",
               "ref_en": "Jeremiah 31:10"
@@ -5676,10 +5676,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2634/jumapili-machi-26-2023",
             "title": "Dominika ya 5 ya Kwaresima",
             "verse": {
-              "sw": "Kwa Bwana kuna fadhili, Na kwake kuna ukombozi mwingi.",
-              "ref_sw": "Zaburi 130:7",
-              "en": "Because with the Lord there is mercy: and with him plentiful redemption.",
-              "ref_en": "Psalm 130:7"
+              "sw": "Mimi ndimi huo ufufuo, na uzima. Yeye aniaminiye mimi, ajapokufa, atakuwa anaishi.",
+              "ref_sw": "Yohane 11:25",
+              "en": "I am the resurrection and the life: he that believeth in me, although he be dead, shall live.",
+              "ref_en": "John 11:25"
             }
           },
           "B": {
@@ -5713,10 +5713,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2995/jumapili-machi-17-2024",
             "title": "Dominika ya 5 ya Kwaresima",
             "verse": {
-              "sw": "Ee Mungu, uniumbie moyo safi.",
-              "ref_sw": "Zaburi 51:10",
-              "en": "Create a clean heart in me, O God: and renew a right spirit within my bowels.",
-              "ref_en": "Psalm 51:10"
+              "sw": "Chembe ya ngano isipoanguka katika nchi, ikafa, hukaa hali iyo hiyo peke yake; bali ikifa, hutoa mazao mengi.",
+              "ref_sw": "Yohane 12:24",
+              "en": "Unless the grain of wheat falling into the ground die, itself remaineth alone. But if it die, it bringeth forth much fruit.",
+              "ref_en": "John 12:24"
             }
           },
           "C": {
@@ -5750,10 +5750,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2273/jumapili-aprili-03-2022",
             "title": "Dominika ya 5 ya Kwaresima",
             "verse": {
-              "sw": "Bwana alitutendea mambo makuu, Tulikuwa tukifurahi.",
-              "ref_sw": "Zaburi 126:3",
-              "en": "The Lord hath done great things for us: we are become joyful.",
-              "ref_en": "Psalm 126:3"
+              "sw": "Msiyakumbuke mambo ya kwanza, wala msiyatafakari mambo ya zamani. Tazama, nitatenda neno jipya.",
+              "ref_sw": "Isaya 43:18-19",
+              "en": "Remember not former things, and look not on things of old. Behold I do new things.",
+              "ref_en": "Isaiah 43:18-19"
             }
           }
         }
@@ -6278,10 +6278,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2648/jumatatu-aprili-10-2023",
             "title": "Jumatatu ya Oktava ya Pasaka",
             "verse": {
-              "sw": "Mungu unihifadhi mimi, kwa maana nakukimbilia wewe.",
-              "ref_sw": "Zaburi 16:1",
-              "en": "Preserve me, O Lord, for I have put trust in thee.",
-              "ref_en": "Psalm 16:1"
+              "sw": "Yesu huyo Mungu alimfufua, na sisi sote tu mashahidi wake.",
+              "ref_sw": "Matendo 2:32",
+              "en": "This Jesus hath God raised again, whereof all we are witnesses.",
+              "ref_en": "Acts 2:32"
             }
           },
           "II": {
@@ -6310,10 +6310,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2287/jumatatu-aprili-18-2022",
             "title": "Jumatatu ya Pasaka",
             "verse": {
-              "sw": "Mungu unihifadhi mimi, kwa maana nakukimbilia wewe.",
-              "ref_sw": "Zaburi 16:1",
-              "en": "Preserve me, O Lord, for I have put trust in thee.",
-              "ref_en": "Psalm 16:1"
+              "sw": "Yesu huyo Mungu alimfufua, na sisi sote tu mashahidi wake.",
+              "ref_sw": "Matendo 2:32",
+              "en": "This Jesus hath God raised again, whereof all we are witnesses.",
+              "ref_en": "Acts 2:32"
             }
           }
         },
@@ -6344,10 +6344,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2649/jumanne-aprili-11-2023",
             "title": "Jumanne ya Oktava ya Pasaka",
             "verse": {
-              "sw": "Nchi imejaa fadhili za Bwana.",
-              "ref_sw": "Zaburi 33:5",
-              "en": "The earth is full of the mercy of the Lord.",
-              "ref_en": "Psalm 33:5"
+              "sw": "Ninapaa kwenda kwa Baba yangu naye ni Baba yenu, kwa Mungu wangu naye ni Mungu wenu.",
+              "ref_sw": "Yohane 20:17",
+              "en": "I ascend to my Father and to your Father, to my God and your God.",
+              "ref_en": "John 20:17"
             }
           },
           "II": {
@@ -6376,10 +6376,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2288/jumanne-aprili-19-2022",
             "title": "Jumanne ya Pasaka",
             "verse": {
-              "sw": "Nchi imejaa fadhili za Bwana.",
-              "ref_sw": "Zaburi 33:5",
-              "en": "The earth is full of the mercy of the Lord.",
-              "ref_en": "Psalm 33:5"
+              "sw": "Ninapaa kwenda kwa Baba yangu naye ni Baba yenu, kwa Mungu wangu naye ni Mungu wenu.",
+              "ref_sw": "Yohane 20:17",
+              "en": "I ascend to my Father and to your Father, to my God and your God.",
+              "ref_en": "John 20:17"
             }
           }
         },
@@ -6405,10 +6405,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2650/jumatano-aprili-12-2023",
             "title": "Jumatano ya Oktava ya Pasaka",
             "verse": {
-              "sw": "Bwana anajaza nchi na fadhili zake.",
-              "ref_sw": "Zaburi 33:5",
-              "en": "The earth is full of the mercy of the Lord.",
-              "ref_en": "Psalm 33:5"
+              "sw": "Bwana amefufuka kweli kweli, naye amemtokea Simoni.",
+              "ref_sw": "Luka 24:34",
+              "en": "The Lord is risen indeed, and hath appeared to Simon.",
+              "ref_en": "Luke 24:34"
             }
           },
           "II": {
@@ -6432,10 +6432,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2289/jumatano-aprili-20-2022",
             "title": "Jumatano ya Pasaka",
             "verse": {
-              "sw": "Bwana anajaza nchi na fadhili zake.",
-              "ref_sw": "Zaburi 33:5",
-              "en": "The earth is full of the mercy of the Lord.",
-              "ref_en": "Psalm 33:5"
+              "sw": "Bwana amefufuka kweli kweli, naye amemtokea Simoni.",
+              "ref_sw": "Luka 24:34",
+              "en": "The Lord is risen indeed, and hath appeared to Simon.",
+              "ref_en": "Luke 24:34"
             }
           }
         },
@@ -6461,10 +6461,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2651/alhamisi-aprili-13-2023",
             "title": "Alhamisi ya Oktava ya Pasaka",
             "verse": {
-              "sw": "Ee, Mungu, Bwana wetu; jinsi lilivyo tukufu jina lako duniani mwote.",
-              "ref_sw": "Zaburi 8:9",
-              "en": "O Lord our Lord, how admirable is thy name in all the earth!",
-              "ref_en": "Psalm 8:9"
+              "sw": "Ndivyo ilivyoandikwa, kwamba Kristo atateswa na kufufuka siku ya tatu.",
+              "ref_sw": "Luka 24:46",
+              "en": "Thus it is written, and thus it behoved Christ to suffer, and to rise again from the dead, the third day.",
+              "ref_en": "Luke 24:46"
             }
           },
           "II": {
@@ -6488,10 +6488,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2291/alhamisi-aprili-21-2022",
             "title": "Alhamisi ya Oktava ya Pasaka",
             "verse": {
-              "sw": "Ee, Mungu, Bwana wetu; jinsi lilivyo tukufu jina lako duniani mwote.",
-              "ref_sw": "Zaburi 8:9",
-              "en": "O Lord our Lord, how admirable is thy name in all the earth!",
-              "ref_en": "Psalm 8:9"
+              "sw": "Ndivyo ilivyoandikwa, kwamba Kristo atateswa na kufufuka siku ya tatu.",
+              "ref_sw": "Luka 24:46",
+              "en": "Thus it is written, and thus it behoved Christ to suffer, and to rise again from the dead, the third day.",
+              "ref_en": "Luke 24:46"
             }
           }
         },
@@ -6517,10 +6517,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2652/ijumaa-aprili-14-2023",
             "title": "Ijumaa ya Oktava ya Pasaka",
             "verse": {
-              "sw": "Jiwe walilolikataa waashi, Limekuwa jiwe kuu la pembeni.",
-              "ref_sw": "Zaburi 118:22",
-              "en": "The stone which the builders rejected; the same is become the head of the corner.",
-              "ref_en": "Psalm 118:22"
+              "sw": "Hakuna wokovu katika mwingine awaye yote, kwa maana hapana jina jingine chini ya mbingu walilopewa wanadamu litupasalo sisi kuokolewa kwalo.",
+              "ref_sw": "Matendo 4:12",
+              "en": "Neither is there salvation in any other. For there is no other name under heaven given to men, whereby we must be saved.",
+              "ref_en": "Acts 4:12"
             }
           },
           "II": {
@@ -6544,10 +6544,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2292/ijumaa-aprili-22-2022",
             "title": "Ijumaa ya Oktava ya Pasaka",
             "verse": {
-              "sw": "Jiwe walilolikataa waashi, Limekuwa jiwe kuu la pembeni.",
-              "ref_sw": "Zaburi 118:22",
-              "en": "The stone which the builders rejected; the same is become the head of the corner.",
-              "ref_en": "Psalm 118:22"
+              "sw": "Hakuna wokovu katika mwingine awaye yote, kwa maana hapana jina jingine chini ya mbingu walilopewa wanadamu litupasalo sisi kuokolewa kwalo.",
+              "ref_sw": "Matendo 4:12",
+              "en": "Neither is there salvation in any other. For there is no other name under heaven given to men, whereby we must be saved.",
+              "ref_en": "Acts 4:12"
             }
           }
         },
@@ -6578,10 +6578,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2653/jumamosi-aprili-15-2023",
             "title": "Jumamosi ya Oktava ya Pasaka",
             "verse": {
-              "sw": "Jiwe walilolikataa waashi, Limekuwa jiwe kuu la pembeni.",
-              "ref_sw": "Zaburi 118:22",
-              "en": "The stone which the builders rejected; the same is become the head of the corner.",
-              "ref_en": "Psalm 118:22"
+              "sw": "Enendeni ulimwenguni mwote, mkaihubiri Injili kwa kila kiumbe.",
+              "ref_sw": "Marko 16:15",
+              "en": "Go ye into the whole world, and preach the gospel to every creature.",
+              "ref_en": "Mark 16:15"
             }
           },
           "II": {
@@ -6610,10 +6610,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2293/jumamosi-aprili-23-2022",
             "title": "Jumamosi ya Oktava ya Pasaka",
             "verse": {
-              "sw": "Jiwe walilolikataa waashi, Limekuwa jiwe kuu la pembeni.",
-              "ref_sw": "Zaburi 118:22",
-              "en": "The stone which the builders rejected; the same is become the head of the corner.",
-              "ref_en": "Psalm 118:22"
+              "sw": "Enendeni ulimwenguni mwote, mkaihubiri Injili kwa kila kiumbe.",
+              "ref_sw": "Marko 16:15",
+              "en": "Go ye into the whole world, and preach the gospel to every creature.",
+              "ref_en": "Mark 16:15"
             }
           }
         }
@@ -6929,10 +6929,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2655/jumatatu-aprili-17-2023",
             "title": "Jumatatu ya 2 ya Pasaka",
             "verse": {
-              "sw": "Heri wale wanaomkimbilia Mungu.",
-              "ref_sw": "Zaburi 2:12",
-              "en": "Blessed are all they that trust in him.",
-              "ref_en": "Psalm 2:12"
+              "sw": "Mtu asipozaliwa kwa maji na kwa Roho, hawezi kuuingia ufalme wa Mungu.",
+              "ref_sw": "Yohane 3:5",
+              "en": "Unless a man be born again of water and the Holy Ghost, he cannot enter into the kingdom of God.",
+              "ref_en": "John 3:5"
             }
           },
           "II": {
@@ -6961,10 +6961,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3754/jumatatu-aprili-13-2026",
             "title": "Jumatatu ya 2 ya Pasaka",
             "verse": {
-              "sw": "Heri wale wanaomkimbilia Mungu.",
-              "ref_sw": "Zaburi 2:12",
-              "en": "Blessed are all they that trust in him.",
-              "ref_en": "Psalm 2:12"
+              "sw": "Ukawajalie watumwa wako kunena neno lako kwa ujasiri wote.",
+              "ref_sw": "Matendo 4:29",
+              "en": "Grant unto thy servants, that with all confidence they may speak thy word.",
+              "ref_en": "Acts 4:29"
             }
           }
         },
@@ -6995,10 +6995,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2656/jumanne-aprili-18-2023",
             "title": "Jumanne ya 2 ya Pasaka",
             "verse": {
-              "sw": "Bwana ametamalaki, amejivika adhama.",
-              "ref_sw": "Zaburi 93:1",
-              "en": "The Lord hath reigned, he is clothed with beauty.",
-              "ref_en": "Psalm 93:1"
+              "sw": "Jamii ya watu walioamini walikuwa na moyo mmoja na roho moja.",
+              "ref_sw": "Matendo 4:32",
+              "en": "The multitude of believers had but one heart and one soul.",
+              "ref_en": "Acts 4:32"
             }
           },
           "II": {
@@ -7027,10 +7027,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2296/jumanne-aprili-26-2022",
             "title": "Jumanne ya 2 ya Pasaka",
             "verse": {
-              "sw": "Bwana ametamalaki, amejivika adhama.",
-              "ref_sw": "Zaburi 93:1",
-              "en": "The Lord hath reigned, he is clothed with beauty.",
-              "ref_en": "Psalm 93:1"
+              "sw": "Jamii ya watu walioamini walikuwa na moyo mmoja na roho moja.",
+              "ref_sw": "Matendo 4:32",
+              "en": "The multitude of believers had but one heart and one soul.",
+              "ref_en": "Acts 4:32"
             }
           }
         },
@@ -7061,10 +7061,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2657/jumatano-aprili-19-2023",
             "title": "Jumatano ya 2 ya Pasaka",
             "verse": {
-              "sw": "Maskini huyu aliita, Bwana akasikia.",
-              "ref_sw": "Zaburi 34:6",
-              "en": "This poor man cried, and the Lord heard him: and saved him out of all his troubles.",
-              "ref_en": "Psalm 34:6"
+              "sw": "Jinsi hii Mungu aliupenda ulimwengu, hata akamtoa Mwanawe pekee, ili kila mtu amwaminiye asipotee, bali awe na uzima wa milele.",
+              "ref_sw": "Yohane 3:16",
+              "en": "God so loved the world, as to give his only begotten Son; that whosoever believeth in him, may not perish, but may have life everlasting.",
+              "ref_en": "John 3:16"
             }
           },
           "II": {
@@ -7093,10 +7093,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2297/jumatano-aprili-27-2022",
             "title": "Jumatano ya 2 ya Pasaka",
             "verse": {
-              "sw": "Maskini huyu aliita, Bwana akasikia.",
-              "ref_sw": "Zaburi 34:6",
-              "en": "This poor man cried, and the Lord heard him: and saved him out of all his troubles.",
-              "ref_en": "Psalm 34:6"
+              "sw": "Jinsi hii Mungu aliupenda ulimwengu, hata akamtoa Mwanawe pekee, ili kila mtu amwaminiye asipotee, bali awe na uzima wa milele.",
+              "ref_sw": "Yohane 3:16",
+              "en": "God so loved the world, as to give his only begotten Son; that whosoever believeth in him, may not perish, but may have life everlasting.",
+              "ref_en": "John 3:16"
             }
           }
         },
@@ -7127,10 +7127,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2658/alhamisi-aprili-20-2023",
             "title": "Alhamisi ya 2 ya Pasaka",
             "verse": {
-              "sw": "Maskini huyu aliita, Bwana akasikia.",
-              "ref_sw": "Zaburi 34:6",
-              "en": "This poor man cried, and the Lord heard him: and saved him out of all his troubles.",
-              "ref_en": "Psalm 34:6"
+              "sw": "Imetupasa kumtii Mungu kuliko wanadamu.",
+              "ref_sw": "Matendo 5:29",
+              "en": "We ought to obey God, rather than men.",
+              "ref_en": "Acts 5:29"
             }
           },
           "II": {
@@ -7159,10 +7159,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2298/alhamisi-aprili-28-2022",
             "title": "Alhamisi ya 2 ya Pasaka",
             "verse": {
-              "sw": "Maskini huyu aliita, Bwana akasikia.",
-              "ref_sw": "Zaburi 34:6",
-              "en": "This poor man cried, and the Lord heard him: and saved him out of all his troubles.",
-              "ref_en": "Psalm 34:6"
+              "sw": "Imetupasa kumtii Mungu kuliko wanadamu.",
+              "ref_sw": "Matendo 5:29",
+              "en": "We ought to obey God, rather than men.",
+              "ref_en": "Acts 5:29"
             }
           }
         },
@@ -7193,10 +7193,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2659/ijumaa-aprili-21-2023",
             "title": "Ijumaa ya 2 ya Pasaka",
             "verse": {
-              "sw": "Neno moja nimelitaka kwa Bwana, Nikae nyumbani mwa Bwana.",
-              "ref_sw": "Zaburi 27:4",
-              "en": "One thing I have asked of the Lord, this will I seek after; that I may dwell in the house of the Lord.",
-              "ref_en": "Psalm 27:4"
+              "sw": "Bwana ni nuru yangu na wokovu wangu, nimwogope nani?",
+              "ref_sw": "Zaburi 27:1",
+              "en": "The Lord is my light and my salvation, whom shall I fear?",
+              "ref_en": "Psalm 27:1"
             }
           },
           "II": {
@@ -7225,10 +7225,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2299/ijumaa-aprili-29-2022",
             "title": "Ijumaa ya 2 ya Pasaka",
             "verse": {
-              "sw": "Neno moja nimelitaka kwa Bwana, Nikae nyumbani mwa Bwana.",
-              "ref_sw": "Zaburi 27:4",
-              "en": "One thing I have asked of the Lord, this will I seek after; that I may dwell in the house of the Lord.",
-              "ref_en": "Psalm 27:4"
+              "sw": "Bwana ni nuru yangu na wokovu wangu, nimwogope nani?",
+              "ref_sw": "Zaburi 27:1",
+              "en": "The Lord is my light and my salvation, whom shall I fear?",
+              "ref_en": "Psalm 27:1"
             }
           }
         },
@@ -7259,10 +7259,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2660/jumamosi-aprili-22-2023",
             "title": "Jumamosi ya 2 ya Pasaka",
             "verse": {
-              "sw": "Ee Bwana, fadhili zako zikae nasi, Kama vile tulivyokungoja Wewe.",
-              "ref_sw": "Zaburi 33:22",
-              "en": "Let thy mercy, O Lord, be upon us, as we have hoped in thee.",
-              "ref_en": "Psalm 33:22"
+              "sw": "Tazama, jicho la Bwana li kwao wamchao, wazingojeao fadhili zake.",
+              "ref_sw": "Zaburi 33:18",
+              "en": "Behold the eyes of the Lord are on them that fear him: and on them that hope in his mercy.",
+              "ref_en": "Psalm 33:18"
             }
           },
           "II": {
@@ -7291,10 +7291,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2300/jumamosi-aprili-30-2022",
             "title": "Jumamosi ya 2 ya Pasaka",
             "verse": {
-              "sw": "Ee Bwana, fadhili zako zikae nasi, Kama vile tulivyokungoja Wewe.",
-              "ref_sw": "Zaburi 33:22",
-              "en": "Let thy mercy, O Lord, be upon us, as we have hoped in thee.",
-              "ref_en": "Psalm 33:22"
+              "sw": "Tazama, jicho la Bwana li kwao wamchao, wazingojeao fadhili zake.",
+              "ref_sw": "Zaburi 33:18",
+              "en": "Behold the eyes of the Lord are on them that fear him: and on them that hope in his mercy.",
+              "ref_en": "Psalm 33:18"
             }
           }
         },
@@ -7330,10 +7330,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2654/jumapili-aprili-16-2023",
             "title": "Dominika ya 2 ya Pasaka",
             "verse": {
-              "sw": "Mshukuruni Bwana kwa kuwa ni mwema, kwa maana fadhili zake ni za milele.",
-              "ref_sw": "Zaburi 107:1",
-              "en": "Give glory to the Lord, for he is good: for his mercy endureth for ever.",
-              "ref_en": "Psalm 107:1"
+              "sw": "Wa heri wale wasioona, wakasadiki.",
+              "ref_sw": "Yohane 20:29",
+              "en": "Blessed are they that have not seen, and have believed.",
+              "ref_en": "John 20:29"
             }
           },
           "B": {
@@ -7367,10 +7367,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3015/jumapili-aprili-07-2024",
             "title": "Dominika ya 2 ya Pasaka",
             "verse": {
-              "sw": "Mshukuruni Bwana kwa kuwa ni mwema, kwa maana fadhili zake ni za milele.",
-              "ref_sw": "Zaburi 118:29",
-              "en": "O praise ye the Lord, for he is good: for his mercy endureth for ever.",
-              "ref_en": "Psalm 118:29"
+              "sw": "Huku ndiko kushinda kuushindako ulimwengu, hiyo imani yetu.",
+              "ref_sw": "1 Yohane 5:4",
+              "en": "This is the victory which overcometh the world, our faith.",
+              "ref_en": "1 John 5:4"
             }
           },
           "C": {
@@ -7404,10 +7404,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2294/jumapili-aprili-24-2022",
             "title": "Dominika ya 2 ya Pasaka",
             "verse": {
-              "sw": "Mshukuruni Bwana kwa kuwa ni mwema, Kwa maana fadhili zake ni za milele.",
-              "ref_sw": "Zaburi 118:29",
-              "en": "O praise ye the Lord, for he is good: for his mercy endureth for ever.",
-              "ref_en": "Psalm 118:29"
+              "sw": "Usiogope, Mimi ni wa kwanza na wa mwisho, na aliye hai; nami nalikuwa nimekufa, na tazama, ni hai hata milele na milele.",
+              "ref_sw": "Ufunuo 1:17-18",
+              "en": "Fear not. I am the First and the Last, and alive, and was dead, and behold I am living for ever and ever.",
+              "ref_en": "Revelation 1:17-18"
             }
           }
         }
@@ -7440,10 +7440,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2662/jumatatu-aprili-24-2023",
             "title": "Jumatatu ya 3 ya Pasaka",
             "verse": {
-              "sw": "Heri walio kamili njia zao.",
-              "ref_sw": "Zaburi 119:1",
-              "en": "Blessed are the undefiled in the way, who walk in the law of the Lord.",
-              "ref_en": "Psalm 119:1"
+              "sw": "Msikitendee kazi chakula chenye kuharibika, bali chakula kidumucho hata uzima wa milele.",
+              "ref_sw": "Yohane 6:27",
+              "en": "Labour not for the meat which perisheth, but for that which endureth unto life everlasting.",
+              "ref_en": "John 6:27"
             }
           },
           "II": {
@@ -7472,10 +7472,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2302/jumatatu-mei-02-2022",
             "title": "Jumatatu ya 3 ya Pasaka",
             "verse": {
-              "sw": "Heri walio kamili njia zao.",
-              "ref_sw": "Zaburi 119:1",
-              "en": "Blessed are the undefiled in the way, who walk in the law of the Lord.",
-              "ref_en": "Psalm 119:1"
+              "sw": "Msikitendee kazi chakula chenye kuharibika, bali chakula kidumucho hata uzima wa milele.",
+              "ref_sw": "Yohane 6:27",
+              "en": "Labour not for the meat which perisheth, but for that which endureth unto life everlasting.",
+              "ref_en": "John 6:27"
             }
           }
         },
@@ -7506,10 +7506,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3410/jumanne-mei-06-2025",
             "title": "Jumanne ya 3 ya Pasaka",
             "verse": {
-              "sw": "Mikononi mwako naiweka roho yangu, Ee Bwana.",
-              "ref_sw": "Zaburi 31:5",
-              "en": "Into thy hands I commend my spirit: thou hast redeemed me, O Lord, the God of truth.",
-              "ref_en": "Psalm 31:5"
+              "sw": "Mimi ndimi chakula cha uzima; yeye ajaye kwangu hataona njaa kabisa, naye aniaminiye hataona kiu kamwe.",
+              "ref_sw": "Yohane 6:35",
+              "en": "I am the bread of life: he that cometh to me shall not hunger: and he that believeth in me shall never thirst.",
+              "ref_en": "John 6:35"
             }
           },
           "II": {
@@ -7538,10 +7538,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3024/jumanne-aprili-16-2024",
             "title": "Jumanne ya 3 ya Pasaka",
             "verse": {
-              "sw": "Mikononi mwako naiweka roho yangu, Ee Bwana.",
-              "ref_sw": "Zaburi 31:5",
-              "en": "Into thy hands I commend my spirit: thou hast redeemed me, O Lord, the God of truth.",
-              "ref_en": "Psalm 31:5"
+              "sw": "Mimi ndimi chakula cha uzima; yeye ajaye kwangu hataona njaa kabisa, naye aniaminiye hataona kiu kamwe.",
+              "ref_sw": "Yohane 6:35",
+              "en": "I am the bread of life: he that cometh to me shall not hunger: and he that believeth in me shall never thirst.",
+              "ref_en": "John 6:35"
             }
           }
         },
@@ -7572,10 +7572,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2664/jumatano-aprili-26-2023",
             "title": "Jumatano ya 3 ya Pasaka",
             "verse": {
-              "sw": "Mpigie Mungu kelele za shangwe, nchi yote.",
-              "ref_sw": "Zaburi 66:1",
-              "en": "Shout with joy to God, all the earth.",
-              "ref_en": "Psalm 66:1"
+              "sw": "Wote anipao Baba watakuja kwangu; wala yeyote ajaye kwangu sitamtupa nje kamwe.",
+              "ref_sw": "Yohane 6:37",
+              "en": "All that the Father giveth to me shall come to me; and him that cometh to me, I will not cast out.",
+              "ref_en": "John 6:37"
             }
           },
           "II": {
@@ -7604,10 +7604,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2304/jumatano-mei-04-2022",
             "title": "Jumatano ya 3 ya Pasaka",
             "verse": {
-              "sw": "Mpigie Mungu kelele za shangwe, nchi yote.",
-              "ref_sw": "Zaburi 66:1",
-              "en": "Shout with joy to God, all the earth.",
-              "ref_en": "Psalm 66:1"
+              "sw": "Wote anipao Baba watakuja kwangu; wala yeyote ajaye kwangu sitamtupa nje kamwe.",
+              "ref_sw": "Yohane 6:37",
+              "en": "All that the Father giveth to me shall come to me; and him that cometh to me, I will not cast out.",
+              "ref_en": "John 6:37"
             }
           }
         },
@@ -7638,10 +7638,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2665/alhamisi-aprili-27-2023",
             "title": "Alhamisi ya 3 ya Pasaka",
             "verse": {
-              "sw": "Mpigie Mungu kelele za shangwe, nchi yote.",
-              "ref_sw": "Zaburi 66:1",
-              "en": "Shout with joy to God, all the earth.",
-              "ref_en": "Psalm 66:1"
+              "sw": "Kila aliyesikia na kujifunza kwa Baba huja kwangu.",
+              "ref_sw": "Yohane 6:45",
+              "en": "Every one that hath heard of the Father, and hath learned, cometh to me.",
+              "ref_en": "John 6:45"
             }
           },
           "II": {
@@ -7670,10 +7670,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2305/alhamisi-mei-05-2022",
             "title": "Alhamisi ya 3 ya Pasaka",
             "verse": {
-              "sw": "Mpigie Mungu kelele za shangwe, nchi yote.",
-              "ref_sw": "Zaburi 66:1",
-              "en": "Shout with joy to God, all the earth.",
-              "ref_en": "Psalm 66:1"
+              "sw": "Kila aliyesikia na kujifunza kwa Baba huja kwangu.",
+              "ref_sw": "Yohane 6:45",
+              "en": "Every one that hath heard of the Father, and hath learned, cometh to me.",
+              "ref_en": "John 6:45"
             }
           }
         },
@@ -7704,10 +7704,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2666/ijumaa-aprili-28-2023",
             "title": "Ijumaa ya 3 ya Pasaka",
             "verse": {
-              "sw": "Enendeni ulimwenguni mwote, mkaihubiri Injili kwa kila kiumbe.",
-              "ref_sw": "Marko 16:15",
-              "en": "Go ye into the whole world, and preach the gospel to every creature.",
-              "ref_en": "Mark 16:15"
+              "sw": "Aulaye mwili wangu na kuinywa damu yangu hukaa ndani yangu, nami hukaa ndani yake.",
+              "ref_sw": "Yohane 6:56",
+              "en": "He that eateth my flesh, and drinketh my blood, abideth in me, and I in him.",
+              "ref_en": "John 6:56"
             }
           },
           "II": {
@@ -7736,10 +7736,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2306/ijumaa-mei-06-2022",
             "title": "Ijumaa ya 3 ya Pasaka",
             "verse": {
-              "sw": "Enendeni ulimwenguni mwote, mkaihubiri Injili kwa kila kiumbe.",
-              "ref_sw": "Marko 16:15",
-              "en": "Go ye into the whole world, and preach the gospel to every creature.",
-              "ref_en": "Mark 16:15"
+              "sw": "Aulaye mwili wangu na kuinywa damu yangu hukaa ndani yangu, nami hukaa ndani yake.",
+              "ref_sw": "Yohane 6:56",
+              "en": "He that eateth my flesh, and drinketh my blood, abideth in me, and I in him.",
+              "ref_en": "John 6:56"
             }
           }
         },
@@ -7770,10 +7770,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2667/jumamosi-aprili-29-2023",
             "title": "Jumamosi ya 3 ya Pasaka",
             "verse": {
-              "sw": "Nimrudishie Bwana nini kwa ukarimu wake wote alionitendea?",
-              "ref_sw": "Zaburi 116:12",
-              "en": "What shall I render to the Lord, for all the things he hath rendered unto me?",
-              "ref_en": "Psalm 116:12"
+              "sw": "Bwana! Twende kwa nani? Wewe unayo maneno ya uzima wa milele.",
+              "ref_sw": "Yohane 6:68",
+              "en": "Lord, to whom shall we go? thou hast the words of eternal life.",
+              "ref_en": "John 6:68"
             }
           },
           "II": {
@@ -7802,10 +7802,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2307/jumamosi-mei-07-2022",
             "title": "Jumamosi ya 3 ya Pasaka",
             "verse": {
-              "sw": "Nimrudishie Bwana nini kwa ukarimu wake wote alionitendea?",
-              "ref_sw": "Zaburi 116:12",
-              "en": "What shall I render to the Lord, for all the things he hath rendered unto me?",
-              "ref_en": "Psalm 116:12"
+              "sw": "Bwana! Twende kwa nani? Wewe unayo maneno ya uzima wa milele.",
+              "ref_sw": "Yohane 6:68",
+              "en": "Lord, to whom shall we go? thou hast the words of eternal life.",
+              "ref_en": "John 6:68"
             }
           }
         },
@@ -7841,10 +7841,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2661/jumapili-aprili-23-2023",
             "title": "Dominika ya 3 ya Pasaka",
             "verse": {
-              "sw": "Utanijulisha njia ya uzima.",
-              "ref_sw": "Zaburi 16:11",
-              "en": "Thou hast made known to me the ways of life.",
-              "ref_en": "Psalm 16:11"
+              "sw": "Umenijulisha njia za uzima; utanijaza furaha kwa uso wako.",
+              "ref_sw": "Matendo 2:28",
+              "en": "Thou hast made known to me the ways of life: thou shalt make me full of joy with thy countenance.",
+              "ref_en": "Acts 2:28"
             }
           },
           "B": {
@@ -7878,10 +7878,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3022/jumapili-aprili-14-2024",
             "title": "Dominika ya 3 ya Pasaka",
             "verse": {
-              "sw": "Bwana, utuinulie nuru ya uso wako.",
-              "ref_sw": "Zaburi 4:6",
-              "en": "The light of thy countenance O Lord, is signed upon us.",
-              "ref_en": "Psalm 4:6"
+              "sw": "Tubuni basi, mrejee, ili dhambi zenu zifutwe.",
+              "ref_sw": "Matendo 3:19",
+              "en": "Be penitent, therefore, and be converted, that your sins may be blotted out.",
+              "ref_en": "Acts 3:19"
             }
           },
           "C": {
@@ -7915,10 +7915,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2301/jumapili-mei-01-2022",
             "title": "Dominika ya 3 ya Pasaka",
             "verse": {
-              "sw": "Ee Bwana, Mungu wangu, Nalikulilia ukaniponya.",
-              "ref_sw": "Zaburi 30:2",
-              "en": "O Lord my God, I have cried to thee, and thou hast healed me.",
-              "ref_en": "Psalm 30:2"
+              "sw": "Huenda kilio huja kukaa usiku, lakini asubuhi huwa furaha.",
+              "ref_sw": "Zaburi 30:5",
+              "en": "In the evening weeping shall have place, and in the morning gladness.",
+              "ref_en": "Psalm 30:5"
             }
           }
         }
@@ -7951,10 +7951,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2669/jumatatu-mei-01-2023",
             "title": "Jumatatu ya 4 ya Pasaka",
             "verse": {
-              "sw": "Nafsi yangu inamwonea kiu Mungu, Mungu aliye hai.",
-              "ref_sw": "Zaburi 42:2",
-              "en": "My soul hath thirsted after the strong living God; when shall I come and appear before the face of God?",
-              "ref_en": "Psalm 42:2"
+              "sw": "Kondoo wengine ninao, ambao si wa zizi hili; na hao nao imenipasa kuwaleta.",
+              "ref_sw": "Yohane 10:16",
+              "en": "Other sheep I have, that are not of this fold: them also I must bring.",
+              "ref_en": "John 10:16"
             }
           },
           "II": {
@@ -7983,10 +7983,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2309/jumatatu-mei-09-2022",
             "title": "Jumatatu ya 4 ya Pasaka",
             "verse": {
-              "sw": "Nafsi yangu inamwonea kiu Mungu, Mungu aliye hai.",
-              "ref_sw": "Zaburi 42:2",
-              "en": "My soul hath thirsted after the strong living God; when shall I come and appear before the face of God?",
-              "ref_en": "Psalm 42:2"
+              "sw": "Kondoo wengine ninao, ambao si wa zizi hili; na hao nao imenipasa kuwaleta.",
+              "ref_sw": "Yohane 10:16",
+              "en": "Other sheep I have, that are not of this fold: them also I must bring.",
+              "ref_en": "John 10:16"
             }
           }
         },
@@ -8012,10 +8012,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2670/jumanne-mei-02-2023",
             "title": "Jumanne ya 4 ya Pasaka",
             "verse": {
-              "sw": "Enyi mataifa yote msifuni Bwana.",
-              "ref_sw": "Zaburi 117:1",
-              "en": "O praise the Lord, all ye nations: praise him, all ye people.",
-              "ref_en": "Psalm 117:1"
+              "sw": "Kondoo wangu waisikia sauti yangu; nami nawajua, nao wanifuata.",
+              "ref_sw": "Yohane 10:27",
+              "en": "My sheep hear my voice: and I know them, and they follow me.",
+              "ref_en": "John 10:27"
             }
           },
           "II": {
@@ -8039,10 +8039,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2310/jumanne-mei-10-2022",
             "title": "Jumanne ya 4 ya Pasaka",
             "verse": {
-              "sw": "Enyi mataifa yote msifuni Bwana.",
-              "ref_sw": "Zaburi 117:1",
-              "en": "O praise the Lord, all ye nations: praise him, all ye people.",
-              "ref_en": "Psalm 117:1"
+              "sw": "Kondoo wangu waisikia sauti yangu; nami nawajua, nao wanifuata.",
+              "ref_sw": "Yohane 10:27",
+              "en": "My sheep hear my voice: and I know them, and they follow me.",
+              "ref_en": "John 10:27"
             }
           }
         },
@@ -8073,10 +8073,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/1930/jumatano-aprili-28-2021",
             "title": "Jumatano ya 4 ya Pasaka",
             "verse": {
-              "sw": "Watu na wakushukuru, Ee Mungu, Watu wote na wakushukuru.",
-              "ref_sw": "Zaburi 67:3",
-              "en": "Let people confess to thee, O God: let all people give praise to thee.",
-              "ref_en": "Psalm 67:3"
+              "sw": "Mimi nimekuja ili niwe nuru ya ulimwengu, ili kila mtu aniaminiye mimi asikae gizani.",
+              "ref_sw": "Yohane 12:46",
+              "en": "I am come a light into the world; that whosoever believeth in me, may not remain in darkness.",
+              "ref_en": "John 12:46"
             }
           },
           "II": {
@@ -8105,10 +8105,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2311/jumatano-mei-11-2022",
             "title": "Jumatano ya 4 ya Pasaka",
             "verse": {
-              "sw": "Watu na wakushukuru, Ee Mungu, Watu wote na wakushukuru.",
-              "ref_sw": "Zaburi 67:3",
-              "en": "Let people confess to thee, O God: let all people give praise to thee.",
-              "ref_en": "Psalm 67:3"
+              "sw": "Mimi nimekuja ili niwe nuru ya ulimwengu, ili kila mtu aniaminiye mimi asikae gizani.",
+              "ref_sw": "Yohane 12:46",
+              "en": "I am come a light into the world; that whosoever believeth in me, may not remain in darkness.",
+              "ref_en": "John 12:46"
             }
           }
         },
@@ -8133,16 +8133,16 @@ const LITURGICAL_DATA = {
               {
                 "title": "Injili",
                 "reference": "Yn 13:16-20",
-                "text": "Yesu aliwaambia wanafunzi wake, Amin, amin, nawaambia ninyi, Mtumwa si mkuu kuliko bwana wake; wala mtume si mkuu kuliko yeye aliyempeleka. Mkiyajua hayo, heri ninyi mkiyatenda. Sisemi habari za ninyi nyote; nawajua wale niliowachagua; lakini andiko lipate kutimizwa, Aliyekula chakula changu Ameniinulia kisigino chake. Tangu sasa nawaambia kabla hayajatukia, ili yatakapotukia mpate kuamini ya kuwa mimi ndiye. Amin, amin, nawaambieni, Yeye ampokeaye mtu ye yote nimpelekaye, anipokea mimi; naye anipokeaye mimi; ampokea yeye aliyenipeleka."
+                "text": "Yesu aliwaambia wanafunzi wake, Amin, amin, nawaambia ninyi, Mtumwa si mkuu kuliko bwana wake; wala mtume si mkuu kuliko yeye aliyempeleka. Mkiyajua hayo, heri ninyi mkiyatenda. Sisemi habari za ninyi nyote; nawajua wale niliowachagua; lakini andiko lipate kutimizwa, Aliyekula chakula changu Ameniinulia kisigino chake. Tangu sasa nawaambia kabla hayajatukia, ili yatakapotukia mpate kuamini ya kuwa mimi ndiye. Amin, amin, nawaambieni, Yeye ampokeaye mtu ye yote nimpelekaye, anipokea mimi; naye anipokeaye mimi, ampokea yeye aliyenipeleka."
               }
             ],
             "url": "https://mkatolikileo.com/masomo-ya-misa/2672/alhamisi-mei-04-2023",
             "title": "Alhamisi ya 4 ya Pasaka",
             "verse": {
-              "sw": "Fadhili zako, Ee Bwana nitaziimba milele.",
-              "ref_sw": "Zaburi 89:1",
-              "en": "The mercies of the Lord I will sing for ever.",
-              "ref_en": "Psalm 89:1"
+              "sw": "Yeye ampokeaye mtu ye yote nimpelekaye, anipokea mimi; naye anipokeaye mimi, ampokea yeye aliyenipeleka.",
+              "ref_sw": "Yohane 13:20",
+              "en": "He that receiveth whomsoever I send, receiveth me; and he that receiveth me, receiveth him that sent me.",
+              "ref_en": "John 13:20"
             }
           },
           "II": {
@@ -8165,16 +8165,16 @@ const LITURGICAL_DATA = {
               {
                 "title": "Injili",
                 "reference": "Yn 13:16-20",
-                "text": "Yesu aliwaambia wanafunzi wake, Amin, amin, nawaambia ninyi, Mtumwa si mkuu kuliko bwana wake; wala mtume si mkuu kuliko yeye aliyempeleka. Mkiyajua hayo, heri ninyi mkiyatenda. Sisemi habari za ninyi nyote; nawajua wale niliowachagua; lakini andiko lipate kutimizwa, Aliyekula chakula changu Ameniinulia kisigino chake. Tangu sasa nawaambia kabla hayajatukia, ili yatakapotukia mpate kuamini ya kuwa mimi ndiye. Amin, amin, nawaambieni, Yeye ampokeaye mtu ye yote nimpelekaye, anipokea mimi; naye anipokeaye mimi; ampokea yeye aliyenipeleka."
+                "text": "Yesu aliwaambia wanafunzi wake, Amin, amin, nawaambia ninyi, Mtumwa si mkuu kuliko bwana wake; wala mtume si mkuu kuliko yeye aliyempeleka. Mkiyajua hayo, heri ninyi mkiyatenda. Sisemi habari za ninyi nyote; nawajua wale niliowachagua; lakini andiko lipate kutimizwa, Aliyekula chakula changu Ameniinulia kisigino chake. Tangu sasa nawaambia kabla hayajatukia, ili yatakapotukia mpate kuamini ya kuwa mimi ndiye. Amin, amin, nawaambieni, Yeye ampokeaye mtu ye yote nimpelekaye, anipokea mimi; naye anipokeaye mimi, ampokea yeye aliyenipeleka."
               }
             ],
             "url": "https://mkatolikileo.com/masomo-ya-misa/2312/alhamisi-mei-12-2022",
             "title": "Alhamisi ya 4 ya Pasaka",
             "verse": {
-              "sw": "Fadhili zako, Ee Bwana nitaziimba milele.",
-              "ref_sw": "Zaburi 89:1",
-              "en": "The mercies of the Lord I will sing for ever.",
-              "ref_en": "Psalm 89:1"
+              "sw": "Yeye ampokeaye mtu ye yote nimpelekaye, anipokea mimi; naye anipokeaye mimi, ampokea yeye aliyenipeleka.",
+              "ref_sw": "Yohane 13:20",
+              "en": "He that receiveth whomsoever I send, receiveth me; and he that receiveth me, receiveth him that sent me.",
+              "ref_en": "John 13:20"
             }
           }
         },
@@ -8205,10 +8205,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2673/ijumaa-mei-05-2023",
             "title": "Ijumaa ya 4 ya Pasaka",
             "verse": {
-              "sw": "Ndiwe Mwanangu, Mimi leo nimekuzaa.",
-              "ref_sw": "Zaburi 2:7",
-              "en": "Thou art my son, this day have I begotten thee.",
-              "ref_en": "Psalm 2:7"
+              "sw": "Msifadhaike mioyoni mwenu; mnamwamini Mungu, niaminini na mimi.",
+              "ref_sw": "Yohane 14:1",
+              "en": "Let not your heart be troubled. You believe in God, believe also in me.",
+              "ref_en": "John 14:1"
             }
           },
           "II": {
@@ -8237,10 +8237,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2313/ijumaa-mei-13-2022",
             "title": "Ijumaa ya 4 ya Pasaka",
             "verse": {
-              "sw": "Ndiwe Mwanangu, Mimi leo nimekuzaa.",
-              "ref_sw": "Zaburi 2:7",
-              "en": "Thou art my son, this day have I begotten thee.",
-              "ref_en": "Psalm 2:7"
+              "sw": "Msifadhaike mioyoni mwenu; mnamwamini Mungu, niaminini na mimi.",
+              "ref_sw": "Yohane 14:1",
+              "en": "Let not your heart be troubled. You believe in God, believe also in me.",
+              "ref_en": "John 14:1"
             }
           }
         },
@@ -8342,10 +8342,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2668/jumapili-aprili-30-2023",
             "title": "Dominika ya 4 ya Pasaka",
             "verse": {
-              "sw": "Bwana ndiye mchungaji wangu, sitapungukiwa na kitu.",
-              "ref_sw": "Zaburi 23:1",
-              "en": "The Lord ruleth me: and I shall want nothing.",
-              "ref_en": "Psalm 23:1"
+              "sw": "Mimi ndimi mlango; mtu akiingia kwa mimi, ataokoka; ataingia na kutoka, naye atapata malisho.",
+              "ref_sw": "Yohane 10:9",
+              "en": "I am the door. By me, if any man enter in, he shall be saved: and he shall go in, and go out, and shall find pastures.",
+              "ref_en": "John 10:9"
             }
           },
           "B": {
@@ -8379,10 +8379,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3029/jumapili-aprili-21-2024",
             "title": "Dominika ya 4 ya Pasaka",
             "verse": {
-              "sw": "Jiwe walilolikataa waashi, Limekuwa jiwe kuu la pembeni.",
-              "ref_sw": "Zaburi 118:22",
-              "en": "The stone which the builders rejected; the same is become the head of the corner.",
-              "ref_en": "Psalm 118:22"
+              "sw": "Mimi ndimi mchungaji mwema. Mchungaji mwema huutoa uhai wake kwa ajili ya kondoo.",
+              "ref_sw": "Yohane 10:11",
+              "en": "I am the good shepherd. The good shepherd giveth his life for his sheep.",
+              "ref_en": "John 10:11"
             }
           },
           "C": {
@@ -8416,10 +8416,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2308/jumapili-mei-08-2022",
             "title": "Dominika ya 4 ya Pasaka",
             "verse": {
-              "sw": "Tu watu wake, na kondoo wa malisho yake.",
-              "ref_sw": "Zaburi 100:3",
-              "en": "We are his people and the sheep of his pasture.",
-              "ref_en": "Psalm 100:3"
+              "sw": "Mwana-Kondoo, aliye katikati ya kiti cha enzi, atawachunga, naye atawaongoza kwenye chemchemi za maji yenye uhai.",
+              "ref_sw": "Ufunuo 7:17",
+              "en": "The Lamb, which is in the midst of the throne, shall rule them, and shall lead them to the fountains of the waters of life.",
+              "ref_en": "Revelation 7:17"
             }
           }
         }
@@ -8452,10 +8452,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2676/jumatatu-mei-08-2023",
             "title": "Jumatatu ya 5 ya Pasaka",
             "verse": {
-              "sw": "Ee Bwana, kutukuza usitutukuze sisi, Bali ulitukuze jina lako.",
-              "ref_sw": "Zaburi 115:1",
-              "en": "Not to us, O Lord, not to us; but to thy name give glory.",
-              "ref_en": "Psalm 115:1"
+              "sw": "Mtu akinipenda, atalishika neno langu; na Baba yangu atampenda; nasi tutakuja kwake, na kufanya makao kwake.",
+              "ref_sw": "Yohane 14:23",
+              "en": "If any one love me, he will keep my word, and my Father will love him, and we will come to him, and will make our abode with him.",
+              "ref_en": "John 14:23"
             }
           },
           "II": {
@@ -8484,10 +8484,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2316/jumatatu-mei-16-2022",
             "title": "Jumatatu ya 5 ya Pasaka",
             "verse": {
-              "sw": "Ee Bwana, kutukuza usitutukuze sisi, Bali ulitukuze jina lako.",
-              "ref_sw": "Zaburi 115:1",
-              "en": "Not to us, O Lord, not to us; but to thy name give glory.",
-              "ref_en": "Psalm 115:1"
+              "sw": "Mtu akinipenda, atalishika neno langu; na Baba yangu atampenda; nasi tutakuja kwake, na kufanya makao kwake.",
+              "ref_sw": "Yohane 14:23",
+              "en": "If any one love me, he will keep my word, and my Father will love him, and we will come to him, and will make our abode with him.",
+              "ref_en": "John 14:23"
             }
           }
         },
@@ -8518,10 +8518,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2677/jumanne-mei-09-2023",
             "title": "Jumanne ya 5 ya Pasaka",
             "verse": {
-              "sw": "Watawajulisha watu matendo yake makuu, Na utukufu wa fahari wa zamani zote.",
-              "ref_sw": "Zaburi 145:12",
-              "en": "To make thy might known to the sons of men: and the glory of the magnificence of thy kingdom.",
-              "ref_en": "Psalm 145:12"
+              "sw": "Amani nawaachieni; amani yangu nawapa; niwapavyo mimi sivyo kama ulimwengu utoavyo.",
+              "ref_sw": "Yohane 14:27",
+              "en": "Peace I leave with you, my peace I give unto you: not as the world giveth, do I give unto you.",
+              "ref_en": "John 14:27"
             }
           },
           "II": {
@@ -8550,10 +8550,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2317/jumanne-mei-17-2022",
             "title": "Jumanne ya 5 ya Pasaka",
             "verse": {
-              "sw": "Watawajulisha watu matendo yake makuu, Na utukufu wa fahari wa zamani zote.",
-              "ref_sw": "Zaburi 145:12",
-              "en": "To make thy might known to the sons of men: and the glory of the magnificence of thy kingdom.",
-              "ref_en": "Psalm 145:12"
+              "sw": "Amani nawaachieni; amani yangu nawapa; niwapavyo mimi sivyo kama ulimwengu utoavyo.",
+              "ref_sw": "Yohane 14:27",
+              "en": "Peace I leave with you, my peace I give unto you: not as the world giveth, do I give unto you.",
+              "ref_en": "John 14:27"
             }
           }
         },
@@ -8584,10 +8584,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2678/jumatano-mei-10-2023",
             "title": "Jumatano ya 5 ya Pasaka",
             "verse": {
-              "sw": "Nalifurahi waliponiambia, Na Twende nyumbani kwa Bwana.",
-              "ref_sw": "Zaburi 122:1",
-              "en": "I rejoiced at the things that were said to me: We shall go into the house of the Lord.",
-              "ref_en": "Psalm 122:1"
+              "sw": "Kaeni ndani yangu, nami ndani yenu.",
+              "ref_sw": "Yohane 15:4",
+              "en": "Abide in me, and I in you.",
+              "ref_en": "John 15:4"
             }
           },
           "II": {
@@ -8616,10 +8616,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2318/jumatano-mei-18-2022",
             "title": "Jumatano ya 5 ya Pasaka",
             "verse": {
-              "sw": "Nalifurahi waliponiambia, Na Twende nyumbani kwa Bwana.",
-              "ref_sw": "Zaburi 122:1",
-              "en": "I rejoiced at the things that were said to me: We shall go into the house of the Lord.",
-              "ref_en": "Psalm 122:1"
+              "sw": "Kaeni ndani yangu, nami ndani yenu.",
+              "ref_sw": "Yohane 15:4",
+              "en": "Abide in me, and I in you.",
+              "ref_en": "John 15:4"
             }
           }
         },
@@ -8650,10 +8650,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2679/alhamisi-mei-11-2023",
             "title": "Alhamisi ya 5 ya Pasaka",
             "verse": {
-              "sw": "Wahubirini mataifa habari za utukufu wake.",
-              "ref_sw": "Zaburi 96:3",
-              "en": "Declare his glory among the Gentiles: his wonders among all people.",
-              "ref_en": "Psalm 96:3"
+              "sw": "Mkizishika amri zangu, mtakaa katika pendo langu.",
+              "ref_sw": "Yohane 15:10",
+              "en": "If you keep my commandments, you shall abide in my love.",
+              "ref_en": "John 15:10"
             }
           },
           "II": {
@@ -8682,10 +8682,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2319/alhamisi-mei-19-2022",
             "title": "Alhamisi ya 5 ya Pasaka",
             "verse": {
-              "sw": "Wahubirini mataifa habari za utukufu wake.",
-              "ref_sw": "Zaburi 96:3",
-              "en": "Declare his glory among the Gentiles: his wonders among all people.",
-              "ref_en": "Psalm 96:3"
+              "sw": "Mkizishika amri zangu, mtakaa katika pendo langu.",
+              "ref_sw": "Yohane 15:10",
+              "en": "If you keep my commandments, you shall abide in my love.",
+              "ref_en": "John 15:10"
             }
           }
         },
@@ -8716,10 +8716,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2680/ijumaa-mei-12-2023",
             "title": "Ijumaa ya 5 ya Pasaka",
             "verse": {
-              "sw": "Ee Bwana, nitakushukuru kati ya watu.",
-              "ref_sw": "Zaburi 57:9",
-              "en": "I will give praise to thee, O Lord, among the people.",
-              "ref_en": "Psalm 57:9"
+              "sw": "Hakuna aliye na upendo mwingi kuliko huu, wa mtu kuutoa uhai wake kwa ajili ya rafiki zake.",
+              "ref_sw": "Yohane 15:13",
+              "en": "Greater love than this no man hath, that a man lay down his life for his friends.",
+              "ref_en": "John 15:13"
             }
           },
           "II": {
@@ -8748,10 +8748,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2320/ijumaa-mei-20-2022",
             "title": "Ijumaa ya 5 ya Pasaka",
             "verse": {
-              "sw": "Ee Bwana, nitakushukuru kati ya watu.",
-              "ref_sw": "Zaburi 57:9",
-              "en": "I will give praise to thee, O Lord, among the people.",
-              "ref_en": "Psalm 57:9"
+              "sw": "Hakuna aliye na upendo mwingi kuliko huu, wa mtu kuutoa uhai wake kwa ajili ya rafiki zake.",
+              "ref_sw": "Yohane 15:13",
+              "en": "Greater love than this no man hath, that a man lay down his life for his friends.",
+              "ref_en": "John 15:13"
             }
           }
         },
@@ -8782,10 +8782,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2681/jumamosi-mei-13-2023",
             "title": "Jumamosi ya 5 ya Pasaka",
             "verse": {
-              "sw": "Mfanyieni Bwana shangwe, dunia yote.",
-              "ref_sw": "Zaburi 100:1",
-              "en": "Sing joyfully to God, all the earth.",
-              "ref_en": "Psalm 100:1"
+              "sw": "Ninyi si wa ulimwengu, bali mimi naliwachagua katika ulimwengu.",
+              "ref_sw": "Yohane 15:19",
+              "en": "You are not of the world, but I have chosen you out of the world.",
+              "ref_en": "John 15:19"
             }
           },
           "II": {
@@ -8814,10 +8814,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2321/jumamosi-mei-21-2022",
             "title": "Jumamosi ya 5 ya Pasaka",
             "verse": {
-              "sw": "Mfanyieni Bwana shangwe, dunia yote.",
-              "ref_sw": "Zaburi 100:1",
-              "en": "Sing joyfully to God, all the earth.",
-              "ref_en": "Psalm 100:1"
+              "sw": "Ninyi si wa ulimwengu, bali mimi naliwachagua katika ulimwengu.",
+              "ref_sw": "Yohane 15:19",
+              "en": "You are not of the world, but I have chosen you out of the world.",
+              "ref_en": "John 15:19"
             }
           }
         },
@@ -8853,10 +8853,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2675/jumapili-mei-07-2023",
             "title": "Dominika ya 5 ya Pasaka",
             "verse": {
-              "sw": "Ee Bwana, fadhili zako zikae nasi, Kama vile tulivyokungoja Wewe.",
-              "ref_sw": "Zaburi 33:22",
-              "en": "Let thy mercy, O Lord, be upon us, as we have hoped in thee.",
-              "ref_en": "Psalm 33:22"
+              "sw": "Mimi ndimi njia, na kweli, na uzima; mtu haji kwa Baba, ila kwa njia ya mimi.",
+              "ref_sw": "Yohane 14:6",
+              "en": "I am the way, and the truth, and the life. No man cometh to the Father, but by me.",
+              "ref_en": "John 14:6"
             }
           },
           "B": {
@@ -8890,10 +8890,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3036/jumapili-aprili-28-2024",
             "title": "Dominika ya 5 ya Pasaka",
             "verse": {
-              "sw": "Kwako, Bwana, zinatoka sifa zangu katika kusanyiko kubwa.",
-              "ref_sw": "Zaburi 22:25",
-              "en": "With thee is my praise in a great church.",
-              "ref_en": "Psalm 22:25"
+              "sw": "Mimi ni mzabibu; ninyi ni matawi, akaaye ndani yangu nami ndani yake, huyo huzaa sana.",
+              "ref_sw": "Yohane 15:5",
+              "en": "I am the vine: you the branches: he that abideth in me, and I in him, the same beareth much fruit.",
+              "ref_en": "John 15:5"
             }
           },
           "C": {
@@ -8927,10 +8927,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2315/jumapili-mei-15-2022",
             "title": "Dominika ya 5 ya Pasaka",
             "verse": {
-              "sw": "Ee Mungu wangu, Mfalme, nitakutukuza, Nitalihimidi jina lako milele na milele.",
-              "ref_sw": "Zaburi 145:1",
-              "en": "I will extol thee, O God my king: and I will bless thy name for ever; yea, for ever and ever.",
-              "ref_en": "Psalm 145:1"
+              "sw": "Amri mpya nawapa, Mpendane. Kama vile nilivyowapenda ninyi, nanyi mpendane vivyo hivyo.",
+              "ref_sw": "Yohane 13:34",
+              "en": "A new commandment I give unto you: that you love one another, as I have loved you, that you also love one another.",
+              "ref_en": "John 13:34"
             }
           }
         }
@@ -8963,10 +8963,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2683/jumatatu-mei-15-2023",
             "title": "Jumatatu ya 6 ya Pasaka",
             "verse": {
-              "sw": "Bwana awaridhia watu wake.",
-              "ref_sw": "Zaburi 149:4",
-              "en": "For the Lord is well pleased with his people: and he will exalt the meek unto salvation.",
-              "ref_en": "Psalm 149:4"
+              "sw": "Roho wa kweli atokaye kwa Baba, yeye atanishuhudia.",
+              "ref_sw": "Yohane 15:26",
+              "en": "The Spirit of truth, who proceedeth from the Father, he shall give testimony of me.",
+              "ref_en": "John 15:26"
             }
           },
           "II": {
@@ -8995,10 +8995,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2323/jumatatu-mei-23-2022",
             "title": "Jumatatu ya 6 ya Pasaka",
             "verse": {
-              "sw": "Bwana awaridhia watu wake.",
-              "ref_sw": "Zaburi 149:4",
-              "en": "For the Lord is well pleased with his people: and he will exalt the meek unto salvation.",
-              "ref_en": "Psalm 149:4"
+              "sw": "Roho wa kweli atokaye kwa Baba, yeye atanishuhudia.",
+              "ref_sw": "Yohane 15:26",
+              "en": "The Spirit of truth, who proceedeth from the Father, he shall give testimony of me.",
+              "ref_en": "John 15:26"
             }
           }
         },
@@ -9029,10 +9029,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2684/jumanne-mei-16-2023",
             "title": "Jumanne ya 6 ya Pasaka",
             "verse": {
-              "sw": "Utanyosha mkono, Ee Bwana, utaniokoa.",
-              "ref_sw": "Zaburi 138:7",
-              "en": "Thy right hand hath saved me.",
-              "ref_en": "Psalm 138:7"
+              "sw": "Mwamini Bwana Yesu, nawe utaokoka pamoja na nyumba yako.",
+              "ref_sw": "Matendo 16:31",
+              "en": "Believe in the Lord Jesus, and thou shalt be saved, and thy house.",
+              "ref_en": "Acts 16:31"
             }
           },
           "II": {
@@ -9061,10 +9061,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2324/jumanne-mei-24-2022",
             "title": "Jumanne ya 6 ya Pasaka",
             "verse": {
-              "sw": "Utanyosha mkono, Ee Bwana, utaniokoa.",
-              "ref_sw": "Zaburi 138:7",
-              "en": "Thy right hand hath saved me.",
-              "ref_en": "Psalm 138:7"
+              "sw": "Mwamini Bwana Yesu, nawe utaokoka pamoja na nyumba yako.",
+              "ref_sw": "Matendo 16:31",
+              "en": "Believe in the Lord Jesus, and thou shalt be saved, and thy house.",
+              "ref_en": "Acts 16:31"
             }
           }
         },
@@ -9095,10 +9095,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2685/jumatano-mei-17-2023",
             "title": "Jumatano ya 6 ya Pasaka",
             "verse": {
-              "sw": "Utukufu wako unajaza mbingu na ulimwengu.",
-              "ref_sw": "Isaya 6:3",
-              "en": "Holy, holy, holy, the Lord God of hosts, all the earth is full of his glory.",
-              "ref_en": "Isaiah 6:3"
+              "sw": "Yeye atakapokuja, huyo Roho wa kweli, atawaongoza awatie kwenye kweli yote.",
+              "ref_sw": "Yohane 16:13",
+              "en": "When he, the Spirit of truth, is come, he will teach you all truth.",
+              "ref_en": "John 16:13"
             }
           },
           "II": {
@@ -9127,10 +9127,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2325/jumatano-mei-25-2022",
             "title": "Jumatano ya 6 ya Pasaka",
             "verse": {
-              "sw": "Utukufu wako unajaza mbingu na ulimwengu.",
-              "ref_sw": "Isaya 6:3",
-              "en": "Holy, holy, holy, the Lord God of hosts, all the earth is full of his glory.",
-              "ref_en": "Isaiah 6:3"
+              "sw": "Yeye atakapokuja, huyo Roho wa kweli, atawaongoza awatie kwenye kweli yote.",
+              "ref_sw": "Yohane 16:13",
+              "en": "When he, the Spirit of truth, is come, he will teach you all truth.",
+              "ref_en": "John 16:13"
             }
           }
         },
@@ -9161,10 +9161,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2686/alhamisi-mei-18-2023",
             "title": "Alhamisi ya 6 ya Pasaka",
             "verse": {
-              "sw": "Bwana ameufunua wokovu wake, Machoni pa mataifa.",
-              "ref_sw": "Zaburi 98:2",
-              "en": "The Lord hath made known his salvation: he hath revealed his justice in the sight of the Gentiles.",
-              "ref_en": "Psalm 98:2"
+              "sw": "Ninyi mtahuzunishwa, lakini huzuni yenu itageuka kuwa furaha.",
+              "ref_sw": "Yohane 16:20",
+              "en": "You shall be made sorrowful, but your sorrow shall be turned into joy.",
+              "ref_en": "John 16:20"
             }
           },
           "II": {
@@ -9193,10 +9193,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2326/alhamisi-mei-26-2022",
             "title": "Alhamisi ya 6 ya Pasaka",
             "verse": {
-              "sw": "Bwana ameufunua wokovu wake, Machoni pa mataifa.",
-              "ref_sw": "Zaburi 98:2",
-              "en": "The Lord hath made known his salvation: he hath revealed his justice in the sight of the Gentiles.",
-              "ref_en": "Psalm 98:2"
+              "sw": "Ninyi mtahuzunishwa, lakini huzuni yenu itageuka kuwa furaha.",
+              "ref_sw": "Yohane 16:20",
+              "en": "You shall be made sorrowful, but your sorrow shall be turned into joy.",
+              "ref_en": "John 16:20"
             }
           }
         },
@@ -9227,10 +9227,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2687/ijumaa-mei-19-2023",
             "title": "Ijumaa ya 6 ya Pasaka",
             "verse": {
-              "sw": "Mungu ndiye mfalme za dunia yote.",
-              "ref_sw": "Zaburi 47:7",
-              "en": "For God is the king of all the earth: sing ye wisely.",
-              "ref_en": "Psalm 47:7"
+              "sw": "Usiogope, bali nena, wala usinyamaze, kwa kuwa mimi ni pamoja nawe.",
+              "ref_sw": "Matendo 18:9-10",
+              "en": "Do not fear, but speak; and hold not thy peace, because I am with thee.",
+              "ref_en": "Acts 18:9-10"
             }
           },
           "II": {
@@ -9259,10 +9259,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2327/ijumaa-mei-27-2022",
             "title": "Ijumaa ya 6 ya Pasaka",
             "verse": {
-              "sw": "Mungu ndiye mfalme za dunia yote.",
-              "ref_sw": "Zaburi 47:7",
-              "en": "For God is the king of all the earth: sing ye wisely.",
-              "ref_en": "Psalm 47:7"
+              "sw": "Usiogope, bali nena, wala usinyamaze, kwa kuwa mimi ni pamoja nawe.",
+              "ref_sw": "Matendo 18:9-10",
+              "en": "Do not fear, but speak; and hold not thy peace, because I am with thee.",
+              "ref_en": "Acts 18:9-10"
             }
           }
         },
@@ -9293,10 +9293,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2688/jumamosi-mei-20-2023",
             "title": "Jumamosi ya 6 ya Pasaka",
             "verse": {
-              "sw": "Mungu ndiye mfalme za dunia yote.",
-              "ref_sw": "Zaburi 47:7",
-              "en": "For God is the king of all the earth: sing ye wisely.",
-              "ref_en": "Psalm 47:7"
+              "sw": "Ombeni, nanyi mtapata; furaha yenu iwe timilifu.",
+              "ref_sw": "Yohane 16:24",
+              "en": "Ask, and you shall receive; that your joy may be full.",
+              "ref_en": "John 16:24"
             }
           },
           "II": {
@@ -9325,10 +9325,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2328/jumamosi-mei-28-2022",
             "title": "Jumamosi ya 6 ya Pasaka",
             "verse": {
-              "sw": "Mungu ndiye mfalme za dunia yote.",
-              "ref_sw": "Zaburi 47:7",
-              "en": "For God is the king of all the earth: sing ye wisely.",
-              "ref_en": "Psalm 47:7"
+              "sw": "Ombeni, nanyi mtapata; furaha yenu iwe timilifu.",
+              "ref_sw": "Yohane 16:24",
+              "en": "Ask, and you shall receive; that your joy may be full.",
+              "ref_en": "John 16:24"
             }
           }
         },
@@ -9364,10 +9364,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2682/jumapili-mei-14-2023",
             "title": "Dominika ya 6 ya Pasaka",
             "verse": {
-              "sw": "Mpigieni Mungu kelele za shangwe nchi yote.",
-              "ref_sw": "Zaburi 66:1",
-              "en": "Shout with joy to God, all the earth.",
-              "ref_en": "Psalm 66:1"
+              "sw": "Nitamwomba Baba, naye atawapa Msaidizi mwingine, ili akae nanyi hata milele.",
+              "ref_sw": "Yohane 14:16",
+              "en": "I will ask the Father, and he shall give you another Paraclete, that he may abide with you for ever.",
+              "ref_en": "John 14:16"
             }
           },
           "B": {
@@ -9401,10 +9401,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3043/jumapili-mei-05-2024",
             "title": "Dominika ya 6 ya Pasaka",
             "verse": {
-              "sw": "Bwana ameufunua wokovu wake, Machoni pa mataifa ameidhihirisha haki yake.",
-              "ref_sw": "Zaburi 98:2",
-              "en": "The Lord hath made known his salvation: he hath revealed his justice in the sight of the Gentiles.",
-              "ref_en": "Psalm 98:2"
+              "sw": "Wapenzi, na tupendane; kwa kuwa pendo latoka kwa Mungu, na kila apendaye amezaliwa na Mungu.",
+              "ref_sw": "1 Yohane 4:7",
+              "en": "Dearly beloved, let us love one another, for charity is of God. And every one that loveth, is born of God.",
+              "ref_en": "1 John 4:7"
             }
           },
           "C": {
@@ -9438,10 +9438,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2322/jumapili-mei-22-2022",
             "title": "Dominika ya 6 ya Pasaka",
             "verse": {
-              "sw": "Watu na wakushukuru, Ee Mungu, Watu wote na wakushukuru.",
-              "ref_sw": "Zaburi 67:3",
-              "en": "Let people confess to thee, O God: let all people give praise to thee.",
-              "ref_en": "Psalm 67:3"
+              "sw": "Roho Mtakatifu, ambaye Baba atampeleka kwa jina langu, atawafundisha yote, na kuwakumbusha yote niliyowaambia.",
+              "ref_sw": "Yohane 14:26",
+              "en": "The Holy Ghost, whom the Father will send in my name, he will teach you all things, and bring all things to your mind, whatsoever I shall have said to you.",
+              "ref_en": "John 14:26"
             }
           }
         }
@@ -9474,10 +9474,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2690/jumatatu-mei-22-2023",
             "title": "Jumatatu ya 7 ya Pasaka",
             "verse": {
-              "sw": "Enyi falme za dunia, mwimbieni Mungu.",
-              "ref_sw": "Zaburi 68:32",
-              "en": "Sing to God, ye kingdoms of the earth.",
-              "ref_en": "Psalm 68:32"
+              "sw": "Ulimwenguni mnayo dhiki; lakini jipeni moyo; mimi nimeushinda ulimwengu.",
+              "ref_sw": "Yohane 16:33",
+              "en": "In the world you shall have distress: but have confidence, I have overcome the world.",
+              "ref_en": "John 16:33"
             }
           },
           "II": {
@@ -9506,10 +9506,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2330/jumatatu-mei-30-2022",
             "title": "Jumatatu ya 7 ya Pasaka",
             "verse": {
-              "sw": "Enyi falme za dunia, mwimbieni Mungu.",
-              "ref_sw": "Zaburi 68:32",
-              "en": "Sing to God, ye kingdoms of the earth.",
-              "ref_en": "Psalm 68:32"
+              "sw": "Ulimwenguni mnayo dhiki; lakini jipeni moyo; mimi nimeushinda ulimwengu.",
+              "ref_sw": "Yohane 16:33",
+              "en": "In the world you shall have distress: but have confidence, I have overcome the world.",
+              "ref_en": "John 16:33"
             }
           }
         },
@@ -9540,10 +9540,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2691/jumanne-mei-23-2023",
             "title": "Jumanne ya 7 ya Pasaka",
             "verse": {
-              "sw": "Enyi falme za dunia, mwimbieni Mungu.",
-              "ref_sw": "Zaburi 68:32",
-              "en": "Sing to God, ye kingdoms of the earth.",
-              "ref_en": "Psalm 68:32"
+              "sw": "Uzima wa milele ndio huu, Wakujue wewe, Mungu wa pekee wa kweli, na Yesu Kristo uliyemtuma.",
+              "ref_sw": "Yohane 17:3",
+              "en": "This is eternal life: that they may know thee, the only true God, and Jesus Christ, whom thou hast sent.",
+              "ref_en": "John 17:3"
             }
           },
           "II": {
@@ -9572,10 +9572,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3790/jumanne-mei-19-2026",
             "title": "Jumanne ya 7 ya Pasaka",
             "verse": {
-              "sw": "Enyi falme za dunia, mwimbieni Mungu.",
-              "ref_sw": "Zaburi 68:32",
-              "en": "Sing to God, ye kingdoms of the earth.",
-              "ref_en": "Psalm 68:32"
+              "sw": "Uzima wa milele ndio huu, Wakujue wewe, Mungu wa pekee wa kweli, na Yesu Kristo uliyemtuma.",
+              "ref_sw": "Yohane 17:3",
+              "en": "This is eternal life: that they may know thee, the only true God, and Jesus Christ, whom thou hast sent.",
+              "ref_en": "John 17:3"
             }
           }
         },
@@ -9606,10 +9606,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2692/jumatano-mei-24-2023",
             "title": "Jumatano ya 7 ya Pasaka",
             "verse": {
-              "sw": "Enyi falme za dunia, mwimbieni Mungu.",
-              "ref_sw": "Zaburi 68:32",
-              "en": "Sing to God, ye kingdoms of the earth.",
-              "ref_en": "Psalm 68:32"
+              "sw": "Sasa nawaweka katika mikono ya Mungu, na kwa neno la neema yake, ambalo laweza kuwajenga.",
+              "ref_sw": "Matendo 20:32",
+              "en": "Now I commend you to God, and to the word of his grace, who is able to build up.",
+              "ref_en": "Acts 20:32"
             }
           },
           "II": {
@@ -9638,10 +9638,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2332/jumatano-juni-01-2022",
             "title": "Jumatano ya 7 ya Pasaka",
             "verse": {
-              "sw": "Enyi falme za dunia, mwimbieni Mungu.",
-              "ref_sw": "Zaburi 68:32",
-              "en": "Sing to God, ye kingdoms of the earth.",
-              "ref_en": "Psalm 68:32"
+              "sw": "Sasa nawaweka katika mikono ya Mungu, na kwa neno la neema yake, ambalo laweza kuwajenga.",
+              "ref_sw": "Matendo 20:32",
+              "en": "Now I commend you to God, and to the word of his grace, who is able to build up.",
+              "ref_en": "Acts 20:32"
             }
           }
         },
@@ -9672,10 +9672,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2693/alhamisi-mei-25-2023",
             "title": "Alhamisi ya 7 ya Pasaka",
             "verse": {
-              "sw": "Mungu unihifadhi mimi, Kwa maana nakukimbilia Wewe.",
-              "ref_sw": "Zaburi 16:1",
-              "en": "Preserve me, O Lord, for I have put trust in thee.",
-              "ref_en": "Psalm 16:1"
+              "sw": "Wote wawe na umoja; kama wewe, Baba, ulivyo ndani yangu, nami ndani yako; hao nao wawe ndani yetu.",
+              "ref_sw": "Yohane 17:21",
+              "en": "That they all may be one, as thou, Father, in me, and I in thee; that they also may be one in us.",
+              "ref_en": "John 17:21"
             }
           },
           "II": {
@@ -9704,10 +9704,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2333/alhamisi-juni-02-2022",
             "title": "Alhamisi ya 7 ya Pasaka",
             "verse": {
-              "sw": "Mungu unihifadhi mimi, Kwa maana nakukimbilia Wewe.",
-              "ref_sw": "Zaburi 16:1",
-              "en": "Preserve me, O Lord, for I have put trust in thee.",
-              "ref_en": "Psalm 16:1"
+              "sw": "Wote wawe na umoja; kama wewe, Baba, ulivyo ndani yangu, nami ndani yako; hao nao wawe ndani yetu.",
+              "ref_sw": "Yohane 17:21",
+              "en": "That they all may be one, as thou, Father, in me, and I in thee; that they also may be one in us.",
+              "ref_en": "John 17:21"
             }
           }
         },
@@ -9738,10 +9738,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2694/ijumaa-mei-26-2023",
             "title": "Ijumaa ya 7 ya Pasaka",
             "verse": {
-              "sw": "Bwana ameweka kiti chake cha enzi mbinguni.",
-              "ref_sw": "Zaburi 103:19",
-              "en": "The Lord hath prepared his throne in heaven: and his kingdom shall rule over all.",
-              "ref_en": "Psalm 103:19"
+              "sw": "Bwana, wewe wajua yote; wewe umetambua ya kuwa nakupenda.",
+              "ref_sw": "Yohane 21:17",
+              "en": "Lord, thou knowest all things: thou knowest that I love thee.",
+              "ref_en": "John 21:17"
             }
           },
           "II": {
@@ -9770,10 +9770,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2334/ijumaa-juni-03-2022",
             "title": "Ijumaa ya 7 ya Pasaka",
             "verse": {
-              "sw": "Bwana ameweka kiti chake cha enzi mbinguni.",
-              "ref_sw": "Zaburi 103:19",
-              "en": "The Lord hath prepared his throne in heaven: and his kingdom shall rule over all.",
-              "ref_en": "Psalm 103:19"
+              "sw": "Bwana, wewe wajua yote; wewe umetambua ya kuwa nakupenda.",
+              "ref_sw": "Yohane 21:17",
+              "en": "Lord, thou knowest all things: thou knowest that I love thee.",
+              "ref_en": "John 21:17"
             }
           }
         },
@@ -9804,10 +9804,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2695/jumamosi-mei-27-2023",
             "title": "Jumamosi ya 7 ya Pasaka",
             "verse": {
-              "sw": "Wanyofu wa moyo wauona uso wake, Ee Bwana.",
-              "ref_sw": "Zaburi 11:7",
-              "en": "For the Lord is just, and hath loved justice.",
-              "ref_en": "Psalm 11:7"
+              "sw": "Mimi nipo pamoja nanyi sikuzote, hata ukamilifu wa dahari.",
+              "ref_sw": "Mathayo 28:20",
+              "en": "I am with you all days, even to the consummation of the world.",
+              "ref_en": "Matthew 28:20"
             }
           },
           "II": {
@@ -9836,10 +9836,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2335/jumamosi-juni-04-2022",
             "title": "Jumamosi ya 7 ya Pasaka",
             "verse": {
-              "sw": "Wanyofu wa moyo wauona uso wake, Ee Bwana.",
-              "ref_sw": "Zaburi 11:7",
-              "en": "For the Lord is just, and hath loved justice.",
-              "ref_en": "Psalm 11:7"
+              "sw": "Mimi nipo pamoja nanyi sikuzote, hata ukamilifu wa dahari.",
+              "ref_sw": "Mathayo 28:20",
+              "en": "I am with you all days, even to the consummation of the world.",
+              "ref_en": "Matthew 28:20"
             }
           }
         }
@@ -10334,10 +10334,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3298/jumatatu-januari-13-2025",
             "title": "Jumatatu ya 1 ya Mwaka",
             "verse": {
-              "sw": "Na waaibishwe wote waabuduo sanamu.",
-              "ref_sw": "Zaburi 97:7",
-              "en": "Let them be all confounded that adore graven things.",
-              "ref_en": "Psalm 97:7"
+              "sw": "Wakati umetimia, na ufalme wa Mungu umekaribia; tubuni, na kuiamini Injili.",
+              "ref_sw": "Marko 1:15",
+              "en": "The time is accomplished, and the kingdom of God is at hand: repent, and believe the gospel.",
+              "ref_en": "Mark 1:15"
             }
           },
           "II": {
@@ -10361,10 +10361,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2188/jumatatu-januari-10-2022",
             "title": "Jumatatu ya 1 ya Mwaka",
             "verse": {
-              "sw": "Nitakutolea dhabihu ya kushukuru.",
-              "ref_sw": "Zaburi 116:17",
-              "en": "I will sacrifice to thee the sacrifice of praise, and I will call upon the name of the Lord.",
-              "ref_en": "Psalm 116:17"
+              "sw": "Njoni mnifuate, nami nitawafanya kuwa wavuvi wa watu.",
+              "ref_sw": "Marko 1:17",
+              "en": "Come after me, and I will make you to become fishers of men.",
+              "ref_en": "Mark 1:17"
             }
           }
         },
@@ -10395,10 +10395,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2559/jumanne-januari-10-2023",
             "title": "Jumanne ya 1 ya Mwaka",
             "verse": {
-              "sw": "Umemtawaza Mwanao juu ya kazi ya mikono yako.",
-              "ref_sw": "Zaburi 8:6",
-              "en": "And hast set him over the works of thy hands.",
-              "ref_en": "Psalm 8:6"
+              "sw": "Neno la Mungu li hai tena li na nguvu.",
+              "ref_sw": "Waebrania 4:12",
+              "en": "The word of God is living and effectual.",
+              "ref_en": "Hebrews 4:12"
             }
           },
           "II": {
@@ -10422,10 +10422,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2189/jumanne-januari-11-2022",
             "title": "Jumanne ya 1 ya Mwaka",
             "verse": {
-              "sw": "Moyo wangu wamshangilia Bwana.",
-              "ref_sw": "1 Samweli 2:1",
-              "en": "My heart hath rejoiced in the Lord, and my horn is exalted in my God.",
-              "ref_en": "1 Samuel 2:1"
+              "sw": "Enenda kwa amani; na Mungu wa Israeli akujalie haja yako uliyomwomba.",
+              "ref_sw": "1 Samweli 1:17",
+              "en": "Go in peace: and the God of Israel grant thee thy petition, which thou hast asked of him.",
+              "ref_en": "1 Samuel 1:17"
             }
           }
         },
@@ -10456,10 +10456,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2560/jumatano-januari-11-2023",
             "title": "Jumatano ya 1 ya Mwaka",
             "verse": {
-              "sw": "Bwana analikumbuka agano lake milele.",
-              "ref_sw": "Zaburi 105:8",
-              "en": "He hath remembered his covenant for ever.",
-              "ref_en": "Psalm 105:8"
+              "sw": "Mtakeni Bwana na nguvu zake, utafuteni uso wake siku zote.",
+              "ref_sw": "Zaburi 105:4",
+              "en": "Seek ye the Lord, and be strengthened: seek his face evermore.",
+              "ref_en": "Psalm 105:4"
             }
           },
           "II": {
@@ -10483,10 +10483,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2190/jumatano-januari-12-2022",
             "title": "Jumatano ya 1 ya Mwaka",
             "verse": {
-              "sw": "Tazama nimekuja kuyafanya mapenzi yako, Ee Bwana.",
-              "ref_sw": "Zaburi 40:7",
-              "en": "Then said I, Behold I come.",
-              "ref_en": "Psalm 40:7"
+              "sw": "Heri aliyemfanya Bwana kuwa tumaini lake.",
+              "ref_sw": "Zaburi 40:4",
+              "en": "Blessed is the man whose trust is in the name of the Lord.",
+              "ref_en": "Psalm 40:4"
             }
           }
         },
@@ -10517,10 +10517,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2561/alhamisi-januari-12-2023",
             "title": "Alhamisi ya 1 ya Mwaka",
             "verse": {
-              "sw": "Ingekuwa heri leo msikie sauti yake! Msifanye migumu mioyo yenu.",
-              "ref_sw": "Zaburi 95:7",
-              "en": "Today if you shall hear his voice, harden not your hearts.",
-              "ref_en": "Psalm 95:7"
+              "sw": "Mwonyane kila siku, maadamu iitwapo leo; ili mmoja wenu asifanywe mgumu kwa udanganyifu wa dhambi.",
+              "ref_sw": "Waebrania 3:13",
+              "en": "Exhort one another every day, whilst it is called today, that none of you be hardened through the deceitfulness of sin.",
+              "ref_en": "Hebrews 3:13"
             }
           },
           "II": {
@@ -10549,10 +10549,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2191/alhamisi-januari-13-2022",
             "title": "Alhamisi ya 1 ya Mwaka",
             "verse": {
-              "sw": "Utukomboe kwa ajili ya fadhili zako, Ee Bwana.",
-              "ref_sw": "Zaburi 44:26",
-              "en": "Arise, O Lord, help us and redeem us for thy name’s sake.",
-              "ref_en": "Psalm 44:26"
+              "sw": "Ukitaka, waweza kunitakasa.",
+              "ref_sw": "Marko 1:40",
+              "en": "If thou wilt, thou canst make me clean.",
+              "ref_en": "Mark 1:40"
             }
           }
         },
@@ -10583,10 +10583,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2562/ijumaa-januari-13-2023",
             "title": "Ijumaa ya 1 ya Mwaka",
             "verse": {
-              "sw": "Msiyasahau matendo ya Mungu.",
-              "ref_sw": "Zaburi 78:7",
-              "en": "That they may put their hope in God and may not forget the works of God.",
-              "ref_en": "Psalm 78:7"
+              "sw": "Mwana wa Adamu anayo amri duniani ya kusamehe dhambi.",
+              "ref_sw": "Marko 2:10",
+              "en": "The Son of man hath power on earth to forgive sins.",
+              "ref_en": "Mark 2:10"
             }
           },
           "II": {
@@ -10615,10 +10615,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2194/ijumaa-januari-14-2022",
             "title": "Ijumaa ya 1 ya Mwaka",
             "verse": {
-              "sw": "Fadhili zako, Ee Bwana, nitaziimba milele.",
-              "ref_sw": "Zaburi 89:1",
-              "en": "The mercies of the Lord I will sing for ever.",
-              "ref_en": "Psalm 89:1"
+              "sw": "Heri watu wale waijuao sauti ya shangwe, Ee Bwana, huenenda katika nuru ya uso wako.",
+              "ref_sw": "Zaburi 89:15",
+              "en": "Blessed is the people that knoweth jubilation. They shall walk, O Lord, in the light of thy countenance.",
+              "ref_en": "Psalm 89:15"
             }
           }
         },
@@ -10649,10 +10649,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2563/jumamosi-januari-14-2023",
             "title": "Jumamosi ya 1 ya Mwaka",
             "verse": {
-              "sw": "Wewe, Ee Bwana, unayo maneno ya uzima wa milele.",
-              "ref_sw": "Yohane 6:68",
-              "en": "Lord, to whom shall we go? thou hast the words of eternal life.",
-              "ref_en": "John 6:68"
+              "sw": "Na tukikaribie kiti cha neema kwa ujasiri, ili tupewe rehema, na kupata neema ya kutusaidia wakati wa mahitaji.",
+              "ref_sw": "Waebrania 4:16",
+              "en": "Let us go therefore with confidence to the throne of grace: that we may obtain mercy, and find grace in seasonable aid.",
+              "ref_en": "Hebrews 4:16"
             }
           },
           "II": {
@@ -10676,10 +10676,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2192/jumamosi-januari-15-2022",
             "title": "Jumamosi ya 1 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, mfalme atazifurahia nguvu zako.",
-              "ref_sw": "Zaburi 21:1",
-              "en": "In thy strength, O Lord, the king shall joy; and in thy salvation he shall rejoice exceedingly.",
-              "ref_en": "Psalm 21:1"
+              "sw": "Wenye afya hawahitaji tabibu, bali walio hawawezi; sikuja kuwaita wenye haki, bali wenye dhambi.",
+              "ref_sw": "Marko 2:17",
+              "en": "They that are well have no need of a physician, but they that are sick. For I came not to call the just, but sinners.",
+              "ref_en": "Mark 2:17"
             }
           }
         }
@@ -10712,10 +10712,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2565/jumatatu-januari-16-2023",
             "title": "Jumatatu ya 2 ya Mwaka",
             "verse": {
-              "sw": "Ndiwe kuhani hata milele, Kwa mfano wa Melkizedeki.",
-              "ref_sw": "Zaburi 110:4",
-              "en": "Thou art a priest for ever according to the order of Melchisedech.",
-              "ref_en": "Psalm 110:4"
+              "sw": "Ingawa ni Mwana, alijifunza kutii kwa mateso hayo yaliyompata.",
+              "ref_sw": "Waebrania 5:8",
+              "en": "Whereas indeed he was the Son of God, he learned obedience by the things which he suffered.",
+              "ref_en": "Hebrews 5:8"
             }
           },
           "II": {
@@ -10739,9 +10739,9 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2195/jumatatu-januari-17-2022",
             "title": "Jumatatu ya 2 ya Mwaka",
             "verse": {
-              "sw": "Nitamwonyesha wokovu wa Mungu.",
+              "sw": "Atoaye dhabihu za kushukuru, ndiye atakayenitukuza. Naye autengenezaye mwenendo wake, nitamwonyesha wokovu wa Mungu.",
               "ref_sw": "Zaburi 50:23",
-              "en": "There is the way by which I will shew him the salvation of God.",
+              "en": "The sacrifice of praise shall glorify me: and there is the way by which I will shew him the salvation of God.",
               "ref_en": "Psalm 50:23"
             }
           }
@@ -10773,10 +10773,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2566/jumanne-januari-17-2023",
             "title": "Jumanne ya 2 ya Mwaka",
             "verse": {
-              "sw": "Bwana atalikumbuka agano lake milele.",
-              "ref_sw": "Zaburi 111:5",
-              "en": "He will be mindful for ever of his covenant.",
-              "ref_en": "Psalm 111:5"
+              "sw": "Sabato ilifanyika kwa ajili ya mwanadamu, si mwanadamu kwa ajili ya sabato.",
+              "ref_sw": "Marko 2:27",
+              "en": "The sabbath was made for man, and not man for the sabbath.",
+              "ref_en": "Mark 2:27"
             }
           },
           "II": {
@@ -10800,10 +10800,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2196/jumanne-januari-18-2022",
             "title": "Jumanne ya 2 ya Mwaka",
             "verse": {
-              "sw": "Nimemwona Daudi, mtumishi wangu.",
-              "ref_sw": "Zaburi 89:20",
-              "en": "I have found David my servant: with my holy oil I have anointed him.",
-              "ref_en": "Psalm 89:20"
+              "sw": "Wanadamu huitazama sura ya nje, bali Bwana huutazama moyo.",
+              "ref_sw": "1 Samweli 16:7",
+              "en": "Man seeth those things that appear, but the Lord beholdeth the heart.",
+              "ref_en": "1 Samuel 16:7"
             }
           }
         },
@@ -10834,10 +10834,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2567/jumatano-januari-18-2023",
             "title": "Jumatano ya 2 ya Mwaka",
             "verse": {
-              "sw": "Ndiwe kuhani hata milele kwa mfano wa Melkisedeki.",
-              "ref_sw": "Zaburi 110:4",
-              "en": "Thou art a priest for ever according to the order of Melchisedech.",
-              "ref_en": "Psalm 110:4"
+              "sw": "Wewe u kuhani milele kwa mfano wa Melkizedeki.",
+              "ref_sw": "Waebrania 7:17",
+              "en": "Thou art a priest for ever, according to the order of Melchisedech.",
+              "ref_en": "Hebrews 7:17"
             }
           },
           "II": {
@@ -10861,10 +10861,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2197/jumatano-januari-19-2022",
             "title": "Jumatano ya 2 ya Mwaka",
             "verse": {
-              "sw": "Ahimidiwe Bwana, mwamba wangu.",
-              "ref_sw": "Zaburi 144:1",
-              "en": "Blessed be the Lord my God, who teacheth my hands to fight.",
-              "ref_en": "Psalm 144:1"
+              "sw": "Bwana haokoi kwa upanga wala kwa mkuki; maana vita ni vya Bwana.",
+              "ref_sw": "1 Samweli 17:47",
+              "en": "The Lord saveth not with sword and spear: for it is his battle.",
+              "ref_en": "1 Samuel 17:47"
             }
           }
         },
@@ -10895,10 +10895,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2568/alhamisi-januari-19-2023",
             "title": "Alhamisi ya 2 ya Mwaka",
             "verse": {
-              "sw": "Tazama nimekuja kufanya mapenzi yako, Ee Bwana.",
-              "ref_sw": "Zaburi 40:7",
-              "en": "Then said I, Behold I come.",
-              "ref_en": "Psalm 40:7"
+              "sw": "Yesu aweza kuwaokoa kabisa wao wamjiao Mungu kwa yeye; maana yu hai sikuzote ili awaombee.",
+              "ref_sw": "Waebrania 7:25",
+              "en": "He is able also to save for ever them that come to God by him; always living to make intercession for us.",
+              "ref_en": "Hebrews 7:25"
             }
           },
           "II": {
@@ -10922,7 +10922,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2198/alhamisi-januari-20-2022",
             "title": "Alhamisi ya 2 ya Mwaka",
             "verse": {
-              "sw": "Nimemtumaini Mungu sitaogopa.",
+              "sw": "Nimemtumaini Mungu, sitaogopa; mwanadamu atanitenda nini?",
               "ref_sw": "Zaburi 56:11",
               "en": "In God have I hoped, I will not fear what man can do to me.",
               "ref_en": "Psalm 56:11"
@@ -10956,10 +10956,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2569/ijumaa-januari-20-2023",
             "title": "Ijumaa ya 2 ya Mwaka",
             "verse": {
-              "sw": "Fadhili na kweli zimekutana.",
-              "ref_sw": "Zaburi 85:10",
-              "en": "Mercy and truth have met each other: justice and peace have kissed.",
-              "ref_en": "Psalm 85:10"
+              "sw": "Nitawapa sheria zangu katika nia zao, na katika mioyo yao nitaziandika; nami nitakuwa Mungu kwao, nao watakuwa watu wangu.",
+              "ref_sw": "Waebrania 8:10",
+              "en": "I will give my laws into their mind, and in their heart will I write them: and I will be their God, and they shall be my people.",
+              "ref_en": "Hebrews 8:10"
             }
           },
           "II": {
@@ -10983,7 +10983,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2199/ijumaa-januari-21-2022",
             "title": "Ijumaa ya 2 ya Mwaka",
             "verse": {
-              "sw": "Unirehemu, Ee Mungu, unirehemu mimi.",
+              "sw": "Unirehemu, Ee Mungu, unirehemu mimi, maana nafsi yangu imekukimbilia Wewe.",
               "ref_sw": "Zaburi 57:1",
               "en": "Have mercy on me, O God, have mercy on me: for my soul trusteth in thee.",
               "ref_en": "Psalm 57:1"
@@ -11017,10 +11017,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2570/jumamosi-januari-21-2023",
             "title": "Jumamosi ya 2 ya Mwaka",
             "verse": {
-              "sw": "Mungu amepaa kwa kelele za shangwe, na Bwana kwa sauti ya baragumu.",
-              "ref_sw": "Zaburi 47:5",
-              "en": "God is ascended with jubilee, and the Lord with the sound of trumpet.",
-              "ref_en": "Psalm 47:5"
+              "sw": "Neno la Kristo likae kwa wingi ndani yenu katika hekima yote.",
+              "ref_sw": "Wakolosai 3:16",
+              "en": "Let the word of Christ dwell in you abundantly, in all wisdom.",
+              "ref_en": "Colossians 3:16"
             }
           },
           "II": {
@@ -11044,9 +11044,9 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2200/jumamosi-januari-22-2022",
             "title": "Jumamosi ya 2 ya Mwaka",
             "verse": {
-              "sw": "Ee Mungu, uangazishe uso wako nasi tutaokoka.",
+              "sw": "Uangazishe uso wako nasi tutaokoka.",
               "ref_sw": "Zaburi 80:3",
-              "en": "Convert us, O God: and shew us thy face, and we shall be saved.",
+              "en": "Shew us thy face, and we shall be saved.",
               "ref_en": "Psalm 80:3"
             }
           }
@@ -11083,10 +11083,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2564/jumapili-januari-15-2023",
             "title": "Dominika ya 2 ya Mwaka",
             "verse": {
-              "sw": "Ndipo niliposema, Tazama nimekuja, Kuyafanya mapenzi yako.",
-              "ref_sw": "Zaburi 40:7",
-              "en": "Then said I, Behold I come.",
-              "ref_en": "Psalm 40:7"
+              "sw": "Tazama, Mwana-kondoo wa Mungu, aichukuaye dhambi ya ulimwengu!",
+              "ref_sw": "Yohane 1:29",
+              "en": "Behold the Lamb of God, behold him who taketh away the sin of the world.",
+              "ref_en": "John 1:29"
             }
           },
           "B": {
@@ -11120,10 +11120,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2931/jumapili-januari-14-2024",
             "title": "Dominika ya 2 ya Mwaka",
             "verse": {
-              "sw": "Ndipo niliposema, tazama nimekuja, kufanya mapenzi yako.",
-              "ref_sw": "Zaburi 40:7",
-              "en": "Then said I, Behold I come.",
-              "ref_en": "Psalm 40:7"
+              "sw": "Nena, Bwana; kwa kuwa mtumishi wako anasikia.",
+              "ref_sw": "1 Samweli 3:10",
+              "en": "Speak, Lord, for thy servant heareth.",
+              "ref_en": "1 Samuel 3:10"
             }
           },
           "C": {
@@ -11157,10 +11157,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2193/jumapili-januari-16-2022",
             "title": "Dominika ya 2 ya Mwaka",
             "verse": {
-              "sw": "Wahubirini mataifa habari za utukufu wake.",
-              "ref_sw": "Zaburi 96:3",
-              "en": "Declare his glory among the Gentiles: his wonders among all people.",
-              "ref_en": "Psalm 96:3"
+              "sw": "Kama vile bwana arusi amfurahiavyo bibi arusi, ndivyo Mungu wako atakavyokufurahia wewe.",
+              "ref_sw": "Isaya 62:5",
+              "en": "The bridegroom shall rejoice over the bride, and thy God shall rejoice over thee.",
+              "ref_en": "Isaiah 62:5"
             }
           }
         }
@@ -11193,10 +11193,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2572/jumatatu-januari-23-2023",
             "title": "Jumatatu ya 3 ya Mwaka",
             "verse": {
-              "sw": "Mwimbieni Bwana wimbo mpya, kwa maana ametenda mambo ya ajabu.",
-              "ref_sw": "Zaburi 98:1",
-              "en": "Sing ye to the Lord a new canticle: because he hath done wonderful things.",
-              "ref_en": "Psalm 98:1"
+              "sw": "Kristo naye, akiisha kutolewa sadaka mara moja azichukue dhambi za watu wengi; atatokea mara ya pili.",
+              "ref_sw": "Waebrania 9:28",
+              "en": "Christ was offered once to exhaust the sins of many; the second time he shall appear.",
+              "ref_en": "Hebrews 9:28"
             }
           },
           "II": {
@@ -11220,10 +11220,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2202/jumatatu-januari-24-2022",
             "title": "Jumatatu ya 3 ya Mwaka",
             "verse": {
-              "sw": "Uaminifu wangu na fadhili zangu atakuwa nazo.",
-              "ref_sw": "Zaburi 89:24",
-              "en": "And my truth and my mercy shall be with him.",
-              "ref_en": "Psalm 89:24"
+              "sw": "Ufalme ukifitinika juu ya nafsi yake, ufalme huo hauwezi kusimama.",
+              "ref_sw": "Marko 3:24",
+              "en": "If a kingdom be divided against itself, that kingdom cannot stand.",
+              "ref_en": "Mark 3:24"
             }
           }
         },
@@ -11249,10 +11249,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2573/jumanne-januari-24-2023",
             "title": "Jumanne ya 3 ya Mwaka",
             "verse": {
-              "sw": "Tazama nimekuja, kuyafanya mapenzi yako, Ee Bwana.",
-              "ref_sw": "Zaburi 40:7",
-              "en": "Then said I, Behold I come.",
-              "ref_en": "Psalm 40:7"
+              "sw": "Mtu ye yote atakayeyafanya mapenzi ya Mungu, huyo ndiye ndugu yangu, na umbu langu, na mama yangu.",
+              "ref_sw": "Marko 3:35",
+              "en": "Whosoever shall do the will of God, he is my brother, and my sister, and mother.",
+              "ref_en": "Mark 3:35"
             }
           },
           "II": {
@@ -11281,10 +11281,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2940/jumanne-januari-23-2024",
             "title": "Jumanne ya 3 ya Mwaka",
             "verse": {
-              "sw": "Ni nani mfalme mtukufu?",
-              "ref_sw": "Zaburi 24:8",
-              "en": "Who is this King of Glory? the Lord who is strong and mighty.",
-              "ref_en": "Psalm 24:8"
+              "sw": "Bwana wa majeshi, Yeye ndiye mfalme wa utukufu.",
+              "ref_sw": "Zaburi 24:10",
+              "en": "The Lord of hosts, he is the King of Glory.",
+              "ref_en": "Psalm 24:10"
             }
           }
         },
@@ -11310,10 +11310,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3314/jumatano-januari-29-2025",
             "title": "Jumatano ya 3 ya Mwaka",
             "verse": {
-              "sw": "Wewe ndiwe kuhani hata milele kwa mfano wa Melkizedeki.",
-              "ref_sw": "Zaburi 110:4",
-              "en": "Thou art a priest for ever according to the order of Melchisedech.",
-              "ref_en": "Psalm 110:4"
+              "sw": "Hawa ndio waliopandwa penye udongo ulio mzuri; ni watu walisikiao lile neno na kulipokea, na kuzaa matunda.",
+              "ref_sw": "Marko 4:20",
+              "en": "These are they who are sown upon the good ground, who hear the word, and receive it, and yield fruit.",
+              "ref_en": "Mark 4:20"
             }
           },
           "II": {
@@ -11337,10 +11337,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2204/jumatano-januari-26-2022",
             "title": "Jumatano ya 3 ya Mwaka",
             "verse": {
-              "sw": "Hata milele nitamwekea fadhili zangu.",
-              "ref_sw": "Zaburi 89:28",
-              "en": "I will keep my mercy for him for ever: and my covenant faithful to him.",
-              "ref_en": "Psalm 89:28"
+              "sw": "Wewe baba yangu, Mungu wangu na mwamba wa wokovu wangu.",
+              "ref_sw": "Zaburi 89:26",
+              "en": "Thou art my father: my God, and the support of my salvation.",
+              "ref_en": "Psalm 89:26"
             }
           }
         },
@@ -11366,10 +11366,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3315/alhamisi-januari-30-2025",
             "title": "Alhamisi ya 3 ya Mwaka",
             "verse": {
-              "sw": "Hiki ndicho kizazi cha waufuatao uso wako, Ee Bwana.",
-              "ref_sw": "Zaburi 24:6",
-              "en": "This is the generation of them that seek him, of them that seek the face of the God of Jacob.",
-              "ref_en": "Psalm 24:6"
+              "sw": "Tukaangaliane sisi kwa sisi na kuhimizana katika upendo na kazi nzuri.",
+              "ref_sw": "Waebrania 10:24",
+              "en": "Let us consider one another, to provoke unto charity and to good works.",
+              "ref_en": "Hebrews 10:24"
             }
           },
           "II": {
@@ -11393,10 +11393,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2205/alhamisi-januari-27-2022",
             "title": "Alhamisi ya 3 ya Mwaka",
             "verse": {
-              "sw": "Bwana Mungu atampa kiti cha enzi cha Daudi, Baba yake.",
-              "ref_sw": "Luka 1:32",
-              "en": "The Lord God shall give unto him the throne of David his father.",
-              "ref_en": "Luke 1:32"
+              "sw": "Ee Bwana Mungu, wewe ndiwe Mungu, na maneno yako ndiyo kweli.",
+              "ref_sw": "2 Samweli 7:28",
+              "en": "O Lord God, thou art God, and thy words shall be true.",
+              "ref_en": "2 Samuel 7:28"
             }
           }
         },
@@ -11422,10 +11422,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2576/ijumaa-januari-27-2023",
             "title": "Ijumaa ya 3 ya Mwaka",
             "verse": {
-              "sw": "Wokovu wa mwenye haki una Bwana.",
-              "ref_sw": "Zaburi 37:39",
-              "en": "The salvation of the just is from the Lord.",
-              "ref_en": "Psalm 37:39"
+              "sw": "Mnahitaji saburi, ili kwamba mkiisha kuyafanya mapenzi ya Mungu mpate ile ahadi.",
+              "ref_sw": "Waebrania 10:36",
+              "en": "Patience is necessary for you; that, doing the will of God, you may receive the promise.",
+              "ref_en": "Hebrews 10:36"
             }
           },
           "II": {
@@ -11449,7 +11449,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2206/ijumaa-januari-28-2022",
             "title": "Ijumaa ya 3 ya Mwaka",
             "verse": {
-              "sw": "Uturehemu, Ee Mungu kwani tumekosa.",
+              "sw": "Ee Mungu, unirehemu, sawasawa na fadhili zako.",
               "ref_sw": "Zaburi 51:1",
               "en": "Have mercy on me, O God, according to thy great mercy.",
               "ref_en": "Psalm 51:1"
@@ -11483,10 +11483,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2577/jumamosi-januari-28-2023",
             "title": "Jumamosi ya 3 ya Mwaka",
             "verse": {
-              "sw": "Atukuzwe Bwana, Mungu wa Israeli, kwa kuwa amewajia watu wake.",
-              "ref_sw": "Luka 1:68",
-              "en": "Blessed be the Lord God of Israel; because he hath visited and wrought the redemption of his people.",
-              "ref_en": "Luke 1:68"
+              "sw": "Imani ni kuwa na hakika ya mambo yatarajiwayo, ni bayana ya mambo yasiyoonekana.",
+              "ref_sw": "Waebrania 11:1",
+              "en": "Faith is the substance of things to be hoped for, the evidence of things that appear not.",
+              "ref_en": "Hebrews 11:1"
             }
           },
           "II": {
@@ -11517,7 +11517,7 @@ const LITURGICAL_DATA = {
             "verse": {
               "sw": "Ee Mungu, uniumbie moyo safi.",
               "ref_sw": "Zaburi 51:10",
-              "en": "Create a clean heart in me, O God: and renew a right spirit within my bowels.",
+              "en": "Create a clean heart in me, O God.",
               "ref_en": "Psalm 51:10"
             }
           }
@@ -11554,10 +11554,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2571/jumapili-januari-22-2023",
             "title": "Dominika ya 3 ya Mwaka",
             "verse": {
-              "sw": "Bwana ni nuru yangu na wokovu wangu.",
-              "ref_sw": "Zaburi 27:1",
-              "en": "The Lord is my light and my salvation, whom shall I fear?",
-              "ref_en": "Psalm 27:1"
+              "sw": "Watu wale waliokwenda katika giza wameona nuru kuu.",
+              "ref_sw": "Isaya 9:2",
+              "en": "The people that walked in darkness, have seen a great light.",
+              "ref_en": "Isaiah 9:2"
             }
           },
           "B": {
@@ -11591,10 +11591,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2938/jumapili-januari-21-2024",
             "title": "Dominika ya 3 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana unijulishe njia zako.",
-              "ref_sw": "Zaburi 25:4",
-              "en": "Shew, O Lord, thy ways to me, and teach me thy paths.",
-              "ref_en": "Psalm 25:4"
+              "sw": "Wakati umetimia, na ufalme wa Mungu umekaribia; tubuni, na kuiamini Injili.",
+              "ref_sw": "Marko 1:15",
+              "en": "The time is accomplished, and the kingdom of God is at hand: repent, and believe the gospel.",
+              "ref_en": "Mark 1:15"
             }
           },
           "C": {
@@ -11628,10 +11628,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2201/jumapili-januari-23-2022",
             "title": "Dominika ya 3 ya Mwaka",
             "verse": {
-              "sw": "Roho ndiyo itiayo uzima, mwili haufai kitu; maneno hayo niliyowaambia ni roho, tena ni uzima.",
-              "ref_sw": "Yohane 6:63",
-              "en": "The words that I have spoken to you, are spirit and life.",
-              "ref_en": "John 6:63"
+              "sw": "Roho wa Bwana yu juu yangu, kwa maana amenitia mafuta kuwahubiri maskini habari njema.",
+              "ref_sw": "Luka 4:18",
+              "en": "The Spirit of the Lord is upon me. Wherefore he hath anointed me to preach the gospel to the poor.",
+              "ref_en": "Luke 4:18"
             }
           }
         }
@@ -11664,10 +11664,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2579/jumatatu-januari-30-2023",
             "title": "Jumatatu ya 4 ya Mwaka",
             "verse": {
-              "sw": "Iweni hodari, mpige moyo konde, nyinyi nyote mnaomngoja Bwana.",
-              "ref_sw": "Zaburi 31:24",
-              "en": "Do ye manfully, and let your heart be strengthened, all ye that hope in the Lord.",
-              "ref_en": "Psalm 31:24"
+              "sw": "Enenda zako nyumbani kwako, kwa watu wa kwenu, kawahubiri ni mambo gani makuu aliyokutendea Bwana, na jinsi alivyokurehemu.",
+              "ref_sw": "Marko 5:19",
+              "en": "Go into thy house to thy friends, and tell them how great things the Lord hath done for thee, and hath had mercy on thee.",
+              "ref_en": "Mark 5:19"
             }
           },
           "II": {
@@ -11696,10 +11696,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2209/jumatatu-januari-31-2022",
             "title": "Jumatatu ya 4 ya Mwaka",
             "verse": {
-              "sw": "Bwana, uinuke, uniokoe.",
-              "ref_sw": "Zaburi 3:7",
-              "en": "Arise, O Lord; save me, O my God.",
-              "ref_en": "Psalm 3:7"
+              "sw": "Kwa sauti yangu namwita Bwana, naye aniitikia toka mlima wake mtakatifu.",
+              "ref_sw": "Zaburi 3:4",
+              "en": "I have cried to the Lord with my voice: and he hath heard me from his holy hill.",
+              "ref_en": "Psalm 3:4"
             }
           }
         },
@@ -11730,10 +11730,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2580/jumanne-januari-31-2023",
             "title": "Jumanne ya 4 ya Mwaka",
             "verse": {
-              "sw": "Wanaokutafuta, Ee Bwana, watakusifu.",
-              "ref_sw": "Zaburi 22:26",
-              "en": "They shall praise the Lord that seek him: their hearts shall live for ever and ever.",
-              "ref_en": "Psalm 22:26"
+              "sw": "Tupige mbio kwa saburi katika yale mashindano yaliyowekwa mbele yetu, tukimtazama Yesu, mwenye kuanzisha na mwenye kutimiza imani yetu.",
+              "ref_sw": "Waebrania 12:1-2",
+              "en": "Let us run by patience to the fight proposed to us: looking on Jesus, the author and finisher of faith.",
+              "ref_en": "Hebrews 12:1-2"
             }
           },
           "II": {
@@ -11762,10 +11762,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2210/jumanne-februari-01-2022",
             "title": "Jumanne ya 4 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, utege sikio lako, unijibu.",
-              "ref_sw": "Zaburi 86:1",
-              "en": "Incline thy ear, O Lord, and hear me.",
-              "ref_en": "Psalm 86:1"
+              "sw": "Binti, imani yako imekuponya, enenda zako kwa amani.",
+              "ref_sw": "Marko 5:34",
+              "en": "Daughter, thy faith hath made thee whole: go in peace.",
+              "ref_en": "Mark 5:34"
             }
           }
         },
@@ -11796,10 +11796,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/1847/jumatano-februari-03-2021",
             "title": "Jumatano ya 4 ya Mwaka",
             "verse": {
-              "sw": "Fadhili za Bwana zina wamchao tangu milele hata milele.",
-              "ref_sw": "Zaburi 103:17",
-              "en": "The mercy of the Lord is from eternity and unto eternity upon them that fear him.",
-              "ref_en": "Psalm 103:17"
+              "sw": "Tafuteni kwa bidii kuwa na amani na watu wote, na huo utakatifu, ambao hapana mtu atakayemwona Bwana asipokuwa nao.",
+              "ref_sw": "Waebrania 12:14",
+              "en": "Follow peace with all men, and holiness: without which no man shall see God.",
+              "ref_en": "Hebrews 12:14"
             }
           },
           "II": {
@@ -11828,10 +11828,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3687/jumatano-februari-04-2026",
             "title": "Jumatano ya 4 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, unisamehe upotovu wa dhambi yangu.",
-              "ref_sw": "Zaburi 32:5",
-              "en": "Thou hast forgiven the wickedness of my sin.",
-              "ref_en": "Psalm 32:5"
+              "sw": "Heri aliyesamehewa dhambi, na kusitiriwa makosa yake.",
+              "ref_sw": "Zaburi 32:1",
+              "en": "Blessed are they whose iniquities are forgiven, and whose sins are covered.",
+              "ref_en": "Psalm 32:1"
             }
           }
         },
@@ -11857,10 +11857,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/1848/alhamisi-februari-04-2021",
             "title": "Alhamisi ya 4 ya Mwaka",
             "verse": {
-              "sw": "Tumezitafakari fadhili zako, Ee Mungu, katikati ya hekalu lako.",
-              "ref_sw": "Zaburi 48:9",
-              "en": "We have received thy mercy, O God, in the midst of thy temple.",
-              "ref_en": "Psalm 48:9"
+              "sw": "Ninyi mmeufikilia mlima Sayuni, na mji wa Mungu aliye hai, Yerusalemu wa mbinguni.",
+              "ref_sw": "Waebrania 12:22",
+              "en": "You are come to mount Sion, and to the city of the living God, the heavenly Jerusalem.",
+              "ref_en": "Hebrews 12:22"
             }
           },
           "II": {
@@ -11884,10 +11884,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2212/alhamisi-februari-03-2022",
             "title": "Alhamisi ya 4 ya Mwaka",
             "verse": {
-              "sw": "Bwana watawala juu ya vyote.",
-              "ref_sw": "1 Mambo ya Nyakati 29:12",
-              "en": "Thine are riches, and thine is glory, thou hast dominion over all.",
-              "ref_en": "1 Chronicles 29:12"
+              "sw": "Uyashike mausia ya Bwana, Mungu wako, uende katika njia zake.",
+              "ref_sw": "1 Wafalme 2:3",
+              "en": "Keep the charge of the Lord thy God, to walk in his ways.",
+              "ref_en": "1 Kings 2:3"
             }
           }
         },
@@ -11918,10 +11918,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2583/ijumaa-februari-03-2023",
             "title": "Ijumaa ya 4 ya Mwaka",
             "verse": {
-              "sw": "Bwana ni nuru yangu na wokovu wangu.",
-              "ref_sw": "Zaburi 27:1",
-              "en": "The Lord is my light and my salvation, whom shall I fear?",
-              "ref_en": "Psalm 27:1"
+              "sw": "Yesu Kristo ni yeye yule, jana na leo na hata milele.",
+              "ref_sw": "Waebrania 13:8",
+              "en": "Jesus Christ, yesterday, and today; and the same for ever.",
+              "ref_en": "Hebrews 13:8"
             }
           },
           "II": {
@@ -11945,7 +11945,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2213/ijumaa-februari-04-2022",
             "title": "Ijumaa ya 4 ya Mwaka",
             "verse": {
-              "sw": "Atukuzwe Mungu wa wokovu wangu.",
+              "sw": "Bwana ndiye aliye hai; na ahimidiwe mwamba wangu; na atukuzwe Mungu wa wokovu wangu.",
               "ref_sw": "Zaburi 18:46",
               "en": "The Lord liveth, and blessed be my God, and let the God of my salvation be exalted.",
               "ref_en": "Psalm 18:46"
@@ -11974,10 +11974,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2584/jumamosi-februari-04-2023",
             "title": "Jumamosi ya 4 ya Mwaka",
             "verse": {
-              "sw": "Bwana ndiye mchungaji wangu sitapungukiwa na kitu.",
-              "ref_sw": "Zaburi 23:1",
-              "en": "The Lord ruleth me: and I shall want nothing.",
-              "ref_en": "Psalm 23:1"
+              "sw": "Msisahau kutenda mema na kushirikiana; maana sadaka kama hizi ndizo zimpendezazo Mungu.",
+              "ref_sw": "Waebrania 13:16",
+              "en": "Do not forget to do good, and to impart; for by such sacrifices God's favour is obtained.",
+              "ref_en": "Hebrews 13:16"
             }
           },
           "II": {
@@ -12006,10 +12006,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2214/jumamosi-februari-05-2022",
             "title": "Jumamosi ya 4 ya Mwaka",
             "verse": {
-              "sw": "Unifundishe amri zako, Ee Bwana.",
-              "ref_sw": "Zaburi 119:12",
-              "en": "Blessed art thou, O Lord: teach me thy justifications.",
-              "ref_en": "Psalm 119:12"
+              "sw": "Nipe mimi mtumwa wako moyo wa adili niwahukumu watu wako, na kupambanua mema na mabaya.",
+              "ref_sw": "1 Wafalme 3:9",
+              "en": "Give therefore to thy servant an understanding heart, to judge thy people, and discern between good and evil.",
+              "ref_en": "1 Kings 3:9"
             }
           }
         },
@@ -12039,13 +12039,13 @@ const LITURGICAL_DATA = {
               {
                 "title": "Injili",
                 "reference": "Mt. 5:1 – 12a",
-                "text": "Yesu alipowaona makutano, alipanda mlimani; na alipokwisha kuketi, wanafunzi wake walimjia; akafumbua kinywa chake, akawafundisha, akisema,\rHeri walio maskini war oho; Maana ufalme wa mbinguni ni wao.\rHeri wenye huzuni; maana hao watafarijika.\rHeri wenye upole; maana hao watairithi nchi.\rHeri wenye njaa na kiu ya haki;\rMaana hao watashibishwa.\rHeri wenye rehema; maana hao watapata rehema.\rHeri wenye moyo safi; maana hao watamwona Mungu.\rHeri wapatanishi; maana hao wataitwa wana wa Mungu.\rHeri wenye kuudhiwa kwa ajili ya haki; maana ufalme wa mbinguni ni wao.\rHeri ninyi watakapowashutumu na kuwaudhi na kuwanenea kila neno baya kwa uongo, kwa ajili yangu. Furahini, na kushangilia; kwa kuwa thawabu yenu ni kubwa mbinguni."
+                "text": "Yesu alipowaona makutano, alipanda mlimani; na alipokwisha kuketi, wanafunzi wake walimjia; akafumbua kinywa chake, akawafundisha, akisema,\rHeri walio maskini wa roho; Maana ufalme wa mbinguni ni wao.\rHeri wenye huzuni; maana hao watafarijika.\rHeri wenye upole; maana hao watairithi nchi.\rHeri wenye njaa na kiu ya haki;\rMaana hao watashibishwa.\rHeri wenye rehema; maana hao watapata rehema.\rHeri wenye moyo safi; maana hao watamwona Mungu.\rHeri wapatanishi; maana hao wataitwa wana wa Mungu.\rHeri wenye kuudhiwa kwa ajili ya haki; maana ufalme wa mbinguni ni wao.\rHeri ninyi watakapowashutumu na kuwaudhi na kuwanenea kila neno baya kwa uongo, kwa ajili yangu. Furahini, na kushangilia; kwa kuwa thawabu yenu ni kubwa mbinguni."
               }
             ],
             "url": "https://mkatolikileo.com/masomo-ya-misa/2578/jumapili-januari-29-2023",
             "title": "Dominika ya 4 ya Mwaka",
             "verse": {
-              "sw": "Heri walio maskini wa roho; Maana ufalme wa mbinguni ni wao.",
+              "sw": "Heri walio maskini wa roho; maana ufalme wa mbinguni ni wao.",
               "ref_sw": "Mathayo 5:3",
               "en": "Blessed are the poor in spirit: for theirs is the kingdom of heaven.",
               "ref_en": "Matthew 5:3"
@@ -12083,9 +12083,9 @@ const LITURGICAL_DATA = {
             "title": "Dominika ya 4 ya Mwaka",
             "verse": {
               "sw": "Ingekuwa heri leo msikie sauti yake. Msifanye migumu mioyo yenu.",
-              "ref_sw": "Zaburi 95:7",
+              "ref_sw": "Zaburi 95:7-8",
               "en": "Today if you shall hear his voice, harden not your hearts.",
-              "ref_en": "Psalm 95:7"
+              "ref_en": "Psalm 95:7-8"
             }
           },
           "C": {
@@ -12119,10 +12119,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2208/jumapili-januari-30-2022",
             "title": "Dominika ya 4 ya Mwaka",
             "verse": {
-              "sw": "Kinywa changu kitasimulia haki na wokovu wako.",
-              "ref_sw": "Zaburi 71:15",
-              "en": "My mouth shall shew forth thy justice; thy salvation all the day long.",
-              "ref_en": "Psalm 71:15"
+              "sw": "Mimi nipo pamoja nawe, asema Bwana, ili nikuokoe.",
+              "ref_sw": "Yeremia 1:19",
+              "en": "I am with thee, saith the Lord, to deliver thee.",
+              "ref_en": "Jeremiah 1:19"
             }
           }
         }
@@ -12155,10 +12155,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2586/jumatatu-februari-06-2023",
             "title": "Jumatatu ya 5 ya Mwaka",
             "verse": {
-              "sw": "Bwana na ayafurahie matendo yake.",
-              "ref_sw": "Zaburi 104:31",
-              "en": "The Lord shall rejoice in his works.",
-              "ref_en": "Psalm 104:31"
+              "sw": "Ee Bwana, jinsi yalivyo mengi matendo yako! Kwa hekima umevifanya vyote pia.",
+              "ref_sw": "Zaburi 104:24",
+              "en": "How great are thy works, O Lord? thou hast made all things in wisdom.",
+              "ref_en": "Psalm 104:24"
             }
           },
           "II": {
@@ -12182,10 +12182,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2216/jumatatu-februari-07-2022",
             "title": "Jumatatu ya 5 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, uinuke, uende kwenye raha yako.",
-              "ref_sw": "Zaburi 132:8",
-              "en": "Arise, O Lord, into thy resting place: thou and the ark, which thou hast sanctified.",
-              "ref_en": "Psalm 132:8"
+              "sw": "Na tuingie katika maskani yake, tusujudu penye kiti cha kuwekea miguu yake.",
+              "ref_sw": "Zaburi 132:7",
+              "en": "We will go into his tabernacle: We will adore in the place where his feet stood.",
+              "ref_en": "Psalm 132:7"
             }
           }
         },
@@ -12216,10 +12216,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2587/jumanne-februari-07-2023",
             "title": "Jumanne ya 5 ya Mwaka",
             "verse": {
-              "sw": "Wewe Mungu, Bwana wetu, jinsi lilivyo tukufu jina lako duniani mwote.",
-              "ref_sw": "Zaburi 8:9",
-              "en": "O Lord our Lord, how admirable is thy name in all the earth!",
-              "ref_en": "Psalm 8:9"
+              "sw": "Mungu akaumba mtu kwa mfano wake, kwa mfano wa Mungu alimwumba, mwanamume na mwanamke aliwaumba.",
+              "ref_sw": "Mwanzo 1:27",
+              "en": "God created man to his own image: to the image of God he created him: male and female he created them.",
+              "ref_en": "Genesis 1:27"
             }
           },
           "II": {
@@ -12248,10 +12248,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2217/jumanne-februari-08-2022",
             "title": "Jumanne ya 5 ya Mwaka",
             "verse": {
-              "sw": "Maskani zako zapendeza kama nini, Ee Bwana wa majeshi.",
-              "ref_sw": "Zaburi 84:1",
-              "en": "How lovely are thy tabernacles, O Lord of hosts!",
-              "ref_en": "Psalm 84:1"
+              "sw": "Siku moja katika nyua zako ni bora kuliko siku elfu.",
+              "ref_sw": "Zaburi 84:10",
+              "en": "Better is one day in thy courts above thousands.",
+              "ref_en": "Psalm 84:10"
             }
           }
         },
@@ -12282,10 +12282,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2588/jumatano-februari-08-2023",
             "title": "Jumatano ya 5 ya Mwaka",
             "verse": {
-              "sw": "Ee nafsi yangu, umhimidi Bwana.",
-              "ref_sw": "Zaburi 103:2",
-              "en": "Bless the Lord, O my soul, and never forget all he hath done for thee.",
-              "ref_en": "Psalm 103:2"
+              "sw": "Hakuna kitu kilicho nje ya mtu ambacho kikimwingia chaweza kumtia unajisi, bali vile vimtokavyo, ndivyo vimtiavyo unajisi yule mtu.",
+              "ref_sw": "Marko 7:15",
+              "en": "There is nothing from without a man that entering into him, can defile him. But the things which come from a man, those are they that defile a man.",
+              "ref_en": "Mark 7:15"
             }
           },
           "II": {
@@ -12314,10 +12314,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2218/jumatano-februari-09-2022",
             "title": "Jumatano ya 5 ya Mwaka",
             "verse": {
-              "sw": "Kinywa cha mwenye haki hunena hekima.",
-              "ref_sw": "Zaburi 37:30",
-              "en": "The mouth of the just shall meditate wisdom: and his tongue shall speak judgment.",
-              "ref_en": "Psalm 37:30"
+              "sw": "Kinywa cha mwenye haki hunena hekima, na ulimi wake husema hukumu. Sheria ya Mungu wake imo moyoni mwake.",
+              "ref_sw": "Zaburi 37:30-31",
+              "en": "The mouth of the just shall meditate wisdom: and his tongue shall speak judgment. The law of his God is in his heart.",
+              "ref_en": "Psalm 37:30-31"
             }
           }
         },
@@ -12348,10 +12348,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2589/alhamisi-februari-09-2023",
             "title": "Alhamisi ya 5 ya Mwaka",
             "verse": {
-              "sw": "Heri kila mtu amchaye Bwana.",
-              "ref_sw": "Zaburi 128:1",
-              "en": "Blessed are all they that fear the Lord: that walk in his ways.",
-              "ref_en": "Psalm 128:1"
+              "sw": "Mwanamume atamwacha baba yake na mama yake naye ataambatana na mkewe, nao watakuwa mwili mmoja.",
+              "ref_sw": "Mwanzo 2:24",
+              "en": "A man shall leave father and mother, and shall cleave to his wife: and they shall be two in one flesh.",
+              "ref_en": "Genesis 2:24"
             }
           },
           "II": {
@@ -12375,10 +12375,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2219/alhamisi-februari-10-2022",
             "title": "Alhamisi ya 5 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana utukumbuke kwa kibali uliyonayo kwa watu wako.",
-              "ref_sw": "Zaburi 106:4",
-              "en": "Remember us, O Lord, in the favour of thy people: visit us with thy salvation.",
-              "ref_en": "Psalm 106:4"
+              "sw": "Heri washikao hukumu, na kutenda haki sikuzote.",
+              "ref_sw": "Zaburi 106:3",
+              "en": "Blessed are they that keep judgment, and do justice at all times.",
+              "ref_en": "Psalm 106:3"
             }
           }
         },
@@ -12404,10 +12404,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2590/ijumaa-februari-10-2023",
             "title": "Ijumaa ya 5 ya Mwaka",
             "verse": {
-              "sw": "Heri aliyesamehewa dhambi.",
-              "ref_sw": "Zaburi 32:1",
-              "en": "Blessed are they whose iniquities are forgiven, and whose sins are covered.",
-              "ref_en": "Psalm 32:1"
+              "sw": "Nalisema, Nitayakiri maasi yangu kwa Bwana, nawe ukanisamehe upotovu wa dhambi yangu.",
+              "ref_sw": "Zaburi 32:5",
+              "en": "I said I will confess against myself my injustice to the Lord: and thou hast forgiven the wickedness of my sin.",
+              "ref_en": "Psalm 32:5"
             }
           },
           "II": {
@@ -12436,10 +12436,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2222/ijumaa-februari-11-2022",
             "title": "Ijumaa ya 5 ya Mwaka",
             "verse": {
-              "sw": "Mimi ndimi Bwana Mungu wako Isikieni sauti yangu.",
-              "ref_sw": "Zaburi 81:10",
-              "en": "For I am the Lord thy God, who brought thee out of the land of Egypt.",
-              "ref_en": "Psalm 81:10"
+              "sw": "Ametenda mambo yote vema; viziwi awafanya wasikie, na bubu waseme.",
+              "ref_sw": "Marko 7:37",
+              "en": "He hath done all things well; he hath made both the deaf to hear, and the dumb to speak.",
+              "ref_en": "Mark 7:37"
             }
           }
         },
@@ -12454,7 +12454,7 @@ const LITURGICAL_DATA = {
               {
                 "title": "Wimbo wa Katikati",
                 "reference": "Zab 90:2, 3-4abc, 5-6, 12-13",
-                "text": "Kabla haijazaliwa milima, wala hujaiumba dunia, \rNa tangu milele hata milele ndiwe Mungu. \r(K) Wewe Bwana, umekuwa makao yetu, kikazi baada ya kizazi.\nWamrudisha mtu mavumbini, usemapo, \rRudini, enyi wanadamu. \rMaana miaka elfu machoni pako Ni kama siku ya jana ikiisha kupita, \rNa kama kesha la usiku. \r(K) Wewe Bwana, umekuwa makao yetu, kikazi baada ya kizazi.\nWawagharikisha, huwa kama usingizi, \rAsubuhi huwa kama majani yameayo. \rAsubuhi yachipuka na kumea, \rJioni yakatika na kukauka.\r(K) Wewe Bwana, umekuwa makao yetu, kikazi baada ya kizazi.\nBasi, utujulishe kuzihesabu siku zetu, \rTujipatie moyo wa hekima. \rEe Bwana urudi, hata lini? \rUwahurumie watumishi wako. \r(K) Wewe Bwana, umekuwa makao yetu, kikazi baada ya kizazi."
+                "text": "Kabla haijazaliwa milima, wala hujaiumba dunia, \rNa tangu milele hata milele ndiwe Mungu. \r(K) Wewe Bwana, umekuwa makao yetu, kizazi baada ya kizazi.\nWamrudisha mtu mavumbini, usemapo, \rRudini, enyi wanadamu. \rMaana miaka elfu machoni pako Ni kama siku ya jana ikiisha kupita, \rNa kama kesha la usiku. \r(K) Wewe Bwana, umekuwa makao yetu, kizazi baada ya kizazi.\nWawagharikisha, huwa kama usingizi, \rAsubuhi huwa kama majani yameayo. \rAsubuhi yachipuka na kumea, \rJioni yakatika na kukauka.\r(K) Wewe Bwana, umekuwa makao yetu, kizazi baada ya kizazi.\nBasi, utujulishe kuzihesabu siku zetu, \rTujipatie moyo wa hekima. \rEe Bwana urudi, hata lini? \rUwahurumie watumishi wako. \r(K) Wewe Bwana, umekuwa makao yetu, kizazi baada ya kizazi."
               },
               {
                 "title": "Injili",
@@ -12465,7 +12465,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2591/jumamosi-februari-11-2023",
             "title": "Jumamosi ya 5 ya Mwaka",
             "verse": {
-              "sw": "Wewe Bwana, umekuwa makao yetu, kikazi baada ya kizazi.",
+              "sw": "Wewe Bwana, umekuwa makao yetu, kizazi baada ya kizazi.",
               "ref_sw": "Zaburi 90:1",
               "en": "Lord, thou hast been our refuge from generation to generation.",
               "ref_en": "Psalm 90:1"
@@ -12497,10 +12497,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2223/jumamosi-februari-12-2022",
             "title": "Jumamosi ya 5 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, unikumbuke mimi, kwa kibali uliyonayo kwa watu wako.",
-              "ref_sw": "Zaburi 106:4",
-              "en": "Remember us, O Lord, in the favour of thy people: visit us with thy salvation.",
-              "ref_en": "Psalm 106:4"
+              "sw": "Mtu hataishi kwa mkate tu, ila kwa kila neno litokalo katika kinywa cha Mungu.",
+              "ref_sw": "Mathayo 4:4",
+              "en": "Not in bread alone doth man live, but in every word that proceedeth from the mouth of God.",
+              "ref_en": "Matthew 4:4"
             }
           }
         },
@@ -12536,10 +12536,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2585/jumapili-februari-05-2023",
             "title": "Dominika ya 5 ya Mwaka",
             "verse": {
-              "sw": "Nuru huwazukia wenye adili gizani.",
-              "ref_sw": "Zaburi 112:4",
-              "en": "To the righteous a light is risen up in darkness.",
-              "ref_en": "Psalm 112:4"
+              "sw": "Nuru yenu na iangaze mbele ya watu, wapate kuyaona matendo yenu mema, wamtukuze Baba yenu aliye mbinguni.",
+              "ref_sw": "Mathayo 5:16",
+              "en": "Let your light shine before men, that they may see your good works, and glorify your Father who is in heaven.",
+              "ref_en": "Matthew 5:16"
             }
           },
           "B": {
@@ -12573,7 +12573,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2953/jumapili-februari-04-2024",
             "title": "Dominika ya 5 ya Mwaka",
             "verse": {
-              "sw": "Msifuni Bwana, huwaponya waliopondeka moyo.",
+              "sw": "Huwaponya waliopondeka moyo, na kuziganga jeraha zao.",
               "ref_sw": "Zaburi 147:3",
               "en": "Who healeth the broken of heart, and bindeth up their bruises.",
               "ref_en": "Psalm 147:3"
@@ -12610,10 +12610,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2215/jumapili-februari-06-2022",
             "title": "Dominika ya 5 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, Mbele ya miungu nitakuimbia zaburi.",
-              "ref_sw": "Zaburi 138:1",
-              "en": "I will sing praise to thee in the sight of his angels.",
-              "ref_en": "Psalm 138:1"
+              "sw": "Usiogope, tangu sasa utakuwa ukivua watu.",
+              "ref_sw": "Luka 5:10",
+              "en": "Fear not: from henceforth thou shalt catch men.",
+              "ref_en": "Luke 5:10"
             }
           }
         }
@@ -12648,7 +12648,7 @@ const LITURGICAL_DATA = {
             "verse": {
               "sw": "Umtolee Mungu dhabihu za kushukuru.",
               "ref_sw": "Zaburi 50:14",
-              "en": "Offer to God the sacrifice of praise: and pay thy vows to the most High.",
+              "en": "Offer to God the sacrifice of praise.",
               "ref_en": "Psalm 50:14"
             }
           },
@@ -12678,10 +12678,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2225/jumatatu-februari-14-2022",
             "title": "Jumatatu ya 6 ya Mwaka",
             "verse": {
-              "sw": "Rehema zako, Ee Bwana, zinijie nipate kuishi.",
-              "ref_sw": "Zaburi 119:77",
-              "en": "Let thy tender mercies come unto me, and I shall live: for thy law is my meditation.",
-              "ref_en": "Psalm 119:77"
+              "sw": "Mtu wa kwenu akipungukiwa na hekima, na aombe dua kwa Mungu, awapaye wote kwa ukarimu, wala hakemei; naye atapewa.",
+              "ref_sw": "Yakobo 1:5",
+              "en": "If any of you want wisdom, let him ask of God, who giveth to all men abundantly, and upbraideth not; and it shall be given him.",
+              "ref_en": "James 1:5"
             }
           }
         },
@@ -12712,10 +12712,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2594/jumanne-februari-14-2023",
             "title": "Jumanne ya 6 ya Mwaka",
             "verse": {
-              "sw": "Bwana atawabariki watu wake kwa Amani.",
-              "ref_sw": "Zaburi 29:11",
-              "en": "The Lord will give strength to his people: the Lord will bless his people with peace.",
-              "ref_en": "Psalm 29:11"
+              "sw": "Ee Bwana, unijulishe njia zako, unifundishe mapito yako.",
+              "ref_sw": "Zaburi 25:4",
+              "en": "Shew, O Lord, thy ways to me, and teach me thy paths.",
+              "ref_en": "Psalm 25:4"
             }
           },
           "II": {
@@ -12744,10 +12744,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2226/jumanne-februari-15-2022",
             "title": "Jumanne ya 6 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, heri mtu yule uliyemfundisha.",
-              "ref_sw": "Zaburi 94:12",
-              "en": "Blessed is the man whom thou shalt instruct, O Lord: and shalt teach him out of thy law.",
-              "ref_en": "Psalm 94:12"
+              "sw": "Heri mtu astahimiliye majaribu; kwa sababu akiisha kukubaliwa ataipokea taji ya uzima.",
+              "ref_sw": "Yakobo 1:12",
+              "en": "Blessed is the man that endureth temptation; for when he hath been proved, he shall receive a crown of life.",
+              "ref_en": "James 1:12"
             }
           }
         },
@@ -12778,10 +12778,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2595/jumatano-februari-15-2023",
             "title": "Jumatano ya 6 ya Mwaka",
             "verse": {
-              "sw": "Nitakutolea dhabihu ya kushukuru, Ee Bwana.",
-              "ref_sw": "Zaburi 116:17",
-              "en": "I will sacrifice to thee the sacrifice of praise, and I will call upon the name of the Lord.",
-              "ref_en": "Psalm 116:17"
+              "sw": "Nitakipokea kikombe cha wokovu, na kulitangaza jina la Bwana.",
+              "ref_sw": "Zaburi 116:13",
+              "en": "I will take the chalice of salvation; and I will call upon the name of the Lord.",
+              "ref_en": "Psalm 116:13"
             }
           },
           "II": {
@@ -12805,10 +12805,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2227/jumatano-februari-16-2022",
             "title": "Jumatano ya 6 ya Mwaka",
             "verse": {
-              "sw": "Ni nani atakayefanya maskani yake katika kilima chako kitakatifu, Ee Bwana?",
-              "ref_sw": "Zaburi 15:1",
-              "en": "Lord, who shall dwell in thy tabernacle? or who shall rest in thy holy hill?",
-              "ref_en": "Psalm 15:1"
+              "sw": "Iweni watendaji wa neno, wala si wasikiaji tu, hali mkijidanganya nafsi zenu.",
+              "ref_sw": "Yakobo 1:22",
+              "en": "Be ye doers of the word, and not hearers only, deceiving your own selves.",
+              "ref_en": "James 1:22"
             }
           }
         },
@@ -12839,10 +12839,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2596/alhamisi-februari-16-2023",
             "title": "Alhamisi ya 6 ya Mwaka",
             "verse": {
-              "sw": "Toka mbinguni Bwana ameiangalia nchi.",
-              "ref_sw": "Zaburi 102:19",
-              "en": "From heaven the Lord hath looked upon the earth.",
-              "ref_en": "Psalm 102:19"
+              "sw": "Mimi nauweka upinde wangu winguni, nao utakuwa ni ishara ya agano kati yangu na nchi.",
+              "ref_sw": "Mwanzo 9:13",
+              "en": "I will set my bow in the clouds, and it shall be the sign of a covenant between me, and between the earth.",
+              "ref_en": "Genesis 9:13"
             }
           },
           "II": {
@@ -12866,10 +12866,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2228/alhamisi-februari-17-2022",
             "title": "Alhamisi ya 6 ya Mwaka",
             "verse": {
-              "sw": "Maskini huyu aliita, Bwana akasikia.",
-              "ref_sw": "Zaburi 34:6",
-              "en": "This poor man cried, and the Lord heard him: and saved him out of all his troubles.",
-              "ref_en": "Psalm 34:6"
+              "sw": "Mkiitimiza ile sheria ya kifalme kama ilivyoandikwa, Mpende jirani yako kama nafsi yako, mwatenda vema.",
+              "ref_sw": "Yakobo 2:8",
+              "en": "If then you fulfill the royal law, according to the scriptures, Thou shalt love thy neighbour as thyself; you do well.",
+              "ref_en": "James 2:8"
             }
           }
         },
@@ -12900,10 +12900,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2597/ijumaa-februari-17-2023",
             "title": "Ijumaa ya 6 ya Mwaka",
             "verse": {
-              "sw": "Heri taifa ambalo Bwana ni Mungu wao.",
-              "ref_sw": "Zaburi 33:12",
-              "en": "Blessed is the nation whose God is the Lord: the people whom he hath chosen for his inheritance.",
-              "ref_en": "Psalm 33:12"
+              "sw": "Mtu yeyote akitaka kunifuata, na ajikane mwenyewe, ajitwike na msalaba wake, anifuate.",
+              "ref_sw": "Marko 8:34",
+              "en": "If any man will follow me, let him deny himself, and take up his cross, and follow me.",
+              "ref_en": "Mark 8:34"
             }
           },
           "II": {
@@ -12927,10 +12927,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2229/ijumaa-februari-18-2022",
             "title": "Ijumaa ya 6 ya Mwaka",
             "verse": {
-              "sw": "Heri mtu yule amchaye Bwana.",
-              "ref_sw": "Zaburi 112:1",
-              "en": "Blessed is the man that feareth the Lord: he shall delight exceedingly in his commandments.",
-              "ref_en": "Psalm 112:1"
+              "sw": "Kama vile mwili pasipo roho umekufa, vivyo hivyo na imani pasipo matendo imekufa.",
+              "ref_sw": "Yakobo 2:26",
+              "en": "Even as the body without the spirit is dead; so also faith without works is dead.",
+              "ref_en": "James 2:26"
             }
           }
         },
@@ -12940,7 +12940,7 @@ const LITURGICAL_DATA = {
               {
                 "title": "Somo la 1",
                 "reference": "Ebr 11:1–7",
-                "text": "Imani ni kuwa na hakika ya mambo yatarajiwayo, ni bayana na mambo yasiyoonekana. Maana kwa hiyo wazee wetu walishuhudiwa.\rKwa Imani twafahamu ya kuwa ulimwengu uliumbwa kwa neno la Mungu, hata vitu vinavyoonekana havikufanywa kwa vitu vilivyo dhahiri.\rKwa Imani Habili alimtolea Mungu dhabihu iliyo bora kuliko Kaini; kwa hiyo alishuhudiwa kuwa ana haki; Mungu akazishuhudia sadaka zake, na kwa hiyo, ijapokuwa amekufa, angali akinena.\rKwa imanai Henoko alihamishwa, asije akaona mauti, wala hakuonekana, kwa sababu Mung alimhamisha: maana kabla ya kuhamishwa alikuwa ameshuhudiwa kwamba amempendeza Mungu. Lakini pasipo Imani haiwezekani kumpendeza; kwa maana mtu amwendeaye Mungu lazima aamini kwamba yeye yuko, na kwamba huwapa thawabu wale wamtafutao.\rKwa imanai Nuhu akiisha kuonywa na Mungu katika habari za mambo yasiyoonekana bado, kwa jinsi alivyomcha Mungu, aliunda safina, apate kuokoa nyumba yake. Na hivyo akauhukumu makosa ulimwengu akawa mrithi wa haki ipatikanayo kwa Imani."
+                "text": "Imani ni kuwa na hakika ya mambo yatarajiwayo, ni bayana ya mambo yasiyoonekana. Maana kwa hiyo wazee wetu walishuhudiwa.\rKwa Imani twafahamu ya kuwa ulimwengu uliumbwa kwa neno la Mungu, hata vitu vinavyoonekana havikufanywa kwa vitu vilivyo dhahiri.\rKwa Imani Habili alimtolea Mungu dhabihu iliyo bora kuliko Kaini; kwa hiyo alishuhudiwa kuwa ana haki; Mungu akazishuhudia sadaka zake, na kwa hiyo, ijapokuwa amekufa, angali akinena.\rKwa imanai Henoko alihamishwa, asije akaona mauti, wala hakuonekana, kwa sababu Mung alimhamisha: maana kabla ya kuhamishwa alikuwa ameshuhudiwa kwamba amempendeza Mungu. Lakini pasipo Imani haiwezekani kumpendeza; kwa maana mtu amwendeaye Mungu lazima aamini kwamba yeye yuko, na kwamba huwapa thawabu wale wamtafutao.\rKwa imanai Nuhu akiisha kuonywa na Mungu katika habari za mambo yasiyoonekana bado, kwa jinsi alivyomcha Mungu, aliunda safina, apate kuokoa nyumba yake. Na hivyo akauhukumu makosa ulimwengu akawa mrithi wa haki ipatikanayo kwa Imani."
               },
               {
                 "title": "Wimbo wa Katikati",
@@ -12961,10 +12961,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2598/jumamosi-februari-18-2023",
             "title": "Jumamosi ya 6 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, nitalihimidi jina lako milele.",
-              "ref_sw": "Zaburi 145:1",
-              "en": "I will extol thee, O God my king: and I will bless thy name for ever; yea, for ever and ever.",
-              "ref_en": "Psalm 145:1"
+              "sw": "Imani ni kuwa na hakika ya mambo yatarajiwayo, ni bayana ya mambo yasiyoonekana.",
+              "ref_sw": "Waebrania 11:1",
+              "en": "Faith is the substance of things to be hoped for, the evidence of things that appear not.",
+              "ref_en": "Hebrews 11:1"
             }
           },
           "II": {
@@ -12988,10 +12988,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2230/jumamosi-februari-19-2022",
             "title": "Jumamosi ya 6 ya Mwaka",
             "verse": {
-              "sw": "Wewe, Bwana ndiwe utakayetuhifadhi.",
-              "ref_sw": "Zaburi 12:7",
-              "en": "Thou, O Lord, wilt preserve us: and keep us from this generation for ever.",
-              "ref_en": "Psalm 12:7"
+              "sw": "Huyu ni Mwanangu, mpendwa wangu, msikieni yeye.",
+              "ref_sw": "Marko 9:7",
+              "en": "This is my most beloved son; hear ye him.",
+              "ref_en": "Mark 9:7"
             }
           }
         },
@@ -13027,7 +13027,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2592/jumapili-februari-12-2023",
             "title": "Dominika ya 6 ya Mwaka",
             "verse": {
-              "sw": "Heri waendao katika sheria ya Bwana.",
+              "sw": "Heri walio kamili njia zao, waendao katika sheria ya Bwana.",
               "ref_sw": "Zaburi 119:1",
               "en": "Blessed are the undefiled in the way, who walk in the law of the Lord.",
               "ref_en": "Psalm 119:1"
@@ -13064,10 +13064,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2960/jumapili-februari-11-2024",
             "title": "Dominika ya 6 ya Mwaka",
             "verse": {
-              "sw": "Ndiwe sitara yangu, utanihifadhi na mateso, utanizungusha nyimbo za wokovu.",
-              "ref_sw": "Zaburi 32:7",
-              "en": "Thou art my refuge from the trouble which hath encompassed me.",
-              "ref_en": "Psalm 32:7"
+              "sw": "Heri aliyesamehewa dhambi, na kusitiriwa makosa yake.",
+              "ref_sw": "Zaburi 32:1",
+              "en": "Blessed are they whose iniquities are forgiven, and whose sins are covered.",
+              "ref_en": "Psalm 32:1"
             }
           },
           "C": {
@@ -13101,10 +13101,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2224/jumapili-februari-13-2022",
             "title": "Dominika ya 6 ya Mwaka",
             "verse": {
-              "sw": "Heri aliyemfanya Bwana kuwa tumaini lake, Wala hakuwaelekea wenye kiburi.",
-              "ref_sw": "Zaburi 40:4",
-              "en": "Blessed is the man whose trust is in the name of the Lord.",
-              "ref_en": "Psalm 40:4"
+              "sw": "Amebarikiwa mtu yule anayemtegemea Bwana, ambaye Bwana ni tumaini lake.",
+              "ref_sw": "Yeremia 17:7",
+              "en": "Blessed be the man that trusteth in the Lord, and the Lord shall be his confidence.",
+              "ref_en": "Jeremiah 17:7"
             }
           }
         }
@@ -13137,10 +13137,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2600/jumatatu-februari-20-2023",
             "title": "Jumatatu ya 7 ya Mwaka",
             "verse": {
-              "sw": "Bwana ametamalaki, amejivika adhama.",
-              "ref_sw": "Zaburi 93:1",
-              "en": "The Lord hath reigned, he is clothed with beauty.",
-              "ref_en": "Psalm 93:1"
+              "sw": "Yote yawezekana kwake aaminiye.",
+              "ref_sw": "Marko 9:23",
+              "en": "All things are possible to him that believeth.",
+              "ref_en": "Mark 9:23"
             }
           },
           "II": {
@@ -13169,10 +13169,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2232/jumatatu-februari-21-2022",
             "title": "Jumatatu ya 7 ya Mwaka",
             "verse": {
-              "sw": "Maagizo ya Bwana, huufurahisha moyo.",
-              "ref_sw": "Zaburi 19:8",
-              "en": "The justices of the Lord are right, rejoicing hearts.",
-              "ref_en": "Psalm 19:8"
+              "sw": "Tunda la haki hupandwa katika amani na wale wafanyao amani.",
+              "ref_sw": "Yakobo 3:18",
+              "en": "The fruit of justice is sown in peace, to them that make peace.",
+              "ref_en": "James 3:18"
             }
           }
         },
@@ -13203,10 +13203,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2601/jumanne-februari-21-2023",
             "title": "Jumanne ya 7 ya Mwaka",
             "verse": {
-              "sw": "Umkabidhi Bwana njia yako, Pia umtumaini, naye atafanya.",
-              "ref_sw": "Zaburi 37:5",
-              "en": "Commit thy way to the Lord, and trust in him, and he will do it.",
-              "ref_en": "Psalm 37:5"
+              "sw": "Mtu atakaye kuwa wa kwanza atakuwa wa mwisho kuliko wote, na mtumishi wa wote.",
+              "ref_sw": "Marko 9:35",
+              "en": "If any man desire to be first, he shall be the last of all, and the minister of all.",
+              "ref_en": "Mark 9:35"
             }
           },
           "II": {
@@ -13235,10 +13235,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3061/jumanne-mei-21-2024",
             "title": "Jumanne ya 7 ya Mwaka",
             "verse": {
-              "sw": "Umtwike Bwana mzigo wako naye atakutegemeza, hatamwacha mwenye haki aondoshwe milele.",
-              "ref_sw": "Zaburi 55:22",
-              "en": "Cast thy care upon the Lord, and he shall sustain thee: he shall not suffer the just to waver for ever.",
-              "ref_en": "Psalm 55:22"
+              "sw": "Mungu huwapinga wajikuzao, bali huwapa neema wanyenyekevu.",
+              "ref_sw": "Yakobo 4:6",
+              "en": "God resisteth the proud, and giveth grace to the humble.",
+              "ref_en": "James 4:6"
             }
           }
         },
@@ -13269,7 +13269,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3342/jumatano-februari-26-2025",
             "title": "Jumatano ya 7 ya Mwaka",
             "verse": {
-              "sw": "Wana amani nyingi, Ee Bwana, waipendao sheria yako.",
+              "sw": "Wana amani nyingi waipendao sheria yako, wala hawana la kuwakwaza.",
               "ref_sw": "Zaburi 119:165",
               "en": "Much peace have they that love thy law, and to them there is no stumbling block.",
               "ref_en": "Psalm 119:165"
@@ -13301,10 +13301,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2234/jumatano-februari-23-2022",
             "title": "Jumatano ya 7 ya Mwaka",
             "verse": {
-              "sw": "Heri walio maskini wa roho, maana ufalme wa mbinguni ni wao.",
-              "ref_sw": "Mathayo 5:3",
-              "en": "Blessed are the poor in spirit: for theirs is the kingdom of heaven.",
-              "ref_en": "Matthew 5:3"
+              "sw": "Bwana akipenda, tutakuwa hai na kufanya hivi au hivi.",
+              "ref_sw": "Yakobo 4:15",
+              "en": "If the Lord will, and if we shall live, we will do this or that.",
+              "ref_en": "James 4:15"
             }
           }
         },
@@ -13335,10 +13335,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3343/alhamisi-februari-27-2025",
             "title": "Alhamisi ya 7 ya Mwaka",
             "verse": {
-              "sw": "Heri aliyemfanya Bwana kuwa tumaini lake.",
-              "ref_sw": "Zaburi 40:4",
-              "en": "Blessed is the man whose trust is in the name of the Lord.",
-              "ref_en": "Psalm 40:4"
+              "sw": "Usichelewe kumrudia Bwana, wala usikawie siku kwa siku.",
+              "ref_sw": "Yoshua bin Sira 5:7",
+              "en": "Delay not to be converted to the Lord, and defer it not from day to day.",
+              "ref_en": "Sirach 5:7"
             }
           },
           "II": {
@@ -13401,10 +13401,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3344/ijumaa-februari-28-2025",
             "title": "Ijumaa ya 7 ya Mwaka",
             "verse": {
-              "sw": "Uniendeshe katika mapito ya maagizo yako, Ee Bwana.",
-              "ref_sw": "Zaburi 119:35",
-              "en": "Lead me into the path of thy commandments; for this same I have desired.",
-              "ref_en": "Psalm 119:35"
+              "sw": "Rafiki aliye amini ndiye ngome; naye aliyempata amepata tunu.",
+              "ref_sw": "Yoshua bin Sira 6:14",
+              "en": "A faithful friend is a strong defence: and he that hath found him, hath found a treasure.",
+              "ref_en": "Sirach 6:14"
             }
           },
           "II": {
@@ -13433,10 +13433,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2236/ijumaa-februari-25-2022",
             "title": "Ijumaa ya 7 ya Mwaka",
             "verse": {
-              "sw": "Bwana amejaa huruma na neema.",
-              "ref_sw": "Zaburi 103:8",
-              "en": "The Lord is compassionate and merciful: longsuffering and plenteous in mercy.",
-              "ref_en": "Psalm 103:8"
+              "sw": "Alichokiunganisha Mungu, mwanadamu asikitenganishe.",
+              "ref_sw": "Marko 10:9",
+              "en": "What therefore God hath joined together, let not man put asunder.",
+              "ref_en": "Mark 10:9"
             }
           }
         },
@@ -13467,10 +13467,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3345/jumamosi-machi-01-2025",
             "title": "Jumamosi ya 7 ya Mwaka",
             "verse": {
-              "sw": "Fadhili za Bwana zina wamchao tangu milele hata milele.",
-              "ref_sw": "Zaburi 103:17",
-              "en": "The mercy of the Lord is from eternity and unto eternity upon them that fear him.",
-              "ref_en": "Psalm 103:17"
+              "sw": "Waacheni watoto wadogo waje kwangu, msiwazuie; kwa maana watoto kama hawa ufalme wa Mungu ni wao.",
+              "ref_sw": "Marko 10:14",
+              "en": "Suffer the little children to come unto me, and forbid them not; for of such is the kingdom of God.",
+              "ref_en": "Mark 10:14"
             }
           },
           "II": {
@@ -13499,10 +13499,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2237/jumamosi-februari-26-2022",
             "title": "Jumamosi ya 7 ya mwaka",
             "verse": {
-              "sw": "Sala yangu ipae mbele zako kama uvumba.",
-              "ref_sw": "Zaburi 141:2",
-              "en": "Let my prayer be directed as incense in thy sight.",
-              "ref_en": "Psalm 141:2"
+              "sw": "Kuomba kwake mwenye haki kwafaa sana, akiomba kwa bidii.",
+              "ref_sw": "Yakobo 5:16",
+              "en": "The continual prayer of a just man availeth much.",
+              "ref_en": "James 5:16"
             }
           }
         },
@@ -13538,10 +13538,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2599/jumapili-februari-19-2023",
             "title": "Dominika ya 7 ya Mwaka",
             "verse": {
-              "sw": "Bwana amejaa huruma na neema.",
-              "ref_sw": "Zaburi 103:8",
-              "en": "The Lord is compassionate and merciful: longsuffering and plenteous in mercy.",
-              "ref_en": "Psalm 103:8"
+              "sw": "Ninyi mtakuwa wakamilifu, kama Baba yenu wa mbinguni alivyo mkamilifu.",
+              "ref_sw": "Mathayo 5:48",
+              "en": "Be you therefore perfect, as also your heavenly Father is perfect.",
+              "ref_en": "Matthew 5:48"
             }
           },
           "B": {
@@ -13575,10 +13575,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/1/jumapili-februari-22-2015",
             "title": "Dominika ya 7 ya Mwaka B",
             "verse": {
-              "sw": "Uniponye roho yangu maana nimekutenda dhambi.",
-              "ref_sw": "Zaburi 41:4",
-              "en": "Heal my soul, for I have sinned against thee.",
-              "ref_en": "Psalm 41:4"
+              "sw": "Mimi, naam, mimi, ndimi niyafutaye makosa yako kwa ajili yangu mwenyewe; wala sitazikumbuka dhambi zako.",
+              "ref_sw": "Isaya 43:25",
+              "en": "I am, I am he that blot out thy iniquities for my own sake, and I will not remember thy sins.",
+              "ref_en": "Isaiah 43:25"
             }
           },
           "C": {
@@ -13612,10 +13612,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2231/jumapili-februari-20-2022",
             "title": "Dominika ya 7 ya Mwaka",
             "verse": {
-              "sw": "Bwana amejaa huruma na neema.",
-              "ref_sw": "Zaburi 103:8",
-              "en": "The Lord is compassionate and merciful: longsuffering and plenteous in mercy.",
-              "ref_en": "Psalm 103:8"
+              "sw": "Wapendeni adui zenu, watendeeni mema wale ambao wawachukia ninyi.",
+              "ref_sw": "Luka 6:27",
+              "en": "Love your enemies, do good to them that hate you.",
+              "ref_en": "Luke 6:27"
             }
           }
         }
@@ -13648,10 +13648,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3347/jumatatu-machi-03-2025",
             "title": "Jumatatu ya 8 ya mwaka",
             "verse": {
-              "sw": "Mfurahieni Bwana, shangilieni, enyi wenye haki.",
-              "ref_sw": "Zaburi 32:11",
-              "en": "Be glad in the Lord, and rejoice, ye just, and glory, all ye right of heart.",
-              "ref_en": "Psalm 32:11"
+              "sw": "Ee ajabu ya wingi wa rehema za Bwana, na ya masamaha yake kwao wanaomgeukia!",
+              "ref_sw": "Yoshua bin Sira 17:29",
+              "en": "How great is the mercy of the Lord, and his forgiveness to them that turn to him!",
+              "ref_en": "Sirach 17:29"
             }
           },
           "II": {
@@ -13674,16 +13674,16 @@ const LITURGICAL_DATA = {
               {
                 "title": "Injili",
                 "reference": "Mk 10:17-27",
-                "text": "Yesu alipokuwa akitoka kwenda njiani, mtu mmoja akaja mbio, akampigia magoti, akamwuliza, Mwalimu mwema, nifanye nini nipate kuurithi uzima wa milele? Yesu akamwambia, Kwa nini kuniita mwema? Hakuna aliye mwema ila mmoja, ndiye Mungu. Wazijua amri, Usiue, Usizini, Usiibe, Usishuhudie uongo, Usidanganye, Waheshimu baba yako na mama yako. Akamwambia, Mwalimu, haya yote nimeyashika tangu utoto wangu. Yesu akamkazia macho, akampenda, akamwambia, Umepungukiwa na neno moja, Enenda ukauze ulivyo navyo vyote. Uwape maskini, nawe utakuwa na hazina mbinguni; kisha njoo unifuate. Walakini yeye akakunja uso kwa neno hilo, akaenda zake kwa huzuni; kwa sababu alikuwa na mali nyingi. Yesu akatazama kotekote, akawaambia wanafunzi wake, Jinsi itakavyokuwa shida wenye mali kuingia katika ufalme wa Mungu! Wanafunzi wakashangaa kwa maneno yake. Yesu akajibu tena, akawaambia, Watoto, jinsi ilivyo shida wenye kutegemea mali kuingia katika ufalme wa Mungu! Ni rahisi ngamia kupenya katika tundu la sindano kuliko tajiri kuingia katika ufalme wa Mungu, Nao wakashangaa mno, wakimwambia, Ni nani, basi, awezaye kuokoka? Yesu akawakazia macho, akasema, Kwa wanadamu haiwezekani, bali kwa Mungu sivyo; maanayoteyawezekana kwa Mungu."
+                "text": "Yesu alipokuwa akitoka kwenda njiani, mtu mmoja akaja mbio, akampigia magoti, akamwuliza, Mwalimu mwema, nifanye nini nipate kuurithi uzima wa milele? Yesu akamwambia, Kwa nini kuniita mwema? Hakuna aliye mwema ila mmoja, ndiye Mungu. Wazijua amri, Usiue, Usizini, Usiibe, Usishuhudie uongo, Usidanganye, Waheshimu baba yako na mama yako. Akamwambia, Mwalimu, haya yote nimeyashika tangu utoto wangu. Yesu akamkazia macho, akampenda, akamwambia, Umepungukiwa na neno moja, Enenda ukauze ulivyo navyo vyote. Uwape maskini, nawe utakuwa na hazina mbinguni; kisha njoo unifuate. Walakini yeye akakunja uso kwa neno hilo, akaenda zake kwa huzuni; kwa sababu alikuwa na mali nyingi. Yesu akatazama kotekote, akawaambia wanafunzi wake, Jinsi itakavyokuwa shida wenye mali kuingia katika ufalme wa Mungu! Wanafunzi wakashangaa kwa maneno yake. Yesu akajibu tena, akawaambia, Watoto, jinsi ilivyo shida wenye kutegemea mali kuingia katika ufalme wa Mungu! Ni rahisi ngamia kupenya katika tundu la sindano kuliko tajiri kuingia katika ufalme wa Mungu, Nao wakashangaa mno, wakimwambia, Ni nani, basi, awezaye kuokoka? Yesu akawakazia macho, akasema, Kwa wanadamu haiwezekani, bali kwa Mungu sivyo; maana yote yawezekana kwa Mungu."
               }
             ],
             "url": "https://mkatolikileo.com/masomo-ya-misa/2239/jumatatu-februari-28-2022",
             "title": "Jumatatu ya 8 ya Mwaka",
             "verse": {
-              "sw": "Atalikumbuka agano lake milele.",
-              "ref_sw": "Zaburi 111:5",
-              "en": "He will be mindful for ever of his covenant.",
-              "ref_en": "Psalm 111:5"
+              "sw": "Kwa wanadamu haiwezekani, bali kwa Mungu sivyo; maana yote yawezekana kwa Mungu.",
+              "ref_sw": "Marko 10:27",
+              "en": "With men it is impossible; but not with God: for all things are possible with God.",
+              "ref_en": "Mark 10:27"
             }
           }
         },
@@ -13714,10 +13714,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2698/jumanne-mei-30-2023",
             "title": "Jumanne ya 8 ya Mwaka",
             "verse": {
-              "sw": "Nitamwonyesha wokovu wa Mungu autengenezaye mwenendo wake.",
-              "ref_sw": "Zaburi 50:23",
-              "en": "There is the way by which I will shew him the salvation of God.",
-              "ref_en": "Psalm 50:23"
+              "sw": "Mpe Mungu kama alivyokupa wewe; na kama mkono wako ulivyopata, utoe kwa ukarimu.",
+              "ref_sw": "Yoshua bin Sira 35:10",
+              "en": "Give to the most High according to what he hath given to thee, and with a good eye do according to the ability of thy hands.",
+              "ref_en": "Sirach 35:10"
             }
           },
           "II": {
@@ -13746,10 +13746,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2240/jumanne-machi-01-2022",
             "title": "Jumanne ya 8 ya Mwaka",
             "verse": {
-              "sw": "Bwana ameufunua wokovu wake.",
-              "ref_sw": "Zaburi 98:2",
-              "en": "The Lord hath made known his salvation: he hath revealed his justice in the sight of the Gentiles.",
-              "ref_en": "Psalm 98:2"
+              "sw": "Mtakuwa watakatifu kwa kuwa mimi ni mtakatifu.",
+              "ref_sw": "1 Petro 1:16",
+              "en": "You shall be holy, for I am holy.",
+              "ref_en": "1 Peter 1:16"
             }
           }
         },
@@ -13775,10 +13775,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/1958/jumatano-mei-26-2021",
             "title": "Jumatano ya 8 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, Mungu wa watu wote, utuokoe.",
-              "ref_sw": "Zaburi 79:9",
-              "en": "Help us, O God, our saviour: and for the glory of thy name, O Lord, deliver us.",
-              "ref_en": "Psalm 79:9"
+              "sw": "Mtu anayetaka kuwa mkubwa kwenu, atakuwa mtumishi wenu.",
+              "ref_sw": "Marko 10:43",
+              "en": "Whosoever will be greater, shall be your minister.",
+              "ref_en": "Mark 10:43"
             }
           },
           "II": {
@@ -13807,10 +13807,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3069/jumatano-mei-29-2024",
             "title": "Jumatano ya 8 ya Mwaka",
             "verse": {
-              "sw": "Msifu Bwana, ee Yerusalemu.",
-              "ref_sw": "Zaburi 147:12",
-              "en": "Praise the Lord, O Jerusalem: praise thy God, O Sion.",
-              "ref_en": "Psalm 147:12"
+              "sw": "Mwana wa Adamu naye hakuja kutumikiwa, bali kutumika, na kutoa nafsi yake iwe fidia ya wengi.",
+              "ref_sw": "Marko 10:45",
+              "en": "The Son of man also is not come to be ministered unto, but to minister, and to give his life a redemption for many.",
+              "ref_en": "Mark 10:45"
             }
           }
         },
@@ -13836,10 +13836,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2700/alhamisi-juni-01-2023",
             "title": "Alhamisi ya 8 ya Mwaka",
             "verse": {
-              "sw": "Kwa neno la Bwana mbingu zilifanyika.",
-              "ref_sw": "Zaburi 33:6",
-              "en": "By the word of the Lord the heavens were established; and all the power of them by the spirit of his mouth.",
-              "ref_en": "Psalm 33:6"
+              "sw": "Enenda zako, imani yako imekuponya.",
+              "ref_sw": "Marko 10:52",
+              "en": "Go thy way, thy faith hath made thee whole.",
+              "ref_en": "Mark 10:52"
             }
           },
           "II": {
@@ -13868,10 +13868,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3070/alhamisi-mei-30-2024",
             "title": "Alhamisi ya 8 ya Mwaka",
             "verse": {
-              "sw": "Njoni mbele za Bwana kwa kuimba kwa furaha.",
-              "ref_sw": "Zaburi 100:2",
-              "en": "Come in before his presence with exceeding great joy.",
-              "ref_en": "Psalm 100:2"
+              "sw": "Ninyi ni mzao mteule, ukuhani wa kifalme, taifa takatifu, watu wa milki ya Mungu.",
+              "ref_sw": "1 Petro 2:9",
+              "en": "You are a chosen generation, a kingly priesthood, a holy nation, a purchased people.",
+              "ref_en": "1 Peter 2:9"
             }
           }
         },
@@ -13897,10 +13897,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2701/ijumaa-juni-02-2023",
             "title": "Ijumaa ya 8 ya Mwaka",
             "verse": {
-              "sw": "Bwana awaridhia watu wake.",
-              "ref_sw": "Zaburi 149:4",
-              "en": "For the Lord is well pleased with his people: and he will exalt the meek unto salvation.",
-              "ref_en": "Psalm 149:4"
+              "sw": "Yo yote myaombayo mkisali, aminini ya kwamba mnayapokea, nayo yatakuwa yenu.",
+              "ref_sw": "Marko 11:24",
+              "en": "All things, whatsoever you ask when ye pray, believe that you shall receive; and they shall come unto you.",
+              "ref_en": "Mark 11:24"
             }
           },
           "II": {
@@ -13929,10 +13929,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/861/ijumaa-juni-01-2018",
             "title": "Ijumaa ya 8 ya Mwaka",
             "verse": {
-              "sw": "Bwana awaridhia watu wake.",
-              "ref_sw": "Zaburi 149:4",
-              "en": "For the Lord is well pleased with his people: and he will exalt the meek unto salvation.",
-              "ref_en": "Psalm 149:4"
+              "sw": "Zaidi ya yote iweni na juhudi nyingi katika kupendana; kwa sababu upendano husitiri wingi wa dhambi.",
+              "ref_sw": "1 Petro 4:8",
+              "en": "Before all things have a constant mutual charity among yourselves: for charity covereth a multitude of sins.",
+              "ref_en": "1 Peter 4:8"
             }
           }
         },
@@ -13963,10 +13963,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2702/jumamosi-juni-03-2023",
             "title": "Jumamosi ya 8 ya Mwaka",
             "verse": {
-              "sw": "Amri ya Bwana huufurahisha moyo.",
-              "ref_sw": "Zaburi 19:8",
-              "en": "The justices of the Lord are right, rejoicing hearts.",
-              "ref_en": "Psalm 19:8"
+              "sw": "Ushuhuda wa Bwana ni amini, humtia mjinga hekima.",
+              "ref_sw": "Zaburi 19:7",
+              "en": "The testimony of the Lord is faithful, giving wisdom to little ones.",
+              "ref_en": "Psalm 19:7"
             }
           },
           "II": {
@@ -13990,10 +13990,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3072/jumamosi-juni-01-2024",
             "title": "Jumamosi ya 8 ya Mwaka",
             "verse": {
-              "sw": "Nafsi yangu inakuonea kiu, Ee Bwana.",
-              "ref_sw": "Zaburi 63:1",
-              "en": "O God, my God, to thee do I watch at break of day. For thee my soul hath thirsted.",
-              "ref_en": "Psalm 63:1"
+              "sw": "Jilindeni katika upendo wa Mungu, huku mkingojea rehema ya Bwana wetu Yesu Kristo, hata mpate uzima wa milele.",
+              "ref_sw": "Yuda 1:21",
+              "en": "Keep yourselves in the love of God, waiting for the mercy of our Lord Jesus Christ, unto life everlasting.",
+              "ref_en": "Jude 1:21"
             }
           }
         },
@@ -14029,10 +14029,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/401/jumapili-februari-26-2017",
             "title": "Dominika ya 8 ya Mwaka",
             "verse": {
-              "sw": "Nafsi yangu yamngoja Mungu peke yake kwa kimya.",
-              "ref_sw": "Zaburi 62:1",
-              "en": "Shall not my soul be subject to God? for from him is my salvation.",
-              "ref_en": "Psalm 62:1"
+              "sw": "Baba yenu wa mbinguni anajua ya kuwa mnahitaji hayo yote. Bali utafuteni kwanza ufalme wake, na haki yake; na hayo yote mtazidishiwa.",
+              "ref_sw": "Mathayo 6:32-33",
+              "en": "Your Father knoweth that you have need of all these things. Seek ye therefore first the kingdom of God, and his justice, and all these things shall be added unto you.",
+              "ref_en": "Matthew 6:32-33"
             }
           },
           "B": {
@@ -14066,10 +14066,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2/jumapili-machi-1-2015",
             "title": "Dominika ya 8 ya Mwaka B",
             "verse": {
-              "sw": "Bwana amejaa huruma na neema.",
-              "ref_sw": "Zaburi 103:8",
-              "en": "The Lord is compassionate and merciful: longsuffering and plenteous in mercy.",
-              "ref_en": "Psalm 103:8"
+              "sw": "Nitakuposa uwe wangu kwa milele; naam, nitakuposa kwa haki, na kwa hukumu, na kwa ufadhili, na kwa rehema.",
+              "ref_sw": "Hosea 2:19",
+              "en": "I will espouse thee to me for ever: and I will espouse thee to me in justice, and judgment, and in mercy, and in commiserations.",
+              "ref_en": "Hosea 2:19"
             }
           },
           "C": {
@@ -14103,10 +14103,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2238/jumapili-februari-27-2022",
             "title": "Dominika ya 8 ya Mwaka",
             "verse": {
-              "sw": "Ni neno jema kumshukuru Bwana.",
-              "ref_sw": "Zaburi 92:1",
-              "en": "It is good to give praise to the Lord: and to sing to thy name, O most High.",
-              "ref_en": "Psalm 92:1"
+              "sw": "Mtu mwema katika hazina njema ya moyo wake hutoa yaliyo mema.",
+              "ref_sw": "Luka 6:45",
+              "en": "A good man out of the good treasure of his heart bringeth forth that which is good.",
+              "ref_en": "Luke 6:45"
             }
           }
         }
@@ -14134,7 +14134,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3/jumatatu-machi-2-2015",
             "title": "Jumatatu ya 9 ya Mwaka I",
             "verse": {
-              "sw": "Heri mtu amchaye Bwana.",
+              "sw": "Heri mtu yule amchaye Bwana, apendezwaye sana na maagizo yake.",
               "ref_sw": "Zaburi 112:1",
               "en": "Blessed is the man that feareth the Lord: he shall delight exceedingly in his commandments.",
               "ref_en": "Psalm 112:1"
@@ -14166,10 +14166,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3074/jumatatu-juni-03-2024",
             "title": "Jumatatu ya 9 ya Mwaka",
             "verse": {
-              "sw": "Mungu wangu ninakutumaini.",
-              "ref_sw": "Zaburi 91:2",
-              "en": "Thou art my protector, and my refuge: my God, in him will I trust.",
-              "ref_en": "Psalm 91:2"
+              "sw": "Jiwe walilolikataa waashi, hilo limekuwa jiwe kuu la pembeni.",
+              "ref_sw": "Marko 12:10",
+              "en": "The stone which the builders rejected, the same is made the head of the corner.",
+              "ref_en": "Mark 12:10"
             }
           }
         },
@@ -14200,10 +14200,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2705/jumanne-juni-06-2023",
             "title": "Jumanne ya 9 ya Mwaka",
             "verse": {
-              "sw": "Moyo wake u imara ukimtumaini Bwana.",
-              "ref_sw": "Zaburi 112:7",
-              "en": "His heart is ready to hope in the Lord.",
-              "ref_en": "Psalm 112:7"
+              "sw": "Mpeni Kaisari yaliyo ya Kaisari, na yaliyo ya Mungu mpeni Mungu.",
+              "ref_sw": "Marko 12:17",
+              "en": "Render therefore to Caesar the things that are Caesar's, and to God the things that are God's.",
+              "ref_en": "Mark 12:17"
             }
           },
           "II": {
@@ -14232,10 +14232,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3075/jumanne-juni-04-2024",
             "title": "Jumanne ya 9 ya Mwaka",
             "verse": {
-              "sw": "Wewe Bwana, umekuwa makao yetu, kizazi baada ya kizazi.",
-              "ref_sw": "Zaburi 90:1",
-              "en": "Lord, thou hast been our refuge from generation to generation.",
-              "ref_en": "Psalm 90:1"
+              "sw": "Kueni katika neema, na katika kumjua Bwana wetu na Mwokozi Yesu Kristo.",
+              "ref_sw": "2 Petro 3:18",
+              "en": "Grow in grace, and in the knowledge of our Lord and Saviour Jesus Christ.",
+              "ref_en": "2 Peter 3:18"
             }
           }
         },
@@ -14266,10 +14266,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2706/jumatano-juni-07-2023",
             "title": "Jumatano ya 9 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, nakuinulia nafsi yangu.",
-              "ref_sw": "Zaburi 25:1",
-              "en": "To thee, O Lord, have I lifted up my soul.",
-              "ref_en": "Psalm 25:1"
+              "sw": "Yeye si Mungu wa wafu, bali wa walio hai.",
+              "ref_sw": "Marko 12:27",
+              "en": "He is not the God of the dead, but of the living.",
+              "ref_en": "Mark 12:27"
             }
           },
           "II": {
@@ -14298,10 +14298,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/866/jumatano-juni-06-2018",
             "title": "Jumatano ya 9 ya Mwaka",
             "verse": {
-              "sw": "Nimekuinulia macho yangu, Ee Bwana.",
-              "ref_sw": "Zaburi 123:1",
-              "en": "To thee have I lifted up my eyes, who dwellest in heaven.",
-              "ref_en": "Psalm 123:1"
+              "sw": "Mungu hakutupa roho ya woga, bali ya nguvu na ya upendo na ya moyo wa kiasi.",
+              "ref_sw": "2 Timotheo 1:7",
+              "en": "God hath not given us the spirit of fear: but of power, and of love, and of sobriety.",
+              "ref_en": "2 Timothy 1:7"
             }
           }
         },
@@ -14332,7 +14332,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2707/alhamisi-juni-08-2023",
             "title": "Alhamisi ya 9 ya Mwaka",
             "verse": {
-              "sw": "Heri kila mtu amchaye Bwana.",
+              "sw": "Heri kila mtu amchaye Bwana, aendaye katika njia yake.",
               "ref_sw": "Zaburi 128:1",
               "en": "Blessed are all they that fear the Lord: that walk in his ways.",
               "ref_en": "Psalm 128:1"
@@ -14364,10 +14364,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3077/alhamisi-juni-06-2024",
             "title": "Alhamisi ya 9 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, unijulishe njia zako.",
-              "ref_sw": "Zaburi 25:4",
-              "en": "Shew, O Lord, thy ways to me, and teach me thy paths.",
-              "ref_en": "Psalm 25:4"
+              "sw": "Mpende Bwana Mungu wako kwa moyo wako wote, na kwa roho yako yote, na kwa akili zako zote, na kwa nguvu zako zote.",
+              "ref_sw": "Marko 12:30",
+              "en": "Thou shalt love the Lord thy God, with thy whole heart, and with thy whole soul, and with thy whole mind, and with thy whole strength.",
+              "ref_en": "Mark 12:30"
             }
           }
         },
@@ -14398,10 +14398,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/503/ijumaa-juni-09-2017",
             "title": "Ijumaa ya 9 ya Mwaka",
             "verse": {
-              "sw": "Ee nafsi yangu, umsifu Bwana.",
-              "ref_sw": "Zaburi 146:1",
-              "en": "Praise the Lord, O my soul.",
-              "ref_en": "Psalm 146:1"
+              "sw": "Bwana huwafumbua macho waliopofuka; Bwana huwainua walioinama.",
+              "ref_sw": "Zaburi 146:8",
+              "en": "The Lord enlighteneth the blind. The Lord lifteth up them that are cast down.",
+              "ref_en": "Psalm 146:8"
             }
           },
           "II": {
@@ -14430,10 +14430,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/4/ijumaa-machi-6-2015",
             "title": "Ijumaa ya 9 ya Mwaka",
             "verse": {
-              "sw": "Wana amani nyingi waipendao sheria yako.",
-              "ref_sw": "Zaburi 119:165",
-              "en": "Much peace have they that love thy law, and to them there is no stumbling block.",
-              "ref_en": "Psalm 119:165"
+              "sw": "Kila andiko, lenye pumzi ya Mungu, lafaa kwa mafundisho, na kwa kuwaonya watu makosa yao, na kwa kuwaongoza.",
+              "ref_sw": "2 Timotheo 3:16",
+              "en": "All scripture, inspired of God, is profitable to teach, to reprove, to correct.",
+              "ref_en": "2 Timothy 3:16"
             }
           }
         },
@@ -14464,10 +14464,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2709/jumamosi-juni-10-2023",
             "title": "Jumamosi ya 9 ya Mwaka",
             "verse": {
-              "sw": "Amehimidiwa Mungu aishiye milele.",
-              "ref_sw": "Tobiti 13:1",
-              "en": "Thou art great, O Lord, for ever, and thy kingdom is unto all ages.",
-              "ref_en": "Tobit 13:1"
+              "sw": "Bora ni kusali pamoja na kufunga na kutoa sadaka za haki.",
+              "ref_sw": "Tobiti 12:8",
+              "en": "Prayer is good with fasting and alms.",
+              "ref_en": "Tobit 12:8"
             }
           },
           "II": {
@@ -14496,10 +14496,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/1603/jumamosi-juni-06-2020",
             "title": "Jumamosi ya 9 ya Mwaka",
             "verse": {
-              "sw": "Amehimidiwa Mungu aishiye milele.",
-              "ref_sw": "Tobiti 13:1",
-              "en": "Thou art great, O Lord, for ever, and thy kingdom is unto all ages.",
-              "ref_en": "Tobit 13:1"
+              "sw": "Nimevipiga vita vilivyo vizuri, mwendo nimeumaliza, imani nimeilinda.",
+              "ref_sw": "2 Timotheo 4:7",
+              "en": "I have fought a good fight, I have finished my course, I have kept the faith.",
+              "ref_en": "2 Timothy 4:7"
             }
           }
         },
@@ -14535,10 +14535,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa",
             "title": "Dominika ya 9 ya Mwaka",
             "verse": {
-              "sw": "Uwe kwangu mwamba wa nguvu.",
-              "ref_sw": "Zaburi 31:2",
-              "en": "Be thou unto me a God, a protector, and a house of refuge, to save me.",
-              "ref_en": "Psalm 31:2"
+              "sw": "Kila asikiaye hayo maneno yangu, na kuyafanya, atafananishwa na mtu mwenye akili, aliyejenga nyumba yake juu ya mwamba.",
+              "ref_sw": "Mathayo 7:24",
+              "en": "Every one therefore that heareth these my words, and doth them, shall be likened to a wise man that built his house upon a rock.",
+              "ref_en": "Matthew 7:24"
             }
           },
           "C": {
@@ -14572,10 +14572,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa",
             "title": "Dominika ya 9 ya Mwaka",
             "verse": {
-              "sw": "Enendeni ulimwenguni mwote, Mkaihubiri Injili.",
-              "ref_sw": "Marko 16:15",
-              "en": "Go ye into the whole world, and preach the gospel to every creature.",
-              "ref_en": "Mark 16:15"
+              "sw": "Enyi mataifa yote, msifuni Bwana, enyi watu wote, mhimidini.",
+              "ref_sw": "Zaburi 117:1",
+              "en": "O praise the Lord, all ye nations: praise him, all ye people.",
+              "ref_en": "Psalm 117:1"
             }
           }
         }
@@ -14608,10 +14608,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2711/jumatatu-juni-12-2023",
             "title": "Jumatatu ya 10 ya Mwaka",
             "verse": {
-              "sw": "Onjeni mwone ya kuwa Bwana yu mwema.",
-              "ref_sw": "Zaburi 34:8",
-              "en": "O taste, and see that the Lord is sweet.",
-              "ref_en": "Psalm 34:8"
+              "sw": "Heri wenye huzuni; maana hao watafarijika.",
+              "ref_sw": "Mathayo 5:4",
+              "en": "Blessed are they that mourn: for they shall be comforted.",
+              "ref_en": "Matthew 5:4"
             }
           },
           "II": {
@@ -14640,7 +14640,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2337/jumatatu-juni-06-2022",
             "title": "Jumatatu ya 10 ya Mwaka",
             "verse": {
-              "sw": "Msaada wangu u katika Bwana, Aliyezifanya mbingu na nchi.",
+              "sw": "Msaada wangu u katika Bwana, aliyezifanya mbingu na nchi.",
               "ref_sw": "Zaburi 121:2",
               "en": "My help is from the Lord, who made heaven and earth.",
               "ref_en": "Psalm 121:2"
@@ -14674,10 +14674,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2712/jumanne-juni-13-2023",
             "title": "Jumanne ya 10 ya Mwaka",
             "verse": {
-              "sw": "Umwangazie mtumishi wako uso wako.",
-              "ref_sw": "Zaburi 119:135",
-              "en": "Make thy face to shine upon thy servant: and teach me thy justifications.",
-              "ref_en": "Psalm 119:135"
+              "sw": "Nuru yenu na iangaze mbele ya watu, wapate kuyaona matendo yenu mema, wamtukuze Baba yenu aliye mbinguni.",
+              "ref_sw": "Mathayo 5:16",
+              "en": "Let your light shine before men, that they may see your good works, and glorify your Father who is in heaven.",
+              "ref_en": "Matthew 5:16"
             }
           },
           "II": {
@@ -14706,10 +14706,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2338/jumanne-juni-07-2022",
             "title": "Jumanne ya 10 ya Mwaka",
             "verse": {
-              "sw": "Bwana, utuinulie nuru ya uso wako.",
-              "ref_sw": "Zaburi 4:6",
-              "en": "The light of thy countenance O Lord, is signed upon us.",
-              "ref_en": "Psalm 4:6"
+              "sw": "Ninyi ni nuru ya ulimwengu. Mji hauwezi kusitirika ukiwa juu ya mlima.",
+              "ref_sw": "Mathayo 5:14",
+              "en": "You are the light of the world. A city seated on a mountain cannot be hid.",
+              "ref_en": "Matthew 5:14"
             }
           }
         },
@@ -14740,10 +14740,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2713/jumatano-juni-14-2023",
             "title": "Jumatano ya 10 ya Mwaka",
             "verse": {
-              "sw": "Bwana, Mungu wetu, ndiye mtakatifu.",
-              "ref_sw": "Zaburi 99:9",
-              "en": "For the Lord our God is holy.",
-              "ref_en": "Psalm 99:9"
+              "sw": "Msidhani ya kuwa nalikuja kuitangua torati au manabii; la, sikuja kutangua, bali kutimiliza.",
+              "ref_sw": "Mathayo 5:17",
+              "en": "Do not think that I am come to destroy the law, or the prophets. I am not come to destroy, but to fulfill.",
+              "ref_en": "Matthew 5:17"
             }
           },
           "II": {
@@ -14772,10 +14772,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2339/jumatano-juni-08-2022",
             "title": "Jumatano ya 10 ya Mwaka",
             "verse": {
-              "sw": "Mungu, unihifadhi mimi, kwa maana nakukimbilia Wewe.",
-              "ref_sw": "Zaburi 16:1",
-              "en": "Preserve me, O Lord, for I have put trust in thee.",
-              "ref_en": "Psalm 16:1"
+              "sw": "Bwana ndiye Mungu, Bwana ndiye Mungu.",
+              "ref_sw": "1 Wafalme 18:39",
+              "en": "The Lord he is God, the Lord he is God.",
+              "ref_en": "1 Kings 18:39"
             }
           }
         },
@@ -14806,10 +14806,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2714/alhamisi-juni-15-2023",
             "title": "Alhamisi ya 10 ya Mwaka",
             "verse": {
-              "sw": "Utukufu wake ukae katika nchi yetu.",
-              "ref_sw": "Zaburi 85:9",
-              "en": "Surely his salvation is near to them that fear him: that glory may dwell in our land.",
-              "ref_en": "Psalm 85:9"
+              "sw": "Alipo Roho wa Bwana, hapo ndipo penye uhuru.",
+              "ref_sw": "2 Wakorintho 3:17",
+              "en": "Where the Spirit of the Lord is, there is liberty.",
+              "ref_en": "2 Corinthians 3:17"
             }
           },
           "II": {
@@ -14832,16 +14832,16 @@ const LITURGICAL_DATA = {
               {
                 "title": "Injili",
                 "reference": "Mt. 5:20-26",
-                "text": "Yesu aliwaambia wanafunzi wake: Haki yenu isipozidi hiyo haki ya waandishi na Mafarisayo, hamtaingia kamwe katika ufalme wa mbinguni.\rMmesikia watu wa kale walivyoambiwa, Usiue; na mtu akiua, itampasa hukumu. Bali mimi nawaambieni, Kila amwoneaye ndugu yake hasira itampasa hukumu; na mtu akimfyolea ndugu yake, itampasa baraza; na mtu akimwapiza, itampasa jehanum ya moto. Basi ukileta sadaka yako madhabahuni, na huku ukikumbuka ya kuwa ndugu yako ana neno juu yako, iache sadaka yako mbele ya madhabahu, uende zako, upatane kwanza na ndugu yako, kasha urudi uitoe sadaka yako. Patina na mshitaki wako upesi, wakati uwapo pamoja naye njiani; yule mshitaki asije akakupeleka kwa kadhi, na kadhi akakupeleka kwa askari, ukatupwa gerezani. Amin, nakuambia, Hutoki humo kamwe hata uishe kulipa senti ya mwisho."
+                "text": "Yesu aliwaambia wanafunzi wake: Haki yenu isipozidi hiyo haki ya waandishi na Mafarisayo, hamtaingia kamwe katika ufalme wa mbinguni.\rMmesikia watu wa kale walivyoambiwa, Usiue; na mtu akiua, itampasa hukumu. Bali mimi nawaambieni, Kila amwoneaye ndugu yake hasira itampasa hukumu; na mtu akimfyolea ndugu yake, itampasa baraza; na mtu akimwapiza, itampasa jehanum ya moto. Basi ukileta sadaka yako madhabahuni, na huku ukikumbuka ya kuwa ndugu yako ana neno juu yako, iache sadaka yako mbele ya madhabahu, uende zako, upatane kwanza na ndugu yako, kisha urudi uitoe sadaka yako. Patina na mshitaki wako upesi, wakati uwapo pamoja naye njiani; yule mshitaki asije akakupeleka kwa kadhi, na kadhi akakupeleka kwa askari, ukatupwa gerezani. Amin, nakuambia, Hutoki humo kamwe hata uishe kulipa senti ya mwisho."
               }
             ],
             "url": "https://mkatolikileo.com/masomo-ya-misa/2340/alhamisi-juni-09-2022",
             "title": "Alhamisi ya 10 ya Mwaka",
             "verse": {
-              "sw": "Ee Mungu, sifa zakulaki katika Sayuni.",
-              "ref_sw": "Zaburi 65:1",
-              "en": "A Hymn, O God, becometh thee in Sion.",
-              "ref_en": "Psalm 65:1"
+              "sw": "Upatane kwanza na ndugu yako, kisha urudi uitoe sadaka yako.",
+              "ref_sw": "Mathayo 5:24",
+              "en": "Go first to be reconciled to thy brother: and then coming thou shalt offer thy gift.",
+              "ref_en": "Matthew 5:24"
             }
           }
         },
@@ -14872,10 +14872,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3449/ijumaa-juni-13-2025",
             "title": "Ijumaa ya 10 ya Mwaka",
             "verse": {
-              "sw": "Nitakutolea dhabihu ya kushukuru, Ee Bwana.",
-              "ref_sw": "Zaburi 116:17",
-              "en": "I will sacrifice to thee the sacrifice of praise, and I will call upon the name of the Lord.",
-              "ref_en": "Psalm 116:17"
+              "sw": "Yeye aliyemfufua Bwana Yesu atatufufua sisi nasi pamoja na Yesu.",
+              "ref_sw": "2 Wakorintho 4:14",
+              "en": "He who raised up Jesus, will raise us up also with Jesus.",
+              "ref_en": "2 Corinthians 4:14"
             }
           },
           "II": {
@@ -14904,10 +14904,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2341/ijumaa-juni-10-2022",
             "title": "Ijumaa ya 10 ya Mwaka",
             "verse": {
-              "sw": "Usinifiche uso wako, Ee Bwana.",
-              "ref_sw": "Zaburi 27:9",
-              "en": "Turn not away thy face from me.",
-              "ref_en": "Psalm 27:9"
+              "sw": "Umngoje Bwana, uwe hodari, upige moyo konde, naam, umngoje Bwana.",
+              "ref_sw": "Zaburi 27:14",
+              "en": "Expect the Lord, do manfully, and let thy heart take courage, and wait thou for the Lord.",
+              "ref_en": "Psalm 27:14"
             }
           }
         },
@@ -14938,10 +14938,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3450/jumamosi-juni-14-2025",
             "title": "Jumamosi ya 10 ya Mwaka",
             "verse": {
-              "sw": "Bwana hatateta siku zote.",
-              "ref_sw": "Zaburi 103:9",
-              "en": "He will not always be angry: nor will he threaten for ever.",
-              "ref_en": "Psalm 103:9"
+              "sw": "Twawaomba ninyi kwa ajili ya Kristo mpatanishwe na Mungu.",
+              "ref_sw": "2 Wakorintho 5:20",
+              "en": "For Christ, we beseech you, be reconciled to God.",
+              "ref_en": "2 Corinthians 5:20"
             }
           },
           "II": {
@@ -14970,10 +14970,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3086/jumamosi-juni-15-2024",
             "title": "Jumamosi ya 10 ya Mwaka",
             "verse": {
-              "sw": "Bwana ndiye fungu la posho langu, na la kikombe changu.",
-              "ref_sw": "Zaburi 16:5",
-              "en": "The Lord is the portion of my inheritance and of my cup.",
-              "ref_en": "Psalm 16:5"
+              "sw": "Maneno yenu yawe Ndiyo, ndiyo; Siyo, siyo.",
+              "ref_sw": "Mathayo 5:37",
+              "en": "Let your speech be yea, yea: no, no.",
+              "ref_en": "Matthew 5:37"
             }
           }
         },
@@ -15009,10 +15009,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/5/jumapili-machi-8-2015",
             "title": "Dominika ya 10 ya Mwaka",
             "verse": {
-              "sw": "Naye autengenezaye mwenendo wake. Nitamwonyesha wokovu wa Mungu.",
-              "ref_sw": "Zaburi 50:23",
-              "en": "There is the way by which I will shew him the salvation of God.",
-              "ref_en": "Psalm 50:23"
+              "sw": "Nataka rehema, wala si sadaka; kwa maana sikuja kuwaita wenye haki, bali wenye dhambi.",
+              "ref_sw": "Mathayo 9:13",
+              "en": "I will have mercy and not sacrifice. For I am not come to call the just, but sinners.",
+              "ref_en": "Matthew 9:13"
             }
           },
           "B": {
@@ -15046,10 +15046,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3080/jumapili-juni-09-2024",
             "title": "Dominika ya 10 ya Mwaka",
             "verse": {
-              "sw": "Maana kwa Bwana kuna fadhili, na kwake kuna ukombozi mwingi.",
-              "ref_sw": "Zaburi 130:7",
-              "en": "Because with the Lord there is mercy: and with him plentiful redemption.",
-              "ref_en": "Psalm 130:7"
+              "sw": "Mtu yeyote atakayeyafanya mapenzi ya Mungu, huyo ndiye ndugu yangu, na umbu langu, na mama yangu.",
+              "ref_sw": "Marko 3:35",
+              "en": "Whosoever shall do the will of God, he is my brother, and my sister, and mother.",
+              "ref_en": "Mark 3:35"
             }
           },
           "C": {
@@ -15083,10 +15083,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/135/jumapili-juni-05-2016",
             "title": "Dominika ya 10 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana nitakutukuza kwa maana umeniinua.",
-              "ref_sw": "Zaburi 30:1",
-              "en": "I will extol thee, O Lord, for thou hast upheld me.",
-              "ref_en": "Psalm 30:1"
+              "sw": "Huenda kilio huja kukaa usiku, lakini asubuhi huwa furaha.",
+              "ref_sw": "Zaburi 30:5",
+              "en": "In the evening weeping shall have place, and in the morning gladness.",
+              "ref_en": "Psalm 30:5"
             }
           }
         }
@@ -15119,10 +15119,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2718/jumatatu-juni-19-2023",
             "title": "Jumatatu ya 11 ya Mwaka",
             "verse": {
-              "sw": "Machoni pa mataifa ameidhihirisha haki yake.",
-              "ref_sw": "Zaburi 98:2",
-              "en": "The Lord hath made known his salvation: he hath revealed his justice in the sight of the Gentiles.",
-              "ref_en": "Psalm 98:2"
+              "sw": "Tazama, wakati uliokubalika ndiyo sasa; tazama siku ya wokovu ni sasa.",
+              "ref_sw": "2 Wakorintho 6:2",
+              "en": "Behold, now is the acceptable time; behold, now is the day of salvation.",
+              "ref_en": "2 Corinthians 6:2"
             }
           },
           "II": {
@@ -15151,10 +15151,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2344/jumatatu-juni-13-2022",
             "title": "Jumatatu ya 11 ya Mwaka",
             "verse": {
-              "sw": "Uisikie sauti ya kilio changu, Ee Bwana.",
-              "ref_sw": "Zaburi 5:2",
-              "en": "Hearken to the voice of my prayer, O my King and my God.",
-              "ref_en": "Psalm 5:2"
+              "sw": "Akuombaye, mpe; naye atakaye kukopa kwako, usimpe kisogo.",
+              "ref_sw": "Mathayo 5:42",
+              "en": "Give to him that asketh of thee and from him that would borrow of thee turn not away.",
+              "ref_en": "Matthew 5:42"
             }
           }
         },
@@ -15180,10 +15180,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2719/jumanne-juni-20-2023",
             "title": "Jumanne ya 11 ya Mwaka",
             "verse": {
-              "sw": "Ee nafsi yangu, umsifu Bwana.",
-              "ref_sw": "Zaburi 146:1",
-              "en": "Praise the Lord, O my soul.",
-              "ref_en": "Psalm 146:1"
+              "sw": "Ninyi mtakuwa wakamilifu, kama Baba yenu wa mbinguni alivyo mkamilifu.",
+              "ref_sw": "Mathayo 5:48",
+              "en": "Be you therefore perfect, as also your heavenly Father is perfect.",
+              "ref_en": "Matthew 5:48"
             }
           },
           "II": {
@@ -15212,7 +15212,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2345/jumanne-juni-14-2022",
             "title": "Jumanne ya 11 ya Mwaka",
             "verse": {
-              "sw": "Ee Mungu uturehemu uyafute makosa yetu.",
+              "sw": "Ee Mungu unirehemu, sawasawa na fadhili zako.",
               "ref_sw": "Zaburi 51:1",
               "en": "Have mercy on me, O God, according to thy great mercy.",
               "ref_en": "Psalm 51:1"
@@ -15246,10 +15246,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2721/jumatano-juni-21-2023",
             "title": "Jumatano ya 11 ya Mwaka",
             "verse": {
-              "sw": "Heri mtu yule amchaye Bwana.",
-              "ref_sw": "Zaburi 112:1",
-              "en": "Blessed is the man that feareth the Lord: he shall delight exceedingly in his commandments.",
-              "ref_en": "Psalm 112:1"
+              "sw": "Mungu humpenda yeye atoaye kwa moyo wa ukunjufu.",
+              "ref_sw": "2 Wakorintho 9:7",
+              "en": "God loveth a cheerful giver.",
+              "ref_en": "2 Corinthians 9:7"
             }
           },
           "II": {
@@ -15278,10 +15278,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2346/jumatano-juni-15-2022",
             "title": "Jumatano ya 11 ya Mwaka",
             "verse": {
-              "sw": "Iweni hodari, mpige moyo konde, ninyi nyote mnaomngoja Bwana.",
-              "ref_sw": "Zaburi 31:24",
-              "en": "Do ye manfully, and let your heart be strengthened, all ye that hope in the Lord.",
-              "ref_en": "Psalm 31:24"
+              "sw": "Usali mbele za Baba yako aliye sirini; na Baba yako aonaye sirini atakujazi.",
+              "ref_sw": "Mathayo 6:6",
+              "en": "Pray to thy Father in secret: and thy Father who seeth in secret will repay thee.",
+              "ref_en": "Matthew 6:6"
             }
           }
         },
@@ -15312,10 +15312,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2722/alhamisi-juni-22-2023",
             "title": "Alhamisi ya 11 ya Mwaka",
             "verse": {
-              "sw": "Matendo yako Bwana ni kweli na hukumu.",
-              "ref_sw": "Zaburi 111:7",
-              "en": "The works of his hands are truth and judgment.",
-              "ref_en": "Psalm 111:7"
+              "sw": "Baba yenu anajua mnayohitaji kabla ninyi hamjamwomba.",
+              "ref_sw": "Mathayo 6:8",
+              "en": "Your Father knoweth what is needful for you, before you ask him.",
+              "ref_en": "Matthew 6:8"
             }
           },
           "II": {
@@ -15344,10 +15344,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2347/alhamisi-juni-16-2022",
             "title": "Alhamisi ya 11 ya Mwaka",
             "verse": {
-              "sw": "Enyi wenye haki, mfurahieni Bwana.",
-              "ref_sw": "Zaburi 97:12",
-              "en": "Rejoice, ye just, in the Lord: and give praise to the remembrance of his holiness.",
-              "ref_en": "Psalm 97:12"
+              "sw": "Mkiwasamehe watu makosa yao, na Baba yenu wa mbinguni atawasamehe ninyi.",
+              "ref_sw": "Mathayo 6:14",
+              "en": "If you will forgive men their offences, your heavenly Father will forgive you also.",
+              "ref_en": "Matthew 6:14"
             }
           }
         },
@@ -15373,10 +15373,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2723/ijumaa-juni-23-2023",
             "title": "Ijumaa ya 11 ya Mwaka",
             "verse": {
-              "sw": "Wenye haki Bwana anawaponya na taabu zao zote.",
-              "ref_sw": "Zaburi 34:17",
-              "en": "The just cried, and the Lord heard them.",
-              "ref_en": "Psalm 34:17"
+              "sw": "Hazina yako ilipo, ndipo utakapokuwapo na moyo wako.",
+              "ref_sw": "Mathayo 6:21",
+              "en": "Where thy treasure is, there is thy heart also.",
+              "ref_en": "Matthew 6:21"
             }
           },
           "II": {
@@ -15405,10 +15405,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2348/ijumaa-juni-17-2022",
             "title": "Ijumaa ya 11 ya Mwaka",
             "verse": {
-              "sw": "Bwana ameichagua Sayuni, ameitamani akae ndani yake.",
-              "ref_sw": "Zaburi 132:13",
-              "en": "For the Lord hath chosen Sion: he hath chosen it for his dwelling.",
-              "ref_en": "Psalm 132:13"
+              "sw": "Jiwekeeni hazina mbinguni, kusikoharibika kitu kwa nondo wala kutu, wala wevi hawavunji wala hawaibi.",
+              "ref_sw": "Mathayo 6:20",
+              "en": "Lay up to yourselves treasures in heaven: where neither the rust nor moth doth consume, and where thieves do not break through, nor steal.",
+              "ref_en": "Matthew 6:20"
             }
           }
         },
@@ -15434,10 +15434,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3457/jumamosi-juni-21-2025",
             "title": "Jumamosi ya 11 ya Mwaka",
             "verse": {
-              "sw": "Onjeni mwone ya kuwa Bwana yu mwema.",
-              "ref_sw": "Zaburi 34:8",
-              "en": "O taste, and see that the Lord is sweet.",
-              "ref_en": "Psalm 34:8"
+              "sw": "Neema yangu yakutosha; maana uweza wangu hutimilika katika udhaifu.",
+              "ref_sw": "2 Wakorintho 12:9",
+              "en": "My grace is sufficient for thee; for power is made perfect in infirmity.",
+              "ref_en": "2 Corinthians 12:9"
             }
           },
           "II": {
@@ -15460,16 +15460,16 @@ const LITURGICAL_DATA = {
               {
                 "title": "Injili",
                 "reference": "Mt 6:24–34",
-                "text": "Yesu aliwaambia wanafunzi wake: Hkuna mtu awezaye kutumikia mabwana wawili, kwa maana atamchukia huyu, na kumpenda huyu; ama atashikamana na huyu, na kumdharau huyu. Hamwezi kumtumikia Mungu na mali. Kwa sababu hiyo nawaambieni, Msisumbukie maisha yenu, mle nini au mnywe nini; wala miili yenu, mvae nini. Maisha je! Si zaidi ya chakula, na mwili zaidi ya mavazi? Waangalieni ndege wa angani, ya kwamba hawapandi, wala hawavuni, wala hawakusanyi ghalani; na Baba yenu wa mbinguni huwalisha hao. Ninyi je! Si bora kupita hao? Ni yupi kwenu ambaye akijisumbua aweza kujiongoeza kimo chake hata mkono mmoja? Na mavazi, ya nini kuyasumbukia? Fikirini maua ya mashamba, jinsi yameavyo; hayafanyi kazi, wala hayasonkoti; nami nawaambia, ya kwamba hata Sulemani katika fahari yake yote hakuvikwa vizuri kama mojawapo la hayo. Basi, ikiwa Mungu huyavika hivi majani ya kondeni, yaliyopo leo, na kesho hutupwa kalibuni, je! Hatazidi sana kuwavika ninyi, enyi wa imani haba? Msisumbuke, basi, mkisema, Tule nini? Au Tunywe nini? Au Tuvae nini? Kwa maana hayo yote Mataifa huyatafuta; kwa sababu Baba yenu wa mbinguni anajua ya kuwa mnahitaji hayo yote. Bali utafuteni kwanza ufalme wake, na haki yake; na hayo yote mtazidishiwa. Basi msisumbukie ya kesho; kwa kuwa kesho itajisumbukia yenyewe. Yatosha kwa siku maovu yake."
+                "text": "Yesu aliwaambia wanafunzi wake: Hakuna mtu awezaye kutumikia mabwana wawili, kwa maana atamchukia huyu, na kumpenda huyu; ama atashikamana na huyu, na kumdharau huyu. Hamwezi kumtumikia Mungu na mali. Kwa sababu hiyo nawaambieni, Msisumbukie maisha yenu, mle nini au mnywe nini; wala miili yenu, mvae nini. Maisha je! Si zaidi ya chakula, na mwili zaidi ya mavazi? Waangalieni ndege wa angani, ya kwamba hawapandi, wala hawavuni, wala hawakusanyi ghalani; na Baba yenu wa mbinguni huwalisha hao. Ninyi je! Si bora kupita hao? Ni yupi kwenu ambaye akijisumbua aweza kujiongoeza kimo chake hata mkono mmoja? Na mavazi, ya nini kuyasumbukia? Fikirini maua ya mashamba, jinsi yameavyo; hayafanyi kazi, wala hayasonkoti; nami nawaambia, ya kwamba hata Sulemani katika fahari yake yote hakuvikwa vizuri kama mojawapo la hayo. Basi, ikiwa Mungu huyavika hivi majani ya kondeni, yaliyopo leo, na kesho hutupwa kalibuni, je! Hatazidi sana kuwavika ninyi, enyi wa imani haba? Msisumbuke, basi, mkisema, Tule nini? Au Tunywe nini? Au Tuvae nini? Kwa maana hayo yote Mataifa huyatafuta; kwa sababu Baba yenu wa mbinguni anajua ya kuwa mnahitaji hayo yote. Bali utafuteni kwanza ufalme wake, na haki yake; na hayo yote mtazidishiwa. Basi msisumbukie ya kesho; kwa kuwa kesho itajisumbukia yenyewe. Yatosha kwa siku maovu yake."
               }
             ],
             "url": "https://mkatolikileo.com/masomo-ya-misa/2349/jumamosi-juni-18-2022",
             "title": "Jumamosi ya 11 ya Mwaka",
             "verse": {
-              "sw": "Nitamwekea fadhili zangu milele.",
-              "ref_sw": "Zaburi 89:28",
-              "en": "I will keep my mercy for him for ever: and my covenant faithful to him.",
-              "ref_en": "Psalm 89:28"
+              "sw": "Hakuna mtu awezaye kutumikia mabwana wawili.",
+              "ref_sw": "Mathayo 6:24",
+              "en": "No man can serve two masters.",
+              "ref_en": "Matthew 6:24"
             }
           }
         },
@@ -15505,10 +15505,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2717/jumapili-juni-18-2023",
             "title": "Dominika ya 11 ya Mwaka",
             "verse": {
-              "sw": "Sisi tu watu wake, na kondoo wa malisho yake.",
-              "ref_sw": "Zaburi 100:3",
-              "en": "We are his people and the sheep of his pasture.",
-              "ref_en": "Psalm 100:3"
+              "sw": "Mavuno ni mengi, lakini watenda kazi ni wachache. Basi mwombeni Bwana wa mavuno, apeleke watenda kazi katika mavuno yake.",
+              "ref_sw": "Mathayo 9:37-38",
+              "en": "The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send forth labourers into his harvest.",
+              "ref_en": "Matthew 9:37-38"
             }
           },
           "B": {
@@ -15542,10 +15542,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3087/jumapili-juni-16-2024",
             "title": "Dominika ya 11 ya Mwaka",
             "verse": {
-              "sw": "Ni neno jema kumshukuru Bwana.",
-              "ref_sw": "Zaburi 92:1",
-              "en": "It is good to give praise to the Lord: and to sing to thy name, O most High.",
-              "ref_en": "Psalm 92:1"
+              "sw": "Mwenye haki atasitawi kama mtende, atakua kama mwerezi wa Lebanoni.",
+              "ref_sw": "Zaburi 92:12",
+              "en": "The just shall flourish like the palm tree: he shall grow up like the cedar of Libanus.",
+              "ref_en": "Psalm 92:12"
             }
           },
           "C": {
@@ -15579,10 +15579,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/142/jumapili-juni-12-2016",
             "title": "Dominika ya 11 ya mwaka",
             "verse": {
-              "sw": "Unisamehe upotovu wa dhambi yangu.",
-              "ref_sw": "Zaburi 32:5",
-              "en": "Thou hast forgiven the wickedness of my sin.",
-              "ref_en": "Psalm 32:5"
+              "sw": "Heri aliyesamehewa dhambi, na kusitiriwa makosa yake.",
+              "ref_sw": "Zaburi 32:1",
+              "en": "Blessed are they whose iniquities are forgiven, and whose sins are covered.",
+              "ref_en": "Psalm 32:1"
             }
           }
         }
@@ -15647,10 +15647,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2351/jumatatu-juni-20-2022",
             "title": "Jumatatu ya 12 ya Mwaka",
             "verse": {
-              "sw": "Uokoe kwa mkono wako wa kuume, Ee Bwana, utuitikie.",
-              "ref_sw": "Zaburi 60:5",
-              "en": "Save me with thy right hand, and hear me.",
-              "ref_en": "Psalm 60:5"
+              "sw": "Itoe kwanza ile boriti katika jicho lako mwenyewe; ndipo utakapoona vema kukitoa kile kibanzi katika jicho la ndugu yako.",
+              "ref_sw": "Mathayo 7:5",
+              "en": "Cast out first the beam in thy own eye, and then shalt thou see to cast out the mote out of thy brother's eye.",
+              "ref_en": "Matthew 7:5"
             }
           }
         },
@@ -15675,16 +15675,16 @@ const LITURGICAL_DATA = {
               {
                 "title": "Injili",
                 "reference": "Mt 7:6,12-14",
-                "text": "Yesu aliwaambia wanafunzi wake; Msiwape mbwa kilicho kitakatifu, wala msitupe lulu zenu mbele ya nguruwe, wasije wakazikanyaga chini ya miguu yao, wakageuka na kuwararua. Basi yoyote myatakayo mtendewe na watu, nanyi watendeeeni vivyo hivya hiyo” maana hiyo ndiyo torati na manabii. Ingieni kwa kupitia mlango uliyo mwembamba, maana, mlango ni mpana, na njia ni pana iendayo upotevuni, nao ni wengi waingiao kwa mlango huo. Bali mlango ni mwembamba, na njia imesonga iendayo uzimani, nao waionao ni wachache."
+                "text": "Yesu aliwaambia wanafunzi wake; Msiwape mbwa kilicho kitakatifu, wala msitupe lulu zenu mbele ya nguruwe, wasije wakazikanyaga chini ya miguu yao, wakageuka na kuwararua. Basi yoyote myatakayo mtendewe na watu, nanyi watendeeni vivyo hivyo hiyo” maana hiyo ndiyo torati na manabii. Ingieni kwa kupitia mlango uliyo mwembamba, maana, mlango ni mpana, na njia ni pana iendayo upotevuni, nao ni wengi waingiao kwa mlango huo. Bali mlango ni mwembamba, na njia imesonga iendayo uzimani, nao waionao ni wachache."
               }
             ],
             "url": "https://mkatolikileo.com/masomo-ya-misa/2727/jumanne-juni-27-2023",
             "title": "Jumanne ya 12 ya Mwaka",
             "verse": {
-              "sw": "Bwana ni nani atakayekaa katika hema yako?",
-              "ref_sw": "Zaburi 15:1",
-              "en": "Lord, who shall dwell in thy tabernacle? or who shall rest in thy holy hill?",
-              "ref_en": "Psalm 15:1"
+              "sw": "Yoyote myatakayo mtendewe na watu, nanyi watendeeni vivyo hivyo.",
+              "ref_sw": "Mathayo 7:12",
+              "en": "All things therefore whatsoever you would that men should do to you, do you also to them.",
+              "ref_en": "Matthew 7:12"
             }
           },
           "II": {
@@ -15708,10 +15708,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2352/jumanne-juni-21-2022",
             "title": "Jumanne ya 12 ya Mwaka",
             "verse": {
-              "sw": "Mji wa Mungu wetu; Mungu ataufanya imara hata milele.",
-              "ref_sw": "Zaburi 48:8",
-              "en": "In the city of our God: God hath founded it for ever.",
-              "ref_en": "Psalm 48:8"
+              "sw": "Wewe peke yako, ndiwe Mungu wa falme zote za dunia; wewe ndiwe uliyeziumba mbingu na nchi.",
+              "ref_sw": "2 Wafalme 19:15",
+              "en": "Thou alone art the God of all the kings of the earth: thou madest heaven and earth.",
+              "ref_en": "2 Kings 19:15"
             }
           }
         },
@@ -15742,10 +15742,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2728/jumatano-juni-28-2023",
             "title": "Jumatano ya 12 ya Mwaka",
             "verse": {
-              "sw": "Bwana analikumbuka agano lake milele.",
-              "ref_sw": "Zaburi 105:8",
-              "en": "He hath remembered his covenant for ever.",
-              "ref_en": "Psalm 105:8"
+              "sw": "Usiogope Abramu, Mimi ni ngao yako, na thawabu yako kubwa sana.",
+              "ref_sw": "Mwanzo 15:1",
+              "en": "Fear not, Abram, I am thy protector, and thy reward exceeding great.",
+              "ref_en": "Genesis 15:1"
             }
           },
           "II": {
@@ -15774,10 +15774,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2353/jumatano-juni-22-2022",
             "title": "Jumatano ya 12 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, unifundishe njia ya amri zako.",
-              "ref_sw": "Zaburi 119:33",
-              "en": "Set before me for a law the way of thy justifications, O Lord.",
-              "ref_en": "Psalm 119:33"
+              "sw": "Kila mti mwema huzaa matunda mazuri; na mti mwovu huzaa matunda mabaya.",
+              "ref_sw": "Mathayo 7:17",
+              "en": "Every good tree bringeth forth good fruit, and the evil tree bringeth forth evil fruit.",
+              "ref_en": "Matthew 7:17"
             }
           }
         },
@@ -15803,10 +15803,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3462/alhamisi-juni-26-2025",
             "title": "Alhamisi ya 12 ya Mwaka",
             "verse": {
-              "sw": "Mshukuruni Bwana kwa kuwa ni mwema.",
-              "ref_sw": "Zaburi 118:29",
-              "en": "O praise ye the Lord, for he is good: for his mercy endureth for ever.",
-              "ref_en": "Psalm 118:29"
+              "sw": "Si kila mtu aniambiaye, Bwana, Bwana, atakayeingia katika ufalme wa mbinguni; bali ni yeye afanyaye mapenzi ya Baba yangu aliye mbinguni.",
+              "ref_sw": "Mathayo 7:21",
+              "en": "Not every one that saith to me, Lord, Lord, shall enter into the kingdom of heaven: but he that doth the will of my Father who is in heaven.",
+              "ref_en": "Matthew 7:21"
             }
           },
           "II": {
@@ -15835,10 +15835,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2354/alhamisi-juni-23-2022",
             "title": "Alhamisi ya 12 ya Mwaka",
             "verse": {
-              "sw": "Utuokoe Ee Bwana, kwa ajili ya jina lako.",
-              "ref_sw": "Zaburi 79:9",
-              "en": "Help us, O God, our saviour: and for the glory of thy name, O Lord, deliver us.",
-              "ref_en": "Psalm 79:9"
+              "sw": "Kila asikiaye hayo maneno yangu, na kuyafanya, atafananishwa na mtu mwenye akili, aliyejenga nyumba yake juu ya mwamba.",
+              "ref_sw": "Mathayo 7:24",
+              "en": "Every one therefore that heareth these my words, and doth them, shall be likened to a wise man that built his house upon a rock.",
+              "ref_en": "Matthew 7:24"
             }
           }
         },
@@ -15869,10 +15869,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2730/ijumaa-juni-30-2023",
             "title": "Ijumaa ya 12 ya Mwaka",
             "verse": {
-              "sw": "Tazama, atabarikiwa hivyo yule amchaye Bwana.",
-              "ref_sw": "Zaburi 128:4",
-              "en": "Behold, thus shall the man be blessed that feareth the Lord.",
-              "ref_en": "Psalm 128:4"
+              "sw": "Mimi ni Mungu Mwenyezi, uende mbele yangu, ukawe mkamilifu.",
+              "ref_sw": "Mwanzo 17:1",
+              "en": "I am the Almighty God: walk before me, and be perfect.",
+              "ref_en": "Genesis 17:1"
             }
           },
           "II": {
@@ -15901,10 +15901,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3099/ijumaa-juni-28-2024",
             "title": "Ijumaa ya 12 ya Mwaka",
             "verse": {
-              "sw": "Ulimi wangu ugandamane nisipokukumbuka.",
-              "ref_sw": "Zaburi 137:6",
-              "en": "Let my tongue cleave to my jaws, if I do not remember thee.",
-              "ref_en": "Psalm 137:6"
+              "sw": "Bwana, ukitaka, waweza kunitakasa.",
+              "ref_sw": "Mathayo 8:2",
+              "en": "Lord, if thou wilt, thou canst make me clean.",
+              "ref_en": "Matthew 8:2"
             }
           }
         },
@@ -15935,10 +15935,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2731/jumamosi-julai-01-2023",
             "title": "Jumamosi ya 12 ya mwaka",
             "verse": {
-              "sw": "Bwana alikumbuka rehema zake.",
-              "ref_sw": "Luka 1:54",
-              "en": "He hath received Israel his servant, being mindful of his mercy.",
-              "ref_en": "Luke 1:54"
+              "sw": "Bwana, mimi sistahili wewe uingie chini ya dari yangu, lakini sema neno tu, na mtumishi wangu atapona.",
+              "ref_sw": "Mathayo 8:8",
+              "en": "Lord, I am not worthy that thou shouldst enter under my roof: but only say the word, and my servant shall be healed.",
+              "ref_en": "Matthew 8:8"
             }
           },
           "II": {
@@ -15967,10 +15967,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/1624/jumamosi-juni-27-2020",
             "title": "Jumamosi ya 12 ya Mwaka",
             "verse": {
-              "sw": "Usiusahau milele uhai wa watu wako walioonewa.",
-              "ref_sw": "Zaburi 74:19",
-              "en": "Forget not to the end the souls of thy poor.",
-              "ref_en": "Psalm 74:19"
+              "sw": "Mimina moyo wako kama maji usoni pa Bwana.",
+              "ref_sw": "Maombolezo 2:19",
+              "en": "Pour out thy heart like water before the face of the Lord.",
+              "ref_en": "Lamentations 2:19"
             }
           }
         },
@@ -16006,10 +16006,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2725/jumapili-juni-25-2023",
             "title": "Dominika ya 12 ya Mwaka",
             "verse": {
-              "sw": "Kwa wingi wa fadhili zako unijibu.",
-              "ref_sw": "Zaburi 69:13",
-              "en": "In the multitude of thy mercy hear me, in the truth of thy salvation.",
-              "ref_en": "Psalm 69:13"
+              "sw": "Hata nywele za vichwa vyenu zimehesabiwa zote. Msiogope basi; bora nyinyi kuliko mashomoro wengi.",
+              "ref_sw": "Mathayo 10:30-31",
+              "en": "The very hairs of your head are all numbered. Fear not therefore: better are you than many sparrows.",
+              "ref_en": "Matthew 10:30-31"
             }
           },
           "B": {
@@ -16043,10 +16043,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/1984/jumapili-juni-20-2021",
             "title": "Dominika ya 12 ya Mwaka",
             "verse": {
-              "sw": "Mshukuruni Bwana kwa kuwa ni mwema, kwa maana fadhili zake ni za milele.",
-              "ref_sw": "Zaburi 107:1",
-              "en": "Give glory to the Lord, for he is good: for his mercy endureth for ever.",
-              "ref_en": "Psalm 107:1"
+              "sw": "Nyamaza, utulie. Upepo ukakoma, kukawa shwari kuu.",
+              "ref_sw": "Marko 4:39",
+              "en": "Peace, be still. And the wind ceased: and there was made a great calm.",
+              "ref_en": "Mark 4:39"
             }
           },
           "C": {
@@ -16080,10 +16080,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/149/jumapili-juni-19-2016",
             "title": "Dominika ya 12 ya Mwaka",
             "verse": {
-              "sw": "Ee Mungu, Mungu wangu, nitakutafuta mapema, Nafsi yangu inakuonea kiu.",
-              "ref_sw": "Zaburi 63:1",
-              "en": "O God, my God, to thee do I watch at break of day. For thee my soul hath thirsted.",
-              "ref_en": "Psalm 63:1"
+              "sw": "Mtu ye yote akitaka kunifuata, na ajikane mwenyewe, ajitwike msalaba wake kila siku, anifuate.",
+              "ref_sw": "Luka 9:23",
+              "en": "If any man will come after me, let him deny himself, and take up his cross daily, and follow me.",
+              "ref_en": "Luke 9:23"
             }
           }
         }
@@ -16116,7 +16116,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3466/jumatatu-juni-30-2025",
             "title": "Jumatatu ya 13 ya Mwaka",
             "verse": {
-              "sw": "Bwana amejaa huruma na neema.",
+              "sw": "Bwana amejaa huruma na neema, haoni hasira upesi, ni mwingi wa fadhili.",
               "ref_sw": "Zaburi 103:8",
               "en": "The Lord is compassionate and merciful: longsuffering and plenteous in mercy.",
               "ref_en": "Psalm 103:8"
@@ -16148,10 +16148,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2358/jumatatu-juni-27-2022",
             "title": "Jumatatu ya 13 ya Mwaka",
             "verse": {
-              "sw": "Yafahamuni hayo, ninyi mnaomsahau Mungu.",
-              "ref_sw": "Zaburi 50:22",
-              "en": "Understand these things, you that forget God; lest he snatch you away, and there be none to deliver you.",
-              "ref_en": "Psalm 50:22"
+              "sw": "Mimi ndimi njia, na ukweli, na uzima; mtu haji kwa Baba, ila kwa njia ya mimi.",
+              "ref_sw": "Yohane 14:6",
+              "en": "I am the way, and the truth, and the life. No man cometh to the Father, but by me.",
+              "ref_en": "John 14:6"
             }
           }
         },
@@ -16182,10 +16182,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2734/jumanne-julai-04-2023",
             "title": "Jumanne ya 13 ya Mwaka",
             "verse": {
-              "sw": "Fadhili zako, Ee Bwana, zi mbele ya macho yangu.",
-              "ref_sw": "Zaburi 26:3",
-              "en": "For thy mercy is before my eyes.",
-              "ref_en": "Psalm 26:3"
+              "sw": "Bwana, tuokoe, tunaangamia.",
+              "ref_sw": "Mathayo 8:25",
+              "en": "Lord, save us, we perish.",
+              "ref_en": "Matthew 8:25"
             }
           },
           "II": {
@@ -16214,10 +16214,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2359/jumanne-juni-28-2022",
             "title": "Jumanne ya 13 ya Mwaka",
             "verse": {
-              "sw": "Bwana uniongoze kwa haki yako.",
-              "ref_sw": "Zaburi 5:8",
-              "en": "Conduct me, O Lord, in thy justice: because of my enemies, direct my way in thy sight.",
-              "ref_en": "Psalm 5:8"
+              "sw": "Ujiweke tayari kuonana na Mungu wako, Ee Israeli.",
+              "ref_sw": "Amosi 4:12",
+              "en": "Be prepared to meet thy God, O Israel.",
+              "ref_en": "Amos 4:12"
             }
           }
         },
@@ -16248,7 +16248,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2735/jumatano-julai-05-2023",
             "title": "Jumatano ya 13 ya Mwaka",
             "verse": {
-              "sw": "Maskini huyu aliita, Bwana akasikia.",
+              "sw": "Maskini huyu aliita, Bwana akasikia, akamwokoa na taabu zake zote.",
               "ref_sw": "Zaburi 34:6",
               "en": "This poor man cried, and the Lord heard him: and saved him out of all his troubles.",
               "ref_en": "Psalm 34:6"
@@ -16280,10 +16280,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/1628/jumatano-julai-01-2020",
             "title": "Jumatano ya 13 ya Mwaka",
             "verse": {
-              "sw": "Nitamwonyesha wokovu wa Mungu.",
-              "ref_sw": "Zaburi 50:23",
-              "en": "There is the way by which I will shew him the salvation of God.",
-              "ref_en": "Psalm 50:23"
+              "sw": "Tafuteni mema, wala si mabaya, mpate kuishi; hivyo Bwana, Mungu wa majeshi, atakuwa pamoja nanyi.",
+              "ref_sw": "Amosi 5:14",
+              "en": "Seek ye good, and not evil, that you may live: and the Lord the God of hosts will be with you.",
+              "ref_en": "Amos 5:14"
             }
           }
         },
@@ -16314,10 +16314,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2736/alhamisi-julai-06-2023",
             "title": "Alhamisi ya 13 ya Mwaka",
             "verse": {
-              "sw": "Nitaenenda mbele za Bwana katika nchi za walio hai.",
-              "ref_sw": "Zaburi 116:9",
-              "en": "I will please the Lord in the land of the living.",
-              "ref_en": "Psalm 116:9"
+              "sw": "Jipe moyo mkuu, mwanangu; umesamehewa dhambi zako.",
+              "ref_sw": "Mathayo 9:2",
+              "en": "Be of good heart, son, thy sins are forgiven thee.",
+              "ref_en": "Matthew 9:2"
             }
           },
           "II": {
@@ -16346,10 +16346,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2361/alhamisi-juni-30-2022",
             "title": "Alhamisi ya 13 ya Mwaka",
             "verse": {
-              "sw": "Hukumu za Bwana ni kweli, zina haki kabisa.",
-              "ref_sw": "Zaburi 19:9",
-              "en": "The judgments of the Lord are true, justified in themselves.",
-              "ref_en": "Psalm 19:9"
+              "sw": "Neno lako ni taa ya miguu yangu, na mwanga wa njia yangu.",
+              "ref_sw": "Zaburi 119:105",
+              "en": "Thy word is a lamp to my feet, and a light to my paths.",
+              "ref_en": "Psalm 119:105"
             }
           }
         },
@@ -16380,10 +16380,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2737/ijumaa-julai-07-2023",
             "title": "Ijumaa ya 13 ya Mwaka",
             "verse": {
-              "sw": "Mshukuruni Bwana kwa kuwa ni mwema.",
-              "ref_sw": "Zaburi 118:29",
-              "en": "O praise ye the Lord, for he is good: for his mercy endureth for ever.",
-              "ref_en": "Psalm 118:29"
+              "sw": "Wenye afya hawahitaji tabibu, bali walio hawawezi.",
+              "ref_sw": "Mathayo 9:12",
+              "en": "They that are in health need not a physician, but they that are ill.",
+              "ref_en": "Matthew 9:12"
             }
           },
           "II": {
@@ -16446,7 +16446,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2738/jumamosi-julai-08-2023",
             "title": "Jumamosi ya 13 ya Mwaka",
             "verse": {
-              "sw": "Msifuni Bwana kwa kuwa ni mwema.",
+              "sw": "Msifuni Bwana kwa kuwa Bwana ni mwema. Liimbieni jina lake kwa maana lapendeza.",
               "ref_sw": "Zaburi 135:3",
               "en": "Praise ye the Lord, for the Lord is good: sing ye to his name, for it is sweet.",
               "ref_en": "Psalm 135:3"
@@ -16478,10 +16478,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2363/jumamosi-julai-02-2022",
             "title": "Jumamosi ya 13 ya Mwaka",
             "verse": {
-              "sw": "Bwana anawaambia watu wake amani.",
-              "ref_sw": "Zaburi 85:8",
-              "en": "He will speak peace unto his people.",
-              "ref_en": "Psalm 85:8"
+              "sw": "Bwana atatoa kilicho chema, na nchi itatoa mazao yake.",
+              "ref_sw": "Zaburi 85:12",
+              "en": "The Lord will give goodness: and our earth shall yield her fruit.",
+              "ref_en": "Psalm 85:12"
             }
           }
         },
@@ -16517,10 +16517,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2732/jumapili-julai-02-2023",
             "title": "Dominika ya 13 ya Mwaka",
             "verse": {
-              "sw": "Fadhili za Bwana nitaziimba milele.",
-              "ref_sw": "Zaburi 89:1",
-              "en": "The mercies of the Lord I will sing for ever.",
-              "ref_en": "Psalm 89:1"
+              "sw": "Awapokeaye ninyi, anipokea mimi; naye anipokeaye mimi, ampokea yeye aliyenituma.",
+              "ref_sw": "Mathayo 10:40",
+              "en": "He that receiveth you, receiveth me: and he that receiveth me, receiveth him that sent me.",
+              "ref_en": "Matthew 10:40"
             }
           },
           "B": {
@@ -16554,10 +16554,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3101/jumapili-juni-30-2024",
             "title": "Dominika ya 13 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, nitakutukuza kwa maana umeniinua.",
-              "ref_sw": "Zaburi 30:1",
-              "en": "I will extol thee, O Lord, for thou hast upheld me.",
-              "ref_en": "Psalm 30:1"
+              "sw": "Mungu alimwumba mwanadamu ili apate kutokuharibika, kwa mfano wake mwenyewe.",
+              "ref_sw": "Hekima 2:23",
+              "en": "God created man incorruptible, and to the image of his own likeness he made him.",
+              "ref_en": "Wisdom 2:23"
             }
           },
           "C": {
@@ -16591,10 +16591,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2357/jumapili-juni-26-2022",
             "title": "Dominika ya 13 ya Mwaka",
             "verse": {
-              "sw": "Bwana ndiye fungu la posho langu.",
-              "ref_sw": "Zaburi 16:5",
-              "en": "The Lord is the portion of my inheritance and of my cup.",
-              "ref_en": "Psalm 16:5"
+              "sw": "Mtu aliyetia mkono wake kulima, kisha akaangalia nyuma, hafai kwa ufalme wa Mungu.",
+              "ref_sw": "Luka 9:62",
+              "en": "No man putting his hand to the plough, and looking back, is fit for the kingdom of God.",
+              "ref_en": "Luke 9:62"
             }
           }
         }
@@ -16627,10 +16627,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2740/jumatatu-julai-10-2023",
             "title": "Jumatatu ya 14 ya Mwaka",
             "verse": {
-              "sw": "Mungu wangu nitakayemtumaini.",
-              "ref_sw": "Zaburi 91:2",
-              "en": "Thou art my protector, and my refuge: my God, in him will I trust.",
-              "ref_en": "Psalm 91:2"
+              "sw": "Mimi nipo pamoja nawe, nitakulinda kila uendako.",
+              "ref_sw": "Mwanzo 28:15",
+              "en": "I will be thy keeper whithersoever thou goest.",
+              "ref_en": "Genesis 28:15"
             }
           },
           "II": {
@@ -16659,10 +16659,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2365/jumatatu-julai-04-2022",
             "title": "Jumatatu ya 14 ya Mwaka",
             "verse": {
-              "sw": "Bwana ana fadhili ni mwingi wa huruma.",
-              "ref_sw": "Zaburi 145:8",
-              "en": "The Lord is gracious and merciful: patient and plenteous in mercy.",
-              "ref_en": "Psalm 145:8"
+              "sw": "Bwana ni mwema kwa watu wote, na rehema zake zi juu ya kazi zake zote.",
+              "ref_sw": "Zaburi 145:9",
+              "en": "The Lord is sweet to all: and his tender mercies are over all his works.",
+              "ref_en": "Psalm 145:9"
             }
           }
         },
@@ -16693,10 +16693,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2741/jumanne-julai-11-2023",
             "title": "Jumanne ya 14 ya Mwaka",
             "verse": {
-              "sw": "Nikutazame uso wako katika haki.",
-              "ref_sw": "Zaburi 17:15",
-              "en": "I shall be satisfied when thy glory shall appear.",
-              "ref_en": "Psalm 17:15"
+              "sw": "Ee Mungu, nimekuita kwa maana utaitika, utege sikio lako ulisikie neno langu.",
+              "ref_sw": "Zaburi 17:6",
+              "en": "I have cried to thee, for thou, O God, hast heard me: O incline thy ear unto me, and hear my words.",
+              "ref_en": "Psalm 17:6"
             }
           },
           "II": {
@@ -16719,16 +16719,16 @@ const LITURGICAL_DATA = {
               {
                 "title": "Injili",
                 "reference": "Mt 9:32–39",
-                "text": "Walimletea Yesu mtu bubu mwenye pepo. Na pepo alipotolewa, yule bubu alinena, makutano wakastaajabu, wakasema, Haijaonekana hivi katika Israeli wakati wowote. Lakini Mafarisayo wakasema, Kwa nguvu za mkuu wa pepo atoa pepo. Naye Yesu alikuwa akizunguka katika miji yote na vijiji, akifundisha katika masinagogi yao, na kuihubiri habari njema ya ufalme, na kuponya magonjwa yote na udhaifu wa kila aina. Na laipowaona makutano, aliwahurumia, kwa sababu walikuwa wamechoka na kutawanyika kama kondoo wasio na mchungaji. Ndipo alipowaambia wanafunzi wake, Mavuno ni mengi, lakini watenda kazi ni wachache. Basi mwombeni Bwana wa mavuno, apelike watenda kazi katika mavuno yake."
+                "text": "Walimletea Yesu mtu bubu mwenye pepo. Na pepo alipotolewa, yule bubu alinena, makutano wakastaajabu, wakasema, Haijaonekana hivi katika Israeli wakati wowote. Lakini Mafarisayo wakasema, Kwa nguvu za mkuu wa pepo atoa pepo. Naye Yesu alikuwa akizunguka katika miji yote na vijiji, akifundisha katika masinagogi yao, na kuihubiri habari njema ya ufalme, na kuponya magonjwa yote na udhaifu wa kila aina. Na laipowaona makutano, aliwahurumia, kwa sababu walikuwa wamechoka na kutawanyika kama kondoo wasio na mchungaji. Ndipo alipowaambia wanafunzi wake, Mavuno ni mengi, lakini watenda kazi ni wachache. Basi mwombeni Bwana wa mavuno, apeleke watenda kazi katika mavuno yake."
               }
             ],
             "url": "https://mkatolikileo.com/masomo-ya-misa/2366/jumanne-julai-05-2022",
             "title": "Jumanne ya 14 ya Mwaka",
             "verse": {
-              "sw": "Enyi Israeli, mtumainini Bwana.",
-              "ref_sw": "Zaburi 115:9",
-              "en": "The house of Israel hath hoped in the Lord: he is their helper and their protector.",
-              "ref_en": "Psalm 115:9"
+              "sw": "Mavuno ni mengi, lakini watenda kazi ni wachache. Basi mwombeni Bwana wa mavuno, apeleke watenda kazi katika mavuno yake.",
+              "ref_sw": "Mathayo 9:37-38",
+              "en": "The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send forth labourers into his harvest.",
+              "ref_en": "Matthew 9:37-38"
             }
           }
         },
@@ -16759,10 +16759,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2742/jumatano-julai-12-2023",
             "title": "Jumatano ya 14 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana fadhili zako zikae nasi, kama vile tulivyokungoja Wewe.",
-              "ref_sw": "Zaburi 33:22",
-              "en": "Let thy mercy, O Lord, be upon us, as we have hoped in thee.",
-              "ref_en": "Psalm 33:22"
+              "sw": "Katika kuenenda kwenu, hubirini, mkisema, ufalme wa mbinguni umekaribia.",
+              "ref_sw": "Mathayo 10:7",
+              "en": "Going, preach, saying: The kingdom of heaven is at hand.",
+              "ref_en": "Matthew 10:7"
             }
           },
           "II": {
@@ -16791,7 +16791,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2367/jumatano-julai-06-2022",
             "title": "Jumatano ya 14 ya Mwaka",
             "verse": {
-              "sw": "Siku zote mtafuteni uso wake Bwana.",
+              "sw": "Mtakeni Bwana na nguvu zake, utafuteni uso wake sikuzote.",
               "ref_sw": "Zaburi 105:4",
               "en": "Seek ye the Lord, and be strengthened: seek his face evermore.",
               "ref_en": "Psalm 105:4"
@@ -16825,10 +16825,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2743/alhamisi-julai-13-2023",
             "title": "Alhamisi ya 14 ya Mwaka",
             "verse": {
-              "sw": "Zikumbukeni ajabu Bwana alizozifanya.",
-              "ref_sw": "Zaburi 105:5",
-              "en": "Remember his marvellous works which he hath done.",
-              "ref_en": "Psalm 105:5"
+              "sw": "Pozeni wagonjwa, fufueni wafu, takaseni wenye ukoma, toeni pepo; mmepata bure, toeni bure.",
+              "ref_sw": "Mathayo 10:8",
+              "en": "Heal the sick, raise the dead, cleanse the lepers, cast out devils: freely have you received, freely give.",
+              "ref_en": "Matthew 10:8"
             }
           },
           "II": {
@@ -16857,10 +16857,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2368/alhamisi-julai-07-2022",
             "title": "Alhamisi ya 14 ya Mwaka",
             "verse": {
-              "sw": "Uangazishe uso wako, Ee Bwana, nasi tutaokoka.",
-              "ref_sw": "Zaburi 80:3",
-              "en": "Convert us, O God: and shew us thy face, and we shall be saved.",
-              "ref_en": "Psalm 80:3"
+              "sw": "Sitatumia ukali wa hasira yangu, sitarudi kumwangamiza Efraimu; kwa maana mimi ni Mungu, si mwanadamu mimi.",
+              "ref_sw": "Hosea 11:9",
+              "en": "I will not execute the fierceness of my wrath: I will not return to destroy Ephraim: because I am God, and not man.",
+              "ref_en": "Hosea 11:9"
             }
           }
         },
@@ -16891,10 +16891,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2744/ijumaa-julai-14-2023",
             "title": "Ijumaa ya 14 ya Mwaka",
             "verse": {
-              "sw": "Wokovu wa wenye haki una Bwana.",
-              "ref_sw": "Zaburi 37:39",
-              "en": "The salvation of the just is from the Lord.",
-              "ref_en": "Psalm 37:39"
+              "sw": "Mwenye kuvumilia hata mwisho, ndiye atakayeokoka.",
+              "ref_sw": "Mathayo 10:22",
+              "en": "He that shall persevere unto the end, he shall be saved.",
+              "ref_en": "Matthew 10:22"
             }
           },
           "II": {
@@ -16923,10 +16923,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2369/ijumaa-julai-08-2022",
             "title": "Ijumaa ya 14 ya Mwaka",
             "verse": {
-              "sw": "Ulimi wangu utaiimba haki yako.",
-              "ref_sw": "Zaburi 51:14",
-              "en": "My tongue shall extol thy justice.",
-              "ref_en": "Psalm 51:14"
+              "sw": "Njia za Bwana zimenyoka, nao wenye haki watakwenda katika njia hizo.",
+              "ref_sw": "Hosea 14:9",
+              "en": "The ways of the Lord are right, and the just shall walk in them.",
+              "ref_en": "Hosea 14:9"
             }
           }
         },
@@ -16957,10 +16957,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2745/jumamosi-julai-15-2023",
             "title": "Jumamosi ya 14 ya Mwaka",
             "verse": {
-              "sw": "Enyi mmtafutao Mungu, mioyo yenu ihuishwe.",
-              "ref_sw": "Zaburi 69:32",
-              "en": "Seek ye God, and your soul shall live.",
-              "ref_en": "Psalm 69:32"
+              "sw": "Nanyi kweli mlinikusudia mabaya, bali Mungu aliyakusudia kuwa mema.",
+              "ref_sw": "Mwanzo 50:20",
+              "en": "You thought evil against me: but God turned it into good.",
+              "ref_en": "Genesis 50:20"
             }
           },
           "II": {
@@ -16989,10 +16989,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2370/jumamosi-julai-09-2022",
             "title": "Jumamosi ya 14 ya Mwaka",
             "verse": {
-              "sw": "Bwana ametamalaki, amejivika adhama.",
-              "ref_sw": "Zaburi 93:1",
-              "en": "The Lord hath reigned, he is clothed with beauty.",
-              "ref_en": "Psalm 93:1"
+              "sw": "Nimtume nani, naye ni nani atakayekwenda kwa ajili yetu? Ndipo niliposema, Mimi hapa, nitume mimi.",
+              "ref_sw": "Isaya 6:8",
+              "en": "Whom shall I send? and who shall go for us? And I said: Lo, here am I, send me.",
+              "ref_en": "Isaiah 6:8"
             }
           }
         },
@@ -17028,10 +17028,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2739/jumapili-julai-09-2023",
             "title": "Dominika ya 14 ya Mwaka",
             "verse": {
-              "sw": "Nitalihimidi jina lako milele na milele.",
-              "ref_sw": "Zaburi 145:1",
-              "en": "I will extol thee, O God my king: and I will bless thy name for ever; yea, for ever and ever.",
-              "ref_en": "Psalm 145:1"
+              "sw": "Jitieni nira yangu, mjifunze kwangu; kwa kuwa mimi ni mpole na mnyenyekevu wa moyo; nanyi mtapata raha nafsini mwenu.",
+              "ref_sw": "Mathayo 11:29",
+              "en": "Take up my yoke upon you, and learn of me, because I am meek, and humble of heart: and you shall find rest to your souls.",
+              "ref_en": "Matthew 11:29"
             }
           },
           "B": {
@@ -17065,10 +17065,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3108/jumapili-julai-07-2024",
             "title": "Dominika ya 14 ya Mwaka",
             "verse": {
-              "sw": "Macho yetu humwelekea Bwana, Mungu wetu.",
-              "ref_sw": "Zaburi 123:2",
-              "en": "So are our eyes unto the Lord our God, until he have mercy on us.",
-              "ref_en": "Psalm 123:2"
+              "sw": "Neema yangu yakutosha; maana uweza wangu hutimilika katika udhaifu.",
+              "ref_sw": "2 Wakorintho 12:9",
+              "en": "My grace is sufficient for thee; for power is made perfect in infirmity.",
+              "ref_en": "2 Corinthians 12:9"
             }
           },
           "C": {
@@ -17096,16 +17096,16 @@ const LITURGICAL_DATA = {
               {
                 "title": "Injili",
                 "reference": "Lk 10:1–12, 17–20",
-                "text": "Baada ya hayo Bwana aliweka na wengine, sabini, akawatuma wawili wawili wamtangulie kwenye kila mji na kila mahali alipokusudia kwenda mwenyewe. Akawaambia, Mavuno ni mengi, lakini watenda kazi ni wachache; basi mwombeni Bwana wa mavuno apelike watenda kazi katika mavuno yake. Enendeni, angalieni, nawatuma kama wanakondoo kati ya mbwa-mwitu. Msichukue mfuko, wala mkoba, wala viatu; wala msimwamkie mtu njiani. Na nyumba yoyote mtakayoingia, semeni kwanza, Amani iwemo nyumbani humu; na akiwamo mwana wa Amani, Amani yenu itamkalia; la, hayumo, Amani yenu itarudi kwenu. Basi, kaeni katika nyumba iyo hiyo, mkila na kunywa vya kwao; maana, mtenda kazi amestahili kupewa ujira wake. Msihamehame kutoka nyumba hii kwenda nyumba hii. Na mji wowote mtakaouingia, wakiwakaribisha, vileni vyakula viwekwavyo mbele yenu; wapozeni wagonjwa waliomo, waambieni, Ufalme wa Mungu umewakaribia. Na mji wowote mtakaouingia, nao hawawakaribishi, tokeni humo, nanyi mkipita katika njia zake semeni, Hata mavumbi ya mji wenu yaliyogandamana na miguu yenu tunayakung’uta juu yenu. Lakini jueni hili, ya kuwa Ufalme wa Mungu umekaribia. Nawaambia ya kwamba siku ile itakuwa rahisi zaidi Sodoma kuistahimili adhabu yake kuliko mji huo. Ndipo wale sabini waliporudi kwa furaha, wakisema, Bwana, hata pepo wanatutii kwa jina lako. Akawaambia, Nilimwona Shetani, akianguka kutoka mbinguni kama umeme. Tazama, nimewapa amri ya kukanyaga nyoka na nge, na nguvu zote za yule adui, wala hakuna kitu kitakachowadhuru. Lakini, msifurahi kwa vile pepo wanavyowatii; bali furahaini kwa sababu majina yenu yameandikwa mbinguni."
+                "text": "Baada ya hayo Bwana aliweka na wengine, sabini, akawatuma wawili wawili wamtangulie kwenye kila mji na kila mahali alipokusudia kwenda mwenyewe. Akawaambia, Mavuno ni mengi, lakini watenda kazi ni wachache; basi mwombeni Bwana wa mavuno apelike watenda kazi katika mavuno yake. Enendeni, angalieni, nawatuma kama wanakondoo kati ya mbwa-mwitu. Msichukue mfuko, wala mkoba, wala viatu; wala msimwamkie mtu njiani. Na nyumba yoyote mtakayoingia, semeni kwanza, Amani iwemo nyumbani humu; na akiwamo mwana wa Amani, Amani yenu itamkalia; la, hayumo, Amani yenu itarudi kwenu. Basi, kaeni katika nyumba iyo hiyo, mkila na kunywa vya kwao; maana, mtenda kazi amestahili kupewa ujira wake. Msihamehame kutoka nyumba hii kwenda nyumba hii. Na mji wowote mtakaouingia, wakiwakaribisha, vileni vyakula viwekwavyo mbele yenu; wapozeni wagonjwa waliomo, waambieni, Ufalme wa Mungu umewakaribia. Na mji wowote mtakaouingia, nao hawawakaribishi, tokeni humo, nanyi mkipita katika njia zake semeni, Hata mavumbi ya mji wenu yaliyogandamana na miguu yenu tunayakung’uta juu yenu. Lakini jueni hili, ya kuwa Ufalme wa Mungu umekaribia. Nawaambia ya kwamba siku ile itakuwa rahisi zaidi Sodoma kuistahimili adhabu yake kuliko mji huo. Ndipo wale sabini waliporudi kwa furaha, wakisema, Bwana, hata pepo wanatutii kwa jina lako. Akawaambia, Nilimwona Shetani, akianguka kutoka mbinguni kama umeme. Tazama, nimewapa amri ya kukanyaga nyoka na nge, na nguvu zote za yule adui, wala hakuna kitu kitakachowadhuru. Lakini, msifurahi kwa vile pepo wanavyowatii; bali furahini kwa sababu majina yenu yameandikwa mbinguni."
               }
             ],
             "url": "https://mkatolikileo.com/masomo-ya-misa/2364/jumapili-julai-03-2022",
             "title": "Dominika ya 14 ya Mwaka",
             "verse": {
-              "sw": "Mpigie Mungu kelele za shangwe, nchi yote.",
-              "ref_sw": "Zaburi 66:1",
-              "en": "Shout with joy to God, all the earth.",
-              "ref_en": "Psalm 66:1"
+              "sw": "Furahini kwa sababu majina yenu yameandikwa mbinguni.",
+              "ref_sw": "Luka 10:20",
+              "en": "Rejoice in this, that your names are written in heaven.",
+              "ref_en": "Luke 10:20"
             }
           }
         }
@@ -17138,10 +17138,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2747/jumatatu-julai-17-2023",
             "title": "Jumatatu ya 15 ya Mwaka",
             "verse": {
-              "sw": "Msaada wetu u katika jina la Bwana.",
-              "ref_sw": "Zaburi 124:8",
-              "en": "Our help is in the name of the Lord, who made heaven and earth.",
-              "ref_en": "Psalm 124:8"
+              "sw": "Mwenye kuipoteza nafsi yake kwa ajili yangu ataiona.",
+              "ref_sw": "Mathayo 10:39",
+              "en": "He that shall lose his life for me, shall find it.",
+              "ref_en": "Matthew 10:39"
             }
           },
           "II": {
@@ -17170,10 +17170,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2372/jumatatu-julai-11-2022",
             "title": "Jumatatu ya 15 ya Mwaka",
             "verse": {
-              "sw": "Nitamwonyesha wokovu wa Mungu.",
-              "ref_sw": "Zaburi 50:23",
-              "en": "There is the way by which I will shew him the salvation of God.",
-              "ref_en": "Psalm 50:23"
+              "sw": "Jifunzeni kutenda mema; takeni hukumu na haki; wasaidieni walioonewa; mpatieni yatima haki yake; mteteeni mjane.",
+              "ref_sw": "Isaya 1:17",
+              "en": "Learn to do well: seek judgment, relieve the oppressed, judge for the fatherless, defend the widow.",
+              "ref_en": "Isaiah 1:17"
             }
           }
         },
@@ -17205,9 +17205,9 @@ const LITURGICAL_DATA = {
             "title": "Jumanne ya 15 ya Mwaka",
             "verse": {
               "sw": "Enyi mmtafutao Mungu, mioyo yenu ihuishwe, kwa kuwa Bwana huwasikia wahitaji.",
-              "ref_sw": "Zaburi 69:32",
-              "en": "Seek ye God, and your soul shall live.",
-              "ref_en": "Psalm 69:32"
+              "ref_sw": "Zaburi 69:32-33",
+              "en": "Seek ye God, and your soul shall live. For the Lord hath heard the poor.",
+              "ref_en": "Psalm 69:32-33"
             }
           },
           "II": {
@@ -17236,10 +17236,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2373/jumanne-julai-12-2022",
             "title": "Jumanne ya 15 ya Mwaka",
             "verse": {
-              "sw": "Mji wa mungu wetu ataufanya imara hata milele.",
-              "ref_sw": "Zaburi 48:8",
-              "en": "In the city of our God: God hath founded it for ever.",
-              "ref_en": "Psalm 48:8"
+              "sw": "Angalia, ukatulie; usiogope wala usife moyo.",
+              "ref_sw": "Isaya 7:4",
+              "en": "See thou be quiet: fear not, and let not thy heart be afraid.",
+              "ref_en": "Isaiah 7:4"
             }
           }
         },
@@ -17264,16 +17264,16 @@ const LITURGICAL_DATA = {
               {
                 "title": "Injili",
                 "reference": "Mt 11:25–27",
-                "text": "Wakati ule Yesu alijibu akasema, Nakushukuru, Baba, Bwana wa mbingu na nchi, kwa kuwa mambo haya uliwaficha wenye hekima na akili, ukawafunulia watoto wachanga. Naam, Baba, kwa kuwa ndivyo ilivyopendeza mbele zako. Akasema, Nimekabidhiwa vyote na baba yangu; wala hakuna amjuaye Mwana, ila Baba; wala hakuna amjuaye Baba, ila Mwana, na yenyote ambaye Mwana apenda kumfunulia."
+                "text": "Wakati ule Yesu alijibu akasema, Nakushukuru, Baba, Bwana wa mbingu na nchi, kwa kuwa mambo haya uliwaficha wenye hekima na akili, ukawafunulia watoto wachanga. Naam, Baba, kwa kuwa ndivyo ilivyopendeza mbele zako. Akasema, Nimekabidhiwa vyote na baba yangu; wala hakuna amjuaye Mwana, ila Baba; wala hakuna amjuaye Baba, ila Mwana, na yeyote ambaye Mwana apenda kumfunulia."
               }
             ],
             "url": "https://mkatolikileo.com/masomo-ya-misa/2749/jumatano-julai-19-2023",
             "title": "Jumatano ya 15 ya Mwaka",
             "verse": {
-              "sw": "Bwana amejaa huruma na neema.",
-              "ref_sw": "Zaburi 103:8",
-              "en": "The Lord is compassionate and merciful: longsuffering and plenteous in mercy.",
-              "ref_en": "Psalm 103:8"
+              "sw": "Hakuna amjuaye Baba, ila Mwana, na yeyote ambaye Mwana apenda kumfunulia.",
+              "ref_sw": "Mathayo 11:27",
+              "en": "Neither doth any one know the Father, but the Son, and he to whom it shall please the Son to reveal him.",
+              "ref_en": "Matthew 11:27"
             }
           },
           "II": {
@@ -17302,10 +17302,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2374/jumatano-julai-13-2022",
             "title": "Jumatano ya 15 ya Mwaka",
             "verse": {
-              "sw": "Bwana hatawatupa watu wake.",
-              "ref_sw": "Zaburi 94:14",
-              "en": "For the Lord will not cast off his people: neither will he forsake his own inheritance.",
-              "ref_en": "Psalm 94:14"
+              "sw": "Nakushukuru, Baba, Bwana wa mbingu na nchi, kwa kuwa mambo haya uliwaficha wenye hekima na akili, ukawafunulia watoto wachanga.",
+              "ref_sw": "Mathayo 11:25",
+              "en": "I confess to thee, O Father, Lord of heaven and earth, because thou hast hid these things from the wise and prudent, and hast revealed them to the little ones.",
+              "ref_en": "Matthew 11:25"
             }
           }
         },
@@ -17330,16 +17330,16 @@ const LITURGICAL_DATA = {
               {
                 "title": "Injili",
                 "reference": "Mt 11:28–30",
-                "text": "Yesu aliwaambia makutano: Njoni kwangu, ninyi nyote msumbukao na wenye kulemewa na mizigo, name nitawapumzisha. Jitieni nira yangu, mjifunze kwangu; kwa kuwa mimi ni mpole na mnyenyekevu wa moyo; nanyi mtapata raha nafsini mwenu; kwa maana nira yangu ni laini, na mzigo wangu ni mwepesi."
+                "text": "Yesu aliwaambia makutano: Njoni kwangu, ninyi nyote msumbukao na wenye kulemewa na mizigo, nami nitawapumzisha. Jitieni nira yangu, mjifunze kwangu; kwa kuwa mimi ni mpole na mnyenyekevu wa moyo; nanyi mtapata raha nafsini mwenu; kwa maana nira yangu ni laini, na mzigo wangu ni mwepesi."
               }
             ],
             "url": "https://mkatolikileo.com/masomo-ya-misa/2750/alhamisi-julai-20-2023",
             "title": "Alhamisi ya 15 ya Mwaka",
             "verse": {
-              "sw": "Bwana analikumbuka agano lake milele.",
-              "ref_sw": "Zaburi 105:8",
-              "en": "He hath remembered his covenant for ever.",
-              "ref_en": "Psalm 105:8"
+              "sw": "Njoni kwangu, ninyi nyote msumbukao na wenye kulemewa na mizigo, nami nitawapumzisha.",
+              "ref_sw": "Mathayo 11:28",
+              "en": "Come to me, all you that labour, and are burdened, and I will refresh you.",
+              "ref_en": "Matthew 11:28"
             }
           },
           "II": {
@@ -17368,10 +17368,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2375/alhamisi-julai-14-2022",
             "title": "Alhamisi ya 15 ya Mwaka",
             "verse": {
-              "sw": "Toka mbinguni Bwana ameangalia nchi.",
-              "ref_sw": "Zaburi 102:19",
-              "en": "From heaven the Lord hath looked upon the earth.",
-              "ref_en": "Psalm 102:19"
+              "sw": "Bwana, utatuamuria amani; maana ni wewe pia uliyetutendea kazi zetu zote.",
+              "ref_sw": "Isaya 26:12",
+              "en": "Lord, thou wilt give us peace: for thou hast wrought all our works for us.",
+              "ref_en": "Isaiah 26:12"
             }
           }
         },
@@ -17402,10 +17402,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2751/ijumaa-julai-21-2023",
             "title": "Ijumaa ya 15 ya Mwaka",
             "verse": {
-              "sw": "Nitakipokea kikombe cha wokovu, na kulitangaza jina la Bwana.",
-              "ref_sw": "Zaburi 116:13",
-              "en": "I will take the chalice of salvation; and I will call upon the name of the Lord.",
-              "ref_en": "Psalm 116:13"
+              "sw": "Nataka rehema, wala si sadaka.",
+              "ref_sw": "Mathayo 12:7",
+              "en": "I will have mercy, and not sacrifice.",
+              "ref_en": "Matthew 12:7"
             }
           },
           "II": {
@@ -17434,10 +17434,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2376/ijumaa-julai-15-2022",
             "title": "Ijumaa ya 15 ya Mwaka",
             "verse": {
-              "sw": "Umeniokoa na shimo la uharibifu, Ee Bwana.",
-              "ref_sw": "Isaya 38:17",
-              "en": "Thou hast delivered my soul that it should not perish.",
-              "ref_en": "Isaiah 38:17"
+              "sw": "Mimi nimeyasikia maombi yako, nimeyaona machozi yako.",
+              "ref_sw": "Isaya 38:5",
+              "en": "I have heard thy prayer, and I have seen thy tears.",
+              "ref_en": "Isaiah 38:5"
             }
           }
         },
@@ -17463,10 +17463,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3486/jumamosi-julai-19-2025",
             "title": "Jumamosi ya 15 ya Mwaka",
             "verse": {
-              "sw": "Fadhili zake ni za milele.",
-              "ref_sw": "Zaburi 136:8",
-              "en": "For his mercy endureth for ever.",
-              "ref_en": "Psalm 136:8"
+              "sw": "Mshukuruni Bwana kwa kuwa ni mwema; kwa maana fadhili zake ni za milele.",
+              "ref_sw": "Zaburi 136:1",
+              "en": "Praise the Lord, for he is good: for his mercy endureth for ever.",
+              "ref_en": "Psalm 136:1"
             }
           },
           "II": {
@@ -17495,10 +17495,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2377/jumamosi-julai-16-2022",
             "title": "Jumamosi ya 15 ya Mwaka",
             "verse": {
-              "sw": "Usiwasahau wanyonge, Ee Bwana.",
-              "ref_sw": "Zaburi 10:12",
-              "en": "Arise, O Lord God, let thy hand be exalted: forget not the poor.",
-              "ref_en": "Psalm 10:12"
+              "sw": "Mtu duni hukuachia nafsi yake, maana umekuwa msaidizi wa yatima.",
+              "ref_sw": "Zaburi 10:14",
+              "en": "To thee is the poor man left: thou wilt be a helper to the orphan.",
+              "ref_en": "Psalm 10:14"
             }
           }
         },
@@ -17534,10 +17534,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2746/jumapili-julai-16-2023",
             "title": "Dominika ya 15 ya Mwaka",
             "verse": {
-              "sw": "Mbegu nyingine zikaanguka penye udongo mzuri zikamea, zikazaa.",
-              "ref_sw": "Luka 8:8",
-              "en": "And other some fell upon good ground; and being sprung up, yielded fruit a hundredfold.",
-              "ref_en": "Luke 8:8"
+              "sw": "Ndivyo litakavyokuwa neno langu, litokalo katika kinywa changu; halitanirudia bure, bali litatimiza mapenzi yangu.",
+              "ref_sw": "Isaya 55:11",
+              "en": "So shall my word be, which shall go forth from my mouth: it shall not return to me void, but it shall do whatsoever I please.",
+              "ref_en": "Isaiah 55:11"
             }
           },
           "B": {
@@ -17571,10 +17571,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3115/jumapili-julai-14-2024",
             "title": "Dominika ya 15 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana utuonyeshe rehema zako utupe wokovu wako.",
-              "ref_sw": "Zaburi 85:7",
-              "en": "Shew us, O Lord, thy mercy; and grant us thy salvation.",
-              "ref_en": "Psalm 85:7"
+              "sw": "Bwana akanitwaa, katika kufuatana na kundi; Bwana akaniambia, Enenda uwatabirie watu wangu Israeli.",
+              "ref_sw": "Amosi 7:15",
+              "en": "The Lord took me when I followed the flock, and the Lord said to me: Go, prophesy to my people Israel.",
+              "ref_en": "Amos 7:15"
             }
           },
           "C": {
@@ -17608,10 +17608,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2371/jumapili-julai-10-2022",
             "title": "Dominika ya 15 ya Mwaka",
             "verse": {
-              "sw": "Enyi mmtafutao Mungu, mioyo yenu ihuishwe.",
-              "ref_sw": "Zaburi 69:32",
-              "en": "Seek ye God, and your soul shall live.",
-              "ref_en": "Psalm 69:32"
+              "sw": "Neno li karibu nawe sana, li katika kinywa chako na moyo wako, upate kulifanya.",
+              "ref_sw": "Kumbukumbu la Torati 30:14",
+              "en": "The word is very nigh unto thee, in thy mouth and in thy heart, that thou mayst do it.",
+              "ref_en": "Deuteronomy 30:14"
             }
           }
         }
@@ -17644,10 +17644,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2754/jumatatu-julai-24-2023",
             "title": "Jumatatu ya 16 ya Mwaka",
             "verse": {
-              "sw": "Nitamwimbia Bwana, kwa maana ametukuka sana.",
-              "ref_sw": "Kutoka 15:1",
-              "en": "Let us sing to the Lord: for he is gloriously magnified.",
-              "ref_en": "Exodus 15:1"
+              "sw": "Bwana atawapigania ninyi, nanyi mtanyamaza kimya.",
+              "ref_sw": "Kutoka 14:14",
+              "en": "The Lord will fight for you, and you shall hold your peace.",
+              "ref_en": "Exodus 14:14"
             }
           },
           "II": {
@@ -17676,10 +17676,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2379/jumatatu-julai-18-2022",
             "title": "Jumatatu ya 16 ya Mwaka",
             "verse": {
-              "sw": "Nitamwonyesha wokovu wa Mungu.",
-              "ref_sw": "Zaburi 50:23",
-              "en": "There is the way by which I will shew him the salvation of God.",
-              "ref_en": "Psalm 50:23"
+              "sw": "Bwana anataka nini kwako, ila kutenda haki, na kupenda rehema, na kwenda kwa unyenyekevu na Mungu wako!",
+              "ref_sw": "Mika 6:8",
+              "en": "What the Lord requireth of thee: Verily, to do judgment, and to love mercy, and to walk solicitous with thy God.",
+              "ref_en": "Micah 6:8"
             }
           }
         },
@@ -17710,10 +17710,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2014/jumanne-julai-20-2021",
             "title": "Jumanne ya 16 ya Mwaka",
             "verse": {
-              "sw": "Nitamwimbia Bwana, kwa maana ametukuka sana.",
-              "ref_sw": "Kutoka 15:1",
-              "en": "Let us sing to the Lord: for he is gloriously magnified.",
-              "ref_en": "Exodus 15:1"
+              "sw": "Yeyote atakayeyafanya mapenzi ya Baba yangu aliye mbinguni, huyu ndiye ndugu yangu, na umbu langu, na mama yangu.",
+              "ref_sw": "Mathayo 12:50",
+              "en": "Whosoever shall do the will of my Father, that is in heaven, he is my brother, and sister, and mother.",
+              "ref_en": "Matthew 12:50"
             }
           },
           "II": {
@@ -17742,10 +17742,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2380/jumanne-julai-19-2022",
             "title": "Jumanne ya 16 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, utuonyeshe rehema zako.",
-              "ref_sw": "Zaburi 85:7",
-              "en": "Shew us, O Lord, thy mercy; and grant us thy salvation.",
-              "ref_en": "Psalm 85:7"
+              "sw": "Ni nani aliye Mungu kama wewe, mwenye kusamehe uovu?",
+              "ref_sw": "Mika 7:18",
+              "en": "Who is a God like to thee, who takest away iniquity?",
+              "ref_en": "Micah 7:18"
             }
           }
         },
@@ -17776,10 +17776,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3490/jumatano-julai-23-2025",
             "title": "Jumatano ya 16 ya Mwaka",
             "verse": {
-              "sw": "Bwana aliwapa nafaka ya mbinguni.",
-              "ref_sw": "Zaburi 78:24",
-              "en": "And had given them the bread of heaven.",
-              "ref_en": "Psalm 78:24"
+              "sw": "Tazama, mimi nitawanyeshea ninyi mvua ya mkate kutoka mbinguni.",
+              "ref_sw": "Kutoka 16:4",
+              "en": "Behold I will rain bread from heaven for you.",
+              "ref_en": "Exodus 16:4"
             }
           },
           "II": {
@@ -17808,10 +17808,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2381/jumatano-julai-20-2022",
             "title": "Jumatano ya 16 ya Mwaka C",
             "verse": {
-              "sw": "Kinywa changu kitasimulia haki na wokovu wako.",
-              "ref_sw": "Zaburi 71:15",
-              "en": "My mouth shall shew forth thy justice; thy salvation all the day long.",
-              "ref_en": "Psalm 71:15"
+              "sw": "Tazama, nimetia maneno yangu kinywani mwako.",
+              "ref_sw": "Yeremia 1:9",
+              "en": "Behold I have given my words in thy mouth.",
+              "ref_en": "Jeremiah 1:9"
             }
           }
         },
@@ -17842,10 +17842,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2758/alhamisi-julai-27-2023",
             "title": "Alhamisi ya 16 ya Mwaka",
             "verse": {
-              "sw": "Wastahili kusifiwa na kuadhimishwa milele.",
-              "ref_sw": "Danieli 3:52",
-              "en": "Blessed art thou, O Lord the God of our fathers: and worthy to be praised, and glorified, and exalted above all for ever.",
-              "ref_en": "Daniel 3:52"
+              "sw": "Heri macho yenu, kwa kuwa yanaona; na masikio yenu, kwa kuwa yanasikia.",
+              "ref_sw": "Mathayo 13:16",
+              "en": "Blessed are your eyes, because they see, and your ears, because they hear.",
+              "ref_en": "Matthew 13:16"
             }
           },
           "II": {
@@ -17874,9 +17874,9 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2383/alhamisi-julai-21-2022",
             "title": "Alhamisi ya 16 ya Mwaka",
             "verse": {
-              "sw": "Kwako Bwana iko chemchemi ya uzima.",
+              "sw": "Kwako Wewe iko chemchemi ya uzima, katika nuru yako tutaona nuru.",
               "ref_sw": "Zaburi 36:9",
-              "en": "For with thee is the fountain of life; and in thy light we shall see light.",
+              "en": "With thee is the fountain of life; and in thy light we shall see light.",
               "ref_en": "Psalm 36:9"
             }
           }
@@ -17908,10 +17908,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2759/ijumaa-julai-28-2023",
             "title": "Ijumaa ya 16 ya Mwaka",
             "verse": {
-              "sw": "Bwana, unayo maneno ya uzima wa milele.",
-              "ref_sw": "Yohane 6:68",
-              "en": "Lord, to whom shall we go? thou hast the words of eternal life.",
-              "ref_en": "John 6:68"
+              "sw": "Mtu hataishi kwa mkate tu, ila kwa kila neno litokalo katika kinywa cha Mungu.",
+              "ref_sw": "Mathayo 4:4",
+              "en": "Not in bread alone doth man live, but in every word that proceedeth from the mouth of God.",
+              "ref_en": "Matthew 4:4"
             }
           },
           "II": {
@@ -17940,10 +17940,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2384/ijumaa-julai-22-2022",
             "title": "Ijumaa ya 16 ya Mwaka",
             "verse": {
-              "sw": "Bwana anatulinda kama mchungaji alindavyo kundi lake.",
-              "ref_sw": "Yeremia 31:10",
-              "en": "He that scattered Israel will gather him: and he will keep him as the shepherd doth his flock.",
-              "ref_en": "Jeremiah 31:10"
+              "sw": "Nami nitawapa ninyi wachungaji wanipendezao moyo wangu, watakaowalisha kwa maarifa na fahamu.",
+              "ref_sw": "Yeremia 3:15",
+              "en": "I will give you pastors according to my own heart, and they shall feed you with knowledge and doctrine.",
+              "ref_en": "Jeremiah 3:15"
             }
           }
         },
@@ -17974,10 +17974,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2760/jumamosi-julai-29-2023",
             "title": "Jumamosi ya 16 ya Mwaka",
             "verse": {
-              "sw": "Mtolee Mungu dhabihu za kushukuru.",
-              "ref_sw": "Zaburi 50:14",
-              "en": "Offer to God the sacrifice of praise: and pay thy vows to the most High.",
-              "ref_en": "Psalm 50:14"
+              "sw": "Hayo yote aliyoyanena Bwana tutayatenda, nasi tutatii.",
+              "ref_sw": "Kutoka 24:7",
+              "en": "All things that the Lord hath spoken we will do, we will be obedient.",
+              "ref_en": "Exodus 24:7"
             }
           },
           "II": {
@@ -18006,10 +18006,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2386/jumamosi-julai-23-2022",
             "title": "Jumamosi ya 16 ya Mwaka",
             "verse": {
-              "sw": "Maskani zako zapendeza kama nini, Ee Bwana wa majeshi.",
-              "ref_sw": "Zaburi 84:1",
-              "en": "How lovely are thy tabernacles, O Lord of hosts!",
-              "ref_en": "Psalm 84:1"
+              "sw": "Tengenezeni njia zenu, na matendo yenu.",
+              "ref_sw": "Yeremia 7:3",
+              "en": "Make your ways and your doings good.",
+              "ref_en": "Jeremiah 7:3"
             }
           }
         },
@@ -18045,10 +18045,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2753/jumapili-julai-23-2023",
             "title": "Dominika ya 16 ya Mwaka",
             "verse": {
-              "sw": "Kwa maana Wewe, U mwema, Umekuwa tayari kusamehe.",
-              "ref_sw": "Zaburi 86:5",
-              "en": "For thou, O Lord, art sweet and mild: and plenteous in mercy to all that call upon thee.",
-              "ref_en": "Psalm 86:5"
+              "sw": "Wewe, Bwana, u Mungu wa rehema na neema. Mvumilivu, mwingi wa fadhili na kweli.",
+              "ref_sw": "Zaburi 86:15",
+              "en": "Thou, O Lord, art a God of compassion, and merciful, patient, and of much mercy, and true.",
+              "ref_en": "Psalm 86:15"
             }
           },
           "B": {
@@ -18082,10 +18082,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3122/jumapili-julai-21-2024",
             "title": "Dominika ya 16 ya Mwaka",
             "verse": {
-              "sw": "Bwana ndiye mchungaji wangu, Sitapungukiwa na kitu.",
-              "ref_sw": "Zaburi 23:1",
-              "en": "The Lord ruleth me: and I shall want nothing.",
-              "ref_en": "Psalm 23:1"
+              "sw": "Sitaogopa mabaya; kwa maana Wewe upo pamoja nami, gongo lako na fimbo yako vyanifariji.",
+              "ref_sw": "Zaburi 23:4",
+              "en": "I will fear no evils, for thou art with me. Thy rod and thy staff, they have comforted me.",
+              "ref_en": "Psalm 23:4"
             }
           },
           "C": {
@@ -18119,10 +18119,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2378/jumapili-julai-17-2022",
             "title": "Dominika ya 16 ya Mwaka",
             "verse": {
-              "sw": "Bwana, ni nani atakayekaa katika hema yako.",
-              "ref_sw": "Zaburi 15:1",
-              "en": "Lord, who shall dwell in thy tabernacle? or who shall rest in thy holy hill?",
-              "ref_en": "Psalm 15:1"
+              "sw": "Kinatakiwa kitu kimoja tu; na Mariamu amelichagua fungu lililo jema, ambalo hataondolewa.",
+              "ref_sw": "Luka 10:42",
+              "en": "One thing is necessary. Mary hath chosen the best part, which shall not be taken away from her.",
+              "ref_en": "Luke 10:42"
             }
           }
         }
@@ -18150,10 +18150,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3495/jumatatu-julai-28-2025",
             "title": "Jumatatu ya 17 ya Mwaka",
             "verse": {
-              "sw": "Mshukuruni Bwana kwa kuwa ni mwema.",
-              "ref_sw": "Zaburi 118:29",
-              "en": "O praise ye the Lord, for he is good: for his mercy endureth for ever.",
-              "ref_en": "Psalm 118:29"
+              "sw": "Ufalme wa mbinguni umefanana na chachu aliyoitwaa mwanamke, akaisitiri ndani ya pishi tatu za unga, hata ukachachwa wote pia.",
+              "ref_sw": "Mathayo 13:33",
+              "en": "The kingdom of heaven is like to leaven, which a woman took and hid in three measures of meal, until the whole was leavened.",
+              "ref_en": "Matthew 13:33"
             }
           },
           "II": {
@@ -18182,10 +18182,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3130/jumatatu-julai-29-2024",
             "title": "Jumatatu ya 17 ya Mwaka",
             "verse": {
-              "sw": "Humkumbuki Mwamba aliyekuzaa.",
-              "ref_sw": "Kumbukumbu la Torati 32:18",
-              "en": "Thou hast forsaken the God that begot thee, and hast forgotten the Lord that created thee.",
-              "ref_en": "Deuteronomy 32:18"
+              "sw": "Neno la Kristo likae kwa wingi ndani yenu katika hekima yote.",
+              "ref_sw": "Wakolosai 3:16",
+              "en": "Let the word of Christ dwell in you abundantly, in all wisdom.",
+              "ref_en": "Colossians 3:16"
             }
           }
         },
@@ -18216,10 +18216,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2020/jumanne-julai-27-2021",
             "title": "Jumanne ya 17 ya Mwaka",
             "verse": {
-              "sw": "Bwana amejaa huruma na neema.",
-              "ref_sw": "Zaburi 103:8",
-              "en": "The Lord is compassionate and merciful: longsuffering and plenteous in mercy.",
-              "ref_en": "Psalm 103:8"
+              "sw": "Bwana, Mungu mwingi wa huruma, mwenye fadhili si mwepesi wa hasira, mwingi wa rehema na kweli.",
+              "ref_sw": "Kutoka 34:6",
+              "en": "The Lord God, merciful and gracious, patient and of much compassion, and true.",
+              "ref_en": "Exodus 34:6"
             }
           },
           "II": {
@@ -18248,10 +18248,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2389/jumanne-julai-26-2022",
             "title": "Jumanne ya 17 ya Mwaka",
             "verse": {
-              "sw": "Kwa ajili ya utukufu wa jina lako, utusaidie, Ee Bwana.",
-              "ref_sw": "Zaburi 79:9",
-              "en": "Help us, O God, our saviour: and for the glory of thy name, O Lord, deliver us.",
-              "ref_en": "Psalm 79:9"
+              "sw": "Ndipo wenye haki watakapong'aa kama jua katika ufalme wa Baba yao.",
+              "ref_sw": "Mathayo 13:43",
+              "en": "Then shall the just shine as the sun, in the kingdom of their Father.",
+              "ref_en": "Matthew 13:43"
             }
           }
         },
@@ -18282,10 +18282,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2764/jumatano-agosti-02-2023",
             "title": "Jumatano ya 17 ya Mwaka",
             "verse": {
-              "sw": "Bwana, Mungu wetu, ndiye mtakatifu.",
-              "ref_sw": "Zaburi 99:9",
-              "en": "For the Lord our God is holy.",
-              "ref_en": "Psalm 99:9"
+              "sw": "Ufalme wa mbinguni umefanana na hazina iliyositirika katika shamba.",
+              "ref_sw": "Mathayo 13:44",
+              "en": "The kingdom of heaven is like unto a treasure hidden in a field.",
+              "ref_en": "Matthew 13:44"
             }
           },
           "II": {
@@ -18314,10 +18314,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2390/jumatano-julai-27-2022",
             "title": "Jumatano ya 17 ya Mwaka",
             "verse": {
-              "sw": "Bwana alikuwa ngome yangu siku ya shida yangu.",
-              "ref_sw": "Zaburi 59:16",
-              "en": "Thou art become my support, and my refuge, in the day of my trouble.",
-              "ref_en": "Psalm 59:16"
+              "sw": "Maneno yako yalikuwa ni furaha kwangu, na shangwe ya moyo wangu.",
+              "ref_sw": "Yeremia 15:16",
+              "en": "Thy word was to me a joy and gladness of my heart.",
+              "ref_en": "Jeremiah 15:16"
             }
           }
         },
@@ -18348,10 +18348,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2765/alhamisi-agosti-03-2023",
             "title": "Alhamisi ya 17 ya Mwaka",
             "verse": {
-              "sw": "Maskani zako zapendeza kama nini, Ee Bwana wa majeshi.",
-              "ref_sw": "Zaburi 84:1",
-              "en": "How lovely are thy tabernacles, O Lord of hosts!",
-              "ref_en": "Psalm 84:1"
+              "sw": "Heri wakaao nyumbani mwako, wanakuhimidi daima.",
+              "ref_sw": "Zaburi 84:4",
+              "en": "Blessed are they that dwell in thy house, O Lord: they shall praise thee for ever and ever.",
+              "ref_en": "Psalm 84:4"
             }
           },
           "II": {
@@ -18380,10 +18380,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2391/alhamisi-julai-28-2022",
             "title": "Alhamisi ya 17 ya Mwaka",
             "verse": {
-              "sw": "Heri ambaye Mungu wa Yakobo ni msaada wake.",
-              "ref_sw": "Zaburi 146:5",
-              "en": "Blessed is he who hath the God of Jacob for his helper, whose hope is in the Lord his God.",
-              "ref_en": "Psalm 146:5"
+              "sw": "Kama udongo ulivyo katika mkono wa mfinyanzi, ndivyo mlivyo katika mkono wangu, Ee nyumba ya Israeli.",
+              "ref_sw": "Yeremia 18:6",
+              "en": "As clay is in the hand of the potter, so are you in my hand, O house of Israel.",
+              "ref_en": "Jeremiah 18:6"
             }
           }
         },
@@ -18414,10 +18414,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3499/ijumaa-agosti-01-2025",
             "title": "Ijumaa ya 17 ya Mwaka",
             "verse": {
-              "sw": "Mwimbieni Mungu, nguvu zetu, nyimbo za furaha.",
-              "ref_sw": "Zaburi 81:1",
-              "en": "Rejoice to God our helper: sing aloud to the God of Jacob.",
-              "ref_en": "Psalm 81:1"
+              "sw": "Mimi ndimi Bwana, Mungu wako, niliyekupandisha toka nchi ya Misri; fumbua sana kinywa chako nami nitakijaza.",
+              "ref_sw": "Zaburi 81:10",
+              "en": "I am the Lord thy God, who brought thee out of the land of Egypt: open thy mouth wide, and I will fill it.",
+              "ref_en": "Psalm 81:10"
             }
           },
           "II": {
@@ -18446,10 +18446,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2392/ijumaa-julai-29-2022",
             "title": "Ijumaa ya 17 ya Mwaka",
             "verse": {
-              "sw": "Kwa wingi wa fadhili zako, unijibu, Ee Bwana.",
-              "ref_sw": "Zaburi 69:13",
-              "en": "In the multitude of thy mercy hear me, in the truth of thy salvation.",
-              "ref_en": "Psalm 69:13"
+              "sw": "Nena, Bwana, kwa kuwa mtumishi wako anasikia.",
+              "ref_sw": "1 Samweli 3:9",
+              "en": "Speak, Lord, for thy servant heareth.",
+              "ref_en": "1 Samuel 3:9"
             }
           }
         },
@@ -18480,10 +18480,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2767/jumamosi-agosti-05-2023",
             "title": "Jumamosi ya 17 ya Mwaka",
             "verse": {
-              "sw": "Watu na wakushukuru, Ee Mungu, Watu wote na wakushukuru.",
-              "ref_sw": "Zaburi 67:3",
-              "en": "Let people confess to thee, O God: let all people give praise to thee.",
-              "ref_en": "Psalm 67:3"
+              "sw": "Mataifa na washangilie, naam, waimbe kwa furaha, maana kwa haki utawahukumu watu.",
+              "ref_sw": "Zaburi 67:4",
+              "en": "Let the nations be glad and rejoice: for thou judgest the people with justice.",
+              "ref_en": "Psalm 67:4"
             }
           },
           "II": {
@@ -18512,10 +18512,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2393/jumamosi-julai-30-2022",
             "title": "Jumamosi ya 17 ya Mwaka",
             "verse": {
-              "sw": "Kwa wingi wa fadhili zako, unijibu, Ee Bwana.",
-              "ref_sw": "Zaburi 69:13",
-              "en": "In the multitude of thy mercy hear me, in the truth of thy salvation.",
-              "ref_en": "Psalm 69:13"
+              "sw": "Heri wenye kuudhiwa kwa ajili ya haki; maana ufalme wa mbinguni ni wao.",
+              "ref_sw": "Mathayo 5:10",
+              "en": "Blessed are they that suffer persecution for justice' sake: for theirs is the kingdom of heaven.",
+              "ref_en": "Matthew 5:10"
             }
           }
         },
@@ -18551,10 +18551,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2761/jumapili-julai-30-2023",
             "title": "Dominika ya 17 ya Mwaka",
             "verse": {
-              "sw": "Sheria yako naipenda mno ajabu.",
-              "ref_sw": "Zaburi 119:97",
-              "en": "O how have I loved thy law, O Lord!",
-              "ref_en": "Psalm 119:97"
+              "sw": "Sheria ya kinywa chako ni njema kwangu, kuliko maelfu ya dhahabu na fedha.",
+              "ref_sw": "Zaburi 119:72",
+              "en": "The law of thy mouth is good to me, above thousands of gold and silver.",
+              "ref_en": "Psalm 119:72"
             }
           },
           "B": {
@@ -18588,10 +18588,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3129/jumapili-julai-28-2024",
             "title": "Dominika ya 17 ya Mwaka",
             "verse": {
-              "sw": "Waufumbua mkono wako, wakishibisha kila kilicho hai matakwa yake.",
-              "ref_sw": "Zaburi 145:16",
-              "en": "Thou openest thy hand, and fillest with blessing every living creature.",
-              "ref_en": "Psalm 145:16"
+              "sw": "Macho ya watu yakuelekea Wewe, nawe huwapa chakula chao wakati wake.",
+              "ref_sw": "Zaburi 145:15",
+              "en": "The eyes of all hope in thee, O Lord: and thou givest them meat in due season.",
+              "ref_en": "Psalm 145:15"
             }
           },
           "C": {
@@ -18625,10 +18625,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2387/jumapili-julai-24-2022",
             "title": "Dominika ya 17 ya Mwaka",
             "verse": {
-              "sw": "Siku ile niliyokuita uliniitikia, Ukanifariji nafsi kwa kunitia nguvu.",
-              "ref_sw": "Zaburi 138:3",
-              "en": "In what day soever I shall call upon thee, hear me: thou shalt multiply strength in my soul.",
-              "ref_en": "Psalm 138:3"
+              "sw": "Ombeni, nanyi mtapewa; tafuteni, nanyi mtaona; bisheni, nanyi mtafunguliwa.",
+              "ref_sw": "Luka 11:9",
+              "en": "Ask, and it shall be given you: seek, and you shall find: knock, and it shall be opened to you.",
+              "ref_en": "Luke 11:9"
             }
           }
         }
@@ -18661,10 +18661,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2770/jumatatu-agosti-07-2023",
             "title": "Jumatatu ya 18 ya Mwaka",
             "verse": {
-              "sw": "Mwimbieni Mungu, nguvu zetu, nyimbo za furaha.",
-              "ref_sw": "Zaburi 81:1",
-              "en": "Rejoice to God our helper: sing aloud to the God of Jacob.",
-              "ref_en": "Psalm 81:1"
+              "sw": "Unifahamishe nami nitaishika sheria yako, nitaitii kwa moyo wangu wote.",
+              "ref_sw": "Zaburi 119:34",
+              "en": "Give me understanding, and I will search thy law; and I will keep it with my whole heart.",
+              "ref_en": "Psalm 119:34"
             }
           },
           "II": {
@@ -18693,10 +18693,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2395/jumatatu-agosti-01-2022",
             "title": "Jumatatu ya 18 ya Mwaka",
             "verse": {
-              "sw": "Unifundishe amri zako, Ee Bwana.",
-              "ref_sw": "Zaburi 119:12",
-              "en": "Blessed art thou, O Lord: teach me thy justifications.",
-              "ref_en": "Psalm 119:12"
+              "sw": "Mtu hataishi kwa mkate tu, ila kwa kila neno litokalo katika kinywa cha Mungu.",
+              "ref_sw": "Mathayo 4:4",
+              "en": "Not in bread alone doth man live, but in every word that proceedeth from the mouth of God.",
+              "ref_en": "Matthew 4:4"
             }
           }
         },
@@ -18727,10 +18727,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2771/jumanne-agosti-08-2023",
             "title": "Jumanne ya 18 ya Mwaka",
             "verse": {
-              "sw": "Ee Mungu uturehemu, kwa kuwa tumefanya dhambi.",
-              "ref_sw": "Zaburi 51:1",
-              "en": "Have mercy on me, O God, according to thy great mercy.",
-              "ref_en": "Psalm 51:1"
+              "sw": "Unioshe kabisa na uovu wangu, unitakase dhambi zangu.",
+              "ref_sw": "Zaburi 51:2",
+              "en": "Wash me yet more from my iniquity, and cleanse me from my sin.",
+              "ref_en": "Psalm 51:2"
             }
           },
           "II": {
@@ -18759,10 +18759,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2396/jumanne-agosti-02-2022",
             "title": "Jumanne ya 18 ya Mwaka",
             "verse": {
-              "sw": "Bwana atakapokuwa ameijenga Sayuni, atakapoonekana katika utukufu wake.",
-              "ref_sw": "Zaburi 102:16",
-              "en": "For the Lord hath built up Sion: and he shall be seen in his glory.",
-              "ref_en": "Psalm 102:16"
+              "sw": "Nanyi mtakuwa watu wangu, nami nitakuwa Mungu wenu.",
+              "ref_sw": "Yeremia 30:22",
+              "en": "You shall be my people: and I will be your God.",
+              "ref_en": "Jeremiah 30:22"
             }
           }
         },
@@ -18793,10 +18793,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2772/jumatano-agosti-09-2023",
             "title": "Jumatano ya 18 ya Mwaka",
             "verse": {
-              "sw": "Ingekuwa heri leo msikie sauti yake! Msifanye migumu mioyo yenu.",
-              "ref_sw": "Zaburi 95:7",
-              "en": "Today if you shall hear his voice, harden not your hearts.",
-              "ref_en": "Psalm 95:7"
+              "sw": "Mama, imani yako ni kubwa; na iwe kwako kama utakavyo.",
+              "ref_sw": "Mathayo 15:28",
+              "en": "O woman, great is thy faith: be it done to thee as thou wilt.",
+              "ref_en": "Matthew 15:28"
             }
           },
           "II": {
@@ -18825,10 +18825,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2397/jumatano-agosti-03-2022",
             "title": "Jumatano ya 18 ya Mwaka",
             "verse": {
-              "sw": "Bwana atatulinda kama mchungaji alindavyo kundi lake.",
-              "ref_sw": "Yeremia 31:10",
-              "en": "He that scattered Israel will gather him: and he will keep him as the shepherd doth his flock.",
-              "ref_en": "Jeremiah 31:10"
+              "sw": "Nimekupenda kwa upendo wa milele, ndiyo maana nimekuvuta kwa fadhili zangu.",
+              "ref_sw": "Yeremia 31:3",
+              "en": "I have loved thee with everlasting love, therefore have I drawn thee, taking pity on thee.",
+              "ref_en": "Jeremiah 31:3"
             }
           }
         },
@@ -18854,10 +18854,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3505/alhamisi-agosti-07-2025",
             "title": "Alhamisi ya 18 ya Mwaka",
             "verse": {
-              "sw": "Ingekuwa heri msikie sauti yake! Msifanye migumu mioyo yenu.",
-              "ref_sw": "Zaburi 95:7",
-              "en": "Today if you shall hear his voice, harden not your hearts.",
-              "ref_en": "Psalm 95:7"
+              "sw": "Wewe ndiwe Petro, na juu ya mwamba huu nitalijenga kanisa langu; wala milango ya kuzimu haitalishinda.",
+              "ref_sw": "Mathayo 16:18",
+              "en": "Thou art Peter; and upon this rock I will build my church, and the gates of hell shall not prevail against it.",
+              "ref_en": "Matthew 16:18"
             }
           },
           "II": {
@@ -18886,10 +18886,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2398/alhamisi-agosti-04-2022",
             "title": "Alhamisi ya 18 ya Mwaka",
             "verse": {
-              "sw": "Ee Mungu, uniumbie moyo safi.",
-              "ref_sw": "Zaburi 51:10",
-              "en": "Create a clean heart in me, O God: and renew a right spirit within my bowels.",
-              "ref_en": "Psalm 51:10"
+              "sw": "Wewe ndiye Kristo, Mwana wa Mungu aliye hai.",
+              "ref_sw": "Mathayo 16:16",
+              "en": "Thou art Christ, the Son of the living God.",
+              "ref_en": "Matthew 16:16"
             }
           }
         },
@@ -18914,16 +18914,16 @@ const LITURGICAL_DATA = {
               {
                 "title": "Injili",
                 "reference": "Mt 16:24-28",
-                "text": "Wakati huo Yesu aliwaambia wanafunzi wake, Mtu ye vote akitaka kunifuata, na ajikane mwenyewe, ajitwike msalaba wake, anifuate. Kwa kuwa mtu atakaye kuiokoa nafsi yake, ataipoteza; na mtu atakayepoteza nafsi yake kwa ajili yangu, ataiona. Kwani atafaidiwa nini mtu akiupata ulimwengu wote, na kupata hasara ya nafsi yake? au mtu atatoa nini badala ya nafsi yake? Kwa sababu Mwana wa Adamu atakuja katika utukufu wa Baba yake pamoja na malaika zake; ndipo atakapomlipa kila mtu kwa kadiri ya matendo yake. Amin, nawaambieni, Pana watu katika hawa wasimamao hapa, ambao hawataonja mauti kabisa, hata watakapomwona Mwana wa Adamu akija katika ufalme wake."
+                "text": "Wakati huo Yesu aliwaambia wanafunzi wake, Mtu ye yote akitaka kunifuata, na ajikane mwenyewe, ajitwike msalaba wake, anifuate. Kwa kuwa mtu atakaye kuiokoa nafsi yake, ataipoteza; na mtu atakayepoteza nafsi yake kwa ajili yangu, ataiona. Kwani atafaidiwa nini mtu akiupata ulimwengu wote, na kupata hasara ya nafsi yake? au mtu atatoa nini badala ya nafsi yake? Kwa sababu Mwana wa Adamu atakuja katika utukufu wa Baba yake pamoja na malaika zake; ndipo atakapomlipa kila mtu kwa kadiri ya matendo yake. Amin, nawaambieni, Pana watu katika hawa wasimamao hapa, ambao hawataonja mauti kabisa, hata watakapomwona Mwana wa Adamu akija katika ufalme wake."
               }
             ],
             "url": "https://mkatolikileo.com/masomo-ya-misa/3506/ijumaa-agosti-08-2025",
             "title": "Ijumaa ya 18 ya Mwaka",
             "verse": {
-              "sw": "Ninayakumbuka matendo ya Bwana.",
-              "ref_sw": "Zaburi 77:11",
-              "en": "I remembered the works of the Lord.",
-              "ref_en": "Psalm 77:11"
+              "sw": "Mtu ye yote akitaka kunifuata, na ajikane mwenyewe, ajitwike msalaba wake, anifuate.",
+              "ref_sw": "Mathayo 16:24",
+              "en": "If any man will come after me, let him deny himself, and take up his cross, and follow me.",
+              "ref_en": "Matthew 16:24"
             }
           },
           "II": {
@@ -18952,10 +18952,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2399/ijumaa-agosti-05-2022",
             "title": "Ijumaa ya 18 ya Mwaka",
             "verse": {
-              "sw": "Naua mimi, nahuisha mimi.",
-              "ref_sw": "Kumbukumbu la Torati 32:39",
-              "en": "I will kill and I will make to live: I will strike, and I will heal.",
-              "ref_en": "Deuteronomy 32:39"
+              "sw": "Kwani atafaidiwa nini mtu akiupata ulimwengu wote, na kupata hasara ya nafsi yake?",
+              "ref_sw": "Mathayo 16:26",
+              "en": "What doth it profit a man, if he gain the whole world, and suffer the loss of his own soul?",
+              "ref_en": "Matthew 16:26"
             }
           }
         },
@@ -18965,7 +18965,7 @@ const LITURGICAL_DATA = {
               {
                 "title": "Somo la 1",
                 "reference": "Kum. 6: 4-13",
-                "text": "Sikiza, Ee Israeli; Bwana, Mungu wetu. Bwana ndiye mmoja. Nawe inpende Bwana, Mungu wako. kwa moyo wako wote, na kwa roho yako vote, na kwa nguvu zako zote. Na maneno haya ninayokuamuru leo, yatakuwa katika moyo wako; nawe uwafundishe watoto wako kwa bidii, na kuyanena uketipo katika nyumba yako, na utembeapo njiani. na ulalapo, na uondokapo. Yafunge yawe dalili juu ya mkono wako, nayo yatakuwa kama utepe katikati ya macho yako. Tena yaandike juu ya miimo ya nyumba yako, na juu ya malango yako.\rTena itakuwa atakapokwisha Bwana, Mungu wako, kukuleta katika nchi aliyowaapia babu zako, Ibrahimu na Isaka na Yakobo, ya kuwa atakupa; miji mikubwa mizuri usiyoijenga wewe, na nyumba zimejaa vitu vyema vyote usizojaza wewe, na visima vimefukuliwa usivyofukua wewe, mashamba ya mizabibu na mizeituni usiyoipanda wewe, nawe utakula na kushiba; ndipo ujitunze, usije ukamsahau Bwana alivekutoa nchi ya Misri, nyumba ya utumwa. Mche Bwana, Mungu wako; ndiye utakayemtumikia, na kuapa kwa jina lake."
+                "text": "Sikiza, Ee Israeli; Bwana, Mungu wetu. Bwana ndiye mmoja. Nawe umpende Bwana, Mungu wako, kwa moyo wako wote, na kwa roho yako yote, na kwa nguvu zako zote. Na maneno haya ninayokuamuru leo, yatakuwa katika moyo wako; nawe uwafundishe watoto wako kwa bidii, na kuyanena uketipo katika nyumba yako, na utembeapo njiani. na ulalapo, na uondokapo. Yafunge yawe dalili juu ya mkono wako, nayo yatakuwa kama utepe katikati ya macho yako. Tena yaandike juu ya miimo ya nyumba yako, na juu ya malango yako.\rTena itakuwa atakapokwisha Bwana, Mungu wako, kukuleta katika nchi aliyowaapia babu zako, Ibrahimu na Isaka na Yakobo, ya kuwa atakupa; miji mikubwa mizuri usiyoijenga wewe, na nyumba zimejaa vitu vyema vyote usizojaza wewe, na visima vimefukuliwa usivyofukua wewe, mashamba ya mizabibu na mizeituni usiyoipanda wewe, nawe utakula na kushiba; ndipo ujitunze, usije ukamsahau Bwana alivekutoa nchi ya Misri, nyumba ya utumwa. Mche Bwana, Mungu wako; ndiye utakayemtumikia, na kuapa kwa jina lake."
               },
               {
                 "title": "Wimbo wa Katikati",
@@ -18986,10 +18986,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3507/jumamosi-agosti-09-2025",
             "title": "Jumamosi ya 18 ya Mwaka",
             "verse": {
-              "sw": "Wewe Bwana, nguvu zangu, nakupenda sana.",
-              "ref_sw": "Zaburi 18:1",
-              "en": "I will love thee, O Lord, my strength.",
-              "ref_en": "Psalm 18:1"
+              "sw": "Nawe umpende Bwana, Mungu wako, kwa moyo wako wote, na kwa roho yako yote, na kwa nguvu zako zote.",
+              "ref_sw": "Kumbukumbu la Torati 6:5",
+              "en": "Thou shalt love the Lord thy God with thy whole heart, and with thy whole soul, and with thy whole strength.",
+              "ref_en": "Deuteronomy 6:5"
             }
           },
           "II": {
@@ -18997,7 +18997,7 @@ const LITURGICAL_DATA = {
               {
                 "title": "Somo la 1",
                 "reference": "Hab 1:12-2:4",
-                "text": "Ee Bwana, Mungu wangu, mtakatifu wangu, wewe si wa milele? Hatutakufa. Ee Bwana, umemwandikia hukumu, nawe, Ee Jabali, umemweka imara ili aadhibishwe. Wewe uliye na macho safi hata usiweze kuangalia uovu, wewe usiyeweza kutazama ukaidi, mbona unawaangalia watendao kwa hila; na kunyamaza kimya, hapo mwovu ammezapo mtu aliye mwenye haki kuliko yeye; na kufanya wanadamu kuwa kama samaki wa baharini, kama vitu vitaambavyo, ambavyo havina mtawala? Yeye huwatoa wote kwa doana yake, huwakamata katika wavu wake, na kuwakusanya katika juya lake; ndiyo sababu afurahi na kupendezwa. Kwa sababu hiyo huutolea wavu wake sadaka na kulifukizia uvumba juya lake; kwa sababu kwa vitu vile fungu lake limenona, na chakula chake kimekuwa tele. Je! Atawatoa walio katika wavu wake, asiache kuwaua watu wa mataifa daima? Mimi nitasimama katika zamu yangu, nitajiweka juu ya mnara, nitaangalia ili nione atakaloniambia na jinsi nitakavyojibu katika habari ya kulalamika kwangu. Bwana akanijibu, akasema, Iandike njozi ukaifanye wazi sana katika vibao, ili aisomaye apate kuisoma kama maji. Maana njozi hii bado ni kwa wakati ulioamriwa, inafanya haraka ili kuufikilia mwisho wake, wala haitasema uongo; ijapokawia, ingojee; kwa kuwa haina budi kuja, haitakawia. Tazama, roho yake hujivuna, haina unyofu ndani yake; lakini mwenye haki ataishi kwa Imani yake."
+                "text": "Ee Bwana, Mungu wangu, mtakatifu wangu, wewe si wa milele? Hatutakufa. Ee Bwana, umemwandikia hukumu, nawe, Ee Jabali, umemweka imara ili aadhibishwe. Wewe uliye na macho safi hata usiweze kuangalia uovu, wewe usiyeweza kutazama ukaidi, mbona unawaangalia watendao kwa hila; na kunyamaza kimya, hapo mwovu ammezapo mtu aliye mwenye haki kuliko yeye; na kufanya wanadamu kuwa kama samaki wa baharini, kama vitu vitaambavyo, ambavyo havina mtawala? Yeye huwatoa wote kwa doana yake, huwakamata katika wavu wake, na kuwakusanya katika juya lake; ndiyo sababu afurahi na kupendezwa. Kwa sababu hiyo huutolea wavu wake sadaka na kulifukizia uvumba juya lake; kwa sababu kwa vitu vile fungu lake limenona, na chakula chake kimekuwa tele. Je! Atawatoa walio katika wavu wake, asiache kuwaua watu wa mataifa daima? Mimi nitasimama katika zamu yangu, nitajiweka juu ya mnara, nitaangalia ili nione atakaloniambia na jinsi nitakavyojibu katika habari ya kulalamika kwangu. Bwana akanijibu, akasema, Iandike njozi ukaifanye wazi sana katika vibao, ili aisomaye apate kuisoma kama maji. Maana njozi hii bado ni kwa wakati ulioamriwa, inafanya haraka ili kuufikilia mwisho wake, wala haitasema uongo; ijapokawia, ingojee; kwa kuwa haina budi kuja, haitakawia. Tazama, roho yake hujivuna, haina unyofu ndani yake; lakini mwenye haki ataishi kwa imani yake."
               },
               {
                 "title": "Wimbo wa Katikati",
@@ -19018,10 +19018,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3871/jumamosi-agosti-08-2026",
             "title": "Jumamosi ya 18 ya Mwaka",
             "verse": {
-              "sw": "Wewe Bwana, hukuwaacha wakutafutao.",
-              "ref_sw": "Zaburi 9:10",
-              "en": "Thou hast not forsaken them that seek thee, O Lord.",
-              "ref_en": "Psalm 9:10"
+              "sw": "Mwenye haki ataishi kwa imani yake.",
+              "ref_sw": "Habakuki 2:4",
+              "en": "The just shall live in his faith.",
+              "ref_en": "Habakkuk 2:4"
             }
           }
         },
@@ -19057,10 +19057,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/1660/jumapili-agosti-02-2020",
             "title": "Dominika ya 18 ya Mwaka",
             "verse": {
-              "sw": "Waufumbua mkono wako, Wakishibisha kila kilicho hai matakwa yake.",
-              "ref_sw": "Zaburi 145:16",
-              "en": "Thou openest thy hand, and fillest with blessing every living creature.",
-              "ref_en": "Psalm 145:16"
+              "sw": "Bwana ni mwema kwa watu wote, na rehema zake zi juu ya kazi zake zote.",
+              "ref_sw": "Zaburi 145:9",
+              "en": "The Lord is sweet to all: and his tender mercies are over all his works.",
+              "ref_en": "Psalm 145:9"
             }
           },
           "B": {
@@ -19094,10 +19094,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2026/jumapili-agosti-01-2021",
             "title": "Dominika ya 18 ya Mwaka",
             "verse": {
-              "sw": "Akawanyeshea mana ili wale; akawapa nafaka ya mbinguni.",
-              "ref_sw": "Zaburi 78:24",
-              "en": "And had given them the bread of heaven.",
-              "ref_en": "Psalm 78:24"
+              "sw": "Mimi ndimi chakula cha uzima; yeye ajaye kwangu hataona njaa kabisa naye aniaminiye hataona kiu kamwe.",
+              "ref_sw": "Yohane 6:35",
+              "en": "I am the bread of life: he that cometh to me shall not hunger: and he that believeth in me shall never thirst.",
+              "ref_en": "John 6:35"
             }
           },
           "C": {
@@ -19131,10 +19131,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2394/jumapili-julai-31-2022",
             "title": "Dominika ya 18 ya Mwaka",
             "verse": {
-              "sw": "Ingekuwa heri leo msikie sauti yake, Msifanye migumu mioyo yenu.",
-              "ref_sw": "Zaburi 95:7",
-              "en": "Today if you shall hear his voice, harden not your hearts.",
-              "ref_en": "Psalm 95:7"
+              "sw": "Angalieni, jilindeni na choyo, maana uzima wa mtu haumo katika wingi wa vitu vyake alivyonavyo.",
+              "ref_sw": "Luka 12:15",
+              "en": "Take heed and beware of all covetousness; for a man's life doth not consist in the abundance of things which he possesseth.",
+              "ref_en": "Luke 12:15"
             }
           }
         }
@@ -19167,10 +19167,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2777/jumatatu-agosti-14-2023",
             "title": "Jumatatu ya 19 ya Mwaka",
             "verse": {
-              "sw": "Msifu Bwana, ee Yerusalemu.",
-              "ref_sw": "Zaburi 147:12",
-              "en": "Praise the Lord, O Jerusalem: praise thy God, O Sion.",
-              "ref_en": "Psalm 147:12"
+              "sw": "Mche Bwana, Mungu wako, umtumikie yeye; ambatana naye.",
+              "ref_sw": "Kumbukumbu la Torati 10:20",
+              "en": "Thou shalt fear the Lord thy God, and serve him only: to him thou shalt adhere.",
+              "ref_en": "Deuteronomy 10:20"
             }
           },
           "II": {
@@ -19199,10 +19199,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2402/jumatatu-agosti-08-2022",
             "title": "Jumatatu ya 19 ya Mwaka",
             "verse": {
-              "sw": "Utukufu wako unajaza mbingu na ulimwengu.",
-              "ref_sw": "Isaya 6:3",
-              "en": "Holy, holy, holy, the Lord God of hosts, all the earth is full of his glory.",
-              "ref_en": "Isaiah 6:3"
+              "sw": "Msifuni Bwana kutoka mbinguni, msifuni katika mahali palipo juu.",
+              "ref_sw": "Zaburi 148:1",
+              "en": "Praise ye the Lord from the heavens: praise ye him in the high places.",
+              "ref_en": "Psalm 148:1"
             }
           }
         },
@@ -19228,10 +19228,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3510/jumanne-agosti-12-2025",
             "title": "Jumanne ya 19 ya Mwaka",
             "verse": {
-              "sw": "Sehemu ya Bwana ni watu wake.",
-              "ref_sw": "Kumbukumbu la Torati 32:9",
-              "en": "The Lord’s portion is his people.",
-              "ref_en": "Deuteronomy 32:9"
+              "sw": "Naye Bwana, yeye ndiye atakayekutangulia, atakuwa pamoja nawe, hatakupungukia wala kukuacha; usiogope wala usifadhaike.",
+              "ref_sw": "Kumbukumbu la Torati 31:8",
+              "en": "The Lord who is your leader, he himself will be with thee: he will not leave thee, nor forsake thee: fear not, neither be dismayed.",
+              "ref_en": "Deuteronomy 31:8"
             }
           },
           "II": {
@@ -19260,7 +19260,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2403/jumanne-agosti-09-2022",
             "title": "Jumanne ya 19 ya Mwaka",
             "verse": {
-              "sw": "Mausia yako ni matamu sana kwangu.",
+              "sw": "Mausia yako ni matamu sana kwangu, kupita asali kinywani mwangu.",
               "ref_sw": "Zaburi 119:103",
               "en": "How sweet are thy words to my palate! more than honey to my mouth.",
               "ref_en": "Psalm 119:103"
@@ -19294,10 +19294,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2779/jumatano-agosti-16-2023",
             "title": "Jumatano ya 19 ya Mwaka",
             "verse": {
-              "sw": "Ahimidiwe Mungu, aliyeweka nafsi yetu katika uhai.",
-              "ref_sw": "Zaburi 66:9",
-              "en": "Who hath set my soul to live: and hath not suffered my feet to be moved.",
-              "ref_en": "Psalm 66:9"
+              "sw": "Walipo wawili watatu wamekusanyika kwa jina langu, nami nipo papo hapo katikati yao.",
+              "ref_sw": "Mathayo 18:20",
+              "en": "Where there are two or three gathered together in my name, there am I in the midst of them.",
+              "ref_en": "Matthew 18:20"
             }
           },
           "II": {
@@ -19321,10 +19321,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3146/jumatano-agosti-14-2024",
             "title": "Jumatano ya 19 ya Mwaka",
             "verse": {
-              "sw": "Utukufu wa Bwana ni juu ya mbingu.",
-              "ref_sw": "Zaburi 113:4",
-              "en": "The Lord is high above all nations; and his glory above the heavens.",
-              "ref_en": "Psalm 113:4"
+              "sw": "Ndugu yako akikukosa, enenda ukamwonye, wewe na yeye peke yenu; akikusikia, umempata nduguyo.",
+              "ref_sw": "Mathayo 18:15",
+              "en": "If thy brother shall offend against thee, go, and rebuke him between thee and him alone. If he shall hear thee, thou shalt gain thy brother.",
+              "ref_en": "Matthew 18:15"
             }
           }
         },
@@ -19355,10 +19355,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2780/alhamisi-agosti-17-2023",
             "title": "Alhamisi ya 19 ya Mwaka",
             "verse": {
-              "sw": "Tetemeka, Ee nchi, mbele za uso wa Bwana, Mbele za uso wa Mungu wa Yakobo.",
-              "ref_sw": "Zaburi 114:7",
-              "en": "At the presence of the Lord the earth was moved, at the presence of the God of Jacob.",
-              "ref_en": "Psalm 114:7"
+              "sw": "Mtajua ya kuwa Mungu aliye hai yu kati yenu.",
+              "ref_sw": "Yoshua 3:10",
+              "en": "You shall know that the Lord the living God is in the midst of you.",
+              "ref_en": "Joshua 3:10"
             }
           },
           "II": {
@@ -19387,10 +19387,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2405/alhamisi-agosti-11-2022",
             "title": "Alhamisi ya 19 ya Mwaka",
             "verse": {
-              "sw": "Usiyasahau matendo ya Mungu.",
-              "ref_sw": "Zaburi 78:7",
-              "en": "That they may put their hope in God and may not forget the works of God.",
-              "ref_en": "Psalm 78:7"
+              "sw": "Haikukupasa kumrehemu mjoli wako, kama mimi nilivyokurehemu wewe?",
+              "ref_sw": "Mathayo 18:33",
+              "en": "Shouldst not thou then have had compassion also on thy fellow servant, even as I had compassion on thee?",
+              "ref_en": "Matthew 18:33"
             }
           }
         },
@@ -19421,10 +19421,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2781/ijumaa-agosti-18-2023",
             "title": "Ijumaa ya 19 ya Mwaka",
             "verse": {
-              "sw": "Maana fadhili zake ni za milele.",
-              "ref_sw": "Zaburi 136:8",
-              "en": "For his mercy endureth for ever.",
-              "ref_en": "Psalm 136:8"
+              "sw": "Basi aliowaunganisha Mungu, mwanadamu asiwatenganishe.",
+              "ref_sw": "Mathayo 19:6",
+              "en": "What therefore God hath joined together, let no man put asunder.",
+              "ref_en": "Matthew 19:6"
             }
           },
           "II": {
@@ -19453,10 +19453,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2406/ijumaa-agosti-12-2022",
             "title": "Ijumaa ya 19 ya Mwaka",
             "verse": {
-              "sw": "Hasira yako imegeukia mbali, nawe unanifariji moyo.",
-              "ref_sw": "Isaya 12:1",
-              "en": "Thy wrath is turned away, and thou hast comforted me.",
-              "ref_en": "Isaiah 12:1"
+              "sw": "Nitalikumbuka agano langu nililolifanya pamoja nawe, katika siku za ujana wako, nami nitaweka imara agano la milele pamoja nawe.",
+              "ref_sw": "Ezekieli 16:60",
+              "en": "I will remember my covenant with thee in the days of thy youth: and I will establish with thee an everlasting covenant.",
+              "ref_en": "Ezekiel 16:60"
             }
           }
         },
@@ -19487,10 +19487,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2782/jumamosi-agosti-19-2023",
             "title": "Jumamosi ya 19 ya Mwaka",
             "verse": {
-              "sw": "Bwana ndiye fungu la posho langu.",
-              "ref_sw": "Zaburi 16:5",
-              "en": "The Lord is the portion of my inheritance and of my cup.",
-              "ref_en": "Psalm 16:5"
+              "sw": "Mimi na nyumba yangu tutamtumikia Bwana.",
+              "ref_sw": "Yoshua 24:15",
+              "en": "As for me and my house we will serve the Lord.",
+              "ref_en": "Joshua 24:15"
             }
           },
           "II": {
@@ -19498,7 +19498,7 @@ const LITURGICAL_DATA = {
               {
                 "title": "Somo la 1",
                 "reference": "Eze 18:1–10, 13, 30–32",
-                "text": "Neno la Bwana likanijia tena, kusema, Je! Maana yake ni nini hata mkatumia mithali hii katika Israeli, mkisema, Baba wamekula zabibu mbichi, nao watoto wakatiwa ganzi la meno? Kama mimi niishivyo, asema Bwana Mungu, hamtakuwa na sababu ya kuitumia tena mithali hii katika Israeli. Tazama, roho zote ni mali yangu; kama vile roho ya baba ni mali yangu, ndivyo ilivyo roho ya mwana mali yangu; roho ile itendayo dhambi itakufa. Bali kama mtu ni mwenye haki, na kuyatenda yaliyo halali na haki; hakula juu ya milima, wala hakuviinulia macho vinyago vya nyumba ya Israeli, wala hakumtia unajisi mke wa jirani yake, wala hakumkaribia mwanamke wakati wa kutengwa  kwake; wala hakumdhulumu mtu, bali amemrudishia mdeni wake rehani yake, wala hakumnyang’anya mtu mali yake kwa nguvu, naye amewapa wenye njaa chakula chake, na kuwavika nguo walio uchi; ambaye hakumkopesha mtu ili apate faida, wala hakupokea ziada ya namna yoyote; naye ameuepusha mkono wake na uovu, na kufanya hukumu ya haki kati aya mtu na mwenzake; tena ikiwa amezifuata sheria zangu, na kuzishika hukumu zangu; mtu huyu ni mwenye haki; hakika ataishi, asema Bwana Mungu. Walakini akizaa mwana aliye mnyang’anyi, mwaga damu, atendaye mambo hayo mojawapo, naye amekopesha watu ili apate faida, na kupokea ziada; je! Ataishi badala ya hayo? La, hataishi; amefanya machukizo hayo yote; hakika atakufa; damu yake itakuwa juu yake. Basi, nitawahukumu ninyi, nyumba ya Israeli, kila mmoja kwa kadiri ya njia zake, asema Bwana Mungu. Rudini, mkaghairi, na kuyaacha makosa yenu yote; basi hivyo uovu wenu hautakuwa uharibifu wenu. Tupilieni mbali nanyi makosa yenu yote mliyoyakosa; jifanyieni moyo mpya na rohoho mpya; mbona mnataka kufa, enyi nyumba ya Israeli? Maana mimi sikufurahii kufa kwake afaye, asema Bwana Mungu; basi ghairini, mkaishi."
+                "text": "Neno la Bwana likanijia tena, kusema, Je! Maana yake ni nini hata mkatumia mithali hii katika Israeli, mkisema, Baba wamekula zabibu mbichi, nao watoto wakatiwa ganzi la meno? Kama mimi niishivyo, asema Bwana Mungu, hamtakuwa na sababu ya kuitumia tena mithali hii katika Israeli. Tazama, roho zote ni mali yangu; kama vile roho ya baba ni mali yangu, ndivyo ilivyo roho ya mwana mali yangu; roho ile itendayo dhambi itakufa. Bali kama mtu ni mwenye haki, na kuyatenda yaliyo halali na haki; hakula juu ya milima, wala hakuviinulia macho vinyago vya nyumba ya Israeli, wala hakumtia unajisi mke wa jirani yake, wala hakumkaribia mwanamke wakati wa kutengwa  kwake; wala hakumdhulumu mtu, bali amemrudishia mdeni wake rehani yake, wala hakumnyang’anya mtu mali yake kwa nguvu, naye amewapa wenye njaa chakula chake, na kuwavika nguo walio uchi; ambaye hakumkopesha mtu ili apate faida, wala hakupokea ziada ya namna yoyote; naye ameuepusha mkono wake na uovu, na kufanya hukumu ya haki kati aya mtu na mwenzake; tena ikiwa amezifuata sheria zangu, na kuzishika hukumu zangu; mtu huyu ni mwenye haki; hakika ataishi, asema Bwana Mungu. Walakini akizaa mwana aliye mnyang’anyi, mwaga damu, atendaye mambo hayo mojawapo, naye amekopesha watu ili apate faida, na kupokea ziada; je! Ataishi badala ya hayo? La, hataishi; amefanya machukizo hayo yote; hakika atakufa; damu yake itakuwa juu yake. Basi, nitawahukumu ninyi, nyumba ya Israeli, kila mmoja kwa kadiri ya njia zake, asema Bwana Mungu. Rudini, mkaghairi, na kuyaacha makosa yenu yote; basi hivyo uovu wenu hautakuwa uharibifu wenu. Tupilieni mbali nanyi makosa yenu yote mliyoyakosa; jifanyieni moyo mpya na roho mpya; mbona mnataka kufa, enyi nyumba ya Israeli? Maana mimi sikufurahii kufa kwake afaye, asema Bwana Mungu; basi ghairini, mkaishi."
               },
               {
                 "title": "Wimbo wa Katikati",
@@ -19519,10 +19519,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2407/jumamosi-agosti-13-2022",
             "title": "Jumamosi ya 19 ya Mwaka",
             "verse": {
-              "sw": "Ee Mungu, uniumbie moyo safi.",
-              "ref_sw": "Zaburi 51:10",
-              "en": "Create a clean heart in me, O God: and renew a right spirit within my bowels.",
-              "ref_en": "Psalm 51:10"
+              "sw": "Tupilieni mbali nanyi makosa yenu yote mliyoyakosa; jifanyieni moyo mpya na roho mpya.",
+              "ref_sw": "Ezekieli 18:31",
+              "en": "Cast away from you all your transgressions, by which you have transgressed, and make to yourselves a new heart, and a new spirit.",
+              "ref_en": "Ezekiel 18:31"
             }
           }
         },
@@ -19552,16 +19552,16 @@ const LITURGICAL_DATA = {
               {
                 "title": "Injili",
                 "reference": "Mt 14:22-33",
-                "text": "Yesu aliwalazimisha wanafunzi wake wapande chomboni na kutangulia mbele yake kwenda ng'ambe. wakati yeye alipokuwa akiwaaga makutano. Nave alipokwisha kuwaaga makutano, alipanda mlimani faraghani, kwenda kuomba. Na kulipokuwa jioni, alikuwako huko peke yake. Na kile chombo kimekwisha kufika katikati ya bahari, kinataabika sana na mawimbi; maana upepo ulikuwa wa mbisho. Hata wakati wa zamu ya nne ya usiku Yesu akawaendea. akienda kwa miguu juu ya bahari. Wanafunzi walipomwona akienda juu ya bahari, wakafadhaika, wakisema, Ni kivuli, wakapiga yowe kwa hofu. Mara Yesu akanena, akawaambia, Jipeni movo; ni mimi; msiogope. Petro akamjibu, akasema, Bwana, ikiwa ni wewe, niamuru nije kwako juu ya maji. Akasema, Njoo. Petro akashuka chomboni, akaenda kwa miguu juu ya maji, ili kumwendea Yesu. Lakini alipouona upepo, akaogopa; akaanza kuzama, akapiga yowe akisema, Bwana, niokoe. Mara Yesu akanyosha mkono wake, akamshika, akamwambia, Ewe mwenye imani haba, mbona uliona shaka? Nao walipopanda chomboni, upepo ulikoma. Nao waliokuwamo ndani ya chombo wakamsujudia wakisema, Hakika wewe ni Mwana wa Mungu."
+                "text": "Yesu aliwalazimisha wanafunzi wake wapande chomboni na kutangulia mbele yake kwenda ng'ambe. wakati yeye alipokuwa akiwaaga makutano. Nave alipokwisha kuwaaga makutano, alipanda mlimani faraghani, kwenda kuomba. Na kulipokuwa jioni, alikuwako huko peke yake. Na kile chombo kimekwisha kufika katikati ya bahari, kinataabika sana na mawimbi; maana upepo ulikuwa wa mbisho. Hata wakati wa zamu ya nne ya usiku Yesu akawaendea. akienda kwa miguu juu ya bahari. Wanafunzi walipomwona akienda juu ya bahari, wakafadhaika, wakisema, Ni kivuli, wakapiga yowe kwa hofu. Mara Yesu akanena, akawaambia, Jipeni moyo; ni mimi; msiogope. Petro akamjibu, akasema, Bwana, ikiwa ni wewe, niamuru nije kwako juu ya maji. Akasema, Njoo. Petro akashuka chomboni, akaenda kwa miguu juu ya maji, ili kumwendea Yesu. Lakini alipouona upepo, akaogopa; akaanza kuzama, akapiga yowe akisema, Bwana, niokoe. Mara Yesu akanyosha mkono wake, akamshika, akamwambia, Ewe mwenye imani haba, mbona uliona shaka? Nao walipopanda chomboni, upepo ulikoma. Nao waliokuwamo ndani ya chombo wakamsujudia wakisema, Hakika wewe ni Mwana wa Mungu."
               }
             ],
             "url": "https://mkatolikileo.com/masomo-ya-misa/2776/jumapili-agosti-13-2023",
             "title": "Dominika ya 19 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, utuonyeshe rehema zako, Utupe wokovu wako.",
-              "ref_sw": "Zaburi 85:7",
-              "en": "Shew us, O Lord, thy mercy; and grant us thy salvation.",
-              "ref_en": "Psalm 85:7"
+              "sw": "Jipeni moyo; ni mimi; msiogope.",
+              "ref_sw": "Mathayo 14:27",
+              "en": "Be of good heart: it is I, fear ye not.",
+              "ref_en": "Matthew 14:27"
             }
           },
           "B": {
@@ -19589,16 +19589,16 @@ const LITURGICAL_DATA = {
               {
                 "title": "Injili",
                 "reference": "Yn 6: 41-51",
-                "text": "Wayahudi walimnung’unikia Yesu kwa sababu alisema, Mimi ni chakula kilichoshuka kutoka mbinguni. Wakasema, Huyu siye Yesu, mwana wa Yusufu, ambaye twamjua babaye na mamaye? Sasa asemaje huyu, Nimeshuka kutoka mbinguni? Basi Yesu akajibu, akawaambia, Msinung’unike ninyi kwa ninyi. Hakuna mtu awezaye kuja kwangu. asipovutwa na Baba aliyenipeleka; nami nitamfufua siku ya mwisho. Imeandikwa katika manabii, Na wote watakuwa wamefundishwa na Mungu. Basi kila aliyesikia na kujifunza kwa Baba huja kwangu. Si kwamba mtu amemwona Baba, ila yeye atokaye kwa Mungu; huyo ndiye aliyemwona Baba. Amin, amin, nawaambia, Yeye aaminiye yuna uzima wa milele. Mimi ndimi chakula cha uzima. Baba zenu waliila mana jangwani; wakafa. Hiki ni chakula kishukacho kutoka mbinguni, kwamba mtu akile wala asife. Mimi ndimi chakula chenye uzima kilichoshuka kutoka mbinguni; mtu akila chakula hiki, ataishi mileie. Na chakula nitakachotoa mimi ni mwili wangu, kwa ajili ya uzima wa ulimwengu."
+                "text": "Wayahudi walimnung’unikia Yesu kwa sababu alisema, Mimi ni chakula kilichoshuka kutoka mbinguni. Wakasema, Huyu siye Yesu, mwana wa Yusufu, ambaye twamjua babaye na mamaye? Sasa asemaje huyu, Nimeshuka kutoka mbinguni? Basi Yesu akajibu, akawaambia, Msinung’unike ninyi kwa ninyi. Hakuna mtu awezaye kuja kwangu. asipovutwa na Baba aliyenipeleka; nami nitamfufua siku ya mwisho. Imeandikwa katika manabii, Na wote watakuwa wamefundishwa na Mungu. Basi kila aliyesikia na kujifunza kwa Baba huja kwangu. Si kwamba mtu amemwona Baba, ila yeye atokaye kwa Mungu; huyo ndiye aliyemwona Baba. Amin, amin, nawaambia, Yeye aaminiye yuna uzima wa milele. Mimi ndimi chakula cha uzima. Baba zenu waliila mana jangwani; wakafa. Hiki ni chakula kishukacho kutoka mbinguni, kwamba mtu akile wala asife. Mimi ndimi chakula chenye uzima kilichoshuka kutoka mbinguni; mtu akila chakula hiki, ataishi milele. Na chakula nitakachotoa mimi ni mwili wangu, kwa ajili ya uzima wa ulimwengu."
               }
             ],
             "url": "https://mkatolikileo.com/masomo-ya-misa/3143/jumapili-agosti-11-2024",
             "title": "Dominika ya 19 ya Mwaka",
             "verse": {
-              "sw": "Onjeni mwone ya kuwa Bwana yu mwema.",
-              "ref_sw": "Zaburi 34:8",
-              "en": "O taste, and see that the Lord is sweet.",
-              "ref_en": "Psalm 34:8"
+              "sw": "Mimi ndimi chakula chenye uzima kilichoshuka kutoka mbinguni; mtu akila chakula hiki, ataishi milele.",
+              "ref_sw": "Yohane 6:51",
+              "en": "I am the living bread which came down from heaven. If any man eat of this bread, he shall live for ever.",
+              "ref_en": "John 6:51"
             }
           },
           "C": {
@@ -19632,10 +19632,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2401/jumapili-agosti-07-2022",
             "title": "Dominika ya 19 ya Mwaka",
             "verse": {
-              "sw": "Heri taifa ambalo Bwana ni Mungu wao.",
-              "ref_sw": "Zaburi 33:12",
-              "en": "Blessed is the nation whose God is the Lord: the people whom he hath chosen for his inheritance.",
-              "ref_en": "Psalm 33:12"
+              "sw": "Imani ni kuwa na hakika ya mambo yatarajiwayo, ni bayana ya mambo yasiyoonekana.",
+              "ref_sw": "Waebrania 11:1",
+              "en": "Faith is the substance of things to be hoped for, the evidence of things that appear not.",
+              "ref_en": "Hebrews 11:1"
             }
           }
         }
@@ -19668,10 +19668,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2784/jumatatu-agosti-21-2023",
             "title": "Jumatatu ya 20 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, unikumbuke mimi, kwa kibali uliyonayo kwa watu wako.",
-              "ref_sw": "Zaburi 106:4",
-              "en": "Remember us, O Lord, in the favour of thy people: visit us with thy salvation.",
-              "ref_en": "Psalm 106:4"
+              "sw": "Ukitaka kuingia katika uzima, zishike amri.",
+              "ref_sw": "Mathayo 19:17",
+              "en": "If thou wilt enter into life, keep the commandments.",
+              "ref_en": "Matthew 19:17"
             }
           },
           "II": {
@@ -19700,10 +19700,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3151/jumatatu-agosti-19-2024",
             "title": "Jumatatu ya 20 ya Mwaka",
             "verse": {
-              "sw": "Umemsahau Mungu aliyekuzaa.",
-              "ref_sw": "Kumbukumbu la Torati 32:18",
-              "en": "Thou hast forsaken the God that begot thee, and hast forgotten the Lord that created thee.",
-              "ref_en": "Deuteronomy 32:18"
+              "sw": "Ukitaka kuwa mkamilifu, enenda ukauze ulivyo navyo, uwape maskini, nawe utakuwa na hazina mbinguni; kisha njoo unifuate.",
+              "ref_sw": "Mathayo 19:21",
+              "en": "If thou wilt be perfect, go sell what thou hast, and give to the poor, and thou shalt have treasure in heaven: and come follow me.",
+              "ref_en": "Matthew 19:21"
             }
           }
         },
@@ -19729,10 +19729,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2785/jumanne-agosti-22-2023",
             "title": "Jumanne ya 20 ya Mwaka",
             "verse": {
-              "sw": "Bwana atawaambia watu wake amani.",
-              "ref_sw": "Zaburi 85:8",
-              "en": "He will speak peace unto his people.",
-              "ref_en": "Psalm 85:8"
+              "sw": "Kwa wanadamu hilo haliwezekani; bali kwa Mungu yote yawezekana.",
+              "ref_sw": "Mathayo 19:26",
+              "en": "With men this is impossible: but with God all things are possible.",
+              "ref_en": "Matthew 19:26"
             }
           },
           "II": {
@@ -19761,10 +19761,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2410/jumanne-agosti-16-2022",
             "title": "Jumanne ya 20 ya Mwaka",
             "verse": {
-              "sw": "Naua Mimi, nahuisha Mimi.",
-              "ref_sw": "Kumbukumbu la Torati 32:39",
-              "en": "I will kill and I will make to live: I will strike, and I will heal.",
-              "ref_en": "Deuteronomy 32:39"
+              "sw": "Wengi walio wa kwanza watakuwa wa mwisho, na walio wa mwisho watakuwa wa kwanza.",
+              "ref_sw": "Mathayo 19:30",
+              "en": "Many that are first, shall be last: and the last shall be first.",
+              "ref_en": "Matthew 19:30"
             }
           }
         },
@@ -19795,10 +19795,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2786/jumatano-agosti-23-2023",
             "title": "Jumatano ya 20 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, mfalme atazifurahia nguvu zako.",
-              "ref_sw": "Zaburi 21:1",
-              "en": "In thy strength, O Lord, the king shall joy; and in thy salvation he shall rejoice exceedingly.",
-              "ref_en": "Psalm 21:1"
+              "sw": "Enendeni nanyi katika shamba langu la mizabibu, na iliyo haki nitawapa.",
+              "ref_sw": "Mathayo 20:4",
+              "en": "Go you also into my vineyard, and I will give you what shall be just.",
+              "ref_en": "Matthew 20:4"
             }
           },
           "II": {
@@ -19827,10 +19827,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2411/jumatano-agosti-17-2022",
             "title": "Jumatano ya 20 Mwaka",
             "verse": {
-              "sw": "Bwana ndiye mchungaji wangu, sitapungukiwa na kitu.",
-              "ref_sw": "Zaburi 23:1",
-              "en": "The Lord ruleth me: and I shall want nothing.",
-              "ref_en": "Psalm 23:1"
+              "sw": "Tazama, mimi mwenyewe, naam, mimi, nitawatafuta kondoo zangu, na kuwaulizia.",
+              "ref_sw": "Ezekieli 34:11",
+              "en": "Behold I myself will seek my sheep, and will visit them.",
+              "ref_en": "Ezekiel 34:11"
             }
           }
         },
@@ -19861,10 +19861,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2787/alhamisi-agosti-24-2023",
             "title": "Alhamisi ya 20 ya Mwaka",
             "verse": {
-              "sw": "Tazama Ee Bwana, nimekuja. Kuyafanya mapenzi yako.",
-              "ref_sw": "Zaburi 40:7",
-              "en": "Then said I, Behold I come.",
-              "ref_en": "Psalm 40:7"
+              "sw": "Kuyafanya mapenzi yako, Ee Mungu wangu, ndiyo furaha yangu.",
+              "ref_sw": "Zaburi 40:8",
+              "en": "That I should do thy will: O my God, I have desired it.",
+              "ref_en": "Psalm 40:8"
             }
           },
           "II": {
@@ -19893,10 +19893,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2412/alhamisi-agosti-18-2022",
             "title": "Alhamisi ya 20 ya Mwaka",
             "verse": {
-              "sw": "Nitawanyunyizia maji safi, Nanyi mtakuwa safi, nitawatakaseni na uchafu wenu wote.",
-              "ref_sw": "Ezekieli 36:25",
-              "en": "And I will pour upon you clean water, and you shall be cleansed from all your filthiness, and I will cleanse you from all your idols.",
-              "ref_en": "Ezekiel 36:25"
+              "sw": "Nami nitawapa ninyi moyo mpya, nami nitatia roho mpya ndani yenu.",
+              "ref_sw": "Ezekieli 36:26",
+              "en": "I will give you a new heart, and put a new spirit within you.",
+              "ref_en": "Ezekiel 36:26"
             }
           }
         },
@@ -19922,10 +19922,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2789/ijumaa-agosti-25-2023",
             "title": "Ijumaa ya 20 ya Mwaka",
             "verse": {
-              "sw": "Ee nafsi yangu, umsifu Bwana.",
-              "ref_sw": "Zaburi 146:1",
-              "en": "Praise the Lord, O my soul.",
-              "ref_en": "Psalm 146:1"
+              "sw": "Mpende jirani yako kama nafsi yako.",
+              "ref_sw": "Mathayo 22:39",
+              "en": "Thou shalt love thy neighbor as thyself.",
+              "ref_en": "Matthew 22:39"
             }
           },
           "II": {
@@ -19954,10 +19954,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2413/ijumaa-agosti-19-2022",
             "title": "Ijumaa ya 20 ya Mwaka",
             "verse": {
-              "sw": "Mshukuruni Bwana kwa kuwa ni Mwema. Kwa maana fadhili zake ni za milele.",
-              "ref_sw": "Zaburi 107:1",
-              "en": "Give glory to the Lord, for he is good: for his mercy endureth for ever.",
-              "ref_en": "Psalm 107:1"
+              "sw": "Tazama, nitatia pumzi ndani yenu, nanyi mtaishi.",
+              "ref_sw": "Ezekieli 37:5",
+              "en": "Behold, I will send spirit into you, and you shall live.",
+              "ref_en": "Ezekiel 37:5"
             }
           }
         },
@@ -19988,10 +19988,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2790/jumamosi-agosti-26-2023",
             "title": "Jumamosi ya 20 ya Mwaka",
             "verse": {
-              "sw": "Tazama, atabarikiwa hivyo, yule amchaye Bwana.",
-              "ref_sw": "Zaburi 128:4",
-              "en": "Behold, thus shall the man be blessed that feareth the Lord.",
-              "ref_en": "Psalm 128:4"
+              "sw": "Yeyote atakayejikweza, atadhiliwa; na yeyote atakayejidhili, atakwezwa.",
+              "ref_sw": "Mathayo 23:12",
+              "en": "Whosoever shall exalt himself shall be humbled: and he that shall humble himself shall be exalted.",
+              "ref_en": "Matthew 23:12"
             }
           },
           "II": {
@@ -20020,10 +20020,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2414/jumamosi-agosti-20-2022",
             "title": "Jumamosi ya 20 ya Mwaka",
             "verse": {
-              "sw": "Utukufu wa Bwana ukae katika nchi yetu.",
-              "ref_sw": "Zaburi 85:9",
-              "en": "Surely his salvation is near to them that fear him: that glory may dwell in our land.",
-              "ref_en": "Psalm 85:9"
+              "sw": "Aliye mkubwa wenu atakuwa mtumishi wenu.",
+              "ref_sw": "Mathayo 23:11",
+              "en": "He that is the greatest among you shall be your servant.",
+              "ref_en": "Matthew 23:11"
             }
           }
         },
@@ -20059,10 +20059,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2783/jumapili-agosti-20-2023",
             "title": "Dominika ya 20 ya Mwaka",
             "verse": {
-              "sw": "Watu na wakushukuru, Ee Mungu.",
-              "ref_sw": "Zaburi 67:3",
-              "en": "Let people confess to thee, O God: let all people give praise to thee.",
-              "ref_en": "Psalm 67:3"
+              "sw": "Nyumba yangu itaitwa nyumba ya sala kwa mataifa yote.",
+              "ref_sw": "Isaya 56:7",
+              "en": "My house shall be called the house of prayer, for all nations.",
+              "ref_en": "Isaiah 56:7"
             }
           },
           "B": {
@@ -20096,10 +20096,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3150/jumapili-agosti-18-2024",
             "title": "Dominika ya 20 ya Mwaka",
             "verse": {
-              "sw": "Onjeni muone ya kuwa Bwana yu mwema.",
-              "ref_sw": "Zaburi 34:8",
-              "en": "O taste, and see that the Lord is sweet.",
-              "ref_en": "Psalm 34:8"
+              "sw": "Aulaye mwili wangu na kuinywa damu yangu anao uzima wa milele, nami nitamfufua siku ya mwisho.",
+              "ref_sw": "Yohane 6:54",
+              "en": "He that eateth my flesh, and drinketh my blood, hath everlasting life: and I will raise him up in the last day.",
+              "ref_en": "John 6:54"
             }
           },
           "C": {
@@ -20133,10 +20133,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2408/jumapili-agosti-14-2022",
             "title": "Dominika ya 20 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, unisaidie hima.",
-              "ref_sw": "Zaburi 40:13",
-              "en": "Be pleased, O Lord, to deliver me, look down, O Lord, to help me.",
-              "ref_en": "Psalm 40:13"
+              "sw": "Tupige mbio kwa saburi katika yale mashindano yaliyowekwa mbele yetu, tukimtazama Yesu, mwenye kuanzisha na mwenye kutimiza imani yetu.",
+              "ref_sw": "Waebrania 12:1-2",
+              "en": "Let us run by patience to the fight proposed to us: looking on Jesus, the author and finisher of faith.",
+              "ref_en": "Hebrews 12:1-2"
             }
           }
         }
@@ -20169,9 +20169,9 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2792/jumatatu-agosti-28-2023",
             "title": "Jumatatu ya 21 ya Mwaka",
             "verse": {
-              "sw": "Bwana awaridhia watu wake.",
+              "sw": "Bwana awaridhia watu wake, huwapamba wenye upole kwa wokovu.",
               "ref_sw": "Zaburi 149:4",
-              "en": "For the Lord is well pleased with his people: and he will exalt the meek unto salvation.",
+              "en": "The Lord is well pleased with his people: and he will exalt the meek unto salvation.",
               "ref_en": "Psalm 149:4"
             }
           },
@@ -20201,10 +20201,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2416/jumatatu-agosti-22-2022",
             "title": "Jumatatu ya 21 ya Mwaka",
             "verse": {
-              "sw": "Wahubirini mataifa habari za utukufu wake, na watu wote habari za maajabu yake.",
-              "ref_sw": "Zaburi 96:3",
-              "en": "Declare his glory among the Gentiles: his wonders among all people.",
-              "ref_en": "Psalm 96:3"
+              "sw": "Jina la Bwana wetu Yesu litukuzwe ndani yenu, nanyi ndani yake, kwa neema ya Mungu wetu na ya Bwana Yesu Kristo.",
+              "ref_sw": "2 Wathesalonike 1:12",
+              "en": "That the name of our Lord Jesus may be glorified in you, and you in him, according to the grace of our God, and of the Lord Jesus Christ.",
+              "ref_en": "2 Thessalonians 1:12"
             }
           }
         },
@@ -20230,10 +20230,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2793/jumanne-agosti-29-2023",
             "title": "Jumanne ya 21 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana umenichunguza na kunijua.",
-              "ref_sw": "Zaburi 139:1",
-              "en": "Lord, thou hast proved me, and known me.",
-              "ref_en": "Psalm 139:1"
+              "sw": "Ee Bwana, umenichunguza na kunijua. Wewe wajua kuketi kwangu na kuondoka kwangu.",
+              "ref_sw": "Zaburi 139:1-2",
+              "en": "Lord, thou hast proved me, and known me: Thou hast known my sitting down, and my rising up.",
+              "ref_en": "Psalm 139:1-2"
             }
           },
           "II": {
@@ -20262,10 +20262,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2417/jumanne-agosti-23-2022",
             "title": "Jumanne ya 21 ya Mwaka",
             "verse": {
-              "sw": "Bwana anakuja aihukumu nchi.",
-              "ref_sw": "Zaburi 96:13",
-              "en": "He cometh to judge the earth. He shall judge the world with justice.",
-              "ref_en": "Psalm 96:13"
+              "sw": "Basi, ndugu, simameni imara, mkayashike mapokeo mliyofundishwa, ama kwa maneno, ama kwa waraka wetu.",
+              "ref_sw": "2 Wathesalonike 2:15",
+              "en": "Therefore, brethren, stand fast; and hold the traditions which you have learned, whether by word, or by our epistle.",
+              "ref_en": "2 Thessalonians 2:15"
             }
           }
         },
@@ -20275,7 +20275,7 @@ const LITURGICAL_DATA = {
               {
                 "title": "Somo la 1",
                 "reference": "1The 2:9-13",
-                "text": "Ndugu, mnakumbuka taabu yetu na masumbufu yetu; kwa kuwa mchana na usiku tulifanya kazi tusije tukamlemea mtu wa kwenu awaye yote, tukawahubiri hivi Injili ya Mungu. Ninyi ni mashahidi. na Mungu pia, jinsi tulivyokaa kwenu ninyi mnaoamini, kwa utakatifu, na kwa haki, bila kulaumiwa; vile vile, kama mjuavyo, jinsi tulivyomwonya kila mmoja wenu kama baba awaonyavyo watoto wake mwenyewe, tukiwatia moyo na kushuhudia; ili mwenende kama ilivyo wajibu wenu kwa Mungu, mwenye kuwaita ninyi ill mwingie katikaufalme wake na utukufu wake. Kwa sababu hiyo sisi nasi twamshukuru Mungubila kukoma, kwa kuwa, mlipopata lile neno la ujumbe la Mungu mlilolisikia kwetu, mlilipokea si kama neno la wanadamu, bali kama neno la Mungu; na ndivyo lilivyo kweli kweli: litendalo kazi pia ndani yenu ninyi mnaoamini."
+                "text": "Ndugu, mnakumbuka taabu yetu na masumbufu yetu; kwa kuwa mchana na usiku tulifanya kazi tusije tukamlemea mtu wa kwenu awaye yote, tukawahubiri hivi Injili ya Mungu. Ninyi ni mashahidi. na Mungu pia, jinsi tulivyokaa kwenu ninyi mnaoamini, kwa utakatifu, na kwa haki, bila kulaumiwa; vile vile, kama mjuavyo, jinsi tulivyomwonya kila mmoja wenu kama baba awaonyavyo watoto wake mwenyewe, tukiwatia moyo na kushuhudia; ili mwenende kama ilivyo wajibu wenu kwa Mungu, mwenye kuwaita ninyi ili mwingie katika ufalme wake na utukufu wake. Kwa sababu hiyo sisi nasi twamshukuru Mungubila kukoma, kwa kuwa, mlipopata lile neno la ujumbe la Mungu mlilolisikia kwetu, mlilipokea si kama neno la wanadamu, bali kama neno la Mungu; na ndivyo lilivyo kweli kweli: litendalo kazi pia ndani yenu ninyi mnaoamini."
               },
               {
                 "title": "Wimbo wa Katikati",
@@ -20296,10 +20296,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2794/jumatano-agosti-30-2023",
             "title": "Jumatano ya 21 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana umenichunguza na kunijua.",
-              "ref_sw": "Zaburi 139:1",
-              "en": "Lord, thou hast proved me, and known me.",
-              "ref_en": "Psalm 139:1"
+              "sw": "Mwenende kama ilivyo wajibu wenu kwa Mungu, mwenye kuwaita ninyi ili mwingie katika ufalme wake na utukufu wake.",
+              "ref_sw": "1 Wathesalonike 2:12",
+              "en": "Walk worthy of God, who hath called you unto his kingdom and glory.",
+              "ref_en": "1 Thessalonians 2:12"
             }
           },
           "II": {
@@ -20323,7 +20323,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/1684/jumatano-agosti-26-2020",
             "title": "Jumatano ya 21 ya Mwaka",
             "verse": {
-              "sw": "Heri kila mtu amchaye Bwana.",
+              "sw": "Heri kila mtu amchaye Bwana, aendaye katika njia yake.",
               "ref_sw": "Zaburi 128:1",
               "en": "Blessed are all they that fear the Lord: that walk in his ways.",
               "ref_en": "Psalm 128:1"
@@ -20357,10 +20357,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2795/alhamisi-agosti-31-2023",
             "title": "Alhamisi ya 21 ya Mwaka",
             "verse": {
-              "sw": "Utushibishe kwa fadhili zako, tutashangilia na kufurahi.",
-              "ref_sw": "Zaburi 90:14",
-              "en": "We are filled in the morning with thy mercy: and we have rejoiced, and are delighted all our days.",
-              "ref_en": "Psalm 90:14"
+              "sw": "Jiwekeni tayari; kwa kuwa katika saa msiyodhani Mwana wa Adamu yuaja.",
+              "ref_sw": "Mathayo 24:44",
+              "en": "Be you also ready, because at what hour you know not the Son of man will come.",
+              "ref_en": "Matthew 24:44"
             }
           },
           "II": {
@@ -20368,7 +20368,7 @@ const LITURGICAL_DATA = {
               {
                 "title": "Somo la 1",
                 "reference": "1Kor 1:1–9",
-                "text": "Paulo, aliyeitwa kuwa mtume wa Yesu Kristo kwa mapenzi ya Mungu, na Sosthene ndugu yetu, kwa kanisa la Mungu lililoko Korintho, wale waliotakaswa katika Kristo Yesu, walioitwa wawe watakatifu, pamoja na wote wanaoliitia jina la Bwana wetu Yesu Kristo kila mahali, Bwana wao na wetu. Neema na iwe kwenu na amani, zitokazo kwa Mungu Baba yetu, na kwa Bwana Yesu Kristo. Namshukuru Mungu sikuzote kwa ajili yenu, kwa sababu ya neema ya Mungu mliyopewa katika Kristo yesu; kwa kuwa katika kila jambo mlitajirika katika yeye, katika maneno yote, na maarifa yote; kama ushuhuda wa Kristo ulivyothibitika kwenu; hata hamkupungukiwa na karama yoyote, mkikutazamia sana kufunuliwa kwake Bwana wetu Yesu Kristo; ambaye atawathibitisha hata mwisho, ili msilaumiwe siku ile ya Bwana wetu Yesu Kristo. Mungu ni mwaminifu ambaye mliitwa na yeye mwingine katika ushirika wa Mwanawe, Yesu Kristo Bwana wetu."
+                "text": "Paulo, aliyeitwa kuwa mtume wa Yesu Kristo kwa mapenzi ya Mungu, na Sosthene ndugu yetu, kwa kanisa la Mungu lililoko Korintho, wale waliotakaswa katika Kristo Yesu, walioitwa wawe watakatifu, pamoja na wote wanaoliitia jina la Bwana wetu Yesu Kristo kila mahali, Bwana wao na wetu. Neema na iwe kwenu na amani, zitokazo kwa Mungu Baba yetu, na kwa Bwana Yesu Kristo. Namshukuru Mungu sikuzote kwa ajili yenu, kwa sababu ya neema ya Mungu mliyopewa katika Kristo yesu; kwa kuwa katika kila jambo mlitajirika katika yeye, katika maneno yote, na maarifa yote; kama ushuhuda wa Kristo ulivyothibitika kwenu; hata hamkupungukiwa na karama yoyote, mkikutazamia sana kufunuliwa kwake Bwana wetu Yesu Kristo; ambaye atawathibitisha hata mwisho, ili msilaumiwe siku ile ya Bwana wetu Yesu Kristo. Mungu ni mwaminifu ambaye mliitwa na yeye mwingie katika ushirika wa Mwanawe, Yesu Kristo Bwana wetu."
               },
               {
                 "title": "Wimbo wa Katikati",
@@ -20389,10 +20389,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2419/alhamisi-agosti-25-2022",
             "title": "Alhamisi ya 21 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, nitalihimidi jina lako milele na milele.",
-              "ref_sw": "Zaburi 145:1",
-              "en": "I will extol thee, O God my king: and I will bless thy name for ever; yea, for ever and ever.",
-              "ref_en": "Psalm 145:1"
+              "sw": "Mungu ni mwaminifu ambaye mliitwa na yeye mwingie katika ushirika wa Mwanawe, Yesu Kristo Bwana wetu.",
+              "ref_sw": "1 Wakorintho 1:9",
+              "en": "God is faithful: by whom you are called unto the fellowship of his Son Jesus Christ our Lord.",
+              "ref_en": "1 Corinthians 1:9"
             }
           }
         },
@@ -20423,10 +20423,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2796/ijumaa-septemba-01-2023",
             "title": "Ijumaa ya 21 ya Mwaka",
             "verse": {
-              "sw": "Enyi wenye haki, mfurahieni Bwana.",
-              "ref_sw": "Zaburi 97:12",
-              "en": "Rejoice, ye just, in the Lord: and give praise to the remembrance of his holiness.",
-              "ref_en": "Psalm 97:12"
+              "sw": "Mungu hakutuitia uchafu, bali tuwe katika utakaso.",
+              "ref_sw": "1 Wathesalonike 4:7",
+              "en": "God hath not called us unto uncleanness, but unto sanctification.",
+              "ref_en": "1 Thessalonians 4:7"
             }
           },
           "II": {
@@ -20455,10 +20455,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2420/ijumaa-agosti-26-2022",
             "title": "Ijumaa ya 21 ya Mwaka",
             "verse": {
-              "sw": "Bwana anajaza nchi na fadhili zake.",
-              "ref_sw": "Zaburi 33:5",
-              "en": "The earth is full of the mercy of the Lord.",
-              "ref_en": "Psalm 33:5"
+              "sw": "Neno la msalaba kwao wanaopotea ni upuzi, bali kwetu sisi tunaookolewa ni nguvu ya Mungu.",
+              "ref_sw": "1 Wakorintho 1:18",
+              "en": "The word of the cross, to them indeed that perish, is foolishness; but to them that are saved, that is, to us, it is the power of God.",
+              "ref_en": "1 Corinthians 1:18"
             }
           }
         },
@@ -20489,10 +20489,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2797/jumamosi-septemba-02-2023",
             "title": "Jumamosi ya 21 ya Mwaka",
             "verse": {
-              "sw": "Atawahukumu mataifa kwa adili.",
-              "ref_sw": "Zaburi 98:9",
-              "en": "He shall judge the world with justice, and the people with equity.",
-              "ref_en": "Psalm 98:9"
+              "sw": "Ulikuwa mwaminifu kwa machache, nitakuweka juu ya mengi; ingia katika furaha ya bwana wako.",
+              "ref_sw": "Mathayo 25:21",
+              "en": "Thou hast been faithful over a few things, I will place thee over many things: enter thou into the joy of thy lord.",
+              "ref_en": "Matthew 25:21"
             }
           },
           "II": {
@@ -20521,10 +20521,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2421/jumamosi-agosti-27-2022",
             "title": "Jumamosi ya 21 ya Mwaka",
             "verse": {
-              "sw": "Heri taifa ambalo Bwana ni Mungu wao, watu aliowachagua kuwa urithi wake.",
-              "ref_sw": "Zaburi 33:12",
-              "en": "Blessed is the nation whose God is the Lord: the people whom he hath chosen for his inheritance.",
-              "ref_en": "Psalm 33:12"
+              "sw": "Mungu alivichagua vitu dhaifu vya dunia ili aviaibishe vyenye nguvu.",
+              "ref_sw": "1 Wakorintho 1:27",
+              "en": "The weak things of the world hath God chosen, that he may confound the strong.",
+              "ref_en": "1 Corinthians 1:27"
             }
           }
         },
@@ -20560,10 +20560,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2791/jumapili-agosti-27-2023",
             "title": "Dominika ya 21 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, fadhili zako ni za milele, Usiziache kazi za mikono yako.",
-              "ref_sw": "Zaburi 138:8",
-              "en": "Thy mercy, O Lord, endureth for ever: O despise not the work of thy hands.",
-              "ref_en": "Psalm 138:8"
+              "sw": "Wewe ndiwe Petro, na juu ya mwamba huu nitalijenga kanisa langu; wala milango ya kuzimu haitalishinda.",
+              "ref_sw": "Mathayo 16:18",
+              "en": "Thou art Peter; and upon this rock I will build my church, and the gates of hell shall not prevail against it.",
+              "ref_en": "Matthew 16:18"
             }
           },
           "B": {
@@ -20597,10 +20597,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3157/jumapili-agosti-25-2024",
             "title": "Dominika ya 21 ya Mwaka",
             "verse": {
-              "sw": "Onjeni mwone ya kuwa Bwana yu mwema.",
-              "ref_sw": "Zaburi 34:8",
-              "en": "O taste, and see that the Lord is sweet.",
-              "ref_en": "Psalm 34:8"
+              "sw": "Bwana! twende kwa nani? Wewe unayo maneno ya uzima wa milele.",
+              "ref_sw": "Yohane 6:68",
+              "en": "Lord, to whom shall we go? thou hast the words of eternal life.",
+              "ref_en": "John 6:68"
             }
           },
           "C": {
@@ -20634,10 +20634,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2415/jumapili-agosti-21-2022",
             "title": "Dominika ya 21 ya Mwaka",
             "verse": {
-              "sw": "Enendeni ulimwenguni mwote, Mkaihubiri Injili.",
-              "ref_sw": "Marko 16:15",
-              "en": "Go ye into the whole world, and preach the gospel to every creature.",
-              "ref_en": "Mark 16:15"
+              "sw": "Jitahidini kuingia katika mlango ulio mwembamba.",
+              "ref_sw": "Luka 13:24",
+              "en": "Strive to enter by the narrow gate.",
+              "ref_en": "Luke 13:24"
             }
           }
         }
@@ -20670,10 +20670,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2799/jumatatu-septemba-04-2023",
             "title": "Jumatatu ya 22 ya Mwaka",
             "verse": {
-              "sw": "Bwana anakuja aihukumu nchi.",
-              "ref_sw": "Zaburi 96:13",
-              "en": "He cometh to judge the earth. He shall judge the world with justice.",
-              "ref_en": "Psalm 96:13"
+              "sw": "Ikiwa twaamini ya kwamba Yesu alikufa akafufuka, vivyo hivyo na hao waliolala katika Yesu, Mungu atawaleta pamoja naye.",
+              "ref_sw": "1 Wathesalonike 4:14",
+              "en": "If we believe that Jesus died, and rose again; even so them who have slept through Jesus, will God bring with him.",
+              "ref_en": "1 Thessalonians 4:14"
             }
           },
           "II": {
@@ -20702,10 +20702,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2423/jumatatu-agosti-29-2022",
             "title": "Jumatatu ya 22 ya Mwaka",
             "verse": {
-              "sw": "Sheria yako, Ee Bwana, naipenda mno ajabu.",
-              "ref_sw": "Zaburi 119:97",
-              "en": "O how have I loved thy law, O Lord!",
-              "ref_en": "Psalm 119:97"
+              "sw": "Roho wa Bwana yu juu yangu, kwa maana amenitia mafuta kuwahubiri maskini habari njema.",
+              "ref_sw": "Luka 4:18",
+              "en": "The Spirit of the Lord is upon me. Wherefore he hath anointed me to preach the gospel to the poor.",
+              "ref_en": "Luke 4:18"
             }
           }
         },
@@ -20731,10 +20731,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2800/jumanne-septemba-05-2023",
             "title": "Jumanne ya 22 ya Mwaka",
             "verse": {
-              "sw": "Naamini ya kuwa nitauona wema wa Bwana katika nchi ya walio hai.",
-              "ref_sw": "Zaburi 27:13",
-              "en": "I believe to see the good things of the Lord in the land of the living.",
-              "ref_en": "Psalm 27:13"
+              "sw": "Ninyi nyote mmekuwa wana wa nuru, na wana wa mchana; sisi si wa usiku, wala wa giza.",
+              "ref_sw": "1 Wathesalonike 5:5",
+              "en": "All you are the children of light, and children of the day: we are not of the night, nor of darkness.",
+              "ref_en": "1 Thessalonians 5:5"
             }
           },
           "II": {
@@ -20763,10 +20763,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2424/jumanne-agosti-30-2022",
             "title": "Jumanne ya 22 ya Mwaka",
             "verse": {
-              "sw": "Bwana ni mwenye haki katika njia zake zote.",
-              "ref_sw": "Zaburi 145:17",
-              "en": "The Lord is just in all his ways: and holy in all his works.",
-              "ref_en": "Psalm 145:17"
+              "sw": "Hatukuipokea roho ya dunia, bali Roho atokaye kwa Mungu, makusudi tupate kuyajua tuliyokirimiwa na Mungu.",
+              "ref_sw": "1 Wakorintho 2:12",
+              "en": "We have received not the spirit of this world, but the Spirit that is of God; that we may know the things that are given us from God.",
+              "ref_en": "1 Corinthians 2:12"
             }
           }
         },
@@ -20797,10 +20797,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2801/jumatano-septemba-06-2023",
             "title": "Jumatano ya 22 ya Mwaka",
             "verse": {
-              "sw": "Nazitumainia fadhili za Mungu milele na milele.",
-              "ref_sw": "Zaburi 52:8",
-              "en": "Have hoped in the mercy of God for ever, yea for ever and ever.",
-              "ref_en": "Psalm 52:8"
+              "sw": "Imenipasa kuihubiri habari njema ya ufalme wa Mungu katika miji mingine pia; maana kwa sababu hiyo nalitumwa.",
+              "ref_sw": "Luka 4:43",
+              "en": "To other cities also I must preach the kingdom of God: for therefore am I sent.",
+              "ref_en": "Luke 4:43"
             }
           },
           "II": {
@@ -20829,10 +20829,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2425/jumatano-agosti-31-2022",
             "title": "Jumatano ya 22 ya Mwaka",
             "verse": {
-              "sw": "Heri taifa ambalo Bwana ni Mungu wao, watu aliowachagua kuwa urithi wake.",
-              "ref_sw": "Zaburi 33:12",
-              "en": "Blessed is the nation whose God is the Lord: the people whom he hath chosen for his inheritance.",
-              "ref_en": "Psalm 33:12"
+              "sw": "Apandaye si kitu, wala atiaye maji, bali Mungu akuzaye.",
+              "ref_sw": "1 Wakorintho 3:7",
+              "en": "Neither he that planteth is any thing, nor he that watereth; but God that giveth the increase.",
+              "ref_en": "1 Corinthians 3:7"
             }
           }
         },
@@ -20863,10 +20863,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2802/alhamisi-septemba-07-2023",
             "title": "Alhamisi ya 22 ya Mwaka",
             "verse": {
-              "sw": "Bwana ameufunua wokovu wake.",
-              "ref_sw": "Zaburi 98:2",
-              "en": "The Lord hath made known his salvation: he hath revealed his justice in the sight of the Gentiles.",
-              "ref_en": "Psalm 98:2"
+              "sw": "Usiogope, tangu sasa utakuwa ukivua watu.",
+              "ref_sw": "Luka 5:10",
+              "en": "Fear not: from henceforth thou shalt catch men.",
+              "ref_en": "Luke 5:10"
             }
           },
           "II": {
@@ -20895,10 +20895,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2426/alhamisi-septemba-01-2022",
             "title": "Alhamisi ya 22 ya Mwaka",
             "verse": {
-              "sw": "Nchi na vyote viijazavyo ni mali ya Bwana.",
-              "ref_sw": "Zaburi 24:1",
-              "en": "The earth is the Lord’s and the fulness thereof.",
-              "ref_en": "Psalm 24:1"
+              "sw": "Bwana mkubwa, tumefanya kazi ya kuchosha usiku kucha, tusipate kitu; lakini kwa neno lako nitazishusha nyavu.",
+              "ref_sw": "Luka 5:5",
+              "en": "Master, we have labored all the night, and have taken nothing: but at thy word I will let down the net.",
+              "ref_en": "Luke 5:5"
             }
           }
         },
@@ -20924,10 +20924,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3534/ijumaa-septemba-05-2025",
             "title": "Ijumaa ya 22 ya Mwaka",
             "verse": {
-              "sw": "Njoni mbele ya Bwana kwa kuimba kwa furaha.",
-              "ref_sw": "Zaburi 100:2",
-              "en": "Come in before his presence with exceeding great joy.",
-              "ref_en": "Psalm 100:2"
+              "sw": "Jueni kwamba Bwana ndiye Mungu; ndiye aliyetuumba.",
+              "ref_sw": "Zaburi 100:3",
+              "en": "Know ye that the Lord he is God: he made us.",
+              "ref_en": "Psalm 100:3"
             }
           },
           "II": {
@@ -20956,10 +20956,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2427/ijumaa-septemba-02-2022",
             "title": "Ijumaa ya 22 ya Mwaka",
             "verse": {
-              "sw": "Wokovu wa wenye haki una Bwana.",
-              "ref_sw": "Zaburi 37:39",
-              "en": "The salvation of the just is from the Lord.",
-              "ref_en": "Psalm 37:39"
+              "sw": "Msihukumu neno kabla ya wakati wake, hata ajapo Bwana.",
+              "ref_sw": "1 Wakorintho 4:5",
+              "en": "Judge not before the time; until the Lord come.",
+              "ref_en": "1 Corinthians 4:5"
             }
           }
         },
@@ -20990,9 +20990,9 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2804/jumamosi-septemba-09-2023",
             "title": "Jumamosi ya 22 ya Mwaka",
             "verse": {
-              "sw": "Mungu ndiye anayenisaidia.",
+              "sw": "Tazama, Mungu ndiye anayenisaidia, Bwana ndiye anayenitegemeza nafsi yangu.",
               "ref_sw": "Zaburi 54:4",
-              "en": "For behold God is my helper: and the Lord is the protector of my soul.",
+              "en": "Behold God is my helper: and the Lord is the protector of my soul.",
               "ref_en": "Psalm 54:4"
             }
           },
@@ -21022,7 +21022,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2428/jumamosi-septemba-03-2022",
             "title": "Jumamosi ya 22 ya Mwaka",
             "verse": {
-              "sw": "Bwana yu karibu na wote wamwitao.",
+              "sw": "Bwana yu karibu na wote wamwitao, wote wamwitao kwa uaminifu.",
               "ref_sw": "Zaburi 145:18",
               "en": "The Lord is nigh unto all them that call upon him: to all that call upon him in truth.",
               "ref_en": "Psalm 145:18"
@@ -21061,10 +21061,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2798/jumapili-septemba-03-2023",
             "title": "Dominika ya 22 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, Mungu wangu, nafsi yangu inakuonea kiu.",
-              "ref_sw": "Zaburi 63:1",
-              "en": "O God, my God, to thee do I watch at break of day. For thee my soul hath thirsted.",
-              "ref_en": "Psalm 63:1"
+              "sw": "Mtu atakaye kuiokoa nafsi yake, ataipoteza; na mtu atakayeipoteza nafsi yake kwa ajili yangu, ataiona.",
+              "ref_sw": "Mathayo 16:25",
+              "en": "He that will save his life, shall lose it: and he that shall lose his life for my sake, shall find it.",
+              "ref_en": "Matthew 16:25"
             }
           },
           "B": {
@@ -21098,10 +21098,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3164/jumapili-septemba-01-2024",
             "title": "Dominika ya 22 ya Mwaka",
             "verse": {
-              "sw": "Bwana, ni nani atakayekaa katika hema yako?",
-              "ref_sw": "Zaburi 15:1",
-              "en": "Lord, who shall dwell in thy tabernacle? or who shall rest in thy holy hill?",
-              "ref_en": "Psalm 15:1"
+              "sw": "Iweni watendaji wa neno, wala si wasikiaji tu, hali mkijidanganya nafsi zenu.",
+              "ref_sw": "Yakobo 1:22",
+              "en": "Be ye doers of the word, and not hearers only, deceiving your own selves.",
+              "ref_en": "James 1:22"
             }
           },
           "C": {
@@ -21135,10 +21135,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2422/jumapili-agosti-28-2022",
             "title": "Dominika ya 22 ya Mwaka",
             "verse": {
-              "sw": "Ee Mungu, Kwa wema wako uliwahifadhi walioonewa.",
-              "ref_sw": "Zaburi 68:10",
-              "en": "In thy sweetness, O God, thou hast provided for the poor.",
-              "ref_en": "Psalm 68:10"
+              "sw": "Kila ajikwezaye atadhiliwa, naye ajidhiliye atakwezwa.",
+              "ref_sw": "Luka 14:11",
+              "en": "Every one that exalteth himself, shall be humbled; and he that humbleth himself, shall be exalted.",
+              "ref_en": "Luke 14:11"
             }
           }
         }
@@ -21171,10 +21171,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2806/jumatatu-septemba-11-2023",
             "title": "Jumatatu ya 23 ya Mwaka",
             "verse": {
-              "sw": "Kwa Mungu wokovu wangu na utukufu wangu.",
-              "ref_sw": "Zaburi 62:7",
-              "en": "In God is my salvation and my glory: he is the God of my help, and my hope is in God.",
-              "ref_en": "Psalm 62:7"
+              "sw": "Enyi watu, mtumainini siku zote, ifunueni mioyo yenu mbele zake; Mungu ndiye kimbilio letu.",
+              "ref_sw": "Zaburi 62:8",
+              "en": "Trust in him, all ye congregation of people: pour out your hearts before him. God is our helper for ever.",
+              "ref_en": "Psalm 62:8"
             }
           },
           "II": {
@@ -21203,10 +21203,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2430/jumatatu-septemba-05-2022",
             "title": "Jumatatu ya 23 ya Mwaka",
             "verse": {
-              "sw": "Bwana, uniongoze kwa haki yako.",
-              "ref_sw": "Zaburi 5:8",
-              "en": "Conduct me, O Lord, in thy justice: because of my enemies, direct my way in thy sight.",
-              "ref_en": "Psalm 5:8"
+              "sw": "Tuifanye karamu, si kwa chachu ya kale, wala kwa chachu ya uovu na ubaya, bali kwa yasiyochachika, ndio weupe wa moyo na kweli.",
+              "ref_sw": "1 Wakorintho 5:8",
+              "en": "Let us feast, not with the old leaven, nor with the leaven of malice and wickedness; but with the unleavened bread of sincerity and truth.",
+              "ref_en": "1 Corinthians 5:8"
             }
           }
         },
@@ -21237,10 +21237,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2807/jumanne-septemba-12-2023",
             "title": "Jumanne ya 23 ya Mwaka",
             "verse": {
-              "sw": "Bwana ni mwema kwa watu wote.",
-              "ref_sw": "Zaburi 145:9",
-              "en": "The Lord is sweet to all: and his tender mercies are over all his works.",
-              "ref_en": "Psalm 145:9"
+              "sw": "Kama mlivyompokea Kristo Yesu Bwana, enendeni vivyo hivyo katika yeye.",
+              "ref_sw": "Wakolosai 2:6",
+              "en": "As therefore you have received Jesus Christ the Lord, walk ye in him.",
+              "ref_en": "Colossians 2:6"
             }
           },
           "II": {
@@ -21269,10 +21269,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2431/jumanne-septemba-06-2022",
             "title": "Jumanne ya 23 ya Mwaka",
             "verse": {
-              "sw": "Bwana awaridhia watu wake.",
-              "ref_sw": "Zaburi 149:4",
-              "en": "For the Lord is well pleased with his people: and he will exalt the meek unto salvation.",
-              "ref_en": "Psalm 149:4"
+              "sw": "Mlioshwa, lakini mlitakaswa, lakini mlihesabiwa haki katika jina la Bwana Yesu Kristo, na katika Roho wa Mungu wetu.",
+              "ref_sw": "1 Wakorintho 6:11",
+              "en": "You are washed, but you are sanctified, but you are justified in the name of our Lord Jesus Christ, and the Spirit of our God.",
+              "ref_en": "1 Corinthians 6:11"
             }
           }
         },
@@ -21303,10 +21303,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2808/jumatano-septemba-13-2023",
             "title": "Jumatano ya 23 ya Mwaka",
             "verse": {
-              "sw": "Bwana ni mwema kwa watu wote.",
-              "ref_sw": "Zaburi 145:9",
-              "en": "The Lord is sweet to all: and his tender mercies are over all his works.",
-              "ref_en": "Psalm 145:9"
+              "sw": "Yafikirini yaliyo juu, siyo yaliyo katika nchi.",
+              "ref_sw": "Wakolosai 3:2",
+              "en": "Mind the things that are above, not the things that are upon the earth.",
+              "ref_en": "Colossians 3:2"
             }
           },
           "II": {
@@ -21329,16 +21329,16 @@ const LITURGICAL_DATA = {
               {
                 "title": "Injili",
                 "reference": "Lk 6:20–26",
-                "text": "Yesu aliinua macho yake akawatazama wanafunzi wake, akasema, Heri ninny imlio maskini, kwa sababu ufalme wa Mungu ni wenu. Heri ninyi mlio na njaa sasa, kwa sababu mtashiba. Heri ninyi mliao sasa, kwa sababu mtacheka. Heri ninyi watu watakapowachukia na kuwatenga, na kuwashutumu, na kulitupa nje jina lenu kama neno ovu, kwa ajili ya Mwana wa Adamu. Furahiwani siku ile na kuruka-ruka, kwa kuwa, tazama, thawabu yenu ni kubwa mbinguni; maana, baba zao waliwatenda manabii vivyo hivyo. Lakini, ole wenu ninyi mlio na mali, kwa kuwa faraja yenu mmekwisha kuipata. Ole wenu ninyi ambao mmeshiba sasa, kwa kuwa mtaona njaa. Ole wenu ninyi mnaocheka sasa, kwa kuwa mtaomboleza na kulia. Ole wenu ninyi watu wote watakapowasifu, kwa kuwa baba zao waliwatenda manabii wa uongo mambo kama hayo."
+                "text": "Yesu aliinua macho yake akawatazama wanafunzi wake, akasema, Heri ninyi mlio maskini, kwa sababu ufalme wa Mungu ni wenu. Heri ninyi mlio na njaa sasa, kwa sababu mtashiba. Heri ninyi mliao sasa, kwa sababu mtacheka. Heri ninyi watu watakapowachukia na kuwatenga, na kuwashutumu, na kulitupa nje jina lenu kama neno ovu, kwa ajili ya Mwana wa Adamu. Furahiwani siku ile na kuruka-ruka, kwa kuwa, tazama, thawabu yenu ni kubwa mbinguni; maana, baba zao waliwatenda manabii vivyo hivyo. Lakini, ole wenu ninyi mlio na mali, kwa kuwa faraja yenu mmekwisha kuipata. Ole wenu ninyi ambao mmeshiba sasa, kwa kuwa mtaona njaa. Ole wenu ninyi mnaocheka sasa, kwa kuwa mtaomboleza na kulia. Ole wenu ninyi watu wote watakapowasifu, kwa kuwa baba zao waliwatenda manabii wa uongo mambo kama hayo."
               }
             ],
             "url": "https://mkatolikileo.com/masomo-ya-misa/2432/jumatano-septemba-07-2022",
             "title": "Jumatano ya 23 ya Mwaka",
             "verse": {
-              "sw": "Sikia, binti, utazame, utege sikio lako.",
-              "ref_sw": "Zaburi 45:10",
-              "en": "Hearken, O daughter, and see, and incline thy ear.",
-              "ref_en": "Psalm 45:10"
+              "sw": "Heri ninyi mlio maskini, kwa sababu ufalme wa Mungu ni wenu.",
+              "ref_sw": "Luka 6:20",
+              "en": "Blessed are ye poor, for yours is the kingdom of God.",
+              "ref_en": "Luke 6:20"
             }
           }
         },
@@ -21364,10 +21364,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3540/alhamisi-septemba-11-2025",
             "title": "Alhamisi ya 23 ya Mwaka",
             "verse": {
-              "sw": "Kila mwenye pumzi na amsifu Bwana.",
-              "ref_sw": "Zaburi 150:6",
-              "en": "Let every spirit praise the Lord.",
-              "ref_en": "Psalm 150:6"
+              "sw": "Zaidi ya hayo yote jivikeni upendo, ndio kifungo cha ukamilifu.",
+              "ref_sw": "Wakolosai 3:14",
+              "en": "Above all these things have charity, which is the bond of perfection.",
+              "ref_en": "Colossians 3:14"
             }
           },
           "II": {
@@ -21396,10 +21396,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3175/alhamisi-septemba-12-2024",
             "title": "Alhamisi ya 23 ya Mwaka",
             "verse": {
-              "sw": "Uniongoze, Bwana, katika njia ya milele.",
-              "ref_sw": "Zaburi 139:24",
-              "en": "Lead me in the eternal way.",
-              "ref_en": "Psalm 139:24"
+              "sw": "Ujuzi huleta majivuno, bali upendo hujenga.",
+              "ref_sw": "1 Wakorintho 8:1",
+              "en": "Knowledge puffeth up; but charity edifieth.",
+              "ref_en": "1 Corinthians 8:1"
             }
           }
         },
@@ -21425,10 +21425,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2810/ijumaa-septemba-15-2023",
             "title": "Ijumaa ya 23 ya Mwaka",
             "verse": {
-              "sw": "Bwana ndiye fungu la posho langu.",
-              "ref_sw": "Zaburi 16:5",
-              "en": "The Lord is the portion of my inheritance and of my cup.",
-              "ref_en": "Psalm 16:5"
+              "sw": "Itoe kwanza ile boriti katika jicho lako mwenyewe, ndipo utakapoona vema kukitoa kile kibanzi kilichomo katika jicho la ndugu yako.",
+              "ref_sw": "Luka 6:42",
+              "en": "Cast first the beam out of thy own eye; and then shalt thou see clearly to take out the mote from thy brother's eye.",
+              "ref_en": "Luke 6:42"
             }
           },
           "II": {
@@ -21457,10 +21457,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2434/ijumaa-septemba-09-2022",
             "title": "Ijumaa ya 23 ya Mwaka",
             "verse": {
-              "sw": "Maskani zako zapendeza kama nini, Ee Bwana wa majeshi.",
-              "ref_sw": "Zaburi 84:1",
-              "en": "How lovely are thy tabernacles, O Lord of hosts!",
-              "ref_en": "Psalm 84:1"
+              "sw": "Nafanya mambo yote kwa ajili ya Injili ili kuishiriki pamoja na wengine.",
+              "ref_sw": "1 Wakorintho 9:23",
+              "en": "I do all things for the gospel's sake: that I may be made partaker thereof.",
+              "ref_en": "1 Corinthians 9:23"
             }
           }
         },
@@ -21491,10 +21491,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2811/jumamosi-septemba-16-2023",
             "title": "Jumamosi ya 23 ya Mwaka",
             "verse": {
-              "sw": "Jina la Bwana lihimidiwe tangu leo na hata milele.",
-              "ref_sw": "Zaburi 113:2",
-              "en": "Blessed be the name of the Lord, from henceforth now and for ever.",
-              "ref_en": "Psalm 113:2"
+              "sw": "Kristo Yesu alikuja ulimwenguni awaokoe wenye dhambi.",
+              "ref_sw": "1 Timotheo 1:15",
+              "en": "Christ Jesus came into this world to save sinners.",
+              "ref_en": "1 Timothy 1:15"
             }
           },
           "II": {
@@ -21523,10 +21523,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2435/jumamosi-septemba-10-2022",
             "title": "Jumamosi ya 23 ya Mwaka",
             "verse": {
-              "sw": "Nitakutolea dhabihu ya kukushukuru, Ee Bwana.",
-              "ref_sw": "Zaburi 116:17",
-              "en": "I will sacrifice to thee the sacrifice of praise, and I will call upon the name of the Lord.",
-              "ref_en": "Psalm 116:17"
+              "sw": "Kwa kuwa mkate ni mmoja, sisi tulio wengi tu mwili mmoja; kwa maana sisi sote twapokea sehemu ya ule mkate mmoja.",
+              "ref_sw": "1 Wakorintho 10:17",
+              "en": "For we, being many, are one bread, one body, all that partake of one bread.",
+              "ref_en": "1 Corinthians 10:17"
             }
           }
         },
@@ -21562,10 +21562,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2805/jumapili-septemba-10-2023",
             "title": "Dominika ya 23 ya Mwaka",
             "verse": {
-              "sw": "Ingekuwa heri leo tusikie sauti yake!",
-              "ref_sw": "Zaburi 95:7",
-              "en": "Today if you shall hear his voice, harden not your hearts.",
-              "ref_en": "Psalm 95:7"
+              "sw": "Ndugu yako akikukosa, enenda ukamwonye, wewe na yeye peke yenu; akikusikia, umempata nduguyo.",
+              "ref_sw": "Mathayo 18:15",
+              "en": "If thy brother shall offend against thee, go, and rebuke him between thee and him alone. If he shall hear thee, thou shalt gain thy brother.",
+              "ref_en": "Matthew 18:15"
             }
           },
           "B": {
@@ -21599,10 +21599,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3171/jumapili-septemba-08-2024",
             "title": "Dominika ya 23 ya Mwaka",
             "verse": {
-              "sw": "Ee nafsi yangu, umsifu Bwana.",
-              "ref_sw": "Zaburi 146:1",
-              "en": "Praise the Lord, O my soul.",
-              "ref_en": "Psalm 146:1"
+              "sw": "Bwana huwafumbua macho waliopofuka; Bwana huwainua walioinama.",
+              "ref_sw": "Zaburi 146:8",
+              "en": "The Lord enlighteneth the blind. The Lord lifteth up them that are cast down.",
+              "ref_en": "Psalm 146:8"
             }
           },
           "C": {
@@ -21636,10 +21636,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2429/jumapili-septemba-04-2022",
             "title": "Dominika ya 23 ya Mwaka",
             "verse": {
-              "sw": "Wewe, Bwana, umekuwa makao yetu kizazi baada ya kizazi.",
-              "ref_sw": "Zaburi 90:1",
-              "en": "Lord, thou hast been our refuge from generation to generation.",
-              "ref_en": "Psalm 90:1"
+              "sw": "Mtu ye yote asiyeuchukua msalaba wake na kuja nyuma yangu, hawezi kuwa mwanafunzi wangu.",
+              "ref_sw": "Luka 14:27",
+              "en": "Whosoever doth not carry his cross and come after me, cannot be my disciple.",
+              "ref_en": "Luke 14:27"
             }
           }
         }
@@ -21672,10 +21672,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2813/jumatatu-septemba-18-2023",
             "title": "Jumatatu ya 24 ya Mwaka",
             "verse": {
-              "sw": "Na ahimidiwe Bwana maana amesikia sauti yangu.",
-              "ref_sw": "Zaburi 28:6",
-              "en": "Blessed be the Lord, for he hath heard the voice of my supplication.",
-              "ref_en": "Psalm 28:6"
+              "sw": "Kabla ya mambo yote, nataka dua, na sala, na maombezi, na shukrani, zifanyike kwa ajili ya watu wote.",
+              "ref_sw": "1 Timotheo 2:1",
+              "en": "I desire therefore, first of all, that supplications, prayers, intercessions, and thanksgivings be made for all men.",
+              "ref_en": "1 Timothy 2:1"
             }
           },
           "II": {
@@ -21704,9 +21704,9 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2437/jumatatu-septemba-12-2022",
             "title": "Jumatatu ya 24 ya Mwaka",
             "verse": {
-              "sw": "Mwaitangaza mauti ya Bwana hata ajapo.",
+              "sw": "Kila mwulapo mkate huu na kukinywa kikombe hiki, mwaitangaza mauti ya Bwana hata ajapo.",
               "ref_sw": "1 Wakorintho 11:26",
-              "en": "For as often as you shall eat this bread, and drink the chalice, you shall shew the death of the Lord, until he come.",
+              "en": "As often as you shall eat this bread, and drink the chalice, you shall shew the death of the Lord, until he come.",
               "ref_en": "1 Corinthians 11:26"
             }
           }
@@ -21738,10 +21738,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2814/jumanne-septemba-19-2023",
             "title": "Jumanne ya 24 ya Mwaka",
             "verse": {
-              "sw": "Nitakwenda kwa unyofu wa moyo.",
-              "ref_sw": "Zaburi 101:2",
-              "en": "I walked in the innocence of my heart, in the midst of my house.",
-              "ref_en": "Psalm 101:2"
+              "sw": "Nabii mkuu ametokea kwetu; na Mungu amewaangalia watu wake.",
+              "ref_sw": "Luka 7:16",
+              "en": "A great prophet is risen up among us: and, God hath visited his people.",
+              "ref_en": "Luke 7:16"
             }
           },
           "II": {
@@ -21765,10 +21765,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2438/jumanne-septemba-13-2022",
             "title": "Jumanne ya 24 ya Mwaka",
             "verse": {
-              "sw": "Tu watu wake na kondoo wa malisho yake.",
-              "ref_sw": "Zaburi 100:3",
-              "en": "We are his people and the sheep of his pasture.",
-              "ref_en": "Psalm 100:3"
+              "sw": "Katika Roho mmoja sisi sote tulibatizwa kuwa mwili mmoja.",
+              "ref_sw": "1 Wakorintho 12:13",
+              "en": "In one Spirit were we all baptized into one body.",
+              "ref_en": "1 Corinthians 12:13"
             }
           }
         },
@@ -21799,10 +21799,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2815/jumatano-septemba-20-2023",
             "title": "Jumatano ya 24 ya Mwaka",
             "verse": {
-              "sw": "Matendo ya Bwana ni makuu.",
-              "ref_sw": "Zaburi 111:2",
-              "en": "Great are the works of the Lord: sought out according to all his wills.",
-              "ref_en": "Psalm 111:2"
+              "sw": "Siri ya utauwa ni kuu: Mungu alidhihirishwa katika mwili.",
+              "ref_sw": "1 Timotheo 3:16",
+              "en": "Great is the mystery of godliness, which was manifested in the flesh.",
+              "ref_en": "1 Timothy 3:16"
             }
           },
           "II": {
@@ -21831,10 +21831,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3181/jumatano-septemba-18-2024",
             "title": "Jumatano ya 24 ya Mwaka",
             "verse": {
-              "sw": "Heri taifa ambalo Bwana ni Mungu wao.",
-              "ref_sw": "Zaburi 33:12",
-              "en": "Blessed is the nation whose God is the Lord: the people whom he hath chosen for his inheritance.",
-              "ref_en": "Psalm 33:12"
+              "sw": "Sasa inadumu imani, tumaini, upendo, haya matatu; na katika hayo lililo kuu ni upendo.",
+              "ref_sw": "1 Wakorintho 13:13",
+              "en": "Now there remain faith, hope, and charity, these three: but the greatest of these is charity.",
+              "ref_en": "1 Corinthians 13:13"
             }
           }
         },
@@ -21860,10 +21860,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3547/alhamisi-septemba-18-2025",
             "title": "Alhamisi ya 24 ya Mwaka",
             "verse": {
-              "sw": "Matendo ya Bwana ni makuu.",
-              "ref_sw": "Zaburi 111:2",
-              "en": "Great are the works of the Lord: sought out according to all his wills.",
-              "ref_en": "Psalm 111:2"
+              "sw": "Imani yako imekuokoa, enenda zako kwa amani.",
+              "ref_sw": "Luka 7:50",
+              "en": "Thy faith hath made thee safe, go in peace.",
+              "ref_en": "Luke 7:50"
             }
           },
           "II": {
@@ -21892,10 +21892,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2440/alhamisi-septemba-15-2022",
             "title": "Alhamisi ya 24 ya Mwaka",
             "verse": {
-              "sw": "Mshukuruni Bwana kwa kuwa ni mwema.",
-              "ref_sw": "Zaburi 118:29",
-              "en": "O praise ye the Lord, for he is good: for his mercy endureth for ever.",
-              "ref_en": "Psalm 118:29"
+              "sw": "Kwa neema ya Mungu nimekuwa hivi nilivyo; na neema yake iliyo kwangu ilikuwa si bure.",
+              "ref_sw": "1 Wakorintho 15:10",
+              "en": "By the grace of God, I am what I am; and his grace in me hath not been void.",
+              "ref_en": "1 Corinthians 15:10"
             }
           }
         },
@@ -21926,10 +21926,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2817/ijumaa-septemba-22-2023",
             "title": "Ijumaa ya 24 ya Mwaka",
             "verse": {
-              "sw": "Heri walio maskini wa roho, maana ufalme wa mbinguni ni wao.",
-              "ref_sw": "Mathayo 5:3",
-              "en": "Blessed are the poor in spirit: for theirs is the kingdom of heaven.",
-              "ref_en": "Matthew 5:3"
+              "sw": "Utauwa pamoja na kuridhika ni faida kubwa.",
+              "ref_sw": "1 Timotheo 6:6",
+              "en": "Godliness with contentment is great gain.",
+              "ref_en": "1 Timothy 6:6"
             }
           },
           "II": {
@@ -21958,10 +21958,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2441/ijumaa-septemba-16-2022",
             "title": "Ijumaa ya 24 ya Mwaka",
             "verse": {
-              "sw": "Nishibishwe, Ee Bwana, kwa sura yako.",
-              "ref_sw": "Zaburi 17:15",
-              "en": "I shall be satisfied when thy glory shall appear.",
-              "ref_en": "Psalm 17:15"
+              "sw": "Kristo amefufuka katika wafu, limbuko lao waliolala.",
+              "ref_sw": "1 Wakorintho 15:20",
+              "en": "Christ is risen from the dead, the firstfruits of them that sleep.",
+              "ref_en": "1 Corinthians 15:20"
             }
           }
         },
@@ -21992,10 +21992,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2818/jumamosi-septemba-23-2023",
             "title": "Jumamosi ya 24 ya Mwaka",
             "verse": {
-              "sw": "Njoni mbele za Bwana kwa kuimba.",
-              "ref_sw": "Zaburi 100:2",
-              "en": "Come in before his presence with exceeding great joy.",
-              "ref_en": "Psalm 100:2"
+              "sw": "Neno la Kristo likae kwa wingi ndani yenu katika hekima yote.",
+              "ref_sw": "Wakolosai 3:16",
+              "en": "Let the word of Christ dwell in you abundantly, in all wisdom.",
+              "ref_en": "Colossians 3:16"
             }
           },
           "II": {
@@ -22024,10 +22024,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2442/jumamosi-septemba-17-2022",
             "title": "Jumamosi ya 24 ya Mwaka",
             "verse": {
-              "sw": "Nienende mbele za Mungu katika nuru ya walio hai.",
-              "ref_sw": "Zaburi 56:13",
-              "en": "That I may please in the sight of God, in the light of the living.",
-              "ref_en": "Psalm 56:13"
+              "sw": "Kama tulivyoichukua sura yake yule wa udongo, kadhalika tutaichukua sura yake yeye aliye wa mbinguni.",
+              "ref_sw": "1 Wakorintho 15:49",
+              "en": "As we have borne the image of the earthly, let us bear also the image of the heavenly.",
+              "ref_en": "1 Corinthians 15:49"
             }
           }
         },
@@ -22063,10 +22063,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2812/jumapili-septemba-17-2023",
             "title": "Dominika ya 24 ya Mwaka",
             "verse": {
-              "sw": "Bwana amejaa huruma na neema.",
-              "ref_sw": "Zaburi 103:8",
-              "en": "The Lord is compassionate and merciful: longsuffering and plenteous in mercy.",
-              "ref_en": "Psalm 103:8"
+              "sw": "Umsamehe jirani yako dhara alilokufanyia, hivyo nawe utasamehewa dhambi zako wakati utakaposali.",
+              "ref_sw": "Yoshua bin Sira 28:2",
+              "en": "Forgive thy neighbour if he hath hurt thee: and then shall thy sins be forgiven to thee when thou prayest.",
+              "ref_en": "Sirach 28:2"
             }
           },
           "B": {
@@ -22100,10 +22100,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3178/jumapili-septemba-15-2024",
             "title": "Dominika ya 24 ya Mwaka",
             "verse": {
-              "sw": "Nitaenenda mbele za Bwana, katika nchi ya walio hai.",
-              "ref_sw": "Zaburi 116:9",
-              "en": "I will please the Lord in the land of the living.",
-              "ref_en": "Psalm 116:9"
+              "sw": "Mtu yeyote akitaka kunifuata na ajikane mwenyewe, ajitwike msalaba wake, anifuate.",
+              "ref_sw": "Marko 8:34",
+              "en": "If any man will follow me, let him deny himself, and take up his cross, and follow me.",
+              "ref_en": "Mark 8:34"
             }
           },
           "C": {
@@ -22137,10 +22137,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2436/jumapili-septemba-11-2022",
             "title": "Dominika ya 24 ya Mwaka",
             "verse": {
-              "sw": "Nitaondoka nitakwenda kwa baba yangu.",
-              "ref_sw": "Luka 15:18",
-              "en": "I will arise, and will go to my father.",
-              "ref_en": "Luke 15:18"
+              "sw": "Kuna furaha mbele ya malaika wa Mungu kwa ajili ya mwenye dhambi mmoja atubuye.",
+              "ref_sw": "Luka 15:10",
+              "en": "There shall be joy before the angels of God upon one sinner doing penance.",
+              "ref_en": "Luke 15:10"
             }
           }
         }
@@ -22173,7 +22173,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2820/jumatatu-septemba-25-2023",
             "title": "Jumatatu ya 25 ya Mwaka",
             "verse": {
-              "sw": "Bwana alitutendea mambo makuu.",
+              "sw": "Bwana alitutendea mambo makuu, tulikuwa tukifurahi.",
               "ref_sw": "Zaburi 126:3",
               "en": "The Lord hath done great things for us: we are become joyful.",
               "ref_en": "Psalm 126:3"
@@ -22205,10 +22205,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2444/jumatatu-septemba-19-2022",
             "title": "Jumatatu ya 25 ya Mwaka",
             "verse": {
-              "sw": "Mtu aendaye kwa ukamilifu, atafanya maskani yake, katika kilima chako kitakatifu.",
-              "ref_sw": "Zaburi 15:2",
-              "en": "He that walketh without blemish, and worketh justice.",
-              "ref_en": "Psalm 15:2"
+              "sw": "Usimwambie jirani yako, nenda, urudi halafu, na kesho nitakupa; nawe unacho kitu kile karibu nawe.",
+              "ref_sw": "Mithali 3:28",
+              "en": "Say not to thy friend: Go, and come again: and tomorrow I will give to thee: when thou canst give at present.",
+              "ref_en": "Proverbs 3:28"
             }
           }
         },
@@ -22271,10 +22271,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2445/jumanne-septemba-20-2022",
             "title": "Jumanne ya 25 ya Mwaka",
             "verse": {
-              "sw": "Uniendeshe katika mapito ya maagizo yako, Ee Bwana.",
-              "ref_sw": "Zaburi 119:35",
-              "en": "Lead me into the path of thy commandments; for this same I have desired.",
-              "ref_en": "Psalm 119:35"
+              "sw": "Mama yangu na ndugu zangu ndio hao walisikiao neno la Mungu na kulifanya.",
+              "ref_sw": "Luka 8:21",
+              "en": "My mother and my brethren are they who hear the word of God, and do it.",
+              "ref_en": "Luke 8:21"
             }
           }
         },
@@ -22305,10 +22305,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2822/jumatano-septemba-27-2023",
             "title": "Jumatano ya 25 ya Mwaka",
             "verse": {
-              "sw": "Amehimidiwa Mungu aishiye milele.",
-              "ref_sw": "Tobiti 13:1",
-              "en": "Thou art great, O Lord, for ever, and thy kingdom is unto all ages.",
-              "ref_en": "Tobit 13:1"
+              "sw": "Mungu wetu hakutuacha katika utumwa wetu, bali ametufikilizia rehema zake.",
+              "ref_sw": "Ezra 9:9",
+              "en": "In our bondage our God hath not forsaken us, but hath extended mercy upon us.",
+              "ref_en": "Ezra 9:9"
             }
           },
           "II": {
@@ -22337,10 +22337,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3188/jumatano-septemba-25-2024",
             "title": "JUmatano ya 25 ya Mwaka",
             "verse": {
-              "sw": "Neno lako ni taa ya miguu yangu.",
-              "ref_sw": "Zaburi 119:105",
-              "en": "Thy word is a lamp to my feet, and a light to my paths.",
-              "ref_en": "Psalm 119:105"
+              "sw": "Usinipe umaskini wala utajiri; unilishe chakula kilicho kadiri yangu.",
+              "ref_sw": "Mithali 30:8",
+              "en": "Give me neither beggary, nor riches: give me only the necessaries of life.",
+              "ref_en": "Proverbs 30:8"
             }
           }
         },
@@ -22371,10 +22371,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2823/alhamisi-septemba-28-2023",
             "title": "Alhamisi ya 25 ya Mwaka",
             "verse": {
-              "sw": "Bwana awaridhia watu wake.",
-              "ref_sw": "Zaburi 149:4",
-              "en": "For the Lord is well pleased with his people: and he will exalt the meek unto salvation.",
-              "ref_en": "Psalm 149:4"
+              "sw": "Bwana wa majeshi asema hivi, Zitafakarini njia zenu.",
+              "ref_sw": "Hagai 1:5",
+              "en": "Thus saith the Lord of hosts: Set your hearts to consider your ways.",
+              "ref_en": "Haggai 1:5"
             }
           },
           "II": {
@@ -22432,10 +22432,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3555/ijumaa-septemba-26-2025",
             "title": "Ijumaa ya 25 ya Mwaka",
             "verse": {
-              "sw": "Umtumaini Mungu, kwa maana nitakuja kumsifu aliye afya ya uso wangu na Mungu wangu.",
-              "ref_sw": "Zaburi 43:5",
-              "en": "Hope in God, for I will still give praise to him: the salvation of my countenance, and my God.",
-              "ref_en": "Psalm 43:5"
+              "sw": "Roho yangu inakaa kati yenu; msiogope.",
+              "ref_sw": "Hagai 2:5",
+              "en": "My spirit shall be in the midst of you: fear not.",
+              "ref_en": "Haggai 2:5"
             }
           },
           "II": {
@@ -22464,10 +22464,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2448/ijumaa-septemba-23-2022",
             "title": "Ijumaa ya 25 ya Mwaka",
             "verse": {
-              "sw": "Ahimidiwe Bwana, mwamba wangu.",
-              "ref_sw": "Zaburi 144:1",
-              "en": "Blessed be the Lord my God, who teacheth my hands to fight.",
-              "ref_en": "Psalm 144:1"
+              "sw": "Kwa kila jambo kuna majira yake, na wakati kwa kila kusudi chini ya mbingu.",
+              "ref_sw": "Mhubiri 3:1",
+              "en": "All things have their season, and in their times all things pass under heaven.",
+              "ref_en": "Ecclesiastes 3:1"
             }
           }
         },
@@ -22498,7 +22498,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2825/jumamosi-septemba-30-2023",
             "title": "Jumamosi ya 25 ya Mwaka",
             "verse": {
-              "sw": "Bwana atatulinda kama mchungaji alindavyo kundi lake.",
+              "sw": "Aliyemtawanya Israeli atamkusanya, na kumlinda kama mchungaji alindavyo kundi lake.",
               "ref_sw": "Yeremia 31:10",
               "en": "He that scattered Israel will gather him: and he will keep him as the shepherd doth his flock.",
               "ref_en": "Jeremiah 31:10"
@@ -22530,10 +22530,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2449/jumamosi-septemba-24-2022",
             "title": "Jumamosi ya 25 ya Mwaka",
             "verse": {
-              "sw": "Wewe Bwana, umekuwa makao yetu, kikazi baada ya kizazi.",
-              "ref_sw": "Zaburi 90:1",
-              "en": "Lord, thou hast been our refuge from generation to generation.",
-              "ref_en": "Psalm 90:1"
+              "sw": "Mkumbuke Muumba wako siku za ujana wako.",
+              "ref_sw": "Mhubiri 12:1",
+              "en": "Remember thy Creator in the days of thy youth.",
+              "ref_en": "Ecclesiastes 12:1"
             }
           }
         },
@@ -22569,10 +22569,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2819/jumapili-septemba-24-2023",
             "title": "Dominika ya 25 ya Mwaka",
             "verse": {
-              "sw": "Bwana yu karibu na wote wamwitao.",
-              "ref_sw": "Zaburi 145:18",
-              "en": "The Lord is nigh unto all them that call upon him: to all that call upon him in truth.",
-              "ref_en": "Psalm 145:18"
+              "sw": "Mawazo yangu si mawazo yenu, wala njia zenu si njia zangu; asema Bwana.",
+              "ref_sw": "Isaya 55:8",
+              "en": "My thoughts are not your thoughts: nor your ways my ways, saith the Lord.",
+              "ref_en": "Isaiah 55:8"
             }
           },
           "B": {
@@ -22606,10 +22606,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3185/jumapili-septemba-22-2024",
             "title": "Dominika ya 25 ya Mwaka",
             "verse": {
-              "sw": "Bwana ndiye anayeitegemeza nafsi yangu.",
-              "ref_sw": "Zaburi 54:4",
-              "en": "For behold God is my helper: and the Lord is the protector of my soul.",
-              "ref_en": "Psalm 54:4"
+              "sw": "Mtu atakaye kuwa wa kwanza atakuwa wa mwisho kuliko wote, na mtumishi wa wote.",
+              "ref_sw": "Marko 9:35",
+              "en": "If any man desire to be first, he shall be the last of all, and the minister of all.",
+              "ref_en": "Mark 9:35"
             }
           },
           "C": {
@@ -22643,10 +22643,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2443/jumapili-septemba-18-2022",
             "title": "Dominika ya 25 ya Mwaka",
             "verse": {
-              "sw": "Msifuni Bwana anayekwezwa maskini.",
-              "ref_sw": "Zaburi 113:7",
-              "en": "Raising up the needy from the earth, and lifting up the poor out of the dunghill.",
-              "ref_en": "Psalm 113:7"
+              "sw": "Hamwezi kumtumikia Mungu na mali.",
+              "ref_sw": "Luka 16:13",
+              "en": "You cannot serve God and mammon.",
+              "ref_en": "Luke 16:13"
             }
           }
         }
@@ -22674,10 +22674,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2083/jumatatu-septemba-27-2021",
             "title": "Jumatatu ya 26 ya Mwaka",
             "verse": {
-              "sw": "Bwana atakapokuwa ameijenga Sayuni, atakapoonekana katika utukufu wake.",
-              "ref_sw": "Zaburi 102:16",
-              "en": "For the Lord hath built up Sion: and he shall be seen in his glory.",
-              "ref_en": "Psalm 102:16"
+              "sw": "Aliye mdogo miongoni mwenu nyote huyo ndiye mkubwa.",
+              "ref_sw": "Luka 9:48",
+              "en": "He that is the lesser among you all, he is the greater.",
+              "ref_en": "Luke 9:48"
             }
           },
           "II": {
@@ -22706,10 +22706,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2451/jumatatu-septemba-26-2022",
             "title": "Jumatatu ya 26 ya Mwaka",
             "verse": {
-              "sw": "Utege sikio lako ulisikie neno langu.",
-              "ref_sw": "Zaburi 17:6",
-              "en": "O incline thy ear unto me, and hear my words.",
-              "ref_en": "Psalm 17:6"
+              "sw": "Bwana alitoa, na Bwana ametwaa; jina la Bwana na libarikiwe.",
+              "ref_sw": "Ayubu 1:21",
+              "en": "The Lord gave, and the Lord hath taken away: as it hath pleased the Lord so is it done: blessed be the name of the Lord.",
+              "ref_en": "Job 1:21"
             }
           }
         },
@@ -22740,10 +22740,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2828/jumanne-oktoba-03-2023",
             "title": "Jumanne ya 26 ya Mwaka",
             "verse": {
-              "sw": "Mungu yu pamoja nasi.",
-              "ref_sw": "Zekaria 8:23",
-              "en": "We have heard that God is with you.",
-              "ref_en": "Zechariah 8:23"
+              "sw": "Mwana wa Adamu hakuja kuziangamiza roho za watu, bali kuziokoa.",
+              "ref_sw": "Luka 9:56",
+              "en": "The Son of man came not to destroy souls, but to save.",
+              "ref_en": "Luke 9:56"
             }
           },
           "II": {
@@ -22772,10 +22772,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2452/jumanne-septemba-27-2022",
             "title": "Jumanne ya 26 ya Mwaka",
             "verse": {
-              "sw": "Maombi yangu yafike mbele zako, Ee Bwana.",
-              "ref_sw": "Zaburi 88:2",
-              "en": "Let my prayer come in before thee: incline thy ear to my petition.",
-              "ref_en": "Psalm 88:2"
+              "sw": "Ee Bwana, Mungu wa wokovu wangu, mchana na usiku nimelia mbele zako.",
+              "ref_sw": "Zaburi 88:1",
+              "en": "O Lord, the God of my salvation: I have cried in the day, and in the night before thee.",
+              "ref_en": "Psalm 88:1"
             }
           }
         },
@@ -22801,10 +22801,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3560/jumatano-oktoba-01-2025",
             "title": "Jumatano ya 26 ya Mwaka",
             "verse": {
-              "sw": "Ulimi wangu na ugandamane na kaakaa la kinywa changu, nisipokukumbuka.",
-              "ref_sw": "Zaburi 137:6",
-              "en": "Let my tongue cleave to my jaws, if I do not remember thee.",
-              "ref_en": "Psalm 137:6"
+              "sw": "Mtu aliyetia mkono wake kulima, kisha akaangalia nyuma, hafai kwa ufalme wa Mungu.",
+              "ref_sw": "Luka 9:62",
+              "en": "No man putting his hand to the plough, and looking back, is fit for the kingdom of God.",
+              "ref_en": "Luke 9:62"
             }
           },
           "II": {
@@ -22833,10 +22833,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2453/jumatano-septemba-28-2022",
             "title": "Jumatano ya 26 ya Mwaka",
             "verse": {
-              "sw": "Maombi yangu yafike mbele zako, Ee Bwana.",
-              "ref_sw": "Zaburi 88:2",
-              "en": "Let my prayer come in before thee: incline thy ear to my petition.",
-              "ref_en": "Psalm 88:2"
+              "sw": "Wewe enenda ukautangaze ufalme wa Mungu.",
+              "ref_sw": "Luka 9:60",
+              "en": "Go thou, and preach the kingdom of God.",
+              "ref_en": "Luke 9:60"
             }
           }
         },
@@ -22867,10 +22867,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2830/alhamisi-oktoba-05-2023",
             "title": "Alhamisi ya 26 ya Mwaka",
             "verse": {
-              "sw": "Amri ya Bwana huufurahisha moyo.",
-              "ref_sw": "Zaburi 19:8",
-              "en": "The justices of the Lord are right, rejoicing hearts.",
-              "ref_en": "Psalm 19:8"
+              "sw": "Sheria ya Bwana ni kamilifu, huiburudisha nafsi. Ushuhuda wa Bwana ni amini, humtia mjinga hekima.",
+              "ref_sw": "Zaburi 19:7",
+              "en": "The law of the Lord is unspotted, converting souls: the testimony of the Lord is faithful, giving wisdom to little ones.",
+              "ref_en": "Psalm 19:7"
             }
           },
           "II": {
@@ -22899,10 +22899,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3196/alhamisi-oktoba-03-2024",
             "title": "Alhamisi ya 26 ya Mwaka",
             "verse": {
-              "sw": "Naamini ya kuwa nitauona wema wa Bwana katika nchi ya walio hai.",
-              "ref_sw": "Zaburi 27:13",
-              "en": "I believe to see the good things of the Lord in the land of the living.",
-              "ref_en": "Psalm 27:13"
+              "sw": "Mimi najua ya kuwa Mteteaji wangu yu hai.",
+              "ref_sw": "Ayubu 19:25",
+              "en": "I know that my Redeemer liveth.",
+              "ref_en": "Job 19:25"
             }
           }
         },
@@ -22933,9 +22933,9 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2831/ijumaa-oktoba-06-2023",
             "title": "Ijumaa ya 26 ya Mwaka",
             "verse": {
-              "sw": "Utusaidie, Ee Mungu, kwa ajili ya utukufu wa jina lako.",
+              "sw": "Ee Mungu wa wokovu wetu, utusaidie, kwa ajili ya utukufu wa jina lako. Utuokoe, utughofiri dhambi zetu, kwa ajili ya jina lako.",
               "ref_sw": "Zaburi 79:9",
-              "en": "Help us, O God, our saviour: and for the glory of thy name, O Lord, deliver us.",
+              "en": "Help us, O God, our saviour: and for the glory of thy name, O Lord, deliver us: and forgive us our sins for thy name's sake.",
               "ref_en": "Psalm 79:9"
             }
           },
@@ -22965,10 +22965,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2455/ijumaa-septemba-30-2022",
             "title": "Ijumaa ya 26 ya Mwaka",
             "verse": {
-              "sw": "Uniongoze Bwana, katika njia ya milele.",
-              "ref_sw": "Zaburi 139:24",
-              "en": "Lead me in the eternal way.",
-              "ref_en": "Psalm 139:24"
+              "sw": "Ningezitwaa mbawa za asubuhi, na kukaa pande za mwisho za bahari; huko nako mkono wako utaniongoza, na mkono wako wa kuume utanishika.",
+              "ref_sw": "Zaburi 139:9-10",
+              "en": "If I take my wings early in the morning, and dwell in the uttermost parts of the sea: even there also shall thy hand lead me: and thy right hand shall hold me.",
+              "ref_en": "Psalm 139:9-10"
             }
           }
         },
@@ -22994,10 +22994,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3563/jumamosi-oktoba-04-2025",
             "title": "Jumamosi ya 26 ya Mwaka",
             "verse": {
-              "sw": "Bwana huwasikia wahitaji.",
-              "ref_sw": "Zaburi 69:33",
-              "en": "For the Lord hath heard the poor: and hath not despised his prisoners.",
-              "ref_en": "Psalm 69:33"
+              "sw": "Msifurahi kwa vile pepo wanavyowatii; bali furahini kwa sababu majina yenu yameandikwa mbinguni.",
+              "ref_sw": "Luka 10:20",
+              "en": "Rejoice not in this, that spirits are subject unto you; but rejoice in this, that your names are written in heaven.",
+              "ref_en": "Luke 10:20"
             }
           },
           "II": {
@@ -23026,10 +23026,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2456/jumamosi-oktoba-01-2022",
             "title": "Jumamosi ya 26 ya Mwaka",
             "verse": {
-              "sw": "Umwangazie mtumishi wako uso wako, Ee Bwana.",
-              "ref_sw": "Zaburi 119:135",
-              "en": "Make thy face to shine upon thy servant: and teach me thy justifications.",
-              "ref_en": "Psalm 119:135"
+              "sw": "Nilikuwa nimesikia habari zako, kwa kusikia kwa masikio; bali sasa jicho langu linakuona.",
+              "ref_sw": "Ayubu 42:5",
+              "en": "With the hearing of the ear, I have heard thee, but now my eye seeth thee.",
+              "ref_en": "Job 42:5"
             }
           }
         },
@@ -23065,10 +23065,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2826/jumapili-oktoba-01-2023",
             "title": "Dominika ya 26 ya Mwaka",
             "verse": {
-              "sw": "Kumbuka rehema zako, Ee Bwana.",
-              "ref_sw": "Zaburi 25:6",
-              "en": "According to thy mercy remember thou me.",
-              "ref_en": "Psalm 25:7"
+              "sw": "Mtu mwovu atakapoghairi, na kuuacha uovu wake alioutenda, na kutenda yaliyo halali na haki, ataponya roho yake.",
+              "ref_sw": "Ezekieli 18:27",
+              "en": "When the wicked turneth himself away from his wickedness, which he hath wrought, and doeth judgment, and justice: he shall save his soul alive.",
+              "ref_en": "Ezekiel 18:27"
             }
           },
           "B": {
@@ -23102,10 +23102,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3192/jumapili-septemba-29-2024",
             "title": "Dominika ya 26 ya Mwaka",
             "verse": {
-              "sw": "Maagizo ya Bwana ni ya adili, huufurahisha moyo.",
-              "ref_sw": "Zaburi 19:8",
-              "en": "The justices of the Lord are right, rejoicing hearts.",
-              "ref_en": "Psalm 19:8"
+              "sw": "Ingekuwa heri kama watu wote wa Bwana wangekuwa manabii, na kama Bwana angewatia roho yake.",
+              "ref_sw": "Hesabu 11:29",
+              "en": "O that all the people might prophesy, and that the Lord would give them his spirit!",
+              "ref_en": "Numbers 11:29"
             }
           },
           "C": {
@@ -23139,10 +23139,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2450/jumapili-septemba-25-2022",
             "title": "Dominika ya 26 ya Mwaka",
             "verse": {
-              "sw": "Ee nafsi yangu, umsifu Bwana.",
-              "ref_sw": "Zaburi 146:1",
-              "en": "Praise the Lord, O my soul.",
-              "ref_en": "Psalm 146:1"
+              "sw": "Bwana huwainua walioinama; Bwana huwapenda wenye haki; Bwana huwahifadhi wageni.",
+              "ref_sw": "Zaburi 146:8-9",
+              "en": "The Lord lifteth up them that are cast down: the Lord loveth the just. The Lord keepeth the strangers.",
+              "ref_en": "Psalm 146:8-9"
             }
           }
         }
@@ -23175,10 +23175,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2834/jumatatu-oktoba-09-2023",
             "title": "Jumatatu ya 27 ya Mwaka",
             "verse": {
-              "sw": "Umenipandisha nafsi yangu kutoka shimoni Ee Bwana.",
-              "ref_sw": "Yona 2:6",
-              "en": "Thou wilt bring up my life from corruption, O Lord my God.",
-              "ref_en": "Jonah 2:6"
+              "sw": "Nalimlilia Bwana kwa sababu ya shida yangu, naye akaniitikia.",
+              "ref_sw": "Yona 2:2",
+              "en": "I cried out of my affliction to the Lord, and he heard me.",
+              "ref_en": "Jonah 2:2"
             }
           },
           "II": {
@@ -23207,10 +23207,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2458/jumatatu-oktoba-03-2022",
             "title": "Jumatatu ya 27 ya Mwaka",
             "verse": {
-              "sw": "Alikumbuka agano lake milele.",
-              "ref_sw": "Zaburi 111:5",
-              "en": "He will be mindful for ever of his covenant.",
-              "ref_en": "Psalm 111:5"
+              "sw": "Mpende Bwana Mungu wako kwa moyo wako wote, na kwa roho yako yote, na kwa nguvu zako zote, na kwa akili zote.",
+              "ref_sw": "Luka 10:27",
+              "en": "Thou shalt love the Lord thy God with thy whole heart, and with thy whole soul, and with all thy strength, and with all thy mind.",
+              "ref_en": "Luke 10:27"
             }
           }
         },
@@ -23241,10 +23241,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2835/jumanne-oktoba-10-2023",
             "title": "Jumanne ya 27 ya Mwaka",
             "verse": {
-              "sw": "Bwana, kama Wewe ungehesabu maovu, nani angesimama?",
-              "ref_sw": "Zaburi 130:3",
-              "en": "If thou, O Lord, wilt mark iniquities: Lord, who shall stand it.",
-              "ref_en": "Psalm 130:3"
+              "sw": "Kinatakiwa kitu kimoja tu; na Mariamu amelichagua fungu lililo jema, ambalo hataondolewa.",
+              "ref_sw": "Luka 10:42",
+              "en": "One thing is necessary. Mary hath chosen the best part, which shall not be taken away from her.",
+              "ref_en": "Luke 10:42"
             }
           },
           "II": {
@@ -23273,10 +23273,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2459/jumanne-oktoba-04-2022",
             "title": "Jumanne ya 27 ya Mwaka",
             "verse": {
-              "sw": "Uniongoze, Ee Bwana, katika njia ya milele.",
-              "ref_sw": "Zaburi 139:24",
-              "en": "Lead me in the eternal way.",
-              "ref_en": "Psalm 139:24"
+              "sw": "Mimi ndimi njia, na ukweli, na uzima; mtu haji kwa Baba, ila kwa njia ya mimi.",
+              "ref_sw": "Yohane 14:6",
+              "en": "I am the way, and the truth, and the life. No man cometh to the Father, but by me.",
+              "ref_en": "John 14:6"
             }
           }
         },
@@ -23302,10 +23302,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2836/jumatano-oktoba-11-2023",
             "title": "Jumatano ya 27 ya Mwaka",
             "verse": {
-              "sw": "Wewe Bwana, u Mungu wa rehema na neema.",
-              "ref_sw": "Zaburi 86:15",
-              "en": "And thou, O Lord, art a God of compassion, and merciful, patient, and of much mercy, and true.",
-              "ref_en": "Psalm 86:15"
+              "sw": "Wewe u Mungu mwenye neema, umejaa huruma, si mwepesi wa hasira, u mwingi wa rehema.",
+              "ref_sw": "Yona 4:2",
+              "en": "Thou art a gracious and merciful God, patient, and of much compassion.",
+              "ref_en": "Jonah 4:2"
             }
           },
           "II": {
@@ -23334,10 +23334,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2460/jumatano-oktoba-05-2022",
             "title": "Jumatano ya 27 ya Mwaka",
             "verse": {
-              "sw": "Enendeni ulimwenguni wote, mkaihubiri Injili kwa kila kiumbe.",
-              "ref_sw": "Marko 16:15",
-              "en": "Go ye into the whole world, and preach the gospel to every creature.",
-              "ref_en": "Mark 16:15"
+              "sw": "Baba, jina lako litakaswe, ufalme wako uje, utupe siku kwa siku riziki yetu.",
+              "ref_sw": "Luka 11:2-3",
+              "en": "Father, hallowed be thy name. Thy kingdom come. Give us this day our daily bread.",
+              "ref_en": "Luke 11:2-3"
             }
           }
         },
@@ -23368,10 +23368,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2837/alhamisi-oktoba-12-2023",
             "title": "Alhamisi ya 27 ya Mwaka",
             "verse": {
-              "sw": "Heri aliyemfanya Bwana kuwa tumaini lake.",
-              "ref_sw": "Zaburi 40:4",
-              "en": "Blessed is the man whose trust is in the name of the Lord.",
-              "ref_en": "Psalm 40:4"
+              "sw": "Kwenu ninyi mnaolicha jina langu, jua la haki litawazukia, lenye kuponya katika mbawa zake.",
+              "ref_sw": "Malaki 4:2",
+              "en": "Unto you that fear my name, the Sun of justice shall arise, and health in his wings.",
+              "ref_en": "Malachi 4:2"
             }
           },
           "II": {
@@ -23394,16 +23394,16 @@ const LITURGICAL_DATA = {
               {
                 "title": "Injili",
                 "reference": "Lk 11:5-13",
-                "text": "Yesu aliwaambia wafuasi wake: Ni nani kwenu aliye na rafiki, akamwendea usiku wa manane, na kumwambia, Rafiki yangu, nikopeshe mikate mitatu, kwa sababu rafiki yangu amefika kwangu, atoka safarini, nami sina kitu cha kuweka mbele yake; na yule wa ndani amjibu akisema, Usinitaabishe; mlango umekwisha fungwa, nasi tumelala kitandani mimi na watoto wangu; siwezi kuondoka nikupe? Nawaambia ya kwamba, ijapokuwa haondoki ampe kwa kuwa ni rafiki yake, lakini kwa vile asivyoacha kumwomba, ataondoka na kumpa kadiri ya haja yake. Nami nawaambia, Ombeni, nanyi mtapewa; tafuteni, nanyi mtaona; bisheni, nayi mtafunguliwa. Kwa kuwa kila aombaye hupokea; naye atafutaye huona; naye abishaye atafunguliwa. Maana ni yupi kwenu aliye baba, ambaye mwanawe akimwomba mkate, atampa jiwe? Au samaki, badala y asamaki atampa nyoka? Au akimwomba yai, atampa nge? Basi, ikiwa ninyi mlio waovu mnajua kuwapa watoto wenu vipawa vyema, je! Baba aliye mbinguni hatazidi sana kuwapa Roho Mtakatifu hao wamwombao?"
+                "text": "Yesu aliwaambia wafuasi wake: Ni nani kwenu aliye na rafiki, akamwendea usiku wa manane, na kumwambia, Rafiki yangu, nikopeshe mikate mitatu, kwa sababu rafiki yangu amefika kwangu, atoka safarini, nami sina kitu cha kuweka mbele yake; na yule wa ndani amjibu akisema, Usinitaabishe; mlango umekwisha fungwa, nasi tumelala kitandani mimi na watoto wangu; siwezi kuondoka nikupe? Nawaambia ya kwamba, ijapokuwa haondoki ampe kwa kuwa ni rafiki yake, lakini kwa vile asivyoacha kumwomba, ataondoka na kumpa kadiri ya haja yake. Nami nawaambia, Ombeni, nanyi mtapewa; tafuteni, nanyi mtaona; bisheni, nanyi mtafunguliwa. Kwa kuwa kila aombaye hupokea; naye atafutaye huona; naye abishaye atafunguliwa. Maana ni yupi kwenu aliye baba, ambaye mwanawe akimwomba mkate, atampa jiwe? Au samaki, badala y asamaki atampa nyoka? Au akimwomba yai, atampa nge? Basi, ikiwa ninyi mlio waovu mnajua kuwapa watoto wenu vipawa vyema, je! Baba aliye mbinguni hatazidi sana kuwapa Roho Mtakatifu hao wamwombao?"
               }
             ],
             "url": "https://mkatolikileo.com/masomo-ya-misa/2462/alhamisi-oktoba-06-2022",
             "title": "Alhamisi ya 27 ya Mwaka",
             "verse": {
-              "sw": "Atukuzwe Bwana, Mungu wa Israeli, kwa kuwa amewajia watu wake.",
-              "ref_sw": "Luka 1:68",
-              "en": "Blessed be the Lord God of Israel; because he hath visited and wrought the redemption of his people.",
-              "ref_en": "Luke 1:68"
+              "sw": "Ombeni, nanyi mtapewa; tafuteni, nanyi mtaona; bisheni, nanyi mtafunguliwa.",
+              "ref_sw": "Luka 11:9",
+              "en": "Ask, and it shall be given you: seek, and you shall find: knock, and it shall be opened to you.",
+              "ref_en": "Luke 11:9"
             }
           }
         },
@@ -23429,10 +23429,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2838/ijumaa-oktoba-13-2023",
             "title": "Ijumaa ya 27 ya Mwaka",
             "verse": {
-              "sw": "Bwana atahukumu ulimwengu kwa haki.",
-              "ref_sw": "Zaburi 9:8",
-              "en": "And he shall judge the world in equity, he shall judge the people in justice.",
-              "ref_en": "Psalm 9:8"
+              "sw": "Mtu ambaye si pamoja nami yu kinyume changu; na mtu asiyekusanya pamoja nami hutawanya.",
+              "ref_sw": "Luka 11:23",
+              "en": "He that is not with me, is against me; and he that gathereth not with me, scattereth.",
+              "ref_en": "Luke 11:23"
             }
           },
           "II": {
@@ -23461,10 +23461,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2463/ijumaa-oktoba-07-2022",
             "title": "Ijumaa ya 27 ya Mwaka",
             "verse": {
-              "sw": "Alikumbuka agano lake milele.",
-              "ref_sw": "Zaburi 111:5",
-              "en": "He will be mindful for ever of his covenant.",
-              "ref_en": "Psalm 111:5"
+              "sw": "Hao walio wa imani hubarikiwa pamoja na Ibrahimu aliyekuwa mwenye imani.",
+              "ref_sw": "Wagalatia 3:9",
+              "en": "They that are of faith, shall be blessed with faithful Abraham.",
+              "ref_en": "Galatians 3:9"
             }
           }
         },
@@ -23490,10 +23490,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2839/jumamosi-oktoba-14-2023",
             "title": "Jumamosi ya 27 ya Mwaka",
             "verse": {
-              "sw": "Enyi wenye haki, mfurahieni Bwana.",
-              "ref_sw": "Zaburi 97:12",
-              "en": "Rejoice, ye just, in the Lord: and give praise to the remembrance of his holiness.",
-              "ref_en": "Psalm 97:12"
+              "sw": "Heri walisikiao neno la Mungu na kulishika.",
+              "ref_sw": "Luka 11:28",
+              "en": "Blessed are they who hear the word of God, and keep it.",
+              "ref_en": "Luke 11:28"
             }
           },
           "II": {
@@ -23522,10 +23522,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2464/jumamosi-oktoba-08-2022",
             "title": "Jumamosi ya 27 ya Mwaka",
             "verse": {
-              "sw": "Bwana analikumbuka agano lake milele.",
-              "ref_sw": "Zaburi 105:8",
-              "en": "He hath remembered his covenant for ever.",
-              "ref_en": "Psalm 105:8"
+              "sw": "Ninyi nyote mmekuwa wana wa Mungu kwa njia ya imani katika Kristo Yesu.",
+              "ref_sw": "Wagalatia 3:26",
+              "en": "You are all the children of God by faith, in Christ Jesus.",
+              "ref_en": "Galatians 3:26"
             }
           }
         },
@@ -23561,10 +23561,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2833/jumapili-oktoba-08-2023",
             "title": "Dominika ya 27 ya Mwaka",
             "verse": {
-              "sw": "Shamba la mizabibu la Bwana ndilo nyumba ya Israeli.",
-              "ref_sw": "Isaya 5:7",
-              "en": "The vineyard of the Lord of hosts is the house of Israel.",
-              "ref_en": "Isaiah 5:7"
+              "sw": "Jiwe walilolikataa waashi, hilo limekuwa jiwe kuu la pembeni.",
+              "ref_sw": "Mathayo 21:42",
+              "en": "The stone which the builders rejected, the same is become the head of the corner.",
+              "ref_en": "Matthew 21:42"
             }
           },
           "B": {
@@ -23598,10 +23598,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3199/jumapili-oktoba-06-2024",
             "title": "Dominika ya 27 ya Mwaka",
             "verse": {
-              "sw": "Bwana atubariki siku zote za maisha yetu.",
-              "ref_sw": "Zaburi 128:5",
-              "en": "May the Lord bless thee out of Sion: and mayest thou see the good things of Jerusalem all the days of thy life.",
-              "ref_en": "Psalm 128:5"
+              "sw": "Alichokiunganisha Mungu, mwanadamu asikitenganishe.",
+              "ref_sw": "Marko 10:9",
+              "en": "What therefore God hath joined together, let not man put asunder.",
+              "ref_en": "Mark 10:9"
             }
           },
           "C": {
@@ -23635,10 +23635,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2457/jumapili-oktoba-02-2022",
             "title": "Dominika ya 27 ya Mwaka",
             "verse": {
-              "sw": "Ingekuwa heri leo tusikie sauti yake! Tusifanye migumu mioyo yetu.",
-              "ref_sw": "Zaburi 95:7",
-              "en": "Today if you shall hear his voice, harden not your hearts.",
-              "ref_en": "Psalm 95:7"
+              "sw": "Kama mngekuwa na imani kiasi cha chembe ya haradali, mngeuambia mkuyu huu, Ng'oka, ukapandwe baharini, nao ungewatii.",
+              "ref_sw": "Luka 17:6",
+              "en": "If you had faith like to a grain of mustard seed, you might say to this mulberry tree, Be thou rooted up, and be thou transplanted into the sea: and it would obey you.",
+              "ref_en": "Luke 17:6"
             }
           }
         }
@@ -23671,7 +23671,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2841/jumatatu-oktoba-16-2023",
             "title": "Jumatatu ya 28 ya Mwaka",
             "verse": {
-              "sw": "Bwana ameufunua wokovu wake.",
+              "sw": "Bwana ameufunua wokovu wake, machoni pa mataifa ameidhihirisha haki yake.",
               "ref_sw": "Zaburi 98:2",
               "en": "The Lord hath made known his salvation: he hath revealed his justice in the sight of the Gentiles.",
               "ref_en": "Psalm 98:2"
@@ -23703,10 +23703,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2466/jumatatu-oktoba-10-2022",
             "title": "Jumatatu ya 28 ya Mwaka",
             "verse": {
-              "sw": "Jina la Bwana lihimidiwe milele.",
-              "ref_sw": "Zaburi 113:2",
-              "en": "Blessed be the name of the Lord, from henceforth now and for ever.",
-              "ref_en": "Psalm 113:2"
+              "sw": "Simameni, wala msinaswe tena chini ya kongwa la utumwa.",
+              "ref_sw": "Wagalatia 5:1",
+              "en": "Stand fast, and be not held again under the yoke of bondage.",
+              "ref_en": "Galatians 5:1"
             }
           }
         },
@@ -23737,7 +23737,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2842/jumanne-oktoba-17-2023",
             "title": "Jumanne ya 28 ya Mwaka",
             "verse": {
-              "sw": "Mbingu zauhubiri utukufu wa Mungu.",
+              "sw": "Mbingu zauhubiri utukufu wa Mungu, na anga laitangaza kazi ya mikono yake.",
               "ref_sw": "Zaburi 19:1",
               "en": "The heavens shew forth the glory of God, and the firmament declareth the work of his hands.",
               "ref_en": "Psalm 19:1"
@@ -23769,10 +23769,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2467/jumanne-oktoba-11-2022",
             "title": "Jumanne ya 28 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana fadhili zako zinifikie na mimi.",
-              "ref_sw": "Zaburi 119:41",
-              "en": "Let thy mercy also come upon me, O Lord: thy salvation according to thy word.",
-              "ref_en": "Psalm 119:41"
+              "sw": "Katika Kristo Yesu kutahiriwa hakufai neno, wala kutotahiriwa, bali imani itendayo kazi kwa upendo.",
+              "ref_sw": "Wagalatia 5:6",
+              "en": "In Christ Jesus neither circumcision availeth any thing, nor uncircumcision: but faith that worketh by charity.",
+              "ref_en": "Galatians 5:6"
             }
           }
         },
@@ -23798,10 +23798,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2844/alhamisi-oktoba-19-2023",
             "title": "Jumatano ya 28 ya Mwaka",
             "verse": {
-              "sw": "Bwana humlipa kila mtu sawasawa na haki yake.",
-              "ref_sw": "Zaburi 62:12",
-              "en": "And mercy to thee, O Lord; for thou wilt render to every man according to his works.",
-              "ref_en": "Psalm 62:12"
+              "sw": "Utukufu na heshima na amani kwa kila mtu atendaye mema.",
+              "ref_sw": "Warumi 2:10",
+              "en": "Glory, and honour, and peace to every one that worketh good.",
+              "ref_en": "Romans 2:10"
             }
           },
           "II": {
@@ -23830,10 +23830,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2468/jumatano-oktoba-12-2022",
             "title": "Jumatano ya 28 ya Mwaka",
             "verse": {
-              "sw": "Wanaokufuata, Ee Bwana, watakuwa na nuru ya uzima.",
-              "ref_sw": "Yohane 8:12",
-              "en": "I am the light of the world: he that followeth me, walketh not in darkness, but shall have the light of life.",
-              "ref_en": "John 8:12"
+              "sw": "Tukiishi kwa Roho na tuenende kwa Roho.",
+              "ref_sw": "Wagalatia 5:25",
+              "en": "If we live in the Spirit, let us also walk in the Spirit.",
+              "ref_en": "Galatians 5:25"
             }
           }
         },
@@ -23864,10 +23864,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2100/alhamisi-oktoba-14-2021",
             "title": "Alhamisi ya 28 ya Mwaka",
             "verse": {
-              "sw": "Kwa Bwana kuna fadhili na ukombozi mwingi.",
-              "ref_sw": "Zaburi 130:7",
-              "en": "Because with the Lord there is mercy: and with him plentiful redemption.",
-              "ref_en": "Psalm 130:7"
+              "sw": "Wote wamefanya dhambi, na kupungukiwa na utukufu wa Mungu; wanahesabiwa haki bure kwa neema yake.",
+              "ref_sw": "Warumi 3:23-24",
+              "en": "All have sinned, and do need the glory of God. Being justified freely by his grace.",
+              "ref_en": "Romans 3:23-24"
             }
           },
           "II": {
@@ -23896,10 +23896,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2469/alhamisi-oktoba-13-2022",
             "title": "Alhamisi ya 28 ya MWaka",
             "verse": {
-              "sw": "Bwana ameufunua wokovu wake.",
-              "ref_sw": "Zaburi 98:2",
-              "en": "The Lord hath made known his salvation: he hath revealed his justice in the sight of the Gentiles.",
-              "ref_en": "Psalm 98:2"
+              "sw": "Atukuzwe Mungu, Baba wa Bwana wetu Yesu Kristo, aliyetubariki kwa baraka zote za rohoni.",
+              "ref_sw": "Waefeso 1:3",
+              "en": "Blessed be the God and Father of our Lord Jesus Christ, who hath blessed us with spiritual blessings.",
+              "ref_en": "Ephesians 1:3"
             }
           }
         },
@@ -23909,7 +23909,7 @@ const LITURGICAL_DATA = {
               {
                 "title": "Somo la 1",
                 "reference": "Rum 4:1-8",
-                "text": "Tusemeje juu ya Ibrahimu, baba yetu kwa jinsi ya mwili? Kwa maana ikiwa Ibrahimu alihesabiwa haki kwa ajili ya matendo yake, analo la kujisifia; lakini si mbele za Mungu. Maana maandiko yasemaje? Ibrahimu alimwamini Mungu, ikahesabiwa kwake kuwa haki. Lakini kwa mtu afanyaye kazi, ujira wake hauhesabiwi kuwa ni neema, bali kuwa ni deni. Lakini kwa mtu asiyefanya kazi, bali anamwamini yeye ambaye amhesabia haki asiyekuwa mtauwa, Imani yake mtu huyo imehesabiwa kuwa haki. Kama vile Daudi aunenavyo uheri wake mtu yule ambaye Mungu amhesabia kuwa na haki pasipo matendo, Heri waliosamehewa makossa yao, Na waliositiriwa dhambi zao. Heri mtu yule ambaye Bwana hamhesabii dhambi."
+                "text": "Tusemeje juu ya Ibrahimu, baba yetu kwa jinsi ya mwili? Kwa maana ikiwa Ibrahimu alihesabiwa haki kwa ajili ya matendo yake, analo la kujisifia; lakini si mbele za Mungu. Maana maandiko yasemaje? Ibrahimu alimwamini Mungu, ikahesabiwa kwake kuwa haki. Lakini kwa mtu afanyaye kazi, ujira wake hauhesabiwi kuwa ni neema, bali kuwa ni deni. Lakini kwa mtu asiyefanya kazi, bali anamwamini yeye ambaye amhesabia haki asiyekuwa mtauwa, Imani yake mtu huyo imehesabiwa kuwa haki. Kama vile Daudi aunenavyo uheri wake mtu yule ambaye Mungu amhesabia kuwa na haki pasipo matendo, Heri waliosamehewa makosa yao, Na waliositiriwa dhambi zao. Heri mtu yule ambaye Bwana hamhesabii dhambi."
               },
               {
                 "title": "Wimbo wa Katikati",
@@ -23930,10 +23930,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2845/ijumaa-oktoba-20-2023",
             "title": "Ijumaa ya 28 ya Mwaka",
             "verse": {
-              "sw": "Ni wewe sitara yangu, Ee Bwana.",
-              "ref_sw": "Zaburi 32:7",
-              "en": "Thou art my refuge from the trouble which hath encompassed me.",
-              "ref_en": "Psalm 32:7"
+              "sw": "Heri waliosamehewa makosa yao, na waliositiriwa dhambi zao.",
+              "ref_sw": "Warumi 4:7",
+              "en": "Blessed are they whose iniquities are forgiven, and whose sins are covered.",
+              "ref_en": "Romans 4:7"
             }
           },
           "II": {
@@ -23962,10 +23962,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2470/ijumaa-oktoba-14-2022",
             "title": "Ijumaa ya 28 ya Mwaka",
             "verse": {
-              "sw": "Heri taifa ambalo Bwana ni Mungu wao, watu aliowachagua kuwa urithi wake.",
-              "ref_sw": "Zaburi 33:12",
-              "en": "Blessed is the nation whose God is the Lord: the people whom he hath chosen for his inheritance.",
-              "ref_en": "Psalm 33:12"
+              "sw": "Nywele za vichwa vyenu zimehesabiwa zote. Msiogope basi, bora ninyi kuliko mashomoro wengi.",
+              "ref_sw": "Luka 12:7",
+              "en": "The very hairs of your head are all numbered. Fear not therefore: you are of more value than many sparrows.",
+              "ref_en": "Luke 12:7"
             }
           }
         },
@@ -23991,10 +23991,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2846/jumamosi-oktoba-21-2023",
             "title": "Jumamosi ya 28 ya Mwaka",
             "verse": {
-              "sw": "Bwana analikumbuka agano lake milele.",
-              "ref_sw": "Zaburi 105:8",
-              "en": "He hath remembered his covenant for ever.",
-              "ref_en": "Psalm 105:8"
+              "sw": "Kila atakayenikiri mbele ya watu, Mwana wa Adamu naye atamkiri yeye mbele ya malaika wa Mungu.",
+              "ref_sw": "Luka 12:8",
+              "en": "Whosoever shall confess me before men, him shall the Son of man also confess before the angels of God.",
+              "ref_en": "Luke 12:8"
             }
           },
           "II": {
@@ -24023,10 +24023,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2471/jumamosi-oktoba-15-2022",
             "title": "Jumamosi ya 28 ya Mwaka",
             "verse": {
-              "sw": "Umemtawaza mwanao juu ya kazi za mikono yako.",
-              "ref_sw": "Zaburi 8:6",
-              "en": "And hast set him over the works of thy hands.",
-              "ref_en": "Psalm 8:6"
+              "sw": "Roho Mtakatifu atawafundisha saa ile ile yawapasayo kuyasema.",
+              "ref_sw": "Luka 12:12",
+              "en": "The Holy Ghost shall teach you in the same hour what you must say.",
+              "ref_en": "Luke 12:12"
             }
           }
         },
@@ -24062,10 +24062,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2840/jumapili-oktoba-15-2023",
             "title": "Dominika ya 28 ya Mwaka",
             "verse": {
-              "sw": "Nami nitakaa nyumbani mwa Bwana milele.",
-              "ref_sw": "Zaburi 23:6",
-              "en": "That I may dwell in the house of the Lord unto length of days.",
-              "ref_en": "Psalm 23:6"
+              "sw": "Bwana Mungu atafuta machozi katika nyuso zote; na aibu ya watu wake ataiondoa katika ulimwengu wote.",
+              "ref_sw": "Isaya 25:8",
+              "en": "The Lord God shall wipe away tears from every face, and the reproach of his people he shall take away from off the whole earth.",
+              "ref_en": "Isaiah 25:8"
             }
           },
           "B": {
@@ -24099,10 +24099,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3206/jumapili-oktoba-13-2024",
             "title": "Dominika ya 28 ya Mwaka",
             "verse": {
-              "sw": "Utushibishe kwa fadhili zako ili tufurahi.",
-              "ref_sw": "Zaburi 90:14",
-              "en": "We are filled in the morning with thy mercy: and we have rejoiced, and are delighted all our days.",
-              "ref_en": "Psalm 90:14"
+              "sw": "Enenda, ukauze ulivyo navyo vyote, uwape maskini, nawe utakuwa na hazina mbinguni; kisha njoo unifuate.",
+              "ref_sw": "Marko 10:21",
+              "en": "Go, sell whatsoever thou hast, and give to the poor, and thou shalt have treasure in heaven; and come, follow me.",
+              "ref_en": "Mark 10:21"
             }
           },
           "C": {
@@ -24136,10 +24136,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2465/jumapili-oktoba-09-2022",
             "title": "Dominika ya 28 ya Mwaka",
             "verse": {
-              "sw": "Bwana ameufunua wokovu wake machoni pa mataifa.",
-              "ref_sw": "Zaburi 98:2",
-              "en": "The Lord hath made known his salvation: he hath revealed his justice in the sight of the Gentiles.",
-              "ref_en": "Psalm 98:2"
+              "sw": "Inuka, enenda zako, imani yako imekuokoa.",
+              "ref_sw": "Luka 17:19",
+              "en": "Arise, go thy way; for thy faith hath made thee whole.",
+              "ref_en": "Luke 17:19"
             }
           }
         }
@@ -24167,10 +24167,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2848/jumatatu-oktoba-23-2023",
             "title": "Jumatatu ya 29 ya Mwaka",
             "verse": {
-              "sw": "Atukuzwe Bwana, Mungu wa Israeli.",
-              "ref_sw": "Zaburi 41:13",
-              "en": "Blessed be the Lord the God of Israel from eternity to eternity.",
-              "ref_en": "Psalm 41:13"
+              "sw": "Angalieni, jilindeni na choyo, maana uzima wa mtu haumo katika wingi wa vitu vyake alivyo navyo.",
+              "ref_sw": "Luka 12:15",
+              "en": "Take heed and beware of all covetousness; for a man's life doth not consist in the abundance of things which he possesseth.",
+              "ref_en": "Luke 12:15"
             }
           },
           "II": {
@@ -24199,10 +24199,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2473/jumatatu-oktoba-17-2022",
             "title": "Jumatatu ya 29 ya Mwaka",
             "verse": {
-              "sw": "Ndiye aliyetuumba, na sisi tu watu wake.",
-              "ref_sw": "Zaburi 100:3",
-              "en": "We are his people and the sheep of his pasture.",
-              "ref_en": "Psalm 100:3"
+              "sw": "Mmeokolewa kwa neema, kwa njia ya imani; ambayo hiyo haikutokana na nafsi zenu, ni kipawa cha Mungu.",
+              "ref_sw": "Waefeso 2:8",
+              "en": "By grace you are saved through faith, and that not of yourselves, for it is the gift of God.",
+              "ref_en": "Ephesians 2:8"
             }
           }
         },
@@ -24233,10 +24233,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2849/jumanne-oktoba-24-2023",
             "title": "Jumanne ya 29 ya Mwaka",
             "verse": {
-              "sw": "Tazama nimekuja, Ee Bwana. Kuyafanya mapenzi yako.",
-              "ref_sw": "Zaburi 40:7",
-              "en": "Then said I, Behold I come.",
-              "ref_en": "Psalm 40:7"
+              "sw": "Heri watumwa wale, ambao bwana wao ajapo atawakuta wanakesha.",
+              "ref_sw": "Luka 12:37",
+              "en": "Blessed are those servants, whom the Lord when he cometh, shall find watching.",
+              "ref_en": "Luke 12:37"
             }
           },
           "II": {
@@ -24265,10 +24265,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2474/jumanne-oktoba-18-2022",
             "title": "Jumanne ya 29 ya Mwaka",
             "verse": {
-              "sw": "Bwana anawaambia watu wake amani.",
-              "ref_sw": "Zaburi 85:8",
-              "en": "He will speak peace unto his people.",
-              "ref_en": "Psalm 85:8"
+              "sw": "Ninyi si wageni wala wapitaji, bali ninyi ni wenyeji pamoja na watakatifu.",
+              "ref_sw": "Waefeso 2:19",
+              "en": "You are no more strangers and foreigners; but you are fellow citizens with the saints.",
+              "ref_en": "Ephesians 2:19"
             }
           }
         },
@@ -24299,10 +24299,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2850/jumatano-oktoba-25-2023",
             "title": "Jumatano ya 29 ya Mwaka",
             "verse": {
-              "sw": "Msaada wetu u katika jina la Bwana.",
-              "ref_sw": "Zaburi 124:8",
-              "en": "Our help is in the name of the Lord, who made heaven and earth.",
-              "ref_en": "Psalm 124:8"
+              "sw": "Nanyi jiwekeni tayari, kwa kuwa saa msiyodhani ndipo ajapo Mwana wa Adamu.",
+              "ref_sw": "Luka 12:40",
+              "en": "Be you then also ready: for at what hour you think not, the Son of man will come.",
+              "ref_en": "Luke 12:40"
             }
           },
           "II": {
@@ -24331,10 +24331,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2475/jumatano-oktoba-19-2022",
             "title": "Jumatano ya 29 ya Mwaka",
             "verse": {
-              "sw": "Kwa furaha mtateka maji katika visima vya wokovu.",
-              "ref_sw": "Isaya 12:3",
-              "en": "You shall draw waters with joy out of the saviour’s fountains.",
-              "ref_en": "Isaiah 12:3"
+              "sw": "Kila aliyepewa vingi, kwake huyo vitatakwa vingi.",
+              "ref_sw": "Luka 12:48",
+              "en": "Unto whomsoever much is given, of him much shall be required.",
+              "ref_en": "Luke 12:48"
             }
           }
         },
@@ -24365,10 +24365,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2851/alhamisi-oktoba-26-2023",
             "title": "Alhamisi ya 29 ya Mwaka",
             "verse": {
-              "sw": "Heri aliyemfanya Bwana kuwa tumaini lake.",
-              "ref_sw": "Zaburi 40:4",
-              "en": "Blessed is the man whose trust is in the name of the Lord.",
-              "ref_en": "Psalm 40:4"
+              "sw": "Mshahara wa dhambi ni mauti; bali karama ya Mungu ni uzima wa milele katika Kristo Yesu Bwana wetu.",
+              "ref_sw": "Warumi 6:23",
+              "en": "The wages of sin is death. But the grace of God, life everlasting, in Christ Jesus our Lord.",
+              "ref_en": "Romans 6:23"
             }
           },
           "II": {
@@ -24397,10 +24397,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2476/alhamisi-oktoba-20-2022",
             "title": "Alhamisi ya 29 na Mwaka",
             "verse": {
-              "sw": "Nchi imejaa fadhili za Bwana.",
-              "ref_sw": "Zaburi 33:5",
-              "en": "The earth is full of the mercy of the Lord.",
-              "ref_en": "Psalm 33:5"
+              "sw": "Atukuzwe yeye awezaye kufanya mambo ya ajabu mno kuliko yote tuyaombayo au tuyawazayo, kwa kadiri ya nguvu itendayo kazi ndani yetu.",
+              "ref_sw": "Waefeso 3:20-21",
+              "en": "To him who is able to do all things more abundantly than we desire or understand, according to the power that worketh in us; To him be glory.",
+              "ref_en": "Ephesians 3:20-21"
             }
           }
         },
@@ -24431,10 +24431,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2852/ijumaa-oktoba-27-2023",
             "title": "Ijumaa ya 29 ya Mwaka",
             "verse": {
-              "sw": "Unifundishe akili na maarifa, Ee Bwana.",
-              "ref_sw": "Zaburi 119:66",
-              "en": "Teach me goodness and discipline and knowledge.",
-              "ref_en": "Psalm 119:66"
+              "sw": "Mungu alikuwa ndani ya Kristo, akiupatanisha ulimwengu na nafsi yake.",
+              "ref_sw": "2 Wakorintho 5:19",
+              "en": "God indeed was in Christ, reconciling the world to himself.",
+              "ref_en": "2 Corinthians 5:19"
             }
           },
           "II": {
@@ -24463,10 +24463,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2477/ijumaa-oktoba-21-2022",
             "title": "Ijumaa ya 29 ya Mwaka",
             "verse": {
-              "sw": "Hiki ndicho kizazi cha wakutafutao, Ee Bwana.",
-              "ref_sw": "Zaburi 24:6",
-              "en": "This is the generation of them that seek him, of them that seek the face of the God of Jacob.",
-              "ref_en": "Psalm 24:6"
+              "sw": "Bwana mmoja, imani moja, ubatizo mmoja. Mungu mmoja, naye ni Baba wa wote.",
+              "ref_sw": "Waefeso 4:5-6",
+              "en": "One Lord, one faith, one baptism. One God and Father of all.",
+              "ref_en": "Ephesians 4:5-6"
             }
           }
         },
@@ -24492,10 +24492,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3584/jumamosi-oktoba-25-2025",
             "title": "Jumamosi ya 29 ya Mwaka",
             "verse": {
-              "sw": "Ndicho kizazi cha wakutafutao uso wako, Ee Bwana.",
-              "ref_sw": "Zaburi 24:6",
-              "en": "This is the generation of them that seek him, of them that seek the face of the God of Jacob.",
-              "ref_en": "Psalm 24:6"
+              "sw": "Nia ya mwili ni mauti; bali nia ya roho ni uzima na amani.",
+              "ref_sw": "Warumi 8:6",
+              "en": "The wisdom of the flesh is death; but the wisdom of the spirit is life and peace.",
+              "ref_en": "Romans 8:6"
             }
           },
           "II": {
@@ -24524,10 +24524,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2478/jumamosi-oktoba-22-2022",
             "title": "Jumamosi ya 29 ya Mwaka",
             "verse": {
-              "sw": "Nalifurahi waliponiambia, na twende nyumbani kwa Bwana.",
-              "ref_sw": "Zaburi 122:1",
-              "en": "I rejoiced at the things that were said to me: We shall go into the house of the Lord.",
-              "ref_en": "Psalm 122:1"
+              "sw": "Kila mmoja wetu alipewa neema kwa kadiri ya kipimo cha kipawa chake Kristo.",
+              "ref_sw": "Waefeso 4:7",
+              "en": "To every one of us is given grace, according to the measure of the giving of Christ.",
+              "ref_en": "Ephesians 4:7"
             }
           }
         },
@@ -24563,10 +24563,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2847/jumapili-oktoba-22-2023",
             "title": "Dominika ya 29 ya Mwaka",
             "verse": {
-              "sw": "Mpeni Bwana utukufu na nguvu.",
-              "ref_sw": "Zaburi 96:7",
-              "en": "Bring ye to the Lord glory and honour.",
-              "ref_en": "Psalm 96:7"
+              "sw": "Mlipeni Kaisari yaliyo ya Kaisari, na Mungu yaliyo ya Mungu.",
+              "ref_sw": "Mathayo 22:21",
+              "en": "Render therefore to Caesar the things that are Caesar's; and to God, the things that are God's.",
+              "ref_en": "Matthew 22:21"
             }
           },
           "B": {
@@ -24600,10 +24600,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3213/jumapili-oktoba-20-2024",
             "title": "Dominika ya 29 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, fadhili zako zikae nasi, kama vile tulivyokungoja Wewe.",
-              "ref_sw": "Zaburi 33:22",
-              "en": "Let thy mercy, O Lord, be upon us, as we have hoped in thee.",
-              "ref_en": "Psalm 33:22"
+              "sw": "Mwana wa Adamu naye hakuja kutumikiwa, bali kutumika, na kutoa nafsi yake iwe fidia ya wengi.",
+              "ref_sw": "Marko 10:45",
+              "en": "The Son of man also is not come to be ministered unto, but to minister, and to give his life a redemption for many.",
+              "ref_en": "Mark 10:45"
             }
           },
           "C": {
@@ -24637,7 +24637,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2472/jumapili-oktoba-16-2022",
             "title": "Dominika ya 29 ya Mwaka",
             "verse": {
-              "sw": "Msaada wangu u katika Bwana, Aliyezifanya mbingu na nchi.",
+              "sw": "Msaada wangu u katika Bwana, aliyezifanya mbingu na nchi.",
               "ref_sw": "Zaburi 121:2",
               "en": "My help is from the Lord, who made heaven and earth.",
               "ref_en": "Psalm 121:2"
@@ -24673,10 +24673,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2855/jumatatu-oktoba-30-2023",
             "title": "Jumatatu ya 30 ya Mwaka",
             "verse": {
-              "sw": "Mungu kwetu sisi ni Mungu wa kuokoa.",
-              "ref_sw": "Zaburi 68:20",
-              "en": "Our God is the God of salvation.",
-              "ref_en": "Psalm 68:20"
+              "sw": "Roho mwenyewe hushuhudia pamoja na roho zetu, ya kuwa sisi tu watoto wa Mungu.",
+              "ref_sw": "Warumi 8:16",
+              "en": "The Spirit himself giveth testimony to our spirit, that we are the sons of God.",
+              "ref_en": "Romans 8:16"
             }
           },
           "II": {
@@ -24705,10 +24705,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2480/jumatatu-oktoba-24-2022",
             "title": "Jumatatu ya 30 ya Mwaka",
             "verse": {
-              "sw": "Mfuateni Mungu, kama watoto wanaopendwa.",
-              "ref_sw": "Waefeso 5:1",
-              "en": "Be ye therefore followers of God, as most dear children.",
-              "ref_en": "Ephesians 5:1"
+              "sw": "Iweni wafadhili ninyi kwa ninyi, wenye huruma mkasameheane kama na Mungu katika Kristo alivyowasamehe ninyi.",
+              "ref_sw": "Waefeso 4:32",
+              "en": "Be ye kind one to another; merciful, forgiving one another, even as God hath forgiven you in Christ.",
+              "ref_en": "Ephesians 4:32"
             }
           }
         },
@@ -24739,10 +24739,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2856/jumanne-oktoba-31-2023",
             "title": "Jumanne ya 30 ya Mwaka",
             "verse": {
-              "sw": "Bwana alitutendea mambo makuu.",
-              "ref_sw": "Zaburi 126:3",
-              "en": "The Lord hath done great things for us: we are become joyful.",
-              "ref_en": "Psalm 126:3"
+              "sw": "Nayahesabu mateso ya wakati huu wa sasa kuwa si kitu kama utukufu ule utakaofunuliwa kwetu.",
+              "ref_sw": "Warumi 8:18",
+              "en": "I reckon that the sufferings of this time are not worthy to be compared with the glory to come, that shall be revealed in us.",
+              "ref_en": "Romans 8:18"
             }
           },
           "II": {
@@ -24771,10 +24771,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2481/jumanne-oktoba-25-2022",
             "title": "Jumanne ya 30 ya Mwaka",
             "verse": {
-              "sw": "Heri kila mtu amchaye Bwana.",
-              "ref_sw": "Zaburi 128:1",
-              "en": "Blessed are all they that fear the Lord: that walk in his ways.",
-              "ref_en": "Psalm 128:1"
+              "sw": "Enyi waume, wapendeni wake zenu, kama Kristo naye alivyolipenda Kanisa, akajitoa kwa ajili yake.",
+              "ref_sw": "Waefeso 5:25",
+              "en": "Husbands, love your wives, as Christ also loved the church, and delivered himself up for it.",
+              "ref_en": "Ephesians 5:25"
             }
           }
         },
@@ -24800,10 +24800,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3588/jumatano-oktoba-29-2025",
             "title": "Jumatano ya 30 ya Mwaka",
             "verse": {
-              "sw": "Nimezitumainia fadhili zako, Ee Bwana.",
-              "ref_sw": "Zaburi 13:5",
-              "en": "But I have trusted in thy mercy.",
-              "ref_en": "Psalm 13:5"
+              "sw": "Katika mambo yote Mungu hufanya kazi pamoja na wale wampendao katika kuwapatia mema.",
+              "ref_sw": "Warumi 8:28",
+              "en": "To them that love God, all things work together unto good.",
+              "ref_en": "Romans 8:28"
             }
           },
           "II": {
@@ -24832,10 +24832,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2482/jumatano-oktoba-26-2022",
             "title": "Jumatano ya 30 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, kazi zako zote zitakushukuru.",
-              "ref_sw": "Zaburi 145:10",
-              "en": "Let all thy works, O Lord, praise thee: and let thy saints bless thee.",
-              "ref_en": "Psalm 145:10"
+              "sw": "Kila neno jema alitendalo mtu atapewa lilo hilo na Bwana.",
+              "ref_sw": "Waefeso 6:8",
+              "en": "Whatsoever good thing any man shall do, the same shall he receive from the Lord.",
+              "ref_en": "Ephesians 6:8"
             }
           }
         },
@@ -24861,10 +24861,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3589/alhamisi-oktoba-30-2025",
             "title": "Alhamisi ya 30 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, uniokoe sawasawa na fadhili zako.",
-              "ref_sw": "Zaburi 109:26",
-              "en": "Help me, O Lord my God; save me according to thy mercy.",
-              "ref_en": "Psalm 109:26"
+              "sw": "Mungu akiwapo upande wetu, ni nani aliye juu yetu?",
+              "ref_sw": "Warumi 8:31",
+              "en": "If God be for us, who is against us?",
+              "ref_en": "Romans 8:31"
             }
           },
           "II": {
@@ -24893,10 +24893,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2483/alhamisi-oktoba-27-2022",
             "title": "Alhamisi ya 30 ya Mwaka",
             "verse": {
-              "sw": "Ahimidiwe Bwana, mwamba wangu.",
-              "ref_sw": "Zaburi 144:1",
-              "en": "Blessed be the Lord my God, who teacheth my hands to fight.",
-              "ref_en": "Psalm 144:1"
+              "sw": "Vaeni silaha zote za Mungu, mpate kuweza kuzipinga hila za Shetani.",
+              "ref_sw": "Waefeso 6:11",
+              "en": "Put you on the armour of God, that you may be able to stand against the deceits of the devil.",
+              "ref_en": "Ephesians 6:11"
             }
           }
         },
@@ -24927,10 +24927,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2859/ijumaa-novemba-03-2023",
             "title": "Ijumaa ya 30 ya Mwaka",
             "verse": {
-              "sw": "Msifu Bwana, Ee Yerusalemu.",
-              "ref_sw": "Zaburi 147:12",
-              "en": "Praise the Lord, O Jerusalem: praise thy God, O Sion.",
-              "ref_en": "Psalm 147:12"
+              "sw": "Unifahamishe nami nitaishika sheria yako, nitaitii kwa moyo wangu wote.",
+              "ref_sw": "Zaburi 119:34",
+              "en": "Give me understanding, and I will search thy law; and I will keep it with my whole heart.",
+              "ref_en": "Psalm 119:34"
             }
           },
           "II": {
@@ -24954,10 +24954,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/1749/ijumaa-oktoba-30-2020",
             "title": "Ijumaa ya 30 ya Mwaka",
             "verse": {
-              "sw": "Matendo ya Bwana ni makuu.",
-              "ref_sw": "Zaburi 111:2",
-              "en": "Great are the works of the Lord: sought out according to all his wills.",
-              "ref_en": "Psalm 111:2"
+              "sw": "Yeye aliyeanza kazi njema mioyoni mwenu ataimaliza hata siku ya Kristo Yesu.",
+              "ref_sw": "Wafilipi 1:6",
+              "en": "He, who hath begun a good work in you, will perfect it unto the day of Christ Jesus.",
+              "ref_en": "Philippians 1:6"
             }
           }
         },
@@ -24988,10 +24988,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2860/jumamosi-novemba-04-2023",
             "title": "Jumamosi ya 30 ya Mwaka",
             "verse": {
-              "sw": "Bwana hatawatupa watu wake.",
-              "ref_sw": "Zaburi 94:14",
-              "en": "For the Lord will not cast off his people: neither will he forsake his own inheritance.",
-              "ref_en": "Psalm 94:14"
+              "sw": "Kila ajikwezaye atadhiliwa, naye ajidhiliye atakwezwa.",
+              "ref_sw": "Luka 14:11",
+              "en": "Every one that exalteth himself, shall be humbled; and he that humbleth himself, shall be exalted.",
+              "ref_en": "Luke 14:11"
             }
           },
           "II": {
@@ -25020,10 +25020,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2484/jumamosi-oktoba-29-2022",
             "title": "Jumamosi ya 30 ya Mwaka",
             "verse": {
-              "sw": "Nafsi yangu inamwonea kiu Mungu.",
-              "ref_sw": "Zaburi 42:2",
-              "en": "My soul hath thirsted after the strong living God; when shall I come and appear before the face of God?",
-              "ref_en": "Psalm 42:2"
+              "sw": "Kwangu mimi kuishi ni Kristo, na kufa ni faida.",
+              "ref_sw": "Wafilipi 1:21",
+              "en": "To me, to live is Christ; and to die is gain.",
+              "ref_en": "Philippians 1:21"
             }
           }
         },
@@ -25059,10 +25059,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2854/jumapili-oktoba-29-2023",
             "title": "Dominika ya 30 ya Mwaka",
             "verse": {
-              "sw": "Wewe, Bwana, nguvu yangu, nakupenda sana.",
-              "ref_sw": "Zaburi 18:1",
-              "en": "I will love thee, O Lord, my strength.",
-              "ref_en": "Psalm 18:1"
+              "sw": "Mpende jirani yako kama nafsi yako.",
+              "ref_sw": "Mathayo 22:39",
+              "en": "Thou shalt love thy neighbor as thyself.",
+              "ref_en": "Matthew 22:39"
             }
           },
           "B": {
@@ -25096,10 +25096,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3220/jumapili-oktoba-27-2024",
             "title": "Dominika ya 30 ya Mwaka",
             "verse": {
-              "sw": "Bwana alitutendea mambo makuu, tulikuwa tukifurahi.",
-              "ref_sw": "Zaburi 126:3",
-              "en": "The Lord hath done great things for us: we are become joyful.",
-              "ref_en": "Psalm 126:3"
+              "sw": "Wapandao kwa machozi, watavuna kwa kelele za furaha.",
+              "ref_sw": "Zaburi 126:5",
+              "en": "They that sow in tears shall reap in joy.",
+              "ref_en": "Psalm 126:5"
             }
           },
           "C": {
@@ -25133,10 +25133,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2479/jumapili-oktoba-23-2022",
             "title": "Dominika ya 30 ya Mwaka",
             "verse": {
-              "sw": "Maskini huyu aliita Bwana akasikia.",
-              "ref_sw": "Zaburi 34:6",
-              "en": "This poor man cried, and the Lord heard him: and saved him out of all his troubles.",
-              "ref_en": "Psalm 34:6"
+              "sw": "Sala yake mnyenyekevu hupenya mawingu.",
+              "ref_sw": "Yoshua bin Sira 35:17",
+              "en": "The prayer of him that humbleth himself, shall pierce the clouds.",
+              "ref_en": "Sirach 35:17"
             }
           }
         }
@@ -25169,10 +25169,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2862/jumatatu-novemba-06-2023",
             "title": "Jumatatu ya 31 ya Mwaka",
             "verse": {
-              "sw": "Kwa wingi wa fadhili zako unijibu, Ee Bwana.",
-              "ref_sw": "Zaburi 69:13",
-              "en": "In the multitude of thy mercy hear me, in the truth of thy salvation.",
-              "ref_en": "Psalm 69:13"
+              "sw": "Ufanyapo karamu waite maskini, vilema, viwete, vipofu, nawe utakuwa heri.",
+              "ref_sw": "Luka 14:13-14",
+              "en": "When thou makest a feast, call the poor, the maimed, the lame, and the blind; and thou shalt be blessed.",
+              "ref_en": "Luke 14:13-14"
             }
           },
           "II": {
@@ -25201,10 +25201,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2486/jumatatu-oktoba-31-2022",
             "title": "Jumatatu ya 31 ya Mwaka",
             "verse": {
-              "sw": "Moyo wangu uwe na amani kwako, Ee Bwana.",
-              "ref_sw": "Zaburi 131:2",
-              "en": "Let Israel hope in the Lord, from henceforth now and for ever.",
-              "ref_en": "Psalm 131:3"
+              "sw": "Msitende neno lo lote kwa kushindana wala kwa majivuno; bali kwa unyenyekevu, kila mtu na amhesabu mwenziwe kuwa bora kuliko nafsi yake.",
+              "ref_sw": "Wafilipi 2:3",
+              "en": "Let nothing be done through contention, neither by vain glory: but in humility, let each esteem others better than themselves.",
+              "ref_en": "Philippians 2:3"
             }
           }
         },
@@ -25235,10 +25235,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2863/jumanne-novemba-07-2023",
             "title": "Jumanne ya 31 ya Mwaka",
             "verse": {
-              "sw": "Moyo wangu uwe na Amani kwako, Ee Bwana.",
-              "ref_sw": "Zaburi 131:2",
-              "en": "Let Israel hope in the Lord, from henceforth now and for ever.",
-              "ref_en": "Psalm 131:3"
+              "sw": "Sisi tulio wengi tu mwili mmoja katika Kristo, na viungo, kila mmoja kwa mwenzake.",
+              "ref_sw": "Warumi 12:5",
+              "en": "We being many, are one body in Christ, and every one members one of another.",
+              "ref_en": "Romans 12:5"
             }
           },
           "II": {
@@ -25267,10 +25267,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3229/jumanne-novemba-05-2024",
             "title": "Jumanne ya 31 ya Mwaka",
             "verse": {
-              "sw": "Kwako zinatoka sifa zangu, Ee Bwana.",
-              "ref_sw": "Zaburi 22:25",
-              "en": "With thee is my praise in a great church.",
-              "ref_en": "Psalm 22:25"
+              "sw": "Iweni na nia iyo hiyo ndani yenu ambayo ilikuwamo pia ndani ya Kristo Yesu.",
+              "ref_sw": "Wafilipi 2:5",
+              "en": "Let this mind be in you, which was also in Christ Jesus.",
+              "ref_en": "Philippians 2:5"
             }
           }
         },
@@ -25301,10 +25301,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2864/jumatano-novemba-08-2023",
             "title": "Jumatano ya 31 ya Mwaka",
             "verse": {
-              "sw": "Heri atendaye fadhili na kukopesha.",
-              "ref_sw": "Zaburi 112:5",
-              "en": "Acceptable is the man that showeth mercy and lendeth: he shall order his words with judgment.",
-              "ref_en": "Psalm 112:5"
+              "sw": "Pendo halimfanyii jirani neno baya; basi pendo ndilo utimilifu wa sheria.",
+              "ref_sw": "Warumi 13:10",
+              "en": "The love of our neighbour worketh no evil. Love therefore is the fulfilling of the law.",
+              "ref_en": "Romans 13:10"
             }
           },
           "II": {
@@ -25333,10 +25333,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3230/jumatano-novemba-06-2024",
             "title": "Jumatano ya 31 ya Mwaka",
             "verse": {
-              "sw": "Bwana ni nuru yangu na wokovu wangu.",
-              "ref_sw": "Zaburi 27:1",
-              "en": "The Lord is my light and my salvation, whom shall I fear?",
-              "ref_en": "Psalm 27:1"
+              "sw": "Mtu yeyote asiyeuchukua msalaba wake na kuja nyuma yangu, hawezi kuwa mwanafunzi wangu.",
+              "ref_sw": "Luka 14:27",
+              "en": "Whosoever doth not carry his cross and come after me, cannot be my disciple.",
+              "ref_en": "Luke 14:27"
             }
           }
         },
@@ -25362,10 +25362,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3596/alhamisi-novemba-06-2025",
             "title": "Alhamisi ya 31 ya Mwaka",
             "verse": {
-              "sw": "Naamini ya kuwa nitamuona wema wa Bwana.",
-              "ref_sw": "Zaburi 27:13",
-              "en": "I believe to see the good things of the Lord in the land of the living.",
-              "ref_en": "Psalm 27:13"
+              "sw": "Basi kama tukiishi au kama tukifa, tu mali ya Bwana.",
+              "ref_sw": "Warumi 14:8",
+              "en": "Therefore, whether we live, or whether we die, we are the Lord's.",
+              "ref_en": "Romans 14:8"
             }
           },
           "II": {
@@ -25394,10 +25394,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2490/alhamisi-novemba-03-2022",
             "title": "Alhamisi ya 31 ya Mwaka",
             "verse": {
-              "sw": "Ufurahi moyo wao wamtafutao Bwana.",
-              "ref_sw": "Zaburi 105:3",
-              "en": "Let the heart of them rejoice that seek the Lord.",
-              "ref_en": "Psalm 105:3"
+              "sw": "Kuna furaha mbele ya malaika wa Mungu kwa ajili ya mwenye dhambi mmoja atubuye.",
+              "ref_sw": "Luka 15:10",
+              "en": "There shall be joy before the angels of God upon one sinner doing penance.",
+              "ref_en": "Luke 15:10"
             }
           }
         },
@@ -25423,10 +25423,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2866/ijumaa-novemba-10-2023",
             "title": "Ijumaa ya 31 ya Mwaka",
             "verse": {
-              "sw": "Bwana ameufunua wokovu wake.",
-              "ref_sw": "Zaburi 98:2",
-              "en": "The Lord hath made known his salvation: he hath revealed his justice in the sight of the Gentiles.",
-              "ref_en": "Psalm 98:2"
+              "sw": "Miisho yote ya dunia imeuona wokovu wa Mungu wetu.",
+              "ref_sw": "Zaburi 98:3",
+              "en": "All the ends of the earth have seen the salvation of our God.",
+              "ref_en": "Psalm 98:3"
             }
           },
           "II": {
@@ -25455,10 +25455,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2491/ijumaa-novemba-04-2022",
             "title": "Ijumaa ya 31 ya Mwaka",
             "verse": {
-              "sw": "Nalifurahi waliponiambia, na twende nyumbani kwa Bwana.",
-              "ref_sw": "Zaburi 122:1",
-              "en": "I rejoiced at the things that were said to me: We shall go into the house of the Lord.",
-              "ref_en": "Psalm 122:1"
+              "sw": "Simameni imara katika Bwana, wapenzi wangu.",
+              "ref_sw": "Wafilipi 4:1",
+              "en": "Stand fast in the Lord, my dearly beloved.",
+              "ref_en": "Philippians 4:1"
             }
           }
         },
@@ -25489,10 +25489,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2867/jumamosi-novemba-11-2023",
             "title": "Jumamosi ya 31 ya Mwaka",
             "verse": {
-              "sw": "Nitalihimidi jina lako milele, Ee Bwana.",
-              "ref_sw": "Zaburi 145:1",
-              "en": "I will extol thee, O God my king: and I will bless thy name for ever; yea, for ever and ever.",
-              "ref_en": "Psalm 145:1"
+              "sw": "Aliye mwaminifu katika lililo dogo sana, huwa mwaminifu katika lililo kubwa pia.",
+              "ref_sw": "Luka 16:10",
+              "en": "He that is faithful in that which is least, is faithful also in that which is greater.",
+              "ref_en": "Luke 16:10"
             }
           },
           "II": {
@@ -25521,10 +25521,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2492/jumamosi-novemba-05-2022",
             "title": "Jumamosi ya 31 ya Mwaka",
             "verse": {
-              "sw": "Heri mtu yule amchaye Bwana.",
-              "ref_sw": "Zaburi 112:1",
-              "en": "Blessed is the man that feareth the Lord: he shall delight exceedingly in his commandments.",
-              "ref_en": "Psalm 112:1"
+              "sw": "Nayaweza mambo yote katika yeye anitiaye nguvu.",
+              "ref_sw": "Wafilipi 4:13",
+              "en": "I can do all these things in him who strengtheneth me.",
+              "ref_en": "Philippians 4:13"
             }
           }
         },
@@ -25560,10 +25560,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2861/jumapili-novemba-05-2023",
             "title": "Dominika ya 31 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, uilinde nafsi yangu katika amani yako.",
-              "ref_sw": "Zaburi 131:2",
-              "en": "Let Israel hope in the Lord, from henceforth now and for ever.",
-              "ref_en": "Psalm 131:3"
+              "sw": "Aliye mkubwa wenu atakuwa mtumishi wenu.",
+              "ref_sw": "Mathayo 23:11",
+              "en": "He that is the greatest among you shall be your servant.",
+              "ref_en": "Matthew 23:11"
             }
           },
           "B": {
@@ -25597,10 +25597,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3227/jumapili-novemba-03-2024",
             "title": "Dominika ya 31 ya Mwaka",
             "verse": {
-              "sw": "Wewe, Bwana, nguvu zangu, nakupenda sana.",
-              "ref_sw": "Zaburi 18:1",
-              "en": "I will love thee, O Lord, my strength.",
-              "ref_en": "Psalm 18:1"
+              "sw": "Mpende Bwana Mungu wako kwa moyo wako wote, na kwa roho yako yote, na kwa akili zako zote, na kwa nguvu zako zote.",
+              "ref_sw": "Marko 12:30",
+              "en": "Thou shalt love the Lord thy God, with thy whole heart, and with thy whole soul, and with thy whole mind, and with thy whole strength.",
+              "ref_en": "Mark 12:30"
             }
           },
           "C": {
@@ -25634,10 +25634,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2485/jumapili-oktoba-30-2022",
             "title": "Dominika ya 31 ya Mwaka",
             "verse": {
-              "sw": "Ee Mungu Mfalme wangu, Nitalitukuza jina lako milele.",
-              "ref_sw": "Zaburi 145:1",
-              "en": "I will extol thee, O God my king: and I will bless thy name for ever; yea, for ever and ever.",
-              "ref_en": "Psalm 145:1"
+              "sw": "Wewe wavipenda vitu vyote vilivyopo, wala huchukii kitu chochote ulichokiumba.",
+              "ref_sw": "Hekima 11:24",
+              "en": "Thou lovest all things that are, and hatest none of the things which thou hast made.",
+              "ref_en": "Wisdom 11:24"
             }
           }
         }
@@ -25670,10 +25670,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2869/jumatatu-novemba-13-2023",
             "title": "Jumatatu ya 32 ya Mwaka",
             "verse": {
-              "sw": "Uniongoze katika njia ya milele, Ee Bwana.",
-              "ref_sw": "Zaburi 139:24",
-              "en": "Lead me in the eternal way.",
-              "ref_en": "Psalm 139:24"
+              "sw": "Kama ndugu yako akikosa, mwonye; akitubu msamehe.",
+              "ref_sw": "Luka 17:3",
+              "en": "If thy brother sin against thee, reprove him: and if he do penance, forgive him.",
+              "ref_en": "Luke 17:3"
             }
           },
           "II": {
@@ -25702,10 +25702,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2494/jumatatu-novemba-07-2022",
             "title": "Jumatatu ya 32 ya Mwaka",
             "verse": {
-              "sw": "Hiki ndicho kizazi cha wakutafutao, Ee Bwana.",
-              "ref_sw": "Zaburi 24:6",
-              "en": "This is the generation of them that seek him, of them that seek the face of the God of Jacob.",
-              "ref_en": "Psalm 24:6"
+              "sw": "Kama mngekuwa na imani kiasi cha chembe ya haradali, mngeuambia mkuyu huu, Ng'oka, ukapandwe baharini, nao ungewatii.",
+              "ref_sw": "Luka 17:6",
+              "en": "If you had faith like to a grain of mustard seed, you might say to this mulberry tree, Be thou rooted up, and be thou transplanted into the sea: and it would obey you.",
+              "ref_en": "Luke 17:6"
             }
           }
         },
@@ -25736,10 +25736,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2870/jumanne-novemba-14-2023",
             "title": "Jumanne ya 32 ya Mwaka",
             "verse": {
-              "sw": "Nitamhimidi Bwana kila wakati.",
-              "ref_sw": "Zaburi 34:1",
-              "en": "I will bless the Lord at all times, his praise shall be always in my mouth.",
-              "ref_en": "Psalm 34:1"
+              "sw": "Roho zao wenye haki wamo mkononi mwa Mungu, wala maumivu hayatawagusa.",
+              "ref_sw": "Hekima 3:1",
+              "en": "The souls of the just are in the hand of God, and the torment of death shall not touch them.",
+              "ref_en": "Wisdom 3:1"
             }
           },
           "II": {
@@ -25763,10 +25763,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2495/jumanne-novemba-08-2022",
             "title": "Jumanne ya 32 ya Mwaka",
             "verse": {
-              "sw": "Wokovu wa wenye haki una Bwana.",
-              "ref_sw": "Zaburi 37:39",
-              "en": "The salvation of the just is from the Lord.",
-              "ref_en": "Psalm 37:39"
+              "sw": "Umtumaini Bwana ukatende mema.",
+              "ref_sw": "Zaburi 37:3",
+              "en": "Trust in the Lord, and do good.",
+              "ref_en": "Psalm 37:3"
             }
           }
         },
@@ -25797,10 +25797,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2871/jumatano-novemba-15-2023",
             "title": "Jumatano ya 32 ya Mwaka",
             "verse": {
-              "sw": "Ee Mungu, usimame, uihukumu nchi.",
-              "ref_sw": "Zaburi 82:8",
-              "en": "Arise, O God, judge thou the earth: for thou shalt inherit among all the nations.",
-              "ref_en": "Psalm 82:8"
+              "sw": "Inuka, enenda zako, imani yako imekuokoa.",
+              "ref_sw": "Luka 17:19",
+              "en": "Arise, go thy way; for thy faith hath made thee whole.",
+              "ref_en": "Luke 17:19"
             }
           },
           "II": {
@@ -25829,10 +25829,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/1031/jumatano-novemba-14-2018",
             "title": "Jumatano ya 32 ya Mwaka",
             "verse": {
-              "sw": "Bwana ndiye mchungaji wangu.",
-              "ref_sw": "Zaburi 23:1",
-              "en": "The Lord ruleth me: and I shall want nothing.",
-              "ref_en": "Psalm 23:1"
+              "sw": "Tukihesabiwa haki kwa neema yake, tupate kufanywa warithi wa uzima wa milele, kama lilivyo tumaini letu.",
+              "ref_sw": "Tito 3:7",
+              "en": "Being justified by his grace, we may be heirs, according to hope of life everlasting.",
+              "ref_en": "Titus 3:7"
             }
           }
         },
@@ -25863,10 +25863,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2872/alhamisi-novemba-16-2023",
             "title": "Alhamisi ya 32 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana, neno lako lasimama hata milele.",
-              "ref_sw": "Zaburi 119:89",
-              "en": "For ever, O Lord, thy word standeth firm in heaven.",
-              "ref_en": "Psalm 119:89"
+              "sw": "Tazama, ufalme wa Mungu umo ndani yenu.",
+              "ref_sw": "Luka 17:21",
+              "en": "Lo, the kingdom of God is within you.",
+              "ref_en": "Luke 17:21"
             }
           },
           "II": {
@@ -25895,10 +25895,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2497/alhamisi-novemba-10-2022",
             "title": "Alhamisi ya 32 ya Mwaka",
             "verse": {
-              "sw": "Heri ambaye Mungu wa Yakobo ni msaada wake.",
-              "ref_sw": "Zaburi 146:5",
-              "en": "Blessed is he who hath the God of Jacob for his helper, whose hope is in the Lord his God.",
-              "ref_en": "Psalm 146:5"
+              "sw": "Bwana huwainua walioinama, Bwana huwapenda wenye haki.",
+              "ref_sw": "Zaburi 146:8",
+              "en": "The Lord lifteth up them that are cast down: the Lord loveth the just.",
+              "ref_en": "Psalm 146:8"
             }
           }
         },
@@ -25929,7 +25929,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2873/ijumaa-novemba-17-2023",
             "title": "Ijumaa ya 32 ya Mwaka",
             "verse": {
-              "sw": "Mbingu zauhubiri utukufu wa Mungu.",
+              "sw": "Mbingu zauhubiri utukufu wa Mungu, na anga laitangaza kazi ya mikono yake.",
               "ref_sw": "Zaburi 19:1",
               "en": "The heavens shew forth the glory of God, and the firmament declareth the work of his hands.",
               "ref_en": "Psalm 19:1"
@@ -25961,10 +25961,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2498/ijumaa-novemba-11-2022",
             "title": "Ijumaa ya 32 ya Mwaka",
             "verse": {
-              "sw": "Heri waendao katika sheria ya Bwana.",
-              "ref_sw": "Zaburi 119:1",
-              "en": "Blessed are the undefiled in the way, who walk in the law of the Lord.",
-              "ref_en": "Psalm 119:1"
+              "sw": "Huu ndio upendo; tuenende kwa kuzifuata amri zake.",
+              "ref_sw": "2 Yohane 1:6",
+              "en": "This is charity, that we walk according to his commandments.",
+              "ref_en": "2 John 1:6"
             }
           }
         },
@@ -25995,10 +25995,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2874/jumamosi-novemba-18-2023",
             "title": "Jumamosi ya 32 ya Mwaka",
             "verse": {
-              "sw": "Zikumbukeni ajabu Bwana alizozifanya.",
-              "ref_sw": "Zaburi 105:5",
-              "en": "Remember his marvellous works which he hath done.",
-              "ref_en": "Psalm 105:5"
+              "sw": "Imewapasa kumwomba Mungu sikuzote, wala wasikate tamaa.",
+              "ref_sw": "Luka 18:1",
+              "en": "We ought always to pray, and not to faint.",
+              "ref_en": "Luke 18:1"
             }
           },
           "II": {
@@ -26027,10 +26027,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2499/jumamosi-novemba-12-2022",
             "title": "Jumamosi ya 32 ya Mwaka",
             "verse": {
-              "sw": "Heri mtu yule amchaye Bwana.",
-              "ref_sw": "Zaburi 112:1",
-              "en": "Blessed is the man that feareth the Lord: he shall delight exceedingly in his commandments.",
-              "ref_en": "Psalm 112:1"
+              "sw": "Heri atendaye fadhili na kukopesha.",
+              "ref_sw": "Zaburi 112:5",
+              "en": "Acceptable is the man that showeth mercy and lendeth.",
+              "ref_en": "Psalm 112:5"
             }
           }
         },
@@ -26066,10 +26066,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2868/jumapili-novemba-12-2023",
             "title": "Dominika ya 32 ya Mwaka",
             "verse": {
-              "sw": "Ee Mungu, Mungu wangu, nafsi yangu inakuonea kiu.",
-              "ref_sw": "Zaburi 63:1",
-              "en": "O God, my God, to thee do I watch at break of day. For thee my soul hath thirsted.",
-              "ref_en": "Psalm 63:1"
+              "sw": "Kesheni, kwa sababu hamwijui siku wala saa.",
+              "ref_sw": "Mathayo 25:13",
+              "en": "Watch ye therefore, because you know not the day nor the hour.",
+              "ref_en": "Matthew 25:13"
             }
           },
           "B": {
@@ -26103,10 +26103,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3234/jumapili-novemba-10-2024",
             "title": "Dominika ya 32 ya Mwaka",
             "verse": {
-              "sw": "Ee nafsi yangu, umsifu Bwana.",
-              "ref_sw": "Zaburi 146:1",
-              "en": "Praise the Lord, O my soul.",
-              "ref_en": "Psalm 146:1"
+              "sw": "Bwana huwategemeza yatima na mjane.",
+              "ref_sw": "Zaburi 146:9",
+              "en": "He will support the fatherless and the widow.",
+              "ref_en": "Psalm 146:9"
             }
           },
           "C": {
@@ -26140,10 +26140,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2493/jumapili-novemba-06-2022",
             "title": "Dominika ya 32 ya Mwaka",
             "verse": {
-              "sw": "Ee Bwana niamkapo nitashibishwa kwa sura yako.",
-              "ref_sw": "Zaburi 17:15",
-              "en": "I shall be satisfied when thy glory shall appear.",
-              "ref_en": "Psalm 17:15"
+              "sw": "Mungu wa ulimwengu atatufufua sisi tuliokufa kwa ajili ya amri zake, hata tupate uzima wa milele.",
+              "ref_sw": "2 Makabayo 7:9",
+              "en": "The King of the world will raise us up, who die for his laws, in the resurrection of eternal life.",
+              "ref_en": "2 Maccabees 7:9"
             }
           }
         }
@@ -26176,10 +26176,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2876/jumatatu-novemba-20-2023",
             "title": "Jumatatu ya 33 ya Mwaka",
             "verse": {
-              "sw": "Unihuishe kwa fadhili zako, nami nitazishika shuhuda za kinywa chako.",
-              "ref_sw": "Zaburi 119:88",
-              "en": "Quicken thou me according to thy mercy: and I shall keep the testimonies of thy mouth.",
-              "ref_en": "Psalm 119:88"
+              "sw": "Upewe kuona; imani yako imekuponya.",
+              "ref_sw": "Luka 18:42",
+              "en": "Receive thy sight: thy faith hath made thee whole.",
+              "ref_en": "Luke 18:42"
             }
           },
           "II": {
@@ -26208,10 +26208,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2501/jumatatu-novemba-14-2022",
             "title": "Jumatatu ya 33 ya Mwaka",
             "verse": {
-              "sw": "Yeye ashindaye, nitampa matunda ya mti wa uzima.",
-              "ref_sw": "Ufunuo 2:7",
-              "en": "To him, that overcometh, I will give to eat of the tree of life.",
-              "ref_en": "Revelation 2:7"
+              "sw": "Kumbuka ni wapi ulioanguka; ukatubu, ukayafanye matendo ya kwanza.",
+              "ref_sw": "Ufunuo 2:5",
+              "en": "Be mindful therefore from whence thou art fallen: and do penance, and do the first works.",
+              "ref_en": "Revelation 2:5"
             }
           }
         },
@@ -26237,10 +26237,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2877/jumanne-novemba-21-2023",
             "title": "Jumanne ya 33 ya Mwaka",
             "verse": {
-              "sw": "Bwana ananitegemeza.",
-              "ref_sw": "Zaburi 3:5",
-              "en": "I have slept and taken my rest: and I have risen up, because the Lord hath protected me.",
-              "ref_en": "Psalm 3:5"
+              "sw": "Mwana wa Adamu alikuja kutafuta na kuokoa kile kilichopotea.",
+              "ref_sw": "Luka 19:10",
+              "en": "The Son of man is come to seek and to save that which was lost.",
+              "ref_en": "Luke 19:10"
             }
           },
           "II": {
@@ -26269,10 +26269,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2502/jumanne-novemba-15-2022",
             "title": "Jumanne ya 33 ya Mwaka",
             "verse": {
-              "sw": "Yeye ashindaye, nitamketisha pamoja nami.",
-              "ref_sw": "Ufunuo 3:21",
-              "en": "To him that shall overcome, I will give to sit with me in my throne.",
-              "ref_en": "Revelation 3:21"
+              "sw": "Tazama, nasimama mlangoni, nabisha; mtu akiisikia sauti yangu, na kuufungua mlango, nitaingia kwake.",
+              "ref_sw": "Ufunuo 3:20",
+              "en": "Behold, I stand at the gate, and knock. If any man shall hear my voice, and open to me the door, I will come in to him.",
+              "ref_en": "Revelation 3:20"
             }
           }
         },
@@ -26303,10 +26303,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2878/jumatano-novemba-22-2023",
             "title": "Jumatano ya 33 ya Mwaka",
             "verse": {
-              "sw": "Nishibishe kwa sura yako, Ee Bwana.",
-              "ref_sw": "Zaburi 17:15",
-              "en": "I shall be satisfied when thy glory shall appear.",
-              "ref_en": "Psalm 17:15"
+              "sw": "Vema, mtumwa mwema; kwa vile ulivyokuwa mwaminifu katika neno lililo dogo, uwe na mamlaka juu ya miji kumi.",
+              "ref_sw": "Luka 19:17",
+              "en": "Well done, thou good servant, because thou hast been faithful in a little, thou shalt have power over ten cities.",
+              "ref_en": "Luke 19:17"
             }
           },
           "II": {
@@ -26335,10 +26335,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2503/jumatano-novemba-16-2022",
             "title": "Jumatano ya 33 ya Mwaka",
             "verse": {
-              "sw": "Mtakatifu, Mtakatifu, Mtakatifu, Bwana Mungu wa Mwenyezi.",
-              "ref_sw": "Ufunuo 4:8",
-              "en": "Holy, holy, holy, Lord God Almighty, who was, and who is, and who is to come.",
-              "ref_en": "Revelation 4:8"
+              "sw": "Umestahili wewe, Bwana wetu na Mungu wetu, kuupokea utukufu na heshima na uweza; kwa kuwa wewe ndiwe uliyeviumba vitu vyote.",
+              "ref_sw": "Ufunuo 4:11",
+              "en": "Thou art worthy, O Lord our God, to receive glory, and honour, and power: because thou hast created all things.",
+              "ref_en": "Revelation 4:11"
             }
           }
         },
@@ -26369,10 +26369,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2135/alhamisi-novemba-18-2021",
             "title": "Alhamisi ya 33 ya Mwaka",
             "verse": {
-              "sw": "Nitawaonyesha wokovu wa Mungu.",
-              "ref_sw": "Zaburi 50:23",
-              "en": "There is the way by which I will shew him the salvation of God.",
-              "ref_en": "Psalm 50:23"
+              "sw": "Ukaniite siku ya mateso; nitakuokoa, na wewe utanitukuza.",
+              "ref_sw": "Zaburi 50:15",
+              "en": "Call upon me in the day of trouble: I will deliver thee, and thou shalt glorify me.",
+              "ref_en": "Psalm 50:15"
             }
           },
           "II": {
@@ -26401,10 +26401,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2504/alhamisi-novemba-17-2022",
             "title": "Alhamisi ya 33 ya Mwaka",
             "verse": {
-              "sw": "Ulitufanya kuwa wafalme na makuhani.",
-              "ref_sw": "Ufunuo 5:10",
-              "en": "And hast made us to our God a kingdom and priests, and we shall reign on the earth.",
-              "ref_en": "Revelation 5:10"
+              "sw": "Ulichinjwa, ukamnunulia Mungu kwa damu yako watu wa kila kabila na lugha na jamaa na taifa.",
+              "ref_sw": "Ufunuo 5:9",
+              "en": "Thou wast slain, and hast redeemed us to God, in thy blood, out of every tribe, and tongue, and people, and nation.",
+              "ref_en": "Revelation 5:9"
             }
           }
         },
@@ -26435,10 +26435,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2136/ijumaa-novemba-19-2021",
             "title": "Ijumaa ya 33 ya Mwaka",
             "verse": {
-              "sw": "Tulisifu jina lako tukufu, Ee Bwana.",
-              "ref_sw": "1 Mambo ya Nyakati 29:13",
-              "en": "Now therefore our God we give thanks to thee, and we praise thy glorious name.",
-              "ref_en": "1 Chronicles 29:13"
+              "sw": "Nyumba yangu itakuwa nyumba ya sala.",
+              "ref_sw": "Luka 19:46",
+              "en": "My house is the house of prayer.",
+              "ref_en": "Luke 19:46"
             }
           },
           "II": {
@@ -26451,7 +26451,7 @@ const LITURGICAL_DATA = {
               {
                 "title": "Wimbo wa Katikati",
                 "reference": "Zab 119:14, 24, 72, 103, 111, 131",
-                "text": "Nimeifurahia njia ya shuhuda zako,\rKana kwamba ni mali mengi.\rShuhuda zako ndizo furaha yangu,\rNa washauri wangu. \r(K) Mausia yako ni matamu sana kwangu.\nSheria ya kinywa chako ni njema kwangu,\rKuliko maelfu ya dhahabu na fedha.\rMausia yako ni matamu sana kwangu,\rKupita asalai kinywani mwangu. \r(K) Mausia yako ni matamu sana kwangu.\nShuhuda zako nimezifanya urithi wa milele,\rMaana ndizo changamko la moyo wangu.\rNalifunua kinywa changu nikatweta,\rMaana naliyatamani maagizo yako. \r(K) Mausia yako ni matamu sana kwangu."
+                "text": "Nimeifurahia njia ya shuhuda zako,\rKana kwamba ni mali mengi.\rShuhuda zako ndizo furaha yangu,\rNa washauri wangu. \r(K) Mausia yako ni matamu sana kwangu.\nSheria ya kinywa chako ni njema kwangu,\rKuliko maelfu ya dhahabu na fedha.\rMausia yako ni matamu sana kwangu,\rKupita asali kinywani mwangu. \r(K) Mausia yako ni matamu sana kwangu.\nShuhuda zako nimezifanya urithi wa milele,\rMaana ndizo changamko la moyo wangu.\rNalifunua kinywa changu nikatweta,\rMaana naliyatamani maagizo yako. \r(K) Mausia yako ni matamu sana kwangu."
               },
               {
                 "title": "Shangilio",
@@ -26467,7 +26467,7 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2505/ijumaa-novemba-18-2022",
             "title": "Ijumaa ya 33 ya Mwaka",
             "verse": {
-              "sw": "Mausia yako ni matamu sana kwangu.",
+              "sw": "Mausia yako ni matamu sana kwangu, kupita asali kinywani mwangu.",
               "ref_sw": "Zaburi 119:103",
               "en": "How sweet are thy words to my palate! more than honey to my mouth.",
               "ref_en": "Psalm 119:103"
@@ -26501,10 +26501,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2137/jumamosi-novemba-20-2021",
             "title": "Jumamosi ya 33 ya Mwaka",
             "verse": {
-              "sw": "Nitaufurahia wokovu wako, Ee Bwana.",
-              "ref_sw": "Zaburi 9:14",
-              "en": "I will rejoice in thy salvation.",
-              "ref_en": "Psalm 9:14"
+              "sw": "Mhitaji hatasahauliwa daima; matumaini ya wanyonge hayatapotea milele.",
+              "ref_sw": "Zaburi 9:18",
+              "en": "The poor man shall not be forgotten to the end: the patience of the poor shall not perish for ever.",
+              "ref_en": "Psalm 9:18"
             }
           },
           "II": {
@@ -26533,10 +26533,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2506/jumamosi-novemba-19-2022",
             "title": "Jumamosi ya 33 ya Mwaka",
             "verse": {
-              "sw": "Ahimidiwe Bwana, mwamba wa wokovu wangu.",
-              "ref_sw": "Zaburi 144:1",
-              "en": "Blessed be the Lord my God, who teacheth my hands to fight.",
-              "ref_en": "Psalm 144:1"
+              "sw": "Naye si Mungu wa wafu, bali wa walio hai; kwa kuwa wote huishi kwake.",
+              "ref_sw": "Luka 20:38",
+              "en": "He is not the God of the dead, but of the living: for all live to him.",
+              "ref_en": "Luke 20:38"
             }
           }
         },
@@ -26572,10 +26572,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2875/jumapili-novemba-19-2023",
             "title": "Dominika ya 33 ya Mwaka",
             "verse": {
-              "sw": "Taabu ya mikono yako hakika utaila.",
-              "ref_sw": "Zaburi 128:2",
-              "en": "For thou shalt eat the labours of thy hands: blessed art thou, and it shall be well with thee.",
-              "ref_en": "Psalm 128:2"
+              "sw": "Vema, mtumwa mwema na uaminifu; ulikuwa mwaminifu kwa machache, nitakuweka juu ya mengi; ingia katika furaha ya bwana wako.",
+              "ref_sw": "Mathayo 25:21",
+              "en": "Well done, good and faithful servant, because thou hast been faithful over a few things, I will place thee over many things: enter thou into the joy of thy lord.",
+              "ref_en": "Matthew 25:21"
             }
           },
           "B": {
@@ -26609,10 +26609,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/3241/jumapili-novemba-17-2024",
             "title": "Dominika ya 33 ya Mwaka",
             "verse": {
-              "sw": "Mungu unihifadhi mimi, kwa maana nakukimbilia Wewe.",
-              "ref_sw": "Zaburi 16:1",
-              "en": "Preserve me, O Lord, for I have put trust in thee.",
-              "ref_en": "Psalm 16:1"
+              "sw": "Walio na hekima watang'aa kama mwangaza wa anga; na hao waongozao wengi hutenda haki watang'aa kama nyota milele na milele.",
+              "ref_sw": "Danieli 12:3",
+              "en": "They that are learned shall shine as the brightness of the firmament: and they that instruct many to justice, as stars for all eternity.",
+              "ref_en": "Daniel 12:3"
             }
           },
           "C": {
@@ -26646,10 +26646,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2500/jumapili-novemba-13-2022",
             "title": "Dominika ya 33 ya Mwaka",
             "verse": {
-              "sw": "Bwana anakuja awahukumu mataifa kwa haki.",
-              "ref_sw": "Zaburi 98:9",
-              "en": "He shall judge the world with justice, and the people with equity.",
-              "ref_en": "Psalm 98:9"
+              "sw": "Kwenu ninyi mnaolicha jina langu, jua la haki litawazukia, lenye kuponya katika mbawa zake.",
+              "ref_sw": "Malaki 4:2",
+              "en": "Unto you that fear my name, the Sun of justice shall arise, and health in his wings.",
+              "ref_en": "Malachi 4:2"
             }
           }
         }
@@ -26682,10 +26682,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2139/jumatatu-novemba-22-2021",
             "title": "Jumatatu ya 34 ya Mwaka",
             "verse": {
-              "sw": "Wastahili kusifiwa na kuadhimishwa milele.",
-              "ref_sw": "Danieli 3:52",
-              "en": "Blessed art thou, O Lord the God of our fathers: and worthy to be praised, and glorified, and exalted above all for ever.",
-              "ref_en": "Daniel 3:52"
+              "sw": "Hakika nawaambieni, huyu mjane maskini ametia zaidi kuliko wote.",
+              "ref_sw": "Luka 21:3",
+              "en": "Verily I say to you, that this poor widow hath cast in more than they all.",
+              "ref_en": "Luke 21:3"
             }
           },
           "II": {
@@ -26714,10 +26714,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2508/jumatatu-novemba-21-2022",
             "title": "Jumatatu ya 34 ya Mwaka",
             "verse": {
-              "sw": "Hiki ndicho kizazi cha wakutafutao, Ee Bwana.",
-              "ref_sw": "Zaburi 24:6",
-              "en": "This is the generation of them that seek him, of them that seek the face of the God of Jacob.",
-              "ref_en": "Psalm 24:6"
+              "sw": "Ni nani atakayepanda katika mlima wa Bwana? Ni nani atakayesimama katika patakatifu pake? Mtu aliye na mikono safi na moyo mweupe.",
+              "ref_sw": "Zaburi 24:3-4",
+              "en": "Who shall ascend into the mountain of the Lord: or who shall stand in his holy place? The innocent in hands, and clean of heart.",
+              "ref_en": "Psalm 24:3-4"
             }
           }
         },
@@ -26748,10 +26748,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2140/jumanne-novemba-23-2021",
             "title": "Jumanne ya 34 ya Mwaka",
             "verse": {
-              "sw": "Msifuni Bwana na kumwadhimisha milele.",
-              "ref_sw": "Danieli 3:57",
-              "en": "All ye works of the Lord, bless the Lord: praise and exalt him above all for ever.",
-              "ref_en": "Daniel 3:57"
+              "sw": "Mungu wa mbinguni atausimamisha ufalme ambao hautaangamizwa milele.",
+              "ref_sw": "Danieli 2:44",
+              "en": "The God of heaven will set up a kingdom that shall never be destroyed.",
+              "ref_en": "Daniel 2:44"
             }
           },
           "II": {
@@ -26780,9 +26780,9 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2509/jumanne-novemba-22-2022",
             "title": "Jumanne ya 34 ya Mwaka",
             "verse": {
-              "sw": "Bwana atauhukumu ulimwengu kwa haki.",
+              "sw": "Atauhukumu ulimwengu kwa haki, na mataifa kwa uaminifu wake.",
               "ref_sw": "Zaburi 96:13",
-              "en": "He cometh to judge the earth. He shall judge the world with justice.",
+              "en": "He shall judge the world with justice, and the people with his truth.",
               "ref_en": "Psalm 96:13"
             }
           }
@@ -26814,10 +26814,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2141/jumatano-novemba-24-2021",
             "title": "Jumatano ya 34 ya Mwaka",
             "verse": {
-              "sw": "Msifuni na kumwadhimisha Bwana milele.",
-              "ref_sw": "Danieli 3:57",
-              "en": "All ye works of the Lord, bless the Lord: praise and exalt him above all for ever.",
-              "ref_en": "Daniel 3:57"
+              "sw": "Hautapotea hata unywele mmoja wa vichwa vyenu. Nanyi kwa subira yenu mtaziponya nafsi zenu.",
+              "ref_sw": "Luka 21:18-19",
+              "en": "A hair of your head shall not perish. In your patience you shall possess your souls.",
+              "ref_en": "Luke 21:18-19"
             }
           },
           "II": {
@@ -26825,7 +26825,7 @@ const LITURGICAL_DATA = {
               {
                 "title": "Somo la 1",
                 "reference": "Ufu 15:1–4",
-                "text": "Mimi, Yohane, niliona ishara nyingine katika mbingu, iliyo kubwa, nay a ajabu; malaika saba wenye mapigo saba ya mwisho; maana katika hayo ghadhabu ya Mungu imetimia. Tena nikaona kitu kama mfano wa bahari ya kioo iliyochangamana na moto, wa wale wenye kushinda, watokao kwa yule mnyama, na sanamu yake, na kwa hesabu ya jina lake, walikuwa wamesimama kandokando ya hiyo bahari ya kioo, wenye vinubi vya Mungu. Nao wauimba wimbo wa Musa, mtumwa wa Mungu, na wimbo wa Mwanakondoo, wakisema. Ni makuu, nay a ajabu, matendo yako, Ee Bwana Mungu Mwenyezi; Ni za haki, na za kweli, njia zako, Ee Mfalme wa mataifa. Ni nani asiyekucha, Ee Bwana, na kulitukuza jina lako? Kwa kuwa wewe peke yako u Mtakatifu; kwa maana mataifa yote watakuja na kusujudu mbele zako; kwa kuwa matendo yako ya haki yamekwisha kufunuliwa."
+                "text": "Mimi, Yohane, niliona ishara nyingine katika mbingu, iliyo kubwa, nay a ajabu; malaika saba wenye mapigo saba ya mwisho; maana katika hayo ghadhabu ya Mungu imetimia. Tena nikaona kitu kama mfano wa bahari ya kioo iliyochangamana na moto, wa wale wenye kushinda, watokao kwa yule mnyama, na sanamu yake, na kwa hesabu ya jina lake, walikuwa wamesimama kandokando ya hiyo bahari ya kioo, wenye vinubi vya Mungu. Nao wauimba wimbo wa Musa, mtumwa wa Mungu, na wimbo wa Mwanakondoo, wakisema. Ni makuu, na ya ajabu, matendo yako, Ee Bwana Mungu Mwenyezi; Ni za haki, na za kweli, njia zako, Ee Mfalme wa mataifa. Ni nani asiyekucha, Ee Bwana, na kulitukuza jina lako? Kwa kuwa wewe peke yako u Mtakatifu; kwa maana mataifa yote watakuja na kusujudu mbele zako; kwa kuwa matendo yako ya haki yamekwisha kufunuliwa."
               },
               {
                 "title": "Wimbo wa Katikati",
@@ -26846,9 +26846,9 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2510/jumatano-novemba-23-2022",
             "title": "Jumatano ya 34 ya Mwaka",
             "verse": {
-              "sw": "Matendo yako ni makuu, Ee Bwana Mungu Mwenyezi.",
+              "sw": "Ni makuu, na ya ajabu, matendo yako, Ee Bwana Mungu Mwenyezi; ni za haki, na za kweli, njia zako.",
               "ref_sw": "Ufunuo 15:3",
-              "en": "Great and wonderful are thy works, O Lord God Almighty.",
+              "en": "Great and wonderful are thy works, O Lord God Almighty; just and true are thy ways.",
               "ref_en": "Revelation 15:3"
             }
           }
@@ -26875,10 +26875,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2142/alhamisi-novemba-25-2021",
             "title": "Alhamisi ya 34 ya Mwaka",
             "verse": {
-              "sw": "Msifuni na kumwadhimisha milele.",
-              "ref_sw": "Danieli 3:57",
-              "en": "All ye works of the Lord, bless the Lord: praise and exalt him above all for ever.",
-              "ref_en": "Daniel 3:57"
+              "sw": "Changamkeni, mkaviinue vichwa vyenu, kwa kuwa ukombozi wenu umekaribia.",
+              "ref_sw": "Luka 21:28",
+              "en": "Look up, and lift up your heads, because your redemption is at hand.",
+              "ref_en": "Luke 21:28"
             }
           },
           "II": {
@@ -26941,10 +26941,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2143/ijumaa-novemba-26-2021",
             "title": "Ijumaa ya 34 ya Mwaka",
             "verse": {
-              "sw": "Msifuni na kumwadhimisha milele.",
-              "ref_sw": "Danieli 3:57",
-              "en": "All ye works of the Lord, bless the Lord: praise and exalt him above all for ever.",
-              "ref_en": "Daniel 3:57"
+              "sw": "Tambueni ya kwamba ufalme wa Mungu u karibu.",
+              "ref_sw": "Luka 21:31",
+              "en": "Know that the kingdom of God is at hand.",
+              "ref_en": "Luke 21:31"
             }
           },
           "II": {
@@ -26973,10 +26973,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2512/ijumaa-novemba-25-2022",
             "title": "Ijumaa ya 34 ya Mwaka",
             "verse": {
-              "sw": "Mungu anakuwa pamoja na watu.",
-              "ref_sw": "Ufunuo 21:3",
-              "en": "Behold the tabernacle of God with men, and he will dwell with them.",
-              "ref_en": "Revelation 21:3"
+              "sw": "Mbingu na nchi zitapita, lakini maneno yangu hayatapita kamwe.",
+              "ref_sw": "Luka 21:33",
+              "en": "Heaven and earth shall pass away, but my words shall not pass away.",
+              "ref_en": "Luke 21:33"
             }
           }
         },
@@ -27007,10 +27007,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2144/jumamosi-novemba-27-2021",
             "title": "Jumamosi ya 34 ya Mwaka",
             "verse": {
-              "sw": "Msifuni na kumwadhimisha milele.",
-              "ref_sw": "Danieli 3:57",
-              "en": "All ye works of the Lord, bless the Lord: praise and exalt him above all for ever.",
-              "ref_en": "Daniel 3:57"
+              "sw": "Kesheni ninyi kila wakati, mkiomba, ili mpate kuokoka katika hayo yote yatakayotokea, na kusimama mbele za Mwana wa Adamu.",
+              "ref_sw": "Luka 21:36",
+              "en": "Watch ye, therefore, praying at all times, that you may be accounted worthy to escape all these things that are to come, and to stand before the Son of man.",
+              "ref_en": "Luke 21:36"
             }
           },
           "II": {
@@ -27039,10 +27039,10 @@ const LITURGICAL_DATA = {
             "url": "https://mkatolikileo.com/masomo-ya-misa/2513/jumamosi-novemba-26-2022",
             "title": "Jumamosi ya 34 ya Mwaka",
             "verse": {
-              "sw": "Maranatha, Uje, Bwana Yesu.",
-              "ref_sw": "Ufunuo 22:20",
-              "en": "Come, Lord Jesus.",
-              "ref_en": "Revelation 22:20"
+              "sw": "Tazama, naja upesi; heri yeye ayashikaye maneno ya unabii wa kitabu hiki.",
+              "ref_sw": "Ufunuo 22:7",
+              "en": "Behold I come quickly. Blessed is he that keepeth the words of the prophecy of this book.",
+              "ref_en": "Revelation 22:7"
             }
           }
         }
