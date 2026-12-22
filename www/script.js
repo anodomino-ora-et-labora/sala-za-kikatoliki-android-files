@@ -2372,9 +2372,18 @@ document.addEventListener("DOMContentLoaded", async () => {
   updateAboutLabel();
 
   // === 7.3 SETUP USER & MODAL ===
+  // Decided once, on the first launch of this version: a saved name means the
+  // app was already in use. Contact details are shown to new users only.
+  if (!localStorage.getItem("installType")) {
+    localStorage.setItem("installType", userName ? "existing" : "new");
+  }
+  if (localStorage.getItem("installType") === "existing") {
+    document.documentElement.classList.add("existing-user");
+  }
+
   const setupModal = document.getElementById("setupModal");
   const releaseNotesModal = document.getElementById("releaseNotesModal");
-  const releaseNotesSeenKey = "releaseNotesVersion4Seen";
+  const releaseNotesSeenKey = "releaseNotesVersion5Seen";
   const showReleaseNotes = () => {
     if (releaseNotesModal && localStorage.getItem(releaseNotesSeenKey) !== "true") {
       releaseNotesModal.classList.add("show");

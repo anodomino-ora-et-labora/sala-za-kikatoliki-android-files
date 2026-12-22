@@ -2402,3 +2402,9 @@ body.easter-dark .saints-categories .category.active {
     font-size: 0.68rem;
   }
 }
+
+/* Contact details are for new users only (see script.js, 7.3) */
+.existing-user .about-contact,
+.existing-user .release-notes-contact {
+  display: none !important;
+}
