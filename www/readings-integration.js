@@ -447,7 +447,7 @@
   }
 
   function drSetError(container, msg) {
-    container.innerHTML = '<p class="dr-error">⚠️ ' + msg + "</p>";
+    container.innerHTML = '<p class="dr-error">' + msg + "</p>";
   }
 
   function escHtml(s) {
@@ -460,7 +460,7 @@
     let html = notice ? '<p class="dr-notice" role="status">' + escHtml(notice) + "</p>" : "";
 
     if (!arr || arr.length === 0) {
-      container.innerHTML = html + '<p class="dr-error">⚠️ ' +
+      container.innerHTML = html + '<p class="dr-error">' +
         drT("Masomo hayajapatikana kwa siku hii.",
             "No readings found for this day.") + "</p>";
       return;

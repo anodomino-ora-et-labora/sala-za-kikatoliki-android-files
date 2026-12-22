@@ -1524,6 +1524,7 @@ function showCategory(categoryId) {
         novenaButton.classList.add('active');
       }
     }
+    window.scrollTo(0, 0);
     if (targetSection.classList.contains('sub-section')) {
       targetSection.closest('.section').classList.add('active');
       const parentCategory = targetSection.closest('.section').id;
@@ -1539,8 +1540,10 @@ function togglePrayer(button) {
   const content = button.nextElementSibling;
   content.classList.toggle('active');
   const isOpen = content.classList.contains('active');
-  // In the tile layout an opened prayer moves to its own row; keep it in view
-  if (isOpen && button.closest('[id="Basic Prayers"]')) button.scrollIntoView({ block: 'nearest' });
+  button.closest('.prayer')?.classList.toggle('open', isOpen);
+  // Opening moves the tile to its own row, and closing a long prayer from its
+  // pinned title removes the text above: keep the title in view both times
+  button.scrollIntoView({ block: 'nearest' });
   button.querySelector('.toggle-icon').style.transform = isOpen ? 'rotate(180deg)' : 'rotate(0deg)';
   // Only buttons that declare the attribute are updated (existing ones don't)
   if (button.hasAttribute('aria-expanded')) button.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
@@ -1604,7 +1607,7 @@ function searchPrayers() {
   // 3. DISPLAY RESULTS
   if (matches.length === 0) {
     resultsBox.classList.remove("hidden");
-    resultsBox.innerHTML = `<p style="padding:10px; opacity:0.7;">${lang === 'en' ? 'No results found.' : 'Hakuna matokeo.'}</p>`;
+    resultsBox.innerHTML = `<p class="search-empty">${lang === 'en' ? 'No results found.' : 'Hakuna matokeo.'}</p>`;
     return;
   }
 
@@ -1613,16 +1616,12 @@ function searchPrayers() {
   matches.forEach(match => {
     const li = document.createElement("li");
 
-    // Add an icon so they know if it's a Prayer or a Saint
-    const icon = match.type === 'saint' ? '🕊️ ' : '🙏 ';
-    li.textContent = icon + match.title;
-
-    // Styling
-    li.style.padding = "12px";
-    li.style.cursor = "pointer";
-    li.style.borderBottom = "1px solid rgba(0,0,0,0.1)";
-    li.style.display = "flex";
-    li.style.alignItems = "center";
+    // Say whether it is a prayer or a feast day
+    const kind = document.createElement("small");
+    kind.textContent = match.type === 'saint'
+      ? (lang === 'sw' ? 'Sikukuu' : 'Feast day')
+      : (lang === 'sw' ? 'Sala' : 'Prayer');
+    li.append(match.title, kind);
 
     li.addEventListener('click', () => {
 
@@ -1633,16 +1632,13 @@ function searchPrayers() {
           if (window.Novenas) Novenas.open(match.element.dataset.novena);
         } else {
           const sub = match.element.closest('.sub-section');
-          if (sub && typeof showCategory === 'function') {
-            // pane-based section (Rosary / Sala): showCategory() activates the
-            // section, its sub-pane and the matching sub-nav button together
-            showCategory(sub.id);
-          } else {
-            document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
-            match.element.closest('.section').classList.add('active');
+          // showCategory() also highlights the matching buttons
+          showCategory((sub || match.element.closest('.section')).id);
+          if (!match.element.nextElementSibling.classList.contains('active')) {
+            if (match.element.id === 'rosary-mysteries-toggle') toggleMysteries();
+            else togglePrayer(match.element);
           }
-          togglePrayer(match.element);
-          match.element.scrollIntoView({ behavior: "smooth", block: "center" });
+          match.element.scrollIntoView({ block: "start" });
         }
       }
       else if (match.type === 'saint') {
@@ -1711,6 +1707,7 @@ function toggleMysteries() {
   const content = document.getElementById('mysteries-content');
   const icon = document.querySelector('#rosary-mysteries .toggle-icon');
   content.classList.toggle('active');
+  content.closest('.prayer').classList.toggle('open', content.classList.contains('active'));
   icon.style.transform = content.classList.contains('active') ? 'rotate(180deg)' : 'rotate(0deg)';
   if (content.classList.contains('active') && !document.getElementById('dynamicMysteries').innerHTML) {
     renderMysteries(getTodaySet());
@@ -1777,7 +1774,12 @@ function updateLiturgicalDisplay() {
     // Logic: If Swahili, use "Mwaka"; otherwise use "Year"
     const yearLabel = lang === 'sw' ? "Mwaka" : "Year";
 
-    litText.textContent = `${dayName} (${yearLabel} ${cycle})`;
+    litText.textContent = dayName;
+    const litDate = document.getElementById('lit-date');
+    if (litDate) {
+      litDate.textContent = today.toLocaleDateString(lang === 'sw' ? 'sw-TZ' : 'en-GB',
+        { weekday: 'long', day: 'numeric', month: 'long' }) + `, ${yearLabel} ${cycle}`;
+    }
 
     if (litInfoDiv) {
       litInfoDiv.dataset.titleEn = result.name_en;
@@ -2246,8 +2248,8 @@ async function refreshAlarmPermissionButton() {
     // Browser preview / build without the plugin.
     setAlarmPermissionLabel(
       button,
-      '⏰ Enable notifications',
-      '⏰ Washa arifa',
+      'Enable notifications',
+      'Washa arifa',
       true
     );
     return;
@@ -2257,10 +2259,10 @@ async function refreshAlarmPermissionButton() {
     if (state && state.exact_alarm === 'granted') {
       setAlarmPermissionLabel(button, '✔ Notifications are on - alarms & reminders allowed', '✔ Arifa zimewashwa - kengele na vikumbusho zimeruhusiwa', true);
     } else {
-      setAlarmPermissionLabel(button, '⏰ Enable notifications - allow alarms & reminders', '⏰ Washa arifa - ruhusu kengele na vikumbusho', false);
+      setAlarmPermissionLabel(button, 'Enable notifications - allow alarms & reminders', 'Washa arifa - ruhusu kengele na vikumbusho', false);
     }
   } catch (error) {
-    setAlarmPermissionLabel(button, '⏰ Enable notifications - allow alarms & reminders', '⏰ Washa arifa - ruhusu kengele na vikumbusho', false);
+    setAlarmPermissionLabel(button, 'Enable notifications - allow alarms & reminders', 'Washa arifa - ruhusu kengele na vikumbusho', false);
   }
 }
 
@@ -2575,6 +2577,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   // Notification Settings Button
   document.getElementById('notificationSettingsBtn').addEventListener('click', () => {
+    document.getElementById('settings').classList.remove('show');
     document.getElementById('notificationModal').classList.add('show');
     loadNotificationSettings();
   });
@@ -2609,7 +2612,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   document.addEventListener('click', (event) => {
     const settings = document.getElementById('settings');
-    if (settings && !settings.contains(event.target) && event.target !== document.getElementById('settingsBtn')) {
+    if (settings && !settings.contains(event.target) && !document.getElementById('settingsBtn').contains(event.target)) {
       settings.classList.remove('show');
     }
   });
@@ -2658,6 +2661,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   const langSel = document.getElementById('languageSelect');
 
   function showAboutModal() {
+    document.getElementById('settings').classList.remove('show');
     const lang = localStorage.getItem('language') || 'en';
     if (aboutTitle) aboutTitle.textContent = aboutTitle.dataset[lang];
     if (aboutText) aboutText.textContent = aboutText.dataset[lang];

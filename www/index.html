@@ -18,21 +18,14 @@
 
 <body class="ordinary-light">
   <header>
-    <h1 data-en="Catholic Prayers." data-sw="Sala za Kikatoliki.">Catholic Prayers.</h1>
-
-    <div id="liturgical-info"
-      style="text-align: center; font-size: 1.1em; margin: 0.5em 0; font-weight: bold; color: inherit; text-shadow: 0 1px 2px rgba(0,0,0,0.2);">
-      <span id="lit-feast">Loading Calendar...</span>
-      <span id="lit-color-dot"
-        style="display:inline-block; width:12px; height:12px; border-radius:50%; margin-left:8px; border:2px solid white;"></span>
+    <div class="header-bar">
+      <h1 data-en="Catholic Prayers" data-sw="Sala za Kikatoliki">Sala za Kikatoliki</h1>
+      <button id="settingsBtn" type="button" aria-label="Mipangilio / Settings"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="3"/><circle cx="8" cy="17" r="3"/></svg></button>
     </div>
-
-    <div class="header-buttons">
-      <input type="text" id="searchInput" placeholder data-en="Search..." data-sw="Tafuta sala..." />
-      <div style="display:flex;flex-direction:column;align-items:center;">
-        <button id="aboutBtn" title="About">ℹ️</button>
-        <span id="aboutLabel" data-en="About" data-sw="Kuhusu">About</span>
-      </div>
+    <div class="header-search">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M15.5 15.5L20 20"/></svg>
+      <input type="text" id="searchInput" autocomplete="off" placeholder data-en="Search for a prayer or saint" data-sw="Tafuta sala au mtakatifu" />
+      <div id="searchResults" class="hidden"></div>
     </div>
   </header>
 
@@ -56,7 +49,7 @@
   <!-- About Modal -->
   <div id="aboutModal" class="modal">
     <div class="about-content">
-      <button id="closeAbout">✖️</button>
+      <button id="closeAbout" type="button" aria-label="Funga / Close">&times;</button>
       <h2 id="aboutTitle" data-en="About This App" data-sw="Kuhusu App Hii"></h2>
       <p class="break" id="aboutText" data-en="All Glory Be To God ,
         AnoDomino Company presents a digital sanctuary for prayer, spiritual growth,  scripture, and designed in both Kiswahili and English languages, following the Catholic Liturgy. The app aims at helping users draw closer to God. It is our prayer that it will fulfill that aim.
@@ -136,26 +129,22 @@
 
   <!-- Feast Modal -->
   <div id="feastModal" class="modal">
-    <div class="modal-content" style="text-align: left; max-height: 70vh; overflow-y: auto;">
-      <span id="closeFeast" style="float:right; font-size:1.5em; cursor:pointer;">&times;</span>
-      <h2 id="feastPopupTitle" style="color: var(--header-bg); border-bottom: 2px solid #ccc; padding-bottom: 10px;">
+    <div class="modal-content">
+      <button id="closeFeast" type="button" aria-label="Funga / Close">&times;</button>
+      <h2 id="feastPopupTitle">
       </h2>
-      <p id="feastPopupDesc" style="white-space: pre-wrap; line-height: 1.6; margin-top: 15px;"></p>
+      <p id="feastPopupDesc"></p>
     </div>
   </div>
 
   </div>
 
-  <nav class="categories">
-    <button class="category" data-category-id="home"><span class="icon" role="img"
-        aria-label="Prayer hands">🙏</span><span data-en="Home" data-sw="Nyumbani">Home</span></button>
-    <button class="category" data-category-id="Basic Prayers"><span data-en="Basic Prayers" data-sw="Sala Muhimu">Basic
-        Prayers</span></button>
-    <button class="category" data-category-id="Special prayers"><span data-en="Special prayers"
-        data-sw="Sala Maalumu">Special prayers</span></button>
-    <button class="category" data-category-id="Saints"><span data-en="Saints' Prayers and Novenas"
-        data-sw=" Novena na Sala za Watakatifu">Novena na Sala za Watakatifu</span></button>
-    <button class="category" data-category-id="Rosary"><span data-en="Rosary" data-sw="Rozari">Rosary</span></button>
+  <nav class="categories main-nav" aria-label="Menyu / Menu">
+    <button class="category" type="button" data-category-id="home"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><span data-en="Home" data-sw="Nyumbani">Nyumbani</span></button>
+    <button class="category" type="button" data-category-id="Basic Prayers"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.500-5-2-8-1.500v13.500c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V4.500C17 4 14 4.500 12 6zM12 6v13.500"/></svg><span data-en="Basic" data-sw="Muhimu">Muhimu</span></button>
+    <button class="category" type="button" data-category-id="Special prayers"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c2 2.500 2.500 3.500 2.500 4.500a2.500 2.500 0 0 1-5 0C9.500 6.500 10 5.500 12 3zM9 12h6v9H9zM6 21h12"/></svg><span data-en="Special" data-sw="Maalumu">Maalumu</span></button>
+    <button class="category" type="button" data-category-id="Saints"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.500" r="6"/><circle cx="12" cy="9" r="2.500"/><path d="M5 21.500c.5-3.500 3-5 7-5s6.500 1.500 7 5"/></svg><span data-en="Saints" data-sw="Watakatifu">Watakatifu</span></button>
+    <button class="category" type="button" data-category-id="Rosary"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.500" r="5.500" stroke-dasharray="0.100 3.400" stroke-width="2.800"/><path d="M12 15v7M9.700 17.500h4.600"/></svg><span data-en="Rosary" data-sw="Rozari">Rozari</span></button>
   </nav>
 
   <main id="prayer-content">
@@ -170,15 +159,37 @@
         </p>
       </div>
 
-      <section id="daily-readings-section" class="daily-verse dr-section">
+      <section id="daily-verse">
+        <div class="kanga">
+          <button id="liturgical-info" type="button">
+            <span id="lit-feast">Loading Calendar...</span>
+            <span class="lit-day"><span id="lit-color-dot"></span><span id="lit-date"></span></span>
+          </button>
+          <div id="todaysVerse" class="verse-block">
+            <p id="verseText" data-en="" data-sw=""></p>
+            <p id="verseReference" data-en="" data-sw=""></p>
+          </div>
+        </div>
+        <h3 data-en="More Bible verses" data-sw="Mistari mingine ya Biblia">Mistari mingine ya Biblia</h3>
+        <div class="verse-chips">
+          <button id="backToToday" class="verse-theme" type="button" data-en="Today's verse" data-sw="Mstari wa leo">Mstari wa leo</button>
+          <div class="verse-theme-selector">
+            <button class="verse-theme" type="button" data-theme="hope" data-en="Hope" data-sw="Tumaini">Hope</button>
+            <button class="verse-theme" type="button" data-theme="comfort" data-en="Comfort" data-sw="Faraja">Comfort</button>
+            <button class="verse-theme" type="button" data-theme="wisdom" data-en="Wisdom" data-sw="Hekima">Wisdom</button>
+            <button class="verse-theme" type="button" data-theme="faith" data-en="Faith" data-sw="Imani">Faith</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="daily-readings-section" class="dr-section">
         <button class="dr-header" id="drToggleBtn" type="button" aria-expanded="false" aria-controls="drPanel">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.500-5-2-8-1.500v13.500c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V4.500C17 4 14 4.500 12 6zM12 6v13.500"/></svg>
           <span class="dr-heading">
             <span class="dr-title" data-en="Daily Mass Readings" data-sw="Masomo ya Misa ya Leo">Masomo ya Misa ya Leo</span>
+            <span id="drDateDisplay" class="dr-date"></span>
           </span>
-          <span class="dr-header-side">
-            <span id="drDateDisplay" class="dr-date dr-header-date"></span>
-            <span class="dr-chevron" aria-hidden="true">⌄</span>
-          </span>
+          <span class="dr-chevron" aria-hidden="true"></span>
         </button>
 
         <div class="dr-panel verse-panel" id="drPanel" aria-hidden="true">
@@ -192,41 +203,17 @@
           </div>
 
           <div class="dr-nav">
-            <button class="verse-theme dr-nav-btn" id="drPrevBtn" data-en="← Yesterday" data-sw="← Jana">← Jana</button>
+            <button class="verse-theme dr-nav-btn" id="drPrevBtn" data-en="Yesterday" data-sw="Jana">Jana</button>
             <button class="verse-theme dr-nav-btn" id="drTodayBtn" data-en="Today" data-sw="Leo">Leo</button>
-            <button class="verse-theme dr-nav-btn" id="drNextBtn" data-en="Tomorrow →" data-sw="Kesho →">Kesho
-              →</button>
+            <button class="verse-theme dr-nav-btn" id="drNextBtn" data-en="Tomorrow" data-sw="Kesho">Kesho</button>
           </div>
         </div>
       </section>
 
-      <section id="daily-verse" class="daily-verse">
-        <h3 data-en="Various Bible Verses" data-sw="Nukuu mbalimbali za Mistari ya Bibilia">
-          Mistari mbalimbali ya Bibilia
-        </h3>
-
-        <div class="verse-panel">
-          <div id="todaysVerse" class="verse-block">
-            <p id="verseText" data-en="" data-sw="" style="font-style: italic;"></p>
-            <p id="verseReference" data-en="" data-sw="" style="text-align: right; font-weight: bold;"></p>
-          </div>
-
-          <div class="verse-theme-selector">
-            <button class="verse-theme" data-theme="hope" data-en="Hope" data-sw="Tumaini">Hope</button>
-            <button class="verse-theme" data-theme="comfort" data-en="Comfort" data-sw="Faraja">Comfort</button>
-            <button class="verse-theme" data-theme="wisdom" data-en="Wisdom" data-sw="Hekima">Wisdom</button>
-            <button class="verse-theme" data-theme="faith" data-en="Faith" data-sw="Imani">Faith</button>
-          </div>
-
-          <div class="back-to-today-wrapper">
-            <button id="backToToday" class="verse-theme" data-en="Daily verses"
-              data-sw="Mstari wa leo">Mstari wa Leo</button>
-          </div>
-        </div>
-      </section>
     </section>
 
     <section id="Basic Prayers" class="section">
+      <h2 class="section-title" data-en="Basic Prayers" data-sw="Sala Muhimu">Sala Muhimu</h2>
       <article class="prayer">
 
         <h4 data-en="† In the Name of the Father and of the Son and the Holy Spirit. Amen."
@@ -788,6 +775,7 @@ Kama alivyowaambia baba zetu, Ibrahimu na uzao wake hata milele.</p>
     </section>
 
     <section id="Saints" class="section">
+      <h2 class="section-title" data-en="Saints’ Prayers and Novenas" data-sw="Novena na Sala za Watakatifu">Novena na Sala za Watakatifu</h2>
 
       <!-- L1 sub-navigation: Sala (existing prayers) + Novena (new list) -->
       <nav class="categories saints-categories" aria-label="Sala za Watakatifu">
@@ -1108,14 +1096,15 @@ Kama alivyowaambia baba zetu, Ibrahimu na uzao wake hata milele.</p>
     <!-- Novena detail view: ONE reusable view, filled on demand by novenas.js -->
     <section id="novena-detail" class="section">
       <div class="novena-detail-head">
-        <button type="button" id="novenaBackBtn" class="verse-theme" data-en="← Back"
-          data-sw="← Rudi">← Rudi</button>
+        <button type="button" id="novenaBackBtn" class="verse-theme" data-en="Back"
+          data-sw="Rudi">Rudi</button>
         <h3 id="novenaDetailTitle"></h3>
       </div>
       <div id="novenaDetailBody"></div>
     </section>
 
     <section id="Special prayers" class="section">
+      <h2 class="section-title" data-en="Special Prayers" data-sw="Sala Maalumu">Sala Maalumu</h2>
 
       <article class="prayer">
 
@@ -2329,6 +2318,7 @@ Kwa mimi mwenyewe Ee Yesu mpendelevu, naomba unijalie roho ya imani na utii mnye
     </section>
 
     <section id="Rosary" class="section">
+      <h2 class="section-title" data-en="Rosary" data-sw="Rozari">Rozari</h2>
 
       <nav class="categories rosary-categories">
         <button class="category" data-category-id="Maria"><span data-en="Blessed Virgin Mary"
@@ -3014,6 +3004,7 @@ Kwa mimi mwenyewe Ee Yesu mpendelevu, naomba unijalie roho ya imani na utii mnye
   </main>
 
   <div id="settings">
+    <h2 data-en="Settings" data-sw="Mipangilio">Mipangilio</h2>
     <label for="languageSelect" data-en="Language:" data-sw="Lugha:">Language:</label>
     <select id="languageSelect">
       <option value="sw">Swahili</option>
@@ -3035,61 +3026,58 @@ Kwa mimi mwenyewe Ee Yesu mpendelevu, naomba unijalie roho ya imani na utii mnye
     </div>
     <label for="fontSizeSlider" data-en="Font Size:" data-sw="Kubadilisha Ukubwa wa Herufi:">Font Size:</label>
     <input type="range" id="fontSizeSlider" min="14" max="24" value="16">
-    <button id="notificationSettingsBtn" data-en="🔔 Notifications" data-sw="🔔 Arifa">🔔 Notifications</button>
+    <button id="notificationSettingsBtn" data-en="Notifications" data-sw="Arifa">Arifa</button>
+    <button id="aboutBtn" type="button"><span id="aboutLabel" data-en="About this app" data-sw="Kuhusu app hii">Kuhusu app hii</span></button>
   </div>
+
+  <div class="scrim"></div>
 
   <!-- Notification Settings Modal -->
   <div id="notificationModal" class="modal">
     <div class="modal-content">
-      <span id="closeNotification">&times;</span>
+      <button id="closeNotification" type="button" aria-label="Funga / Close">&times;</button>
       <h2 id="notificationTitle" data-en="Notification Settings" data-sw="Mipango ya Arifa">Notification Settings</h2>
 
       <div class="notification-setting">
-        <label for="notificationMorning" data-en="🌅 Angelus (Morning)" data-sw="🌅 Malkia wa Bwana...(Asubuhi)">🌅
-          Angelus (Morning)</label>
+        <label for="notificationMorning" data-en="Angelus (Morning)" data-sw="Malkia wa Bwana...(Asubuhi)">Angelus (Morning)</label>
         <input type="checkbox" id="notificationMorning" checked class="notification-toggle">
       </div>
 
       <div class="notification-setting">
-        <label for="notificationMidday" data-en="☀️ Angelus (Noon)" data-sw="☀️ Malkia wa Bwana... (Mchana)">☀️ Angelus
+        <label for="notificationMidday" data-en="Angelus (Noon)" data-sw="Malkia wa Bwana... (Mchana)">Angelus
           (Noon)</label>
         <input type="checkbox" id="notificationMidday" checked class="notification-toggle">
       </div>
 
       <div class="notification-setting">
-        <label for="notificationReadings" data-en="📖 Daily Mass Readings (7:00 AM)"
-          data-sw="📖 Masomo ya Misa ya Kila Siku (7:00)">📖 Daily Mass Readings (7:00 AM)</label>
+        <label for="notificationReadings" data-en="Daily Mass Readings (7:00 AM)"
+          data-sw="Masomo ya Misa ya Kila Siku (7:00)">Daily Mass Readings (7:00 AM)</label>
         <input type="checkbox" id="notificationReadings" checked class="notification-toggle">
       </div>
 
       <div class="notification-setting">
-        <label for="notificationEvening" data-en="🌆 Angelus (Evening)" data-sw="🌆 Malkia wa Bwana... (Jioni)">🌆
-          Angelus (Evening)</label>
+        <label for="notificationEvening" data-en="Angelus (Evening)" data-sw="Malkia wa Bwana... (Jioni)">Angelus (Evening)</label>
         <input type="checkbox" id="notificationEvening" checked class="notification-toggle">
       </div>
 
       <div class="notification-setting">
-        <label for="notificationNight" data-en="🌙 Night Prayer" data-sw="🌙 Sala ya Usiku">🌙 Night Prayer (9:00
+        <label for="notificationNight" data-en="Night Prayer" data-sw="Sala ya Usiku">Night Prayer (9:00
           PM)</label>
         <input type="checkbox" id="notificationNight" checked class="notification-toggle">
       </div>
 
       <div class="notification-setting">
-        <label for="notificationSaints" data-en="🎉 Feast/Saint Days" data-sw="🎉 Sikukuu/Watakatifu">🎉 Feast/Saint
+        <label for="notificationSaints" data-en="Feast/Saint Days" data-sw="Sikukuu/Watakatifu">Feast/Saint
           Days</label>
         <input type="checkbox" id="notificationSaints" checked class="notification-toggle">
       </div>
 
-      <button id="alarmPermissionBtn" type="button" data-en="⏰ Enable notifications - allow alarms &amp; reminders"
-        data-sw="⏰ Washa arifa - ruhusu kengele na vikumbusho">⏰ Enable notifications - allow alarms &amp; reminders</button>
+      <button id="alarmPermissionBtn" type="button" data-en="Enable notifications - allow alarms &amp; reminders"
+        data-sw="Washa arifa - ruhusu kengele na vikumbusho">Enable notifications - allow alarms &amp; reminders</button>
 
       <button id="saveNotificationSettingsBtn" data-en="Save Settings" data-sw="Hifadhi Mipango">Save Settings</button>
     </div>
   </div>
-
-  <button id="settingsBtn">⚙️</button>
-
-  <div id="searchResults" class="hidden"></div>
 
 </body>
 
