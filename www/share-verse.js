@@ -1,4 +1,4 @@
-// Tap the verse on the kanga to share it, or save it, as a picture.
+// Press and hold the verse on the kanga, or tap the share icon, to share or save it as a picture.
 (function () {
   "use strict";
 
@@ -207,7 +207,20 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     const dialog = document.getElementById("shareDialog");
-    document.getElementById("todaysVerse").addEventListener("click", open);
+    // On the verse itself: press and hold. The share icon needs only a tap.
+    const verse = document.getElementById("todaysVerse");
+    let timer = 0, from = null;
+    const stop = () => { clearTimeout(timer); from = null; };
+    verse.addEventListener("pointerdown", e => {
+      if (e.button) return;
+      from = e;
+      clearTimeout(timer);
+      timer = setTimeout(() => { from = null; if (navigator.vibrate) navigator.vibrate(30); open(); }, 500);
+    });
+    verse.addEventListener("pointermove", e => { if (from && Math.hypot(e.clientX - from.clientX, e.clientY - from.clientY) > 12) stop(); });
+    ["pointerup", "pointercancel", "pointerleave"].forEach(name => verse.addEventListener(name, stop));
+    verse.addEventListener("contextmenu", e => e.preventDefault());
+    verse.addEventListener("click", e => { if (!e.detail) open(); });   // keyboard and screen reader
     document.getElementById("shareVerse").addEventListener("click", open);
     document.getElementById("shareBtn").addEventListener("click", share);
     document.getElementById("saveImageBtn").addEventListener("click", save);

@@ -499,7 +499,7 @@ const LIT_FIXED_DATA = {
     name_sw: "Mt. Blasi, Askofu na Shahidi",
     rank: 40, color: "Red", season: "ordinary",
     info_en: "Bishop of Sebaste and martyr. He is famous for the 'Blessing of Throats' because he miraculously saved a boy who was choking on a fishbone.",
-    info_sw: "Askofu na shahidi. Anajulikana kwa 'Baraka ya Kooni' kwa sababu alimwokoa mtoto aliyekuwa akiaibika na mfupa wa samaki."
+    info_sw: "Askofu na shahidi. Anajulikana kwa 'Baraka ya Kooni' kwa sababu alimwokoa mtoto aliyekuwa akisongwa na mfupa wa samaki."
   },
   "2-5": {
     name_en: "St. Agatha",
@@ -674,15 +674,15 @@ const LIT_FIXED_DATA = {
     name_en: "St. Charles Lwanga & Companions",
     name_sw: "Kumbukumbu ya Mt. Karoli Lwanga na Wenzake",
     rank: 60, color: "Red", season: "ordinary",
-    info_en: "The Uganda Martyrs (1885-1887). Charles Lwanga protected the royal pages from the King's immorality. 22 Catholic converts were burned alive for refusing to renounce their faith.",
-    info_sw: "Wafiadini wa Uganda. Karoli Lwanga aliwalinda vijana wa mfalme dhidi ya uchafu. Wakatoliki 22 walichomwa moto kwa kukataa kukana imani yao."
+    info_en: "The Uganda Martyrs (1885-1887). Charles Lwanga protected the royal pages from the King's immorality. 22 Catholics were killed for refusing to renounce their faith, many of them burned alive.",
+    info_sw: "Wafiadini wa Uganda. Karoli Lwanga aliwalinda vijana wa mfalme dhidi ya uchafu. Wakatoliki 22 waliuawa kwa kukataa kukana imani yao, wengi wao kwa kuchomwa moto."
   },
   "6-5": {
     name_en: "St. Boniface",
     name_sw: "Kumbukumbu ya Mt. Bonifasi",
     rank: 40, color: "Red", season: "ordinary",
     info_en: "The 'Apostle of Germany.' An English missionary and martyr who evangelized Germany and was beheaded by pagans.",
-    info_sw: "Mtume wa Ujerumani.' Mmisionari Mingleza aliyehubiri Ujerumani na kuuawa shahidi."
+    info_sw: "'Mtume wa Ujerumani.' Mmisionari Mingleza aliyehubiri Ujerumani na kuuawa shahidi."
   },
   "6-11": {
     name_en: "St. Barnabas, Apostle",
@@ -791,7 +791,7 @@ const LIT_FIXED_DATA = {
     name_sw: "Kumbukumbu ya Mt. Alfonsi Maria wa Liguori",
     rank: 40, color: "White", season: "ordinary",
     info_en: "Bishop and Doctor of the Church. Known for his pastoral approach to confession and moral theology.",
-    info_sw: "Askofu na Mwalimu wa Kanisa. Anajulikana kwa njia yake ya karimu ya kuusambazia dhambi."
+    info_sw: "Askofu na Mwalimu wa Kanisa. Anajulikana kwa huruma yake kwa waungamao na mafundisho yake ya maadili."
   },
   "8-4": {
     name_en: "St. John Vianney",
@@ -969,7 +969,7 @@ const LIT_FIXED_DATA = {
     name_sw: "Kumbukumbu ya Wat. Andrea Kim Padre, Paulo  Chong na Wenzake Mashahidi",
     rank: 40, color: "Red", season: "ordinary",
     info_en: "Korean martyrs. They were part of the first Christian community in Korea and died for their faith.",
-    info_sw: "Wafiadini wa Korio. Walikufa kwa ajili ya imani yao."
+    info_sw: "Wafiadini wa Korea. Walikufa kwa ajili ya imani yao."
   },
   "9-21": {
     name_en: "St. Matthew, Evangelist",
@@ -1076,7 +1076,7 @@ const LIT_FIXED_DATA = {
     name_sw: "Kumbukumbu ya Watakatifu John de Brébeuf na Isaac Jogues , Mapadre na Wafiadini",
     rank: 40, color: "Red", season: "ordinary",
     info_en: "Jesuit missionaries and martyrs. They were killed while serving among Native Americans.",
-    info_sw: "Wamisionari Mjesuiti na wafiadini. Waliuawa wakitumikia Native Americans."
+    info_sw: "Wamisionari Mjesuiti na wafiadini. Waliuawa wakiwahudumia wenyeji wa Amerika Kaskazini."
   },
   "10-20": {
     name_en: "Bl. Daudi Okelo and Jildo Irwa",
@@ -1519,6 +1519,17 @@ function sceneOfDay(result, feastKey) {
     (result.season === "Christmas" ? "bethlehem" : "");
 }
 
+// The short introduction of a feast, with its longer story from saints.js when there is one
+function openFeast(title, intro, key) {
+  const story = typeof SAINT_STORIES !== "undefined" && SAINT_STORIES[key];
+  document.getElementById("feastPopupTitle").textContent = title;
+  document.getElementById("feastPopupDesc").textContent = intro;
+  document.getElementById("feastPopupStory").textContent = story ? story[localStorage.getItem("language") === "en" ? 0 : 1] : "";
+  const modal = document.getElementById("feastModal");
+  modal.style.display = "flex";
+  modal.querySelector(".modal-content").scrollTop = 0;
+}
+
 let todaysScene = "";
 function showScene() {
   const scene = todaysScene || (document.getElementById("theme").value === "Christmas" ? "bethlehem" : "");
@@ -1793,11 +1804,7 @@ function searchPrayers() {
         const title = lang === 'sw' ? feast.name_sw : feast.name_en;
 
         // Populate Modal
-        document.getElementById('feastPopupTitle').textContent = title;
-        document.getElementById('feastPopupDesc').textContent = desc;
-
-        // Show Modal
-        document.getElementById('feastModal').style.display = 'flex';
+        openFeast(title, desc, match.dateKey);
       }
 
       resultsBox.classList.add("hidden");
@@ -1929,6 +1936,7 @@ function updateLiturgicalDisplay() {
     if (litInfoDiv) {
       litInfoDiv.dataset.titleEn = result.name_en;
       litInfoDiv.dataset.titleSw = result.name_sw;
+      litInfoDiv.dataset.story = fixed && result === fixed ? fixedKey : { Christmas: "12-25", Epiphany: "1-6" }[result.name_en] || "";
       litInfoDiv.dataset.infoEn = result.info_en || "";
       litInfoDiv.dataset.infoSw = result.info_sw || "";
     }
@@ -2871,9 +2879,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       const desc = currentLang === 'sw' ? litInfoDiv.dataset.infoSw : litInfoDiv.dataset.infoEn;
 
       if (title) {
-        document.getElementById('feastPopupTitle').textContent = title;
-        document.getElementById('feastPopupDesc').textContent = desc || (currentLang === 'sw' ? "Hakuna maelezo." : "No details available.");
-        feastModal.style.display = 'flex';
+        openFeast(title, desc || (currentLang === 'sw' ? "Hakuna maelezo." : "No details available."), litInfoDiv.dataset.story);
       }
     });
   }
