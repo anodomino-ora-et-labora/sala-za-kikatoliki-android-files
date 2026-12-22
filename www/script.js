@@ -2383,7 +2383,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   const setupModal = document.getElementById("setupModal");
   const releaseNotesModal = document.getElementById("releaseNotesModal");
-  const releaseNotesSeenKey = "releaseNotesVersion5Seen";
+  const releaseNotesSeenKey = "releaseNotesVersion4_4Seen";
   const showReleaseNotes = () => {
     if (releaseNotesModal && localStorage.getItem(releaseNotesSeenKey) !== "true") {
       releaseNotesModal.classList.add("show");
