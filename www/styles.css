@@ -107,10 +107,10 @@ header :focus-visible { outline-color: currentColor; }
 #lit-color-dot { display: inline-block; width: 14px; height: 14px; margin-right: 0.45rem; vertical-align: -2px; border-radius: 50%; border: 2px solid currentColor; }
 .kanga :focus-visible { outline-color: currentColor; }
 .verse-block { width: 100%; color: inherit; align-items: center; min-height: 8.5rem; display: flex; flex-direction: column; justify-content: center; padding: 0.5rem 0.25rem 0.75rem; }
-/* The share icon sits on the bottom border, so it never covers the picture */
-.kanga { position: relative; }
-#shareVerse { position: absolute; left: calc(50% - 24px); bottom: -44px; width: 48px; height: 48px; display: grid; place-items: center; }
-#shareVerse span { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--strong); color: var(--on-strong); box-shadow: 0 0 0 2px var(--on-cloth); }
+/* The share icon is outside the kanga, below its right corner */
+.verse-more { display: flex; align-items: center; justify-content: space-between; margin-top: 6px; }
+#shareVerse { flex: none; width: 48px; height: 48px; margin-right: -6px; display: grid; place-items: center; }
+#shareVerse span { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--strong); color: var(--on-strong); }
 #shareVerse .ico { width: 18px; height: 18px; }
 #shareVerse:active span { opacity: 0.8; }
 
@@ -136,7 +136,7 @@ body.Christmas-light #lit-feast, body.Christmas-dark #lit-feast { color: #ffe45c
 #verseText { font: italic 400 1.2rem/1.45 var(--read); transition: opacity 0.3s; }
 #verseReference { margin-top: 0.5rem; font-size: 0.9rem; font-weight: 700; transition: opacity 0.3s; }
 
-#daily-verse h3 { margin: 1.25rem 0 0.6rem; font-size: 1rem; }
+#daily-verse h3 { margin: 0.35rem 0; font-size: 1rem; }
 .verse-chips, .verse-theme-selector { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .verse-theme-selector { display: contents; }
 .verse-theme, .mystery-set-selector button { min-height: 44px; padding: 0.4rem 1rem; border-radius: 22px; border: 1.5px solid var(--line); font-size: 0.95rem; }
