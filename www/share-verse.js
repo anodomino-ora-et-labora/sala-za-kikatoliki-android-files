@@ -9,21 +9,18 @@
   const say  = (sw, en) => lang() === "sw" ? sw : en;
   const text = id => (document.getElementById(id)?.innerText || "").trim();
 
-  // The drawings are read as text first: an iPhone does not let a canvas be saved
-  // after an image from the app's own address has been drawn on it.
-  async function loadImage(url) {
-    const svg = await (await fetch(url)).text();
+  function loadImage(url) {
     return new Promise((resolve, reject) => {
       const img = new Image();
       img.onload = () => resolve(img);
       img.onerror = () => reject(new Error("Could not load " + url));
-      img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+      img.src = url;
     });
   }
 
-  // From a CSS url(...); null when there is none
+  // From a CSS url(...); null when there is none. An iPhone writes it as url(kanga\/easter\.svg)
   function loadImageOf(css) {
-    const url = (css.match(/url\(["']?([^"')]+)/) || [])[1];
+    const url = (css.replace(/\\/g, "").match(/url\(["']?([^"')]+)/) || [])[1];
     return url ? loadImage(url) : null;
   }
 

@@ -2616,6 +2616,8 @@ document.addEventListener("DOMContentLoaded", async () => {
     setup.style.scrollPaddingBottom = keys + "px";
     showSave();
   });
+  const setupLang = document.getElementById("languageSelectSetup");
+  setupLang.addEventListener("change", () => { nameInput.placeholder = nameInput.dataset[setupLang.value]; });
   nameInput.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); nameInput.blur(); saveName.click(); } });
 
   document.getElementById('saveUserDetailsBtn').addEventListener('click', async () => {
