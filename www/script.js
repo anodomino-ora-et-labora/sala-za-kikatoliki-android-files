@@ -1741,9 +1741,10 @@ function setVerseContent(verse) {
 }
 
 function loadTodaysVerse() {
-  const today = new Date().getDate();
-  const verse = todaysVerses[today % todaysVerses.length];
-  setVerseContent(verse);
+  // The chorus of the day's psalm, stored with its readings
+  const today = new Date();
+  const verse = typeof window.drVerseOfTheDay === 'function' && window.drVerseOfTheDay(today);
+  setVerseContent(verse || todaysVerses[today.getDate() % todaysVerses.length]);
 }
 
 // === 5.2 ROSARY MYSTERIES ===

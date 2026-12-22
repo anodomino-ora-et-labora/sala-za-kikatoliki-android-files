@@ -29,3 +29,10 @@ The Christmas Vigil has no Alleluia verse yet. The 9th Sunday, Year B, does not 
 
 ## Check
 Every day from 2027 to 2056 was compared with the General Roman Calendar (romcal).
+
+## Mstari wa Leo (verse of the day)
+Each entry in `www/readings.js` has a `verse`: the chorus (K) of that day's psalm.
+`ref_sw` and `ref_en` give the Bible verse it comes from, in the usual numbering.
+The English is word for word from the Douay-Rheims Bible (1899, public domain),
+cut to the part that matches the chorus. Where the chorus is adapted from a verse,
+the English is the nearest verse, so the two do not always say exactly the same thing.

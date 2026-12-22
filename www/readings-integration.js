@@ -258,6 +258,10 @@
     return node;
   }
 
+  function drHasReadings(node) {
+    return node && Array.isArray(node.readings) && node.readings.length > 0 ? node : null;
+  }
+
   function drExtractReadings(node) {
     if (!node) return null;
     if (Array.isArray(node.readings) && node.readings.length > 0) {
@@ -283,47 +287,48 @@
 
   // Only days with readings of their own are stored; other saints' days
   // use the weekday readings.
-  function drGetSantoralReadings(date) {
+  function drGetSantoralDay(date) {
     if (typeof LITURGICAL_DATA === "undefined" || !LITURGICAL_DATA.sanctoral_cycle) return null;
     const key = drWinningFeastKey(date);
     if (!key) return null;
     const [month, day] = key.split("-").map(Number);
     const node = drNavigate(LITURGICAL_DATA.sanctoral_cycle, [DR_MONTH_KEYS[month - 1], drPad2(day)]);
-    return drExtractReadings(node) ||
-           drExtractReadings(drNavigate(node, [drGetCycles(date).sunday]));   // e.g. Transfiguration
+    return drHasReadings(node) ||
+           drHasReadings(drNavigate(node, [drGetCycles(date).sunday]));   // e.g. Transfiguration
   }
 
   /* ── 8. PRIMARY LOCAL LOOKUP ──────────────────────────────────────── */
-  function drFindLocalReadings(date, cycle) {
+  // The stored entry of a day: its readings and its verse
+  function drFindLocalDay(date) {
     if (typeof LITURGICAL_DATA === "undefined") return null;
 
     try {
-      const sanctoral = drGetSantoralReadings(date);
-      if (sanctoral && sanctoral.length > 0) return sanctoral;
+      const feast = drGetSantoralDay(date);
+      if (feast) return feast;
 
       const pathInfo = drBuildPath(date);
+      if (!pathInfo) return null;
+      const root = LITURGICAL_DATA[pathInfo.section];
+      const day  = drHasReadings(drNavigate(root, pathInfo.path));
+      if (day) return day;
 
-      // Use temporal readings unless a higher-ranking fixed celebration has local readings.
-      if (pathInfo) {
-        const node     = drNavigate(LITURGICAL_DATA[pathInfo.section], pathInfo.path);
-        const readings = drExtractReadings(node);
-        if (readings && readings.length > 0) return readings;
-
-        if (pathInfo.path.length > 0) {
-          const altCycle = pathInfo.path[pathInfo.path.length - 1] === "I" ? "II" : "I";
-          const altPath  = pathInfo.path.slice(0, -1).concat(altCycle);
-          const altNode  = drNavigate(LITURGICAL_DATA[pathInfo.section], altPath);
-          const altReads = drExtractReadings(altNode);
-          if (altReads && altReads.length > 0) return altReads;
-        }
-      }
-
-      return null;
+      const altCycle = pathInfo.path[pathInfo.path.length - 1] === "I" ? "II" : "I";
+      return drHasReadings(drNavigate(root, pathInfo.path.slice(0, -1).concat(altCycle)));
     } catch (err) {
       console.warn("[DailyReadings] Local lookup error:", err);
       return null;
     }
   }
+
+  function drFindLocalReadings(date) {
+    return drExtractReadings(drFindLocalDay(date));
+  }
+
+  // Mstari wa Leo: the chorus of the day's psalm (used by script.js)
+  window.drVerseOfTheDay = function (date) {
+    const day = drFindLocalDay(date);
+    return (day && day.verse) || null;
+  };
 
   /* ── EVENING VIGILS ───────────────────────────────────────────────── */
   // Five feasts have their own readings for Mass on the evening before.
@@ -560,11 +565,11 @@
           drRenderReadings(container, day.readings, holySaturday, "Source: evangelizo.org");
         } else {
           drWaiting = true;
-          drRenderReadings(container, drFindLocalReadings(date, cycle),
+          drRenderReadings(container, drFindLocalReadings(date),
             (holySaturday + " " + drFallbackNotice(date)).trim());
         }
       } else {
-        drRenderReadings(container, drFindLocalReadings(date, cycle), holySaturday);
+        drRenderReadings(container, drFindLocalReadings(date), holySaturday);
       }
     } catch (err) {
       console.error("[DailyReadings]", err);
