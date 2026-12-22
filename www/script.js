@@ -1340,6 +1340,11 @@ const translations = {
   christmas: {
     en: (name) => `Merry Christmas, ${name}!`, sw: (name) => `Heri ya Noeli, ${name}!`,
     line_en: "Christ is born! Come, let us adore Him.", line_sw: "Kristo amezaliwa! Njoni tumwabudu."
+  },
+  // Easter Sunday and the eight days after it
+  easter: {
+    en: (name) => `Happy Easter, ${name}!`, sw: (name) => `Heri ya Pasaka, ${name}!`,
+    line_en: "Christ is risen! Alleluia!", line_sw: "Kristo amefufuka! Aleluya!"
   }
 };
 
@@ -1576,17 +1581,20 @@ function changeLanguage(lang) {
 function updateGreeting(name, lang) {
   const greetingElement = document.getElementById("personalizedGreeting");
   const today = new Date(), day = `${today.getMonth() + 1}-${today.getDate()}`;
-  const christmas = (today.getMonth() === 11 && today.getDate() >= 25) || day === "1-1";
+  const { easter, divineMercy } = new LiturgicalEngine().getAnchors(today.getFullYear());
+  const date = stripTime(today);
+  const feast = (today.getMonth() === 11 && today.getDate() >= 25) || day === "1-1" ? translations.christmas
+    : date >= easter && date <= divineMercy ? translations.easter : null;
   if (name) {
-    const greeting = christmas ? translations.christmas : translations.greeting;
+    const greeting = feast || translations.greeting;
     greetingElement.textContent = greeting[lang](name);
     greetingElement.dataset.en = greeting.en(name);
     greetingElement.dataset.sw = greeting.sw(name);
   }
-  if (christmas) {
+  if (feast) {
     const line = greetingElement.nextElementSibling;
-    line.dataset.en = translations.christmas.line_en;
-    line.dataset.sw = translations.christmas.line_sw;
+    line.dataset.en = feast.line_en;
+    line.dataset.sw = feast.line_sw;
     line.textContent = line.dataset[lang];
   }
 }

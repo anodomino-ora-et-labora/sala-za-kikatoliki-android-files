@@ -39,8 +39,9 @@ body.lent-light, body.lent-dark { --kanga: url(kanga/lent.svg); }
 body.Christmas-light { --cloth: linear-gradient(180deg, #c01f1f 0%, #cc2a2a 50%, #e2561c 76%, #f59e0b 100%); --head: linear-gradient(120deg, #b71c1c, #d32f2f 55%, #ec7a16); --strong: #d32f2f; --accent: #b71c1c; --active: #FFD700; --on-active: #8B0000; --kanga: url(kanga/christmas.svg); --bg: #fff8f8; --tint: #ffe3e0; --line: #f3b8b2; --ink: #005000; --muted: #3f6b3c; }
 body.Christmas-dark { --cloth: linear-gradient(180deg, #7f1212 0%, #951a1a 50%, #b0400f 76%, #c97a0c 100%); --head: linear-gradient(120deg, #7f1212, #991b1b 55%, #b45309); --strong: #d32f2f; --accent: #ffd799; --active: #FFD700; --on-active: #8B0000; --kanga: url(kanga/christmas.svg); --bg: #2a0e0e; --tint: #4d1a1a; --line: #7d2d2d; --ink: #fff3e2; --muted: #e2b796; }
 
-body.easter-light { --cloth: linear-gradient(135deg, #ffe033, #FFD000); --on-cloth: #3a2b00; --strong: #FFD700; --on-strong: #2b1f00; --accent: #7b5e00; --kanga: url(kanga/easter.svg); --bg: #fffdf5; --tint: #fff1b8; --line: #f0d873; --ink: #4a3b00; --muted: #6f5a1c; }
-body.easter-dark { --cloth: linear-gradient(135deg, #c39512, #FFD700 50%, #c39512); --on-cloth: #1e1910; --strong: #FFD700; --on-strong: #1e1910; --accent: #FFD700; --kanga: url(kanga/easter.svg); --bg: #1e1910; --tint: #3a2f17; --line: #6b5726; --ink: #fff4d1; --muted: #d3c08a; }
+/* Easter: white and gold, like the altar */
+body.easter-light { --cloth: linear-gradient(180deg, #ffffff 0%, #fffaf0 45%, #fff0c9 72%, #ffd98a 100%); --head: linear-gradient(120deg, #ffe7a6, #ffd36b); --on-cloth: #4f2c05; --strong: #966100; --on-strong: #ffffff; --active: #f7c548; --on-active: #3d2408; --accent: #8a5600; --kanga: url(kanga/easter.svg); --bg: #fffdf8; --tint: #fff2d2; --line: #ecd5a0; --ink: #3d2408; --muted: #75572f; }
+body.easter-dark { --cloth: linear-gradient(180deg, #fbf1dc 0%, #f7e7c4 45%, #f2d49a 72%, #e4ad58 100%); --head: linear-gradient(120deg, #6d4708, #4d3105); --on-cloth: #4a2904; --on-head: #fff1d0; --strong: #f3c765; --on-strong: #2d1b03; --accent: #f3c765; --kanga: url(kanga/easter.svg); --bg: #1d150b; --tint: #35281a; --line: #604a2c; --ink: #fdf1dc; --muted: #d6bd96; }
 
 body.red-light { --cloth: linear-gradient(135deg, #d32f2f, #b71c1c); --strong: #d32f2f; --accent: #b71c1c; --kanga: url(kanga/red.svg); --bg: #fff5f5; --tint: #ffdde0; --line: #f1b0b5; --ink: #5c0000; --muted: #854347; }
 body.red-dark { --cloth: linear-gradient(135deg, #a30f0f, #6a0000); --strong: #d32f2f; --accent: #ff9e9e; --kanga: url(kanga/red.svg); --bg: #1a0505; --tint: #3a0f0f; --line: #6b2222; --ink: #ffe3e6; --muted: #dba4a8; }
@@ -63,7 +64,7 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 700; }
 
 /* ---------- 4 Header and search ----------
    The title scrolls away, the search field stays.                  */
-header { position: sticky; top: -3rem; z-index: 100; margin-bottom: 0.75rem; background: var(--head); color: var(--on-cloth); }
+header { position: sticky; top: -3rem; z-index: 100; margin-bottom: 0.75rem; background: var(--head); color: var(--on-head, var(--on-cloth)); }
 .header-bar, .header-search { max-width: 44rem; margin: 0 auto; }
 .header-bar { height: 3.5rem; padding: 0 0.5rem 0 1rem; display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
 header h1 { font-size: min(1.25rem, 24px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -75,7 +76,7 @@ header :focus-visible { outline-color: currentColor; }
 .header-search .ico { position: absolute; left: calc(1rem + 14px); top: 12px; color: var(--muted); }
 #searchInput { width: 100%; height: 48px; padding: 0 14px 0 50px; font-size: min(1rem, 18px); border: 0; border-radius: 24px; background: var(--bg); color: var(--ink); }
 #searchInput::placeholder { color: var(--muted); opacity: 1; }
-#searchInput:focus { outline: 3px solid var(--on-cloth); outline-offset: -1px; }
+#searchInput:focus { outline: 3px solid var(--on-head, var(--on-cloth)); outline-offset: -1px; }
 
 #searchResults { color: var(--ink); position: absolute; top: 52px; left: 1rem; right: 1rem; max-height: 55vh; overflow-y: auto; background: var(--bg); border: 1.5px solid var(--line); border-radius: 16px; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28); }
 #searchResults ul { list-style: none; }
