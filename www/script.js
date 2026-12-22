@@ -886,18 +886,10 @@ const LIT_FIXED_DATA = {
   },
   "8-28": {
     name_en: "St. Augustine",
-    name_sw: "Mt. Augustino, Askofu na Mwalimu",
+    name_sw: "Mt. Augustino, Askofu na Mwalimu wa Kanisa",
     rank: 40, color: "White", season: "ordinary",
-    info_en: "Bishop of Hippo (Africa) and one of the greatest theologians in history. After a restless youth, he converted, writing 'Confessions' and 'City of God.'",
-    info_sw: "Askofu wa Hippo (Afrika) na mmoja wa wanateolojia wakuu. Baada ya ujana wa anasa, aliongoka na kuandika 'Maungamo' na 'Mji wa Mungu.'"
-  },
-  "8-28": {
-    // Note: Same day as Augustine often, but significant for Africa
-    name_en: "St. Moses the Black",
-    name_sw: "Mt. Musa Mwafrika (wa Ethiopia)",
-    rank: 40, color: "White", season: "ordinary",
-    info_en: "A former gang leader and robber in Egypt who became a desert monk. He is famous for his conversion to non-violence and extreme hospitality. A Desert Father.",
-    info_sw: "Aliyekuwa jambazi huko Misri na kubadilika kuwa mmonaki wa jangwani. Maarufu kwa wongofu wake wa kuwa mpole na mkarimu sana."
+    info_en: "Bishop of Hippo in North Africa and Doctor of the Church, son of St. Monica. After a restless youth he found God and became one of the greatest teachers of the faith. He wrote, 'Our heart is restless until it rests in you.'",
+    info_sw: "Askofu wa Hippo, Afrika Kaskazini, na Mwalimu wa Kanisa, mwana wa Mt. Monika. Baada ya ujana wa kutangatanga alimpata Mungu na kuwa mmoja wa walimu wakuu wa imani. Aliandika, 'Moyo wetu hautulii mpaka utulie ndani yako.'"
   },
   "8-29": {
     name_en: "Passion of St. John the Baptist",
@@ -1524,7 +1516,15 @@ function openFeast(title, intro, key) {
   const story = typeof SAINT_STORIES !== "undefined" && SAINT_STORIES[key];
   document.getElementById("feastPopupTitle").textContent = title;
   document.getElementById("feastPopupDesc").textContent = intro;
-  document.getElementById("feastPopupStory").textContent = story ? story[localStorage.getItem("language") === "en" ? 0 : 1] : "";
+  // "Also today: ..." starts a second, shorter story of another saint of the day
+  const [main, also] = (story ? story[localStorage.getItem("language") === "en" ? 0 : 1] : "").split("\n\n");
+  const box = document.getElementById("feastPopupStory");
+  box.textContent = main;
+  if (also) {
+    const [name, text] = also.split("\n"), title = document.createElement("strong");
+    title.textContent = name;
+    box.append(title, text);
+  }
   const modal = document.getElementById("feastModal");
   modal.style.display = "flex";
   modal.querySelector(".modal-content").scrollTop = 0;
