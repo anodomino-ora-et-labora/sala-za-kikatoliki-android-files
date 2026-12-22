@@ -1524,7 +1524,9 @@ function showScene() {
   const scene = todaysScene || (document.getElementById("theme").value === "Christmas" ? "bethlehem" : "");
   const kanga = document.querySelector(".kanga");
   kanga.classList.toggle("has-scene", !!scene);
-  if (scene) kanga.style.setProperty("--scene", `url(scenes/${scene}.svg)`);
+  // Zechariah's tablet carries the name in the reader's language
+  const file = scene === "john-baptist" && localStorage.getItem("language") === "en" ? "john-baptist-en" : scene;
+  if (scene) kanga.style.setProperty("--scene", `url(scenes/${file}.svg)`);
   else kanga.style.removeProperty("--scene");
 }
 
