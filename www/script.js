@@ -1919,6 +1919,10 @@ function updateLiturgicalDisplay() {
     appTheme = "red";
   }
 
+  // Feasts kept in another colour than the season around them
+  const feastThemes = { "john-baptist": "easter", "all-souls": "lent" };
+  appTheme = feastThemes[todaysScene] || appTheme;
+
   // Apply the calculated theme
   changeTheme(appTheme);
 }
