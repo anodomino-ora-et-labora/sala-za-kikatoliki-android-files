@@ -1,4 +1,4 @@
-# Sala Za Kikatoliki 📿
+# Sala Za Kikatoliki
 
 > Catholic Prayers • Daily Mass Readings • Liturgical Calendar • Novenas • Rosary  
 > Bilingual: English & Kiswahili
