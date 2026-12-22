@@ -1471,6 +1471,7 @@ function updateLanguage(lang) {
 function changeLanguage(lang) {
   localStorage.setItem("language", lang);
   updateLanguage(lang);
+  if (window.Novenas) Novenas.refresh();
   updateMysteryLabel();
   updateMysteryButtons();
   if (document.getElementById('mysteries-content').classList.contains('active')) {
