@@ -2384,8 +2384,10 @@ document.addEventListener("DOMContentLoaded", async () => {
   const setupModal = document.getElementById("setupModal");
   const releaseNotesModal = document.getElementById("releaseNotesModal");
   const releaseNotesSeenKey = "releaseNotesVersion4_4Seen";
+  // This update is about English content, so only English users are told
   const showReleaseNotes = () => {
-    if (releaseNotesModal && localStorage.getItem(releaseNotesSeenKey) !== "true") {
+    if (releaseNotesModal && localStorage.getItem("language") === "en"
+        && localStorage.getItem(releaseNotesSeenKey) !== "true") {
       releaseNotesModal.classList.add("show");
     }
   };
