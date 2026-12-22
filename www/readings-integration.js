@@ -619,6 +619,7 @@
     } else if (dateChanged || !document.querySelector(".dr-reading-block")) {
       drUpdate(drCurrentDate);
     }
+    document.getElementById("daily-readings-section").scrollIntoView({ block: "start" });
   }
 
   /* ── 15. INIT ─────────────────────────────────────────────────────── */
