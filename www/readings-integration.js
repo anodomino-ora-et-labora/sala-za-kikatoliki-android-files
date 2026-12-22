@@ -105,6 +105,8 @@
       return { section:"temporal_cycle", path:["triduum","01-sacred-triduum","thursday","fixed"] };
     if (dt === drStripTime(goodFriday).getTime())
       return { section:"temporal_cycle", path:["triduum","01-sacred-triduum","friday","fixed"] };
+    if (dt === drStripTime(drAddDays(anchors.easter, -1)).getTime())   // Easter Vigil
+      return { section:"temporal_cycle", path:["triduum","01-sacred-triduum","saturday", sunCy] };
 
     // ── EASTER SEASON ─────────────────────────────────────────────────
     if (dt === drStripTime(anchors.easter).getTime())
@@ -117,12 +119,6 @@
 
       if (dt === drStripTime(anchors.pentecost).getTime())
         return { section:"temporal_cycle", path:["easter","08-pentecost","sunday", sunCy] };
-
-      if (dt === drStripTime(anchors.maryMotherChurch).getTime())
-        return { section:"temporal_cycle", path:["09-mary-mother-church","monday"] };
-
-      if (dt === drStripTime(anchors.immaculateHeart).getTime())
-        return { section:"temporal_cycle", path:["10-immaculate-heart","saturday"] };
 
       if (dt === drStripTime(anchors.ascension).getTime())
         return { section:"temporal_cycle", path:["easter","07-ascension","sunday", sunCy] };
@@ -183,40 +179,41 @@
       return { section:"temporal_cycle", path:["christmas","01-nativity","fixed","fixed"] };
 
     // Baptism of the Lord
-    if (dt === drStripTime(anchors.baptism).getTime()) {
-      const subKey = isSun ? "sunday" : "monday";
-      return { section:"temporal_cycle", path:["christmas","08-baptism-of-the-lord", subKey,"fixed"] };
-    }
+    if (dt === drStripTime(anchors.baptism).getTime())
+      return { section:"temporal_cycle", path:["christmas","08-baptism-of-the-lord","feast", sunCy] };
 
     // Epiphany
     if (dt === drStripTime(anchors.epiphany).getTime())
       return { section:"temporal_cycle", path:["christmas","06-epiphany","sunday", sunCy] };
 
-    // Sunday between Epiphany and Baptism (07-days-after-epiphany)
-    if (isSun &&
-        dt > drStripTime(anchors.epiphany).getTime() &&
+    // Weekdays between Epiphany and the Baptism of the Lord
+    if (dt > drStripTime(anchors.epiphany).getTime() &&
         dt < drStripTime(anchors.baptism).getTime())
-      return { section:"temporal_cycle", path:["christmas","07-days-after-epiphany","sunday", sunCy] };
+      return { section:"temporal_cycle", path:["christmas","07-days-after-epiphany", wdKey,"fixed"] };
 
-    // Holy Family Sunday (first Sunday after Dec 25, not Epiphany)
-    if (isSun && m === 11 && day > 25)
+    // Holy Family
+    if (dt === drStripTime(anchors.holyFamily).getTime())
       return { section:"temporal_cycle", path:["christmas","02-holy-family","sunday", sunCy] };
 
     // Dec 29–31 fixed days
     if (m === 11 && day >= 29 && day <= 31)
       return { section:"temporal_cycle", path:["christmas","03-octave-days", "dec-" + day,"fixed"] };
 
-    // Jan 3–5 (days before Epiphany)
-    if (m === 0 && day >= 3 && day <= 5)
+    // Jan 3–7 (days before Epiphany)
+    if (m === 0 && day >= 3 && dt < drStripTime(anchors.epiphany).getTime())
       return { section:"temporal_cycle", path:["christmas","05-days-before-epiphany","jan-" + drPad2(day), wkCy] };
 
     // ── ADVENT ────────────────────────────────────────────────────────
     if (dt >= drStripTime(anchors.advent1).getTime() &&
         dt < drStripTime(anchors.christmas).getTime()) {
 
-      // Dec 24 special vigil
-      if (m === 11 && day === 24)
+      // The morning of 24 December, unless it is the 4th Sunday
+      if (!isSun && m === 11 && day === 24)
         return { section:"temporal_cycle", path:["advent","week-04","dec-24","fixed"] };
+
+      // 17–23 December have readings of their own, whatever the weekday
+      if (!isSun && m === 11 && day >= 17)
+        return { section:"temporal_cycle", path:["advent","dates","dec-" + day,"fixed"] };
 
       const adventWeek = Math.floor(drDayDiff(date, anchors.advent1) / 7) + 1;
       const wk = "week-" + drPad2(Math.min(adventWeek, 4));
@@ -233,6 +230,11 @@
       return { section:"temporal_cycle", path:["ordinary","00-sacred-heart","friday", sunCy] };
     if (dt === drStripTime(anchors.christKing).getTime())
       return { section:"temporal_cycle", path:["ordinary","34-christ-the-king","sunday", sunCy] };
+
+    if (dt === drStripTime(anchors.maryMotherChurch).getTime())
+      return { section:"temporal_cycle", path:["easter","09-mary-mother-church","monday"] };
+    if (dt === drStripTime(anchors.immaculateHeart).getTime())
+      return { section:"temporal_cycle", path:["easter","10-immaculate-heart","saturday"] };
 
     // Regular ordinary time weeks 1-34
     const ordWeek = eng.getOrdinaryWeekNum(date, anchors);
@@ -264,29 +266,29 @@
     return null;
   }
 
-  /* ── 7. SANCTORAL LOOKUP (by month + day) ─────────────────────────── */
+  /* ── 7. SANCTORAL LOOKUP ──────────────────────────────────────────── */
+  // The dated feast kept on this day, when it comes before the season's day.
+  // A moved solemnity keeps the readings stored under its own date.
+  function drWinningFeastKey(date) {
+    if (typeof LiturgicalEngine === "undefined" || typeof LIT_FIXED_DATA === "undefined") return null;
+    const eng   = new LiturgicalEngine();
+    const key   = eng.getFixedFeastKey(date);
+    const fixed = key && LIT_FIXED_DATA[key];
+    if (!fixed) return null;
+    const anchors = eng.getAnchors(date.getFullYear());
+    return eng.getPrecedence(date, anchors, fixed) === fixed ? key : null;
+  }
+
+  // Only days with readings of their own are stored; other saints' days
+  // use the weekday readings.
   function drGetSantoralReadings(date) {
     if (typeof LITURGICAL_DATA === "undefined" || !LITURGICAL_DATA.sanctoral_cycle) return null;
-    const monthKey = DR_MONTH_KEYS[date.getMonth()];
-    const dayKey   = drPad2(date.getDate());
-    const node     = drNavigate(LITURGICAL_DATA.sanctoral_cycle, [monthKey, dayKey]);
-    return drExtractReadings(node);
-  }
-
-  /* ── 8. FIXED FEAST PRECEDENCE ────────────────────────────────────── */
-  function drGetFixedFeast(date) {
-    if (typeof LIT_FIXED_DATA === "undefined") return null;
-    const key = (date.getMonth() + 1) + "-" + date.getDate();
-    const fixed = LIT_FIXED_DATA[key];
-    return fixed && typeof fixed === "object" ? fixed : null;
-  }
-
-  function drIsFixedFeastHigherThanSunday(date, fixed) {
-    if (typeof LiturgicalEngine === "undefined") return false;
-    const eng = new LiturgicalEngine();
-    if (typeof eng.getPrecedence !== "function") return false;
-    const anchors = eng.getAnchors(date.getFullYear());
-    return eng.getPrecedence(date, anchors, fixed) === fixed;
+    const key = drWinningFeastKey(date);
+    if (!key) return null;
+    const [month, day] = key.split("-").map(Number);
+    const node = drNavigate(LITURGICAL_DATA.sanctoral_cycle, [DR_MONTH_KEYS[month - 1], drPad2(day)]);
+    return drExtractReadings(node) ||
+           drExtractReadings(drNavigate(node, [drGetCycles(date).sunday]));   // e.g. Transfiguration
   }
 
   /* ── 8. PRIMARY LOCAL LOOKUP ──────────────────────────────────────── */
@@ -294,17 +296,10 @@
     if (typeof LITURGICAL_DATA === "undefined") return null;
 
     try {
-      const isSun = date.getDay() === 0;
-      const pathInfo = drBuildPath(date);
-      const fixed = drGetFixedFeast(date);
-      const isNamedFeast = fixed && (fixed.name_en || fixed.name_sw);
-      const useSanctoral = isNamedFeast &&
-        (!isSun || drIsFixedFeastHigherThanSunday(date, fixed));
+      const sanctoral = drGetSantoralReadings(date);
+      if (sanctoral && sanctoral.length > 0) return sanctoral;
 
-      if (useSanctoral) {
-        const sanctoral = drGetSantoralReadings(date);
-        if (sanctoral && sanctoral.length > 0) return sanctoral;
-      }
+      const pathInfo = drBuildPath(date);
 
       // Use temporal readings unless a higher-ranking fixed celebration has local readings.
       if (pathInfo) {
@@ -408,8 +403,7 @@
     try {
       const eng     = new LiturgicalEngine();
       const anchors = eng.getAnchors(date.getFullYear());
-      const key     = (date.getMonth() + 1) + "-" + date.getDate();
-      const fixed   = (typeof LIT_FIXED_DATA !== "undefined") ? LIT_FIXED_DATA[key] : null;
+      const fixed   = (typeof LIT_FIXED_DATA !== "undefined") ? LIT_FIXED_DATA[eng.getFixedFeastKey(date)] : null;
       const lang    = localStorage.getItem("language") || "sw";
       // script.js version takes 3 args; app.js version takes 1
       const result  = eng.getPrecedence.length >= 2
@@ -456,6 +450,12 @@
       .replace(/>/g,"&gt;").replace(/"/g,"&quot;");
   }
 
+  // A few passages (Easter Vigil, 9th Sunday) have no published Swahili text yet
+  function drNoText() {
+    return drT("Maandishi ya somo hili bado hayapo kwenye app. Tafadhali lisome katika Biblia yako.",
+               "The text of this reading is not in the app yet. Please read it in your Bible.");
+  }
+
   function drRenderReadings(container, arr, notice, source) {
     let html = notice ? '<p class="dr-notice" role="status">' + escHtml(notice) + "</p>" : "";
 
@@ -471,7 +471,7 @@
         '<div class="dr-reading-block">' +
           '<div class="dr-reading-label">'  + escHtml(r.label     || "") + "</div>" +
           '<div class="dr-reading-ref">'    + escHtml(r.reference || "") + "</div>" +
-          '<div class="dr-reading-text">'   + escHtml(r.text      || "").replace(/\r\n|\r|\n/g,"<br>") + "</div>" +
+          '<div class="dr-reading-text">'   + escHtml(r.text      || drNoText()).replace(/\r\n|\r|\n/g,"<br>") + "</div>" +
         "</div>";
     });
 

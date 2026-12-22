@@ -13,7 +13,7 @@ const LIT_CONFIG = {
 // === 1.2 UTILITY FUNCTIONS FOR DATE HANDLING ===
 function addDays(date, days) { const d = new Date(date); d.setDate(d.getDate() + days); return d; }
 function stripTime(date) { return new Date(date.getFullYear(), date.getMonth(), date.getDate()); }
-function dayDiff(d1, d2) { return Math.floor((stripTime(d1).getTime() - stripTime(d2).getTime()) / (1000 * 60 * 60 * 24)); }
+function dayDiff(d1, d2) { return Math.round((stripTime(d1).getTime() - stripTime(d2).getTime()) / (1000 * 60 * 60 * 24)); } // round: clock changes make some days 23 or 25 hours
 
 class LiturgicalEngine {
   constructor() { 
@@ -38,11 +38,16 @@ class LiturgicalEngine {
     const pentecost = addDays(easter, 49);
 
     let epiphany = LIT_CONFIG.transferEpiphanyToSunday ? addDays(new Date(year, 0, 2), (7 - new Date(year, 0, 2).getDay()) % 7) : new Date(year, 0, 6);
-    let baptism = LIT_CONFIG.transferEpiphanyToSunday ? addDays(epiphany, 1) : addDays(new Date(year, 0, 6), (new Date(year, 0, 6).getDay() === 0) ? 1 : (7 - new Date(year, 0, 6).getDay() + 1));
+    // Baptism of the Lord: the Sunday after Epiphany. Only when Epiphany is itself
+    // moved to Sunday 7 or 8 January is it kept on the next day, Monday.
+    let baptism = LIT_CONFIG.transferEpiphanyToSunday && epiphany.getDate() >= 7
+      ? addDays(epiphany, 1) : addDays(epiphany, 7 - epiphany.getDay());
     let ascension = LIT_CONFIG.transferAscensionToSunday ? addDays(easter, 42) : addDays(easter, 39);
     let corpusChristi = LIT_CONFIG.transferCorpusChristiToSunday ? addDays(easter, 63) : addDays(easter, 60);
     let sacredHeart = addDays(corpusChristi, LIT_CONFIG.transferCorpusChristiToSunday ? 5 : 8);
     let christKing = addDays(advent1, -7);
+    // Sunday within the octave of Christmas; 30 December when Christmas is a Sunday
+    let holyFamily = xmasDay === 0 ? new Date(year, 11, 30) : addDays(christmas, 7 - xmasDay);
     
     // Moveable Feasts
     let maryMotherChurch = addDays(pentecost, 1); // Monday after Pentecost
@@ -52,9 +57,42 @@ class LiturgicalEngine {
       return addDays(sacredHeart, daysUntilSaturday);
     })();
 
-    const anchors = { easter, ashWed, pentecost, advent1, christmas, epiphany, baptism, ascension, corpusChristi, sacredHeart, christKing, maryMotherChurch, immaculateHeart, holyTrinity: addDays(easter, 56), palmSunday: addDays(easter, -7), goodFriday: addDays(easter, -2), divineMercy: addDays(easter, 7) };
+    const anchors = { easter, ashWed, pentecost, advent1, christmas, epiphany, baptism, ascension, corpusChristi, sacredHeart, christKing, holyFamily, maryMotherChurch, immaculateHeart, holyTrinity: addDays(easter, 56), palmSunday: addDays(easter, -7), goodFriday: addDays(easter, -2), divineMercy: addDays(easter, 7) };
     this.cache[year] = anchors;
     return anchors;
+  }
+
+  // Key in LIT_FIXED_DATA of the dated feast kept on this day, or null.
+  // A solemnity that meets a greater day (a Sunday of Lent or Advent, Holy Week,
+  // the Easter octave) is moved, as the Church's calendar directs.
+  getFixedFeastKey(date) {
+    const keyOf = d => `${d.getMonth() + 1}-${d.getDate()}`;
+    const year = date.getFullYear(), anchors = this.getAnchors(year);
+    if (!anchors.moved) {
+      const between = (d, a, b) => d >= a && d <= b;
+      const moved = {}, move = (key, to) => { moved[key] = keyOf(to); };
+
+      const joseph = new Date(year, 2, 19);
+      if (between(joseph, anchors.palmSunday, anchors.divineMercy)) move("3-19", addDays(anchors.palmSunday, -1));
+      else if (joseph.getDay() === 0) move("3-19", addDays(joseph, 1));
+
+      const annunciation = new Date(year, 2, 25);
+      if (between(annunciation, anchors.palmSunday, anchors.divineMercy)) move("3-25", addDays(anchors.divineMercy, 1));
+      else if (annunciation.getDay() === 0) move("3-25", addDays(annunciation, 1));
+
+      const baptist = new Date(year, 5, 24);
+      if (baptist.getTime() === anchors.sacredHeart.getTime()) move("6-24", addDays(baptist, -1));
+
+      const immaculate = new Date(year, 11, 8);
+      if (immaculate.getDay() === 0) move("12-8", addDays(immaculate, 1));
+
+      anchors.moved = moved;
+    }
+    const key = keyOf(date);
+    for (const from in anchors.moved) if (anchors.moved[from] === key) return from;
+    if (anchors.moved[key]) return null;
+    if (key === "1-6" && LIT_CONFIG.transferEpiphanyToSunday) return null; // kept on Sunday
+    return LIT_FIXED_DATA[key] ? key : null;
   }
 
   getPrecedence(date, anchors, fixedFeast) {
@@ -116,8 +154,6 @@ class LiturgicalEngine {
 
     // 2. Strong Seasons & Moveable Solemnities
     let seasonObj = this.getSeason(date, anchors);
-    if (seasonObj.rank === 90 && weekday === 0) return seasonObj;
-
     if (dt === anchors.palmSunday.getTime()) return {
       name_en: "Palm Sunday", name_sw: "Jumapili ya Matawi", color: "Red", season: "lent",
       info_en: "Commemorating Jesus' triumphal entry into Jerusalem and the beginning of Holy Week.",
@@ -133,6 +169,17 @@ class LiturgicalEngine {
       info_en: "Celebrating God's infinite mercy as revealed to St. Faustina.",
       info_sw: "Kuadhimisha huruma ya Mungu isiyo na mwisho kama ilivyofunuliwa kwa Mtakatifu Faustina."
     };
+    if (seasonObj.rank === 90 && weekday === 0) return seasonObj;
+    if (dt === anchors.baptism.getTime()) return {
+      name_en: "Baptism of the Lord", name_sw: "Ubatizo wa Bwana", color: "White", season: "Christmas",
+      info_en: "Jesus is baptized by John in the Jordan. This feast closes the Christmas season.",
+      info_sw: "Yesu anabatizwa na Yohane katika mto Yordani. Sikukuu hii inahitimisha Kipindi cha Noeli."
+    };
+    if (dt === anchors.holyFamily.getTime()) return {
+      name_en: "Holy Family", name_sw: "Sikukuu ya Familia Takatifu", color: "White", season: "Christmas",
+      info_en: "The feast of Jesus, Mary and Joseph, the model for every Christian home.",
+      info_sw: "Sikukuu ya Yesu, Maria na Yosefu, mfano kwa kila familia ya Kikristo."
+    };
     if (dt === anchors.holyTrinity.getTime()) return {
       name_en: "Holy Trinity", name_sw: "Utatu Mtakatifu", color: "White", season: "easter",
       info_en: "Solemnity of the Father, Son, and Holy Spirit.",
@@ -143,12 +190,14 @@ class LiturgicalEngine {
       info_en: "The feast of the love of Jesus for humanity symbolized by His heart.",
       info_sw: "Sikukuu ya upendo wa Yesu kwa wanadamu unaoonyeshwa na Moyo wake."
     };
-    if (dt === anchors.maryMotherChurch.getTime()) return {
+    // A feast or solemnity comes before these two memorials
+    const greaterFeast = fixedFeast && fixedFeast.rank >= 60;
+    if (!greaterFeast && dt === anchors.maryMotherChurch.getTime()) return {
       name_en: "Mary, Mother of the Church", name_sw: "Bikira Maria, Mama wa Kanisa", color: "White", season: "easter",
       info_en: "Celebrates Mary as Mother of the Church, interceding for all believers on their spiritual journey. Observed on Monday after Pentecost.",
       info_sw: "Inadhimisha Maria kama Mama wa Kanisa, akiwaombea waamini wote katika safari yao ya kiroho. Inasherehekewa Jumatatu baada ya Pentekoste."
     };
-    if (dt === anchors.immaculateHeart.getTime()) return {
+    if (!greaterFeast && dt === anchors.immaculateHeart.getTime()) return {
       name_en: "Immaculate Heart of Mary", name_sw: "Moyo Safi wa Bikira Maria", color: "White", season: "easter",
       info_en: "Celebrates the Immaculate Heart of Mary, symbolizing her pure love and maternal care for the Church. Observed on Saturday after the Solemnity of the Sacred Heart.",
       info_sw: "Inaadhimisha Moyo Safi wa Maria, alama ya upendo wake wa kiroho na huduma yake kwa Kanisa. Inasherehekewa Jumamosi baada ya Sikukuu ya Moyo Mtakatifu."
@@ -162,7 +211,9 @@ class LiturgicalEngine {
     // 3. Fixed Feasts Comparison
     let winningEvent = seasonObj;
     if (fixedFeast) {
-      if (fixedFeast.rank > winningEvent.rank) winningEvent = fixedFeast;
+      // On an ordinary Sunday only solemnities, All Souls and feasts of the Lord are kept
+      const sundayWins = weekday === 0 && winningEvent.season === "ordinary" && fixedFeast.rank < 75 && !fixedFeast.isLord;
+      if (!sundayWins && fixedFeast.rank > winningEvent.rank) winningEvent = fixedFeast;
       else if (fixedFeast.isLord && fixedFeast.rank >= 60 && winningEvent.season === "ordinary" && weekday === 0) winningEvent = fixedFeast;
     }
 
@@ -325,7 +376,9 @@ class LiturgicalEngine {
   // Helper to centralize week calculation for Ordinary Time
   getOrdinaryWeekNum(date, anchors) {
     if (date.getTime() <= anchors.ashWed.getTime()) {
-      return 1 + Math.floor(dayDiff(date, anchors.baptism) / 7);
+      // Weeks are counted from their Sunday; the Baptism of the Lord takes the first
+      const sundayOf = d => addDays(d, -d.getDay());
+      return 1 + dayDiff(sundayOf(date), sundayOf(anchors.baptism)) / 7;
     } else {
       // Use the preceding Sunday for week numbering so weekdays
       // are grouped with the Sunday that starts their liturgical week
@@ -627,7 +680,7 @@ const LIT_FIXED_DATA = {
   "6-5": {
     name_en: "St. Boniface",
     name_sw: "Kumbukumbu ya Mt. Bonifasi",
-    rank: 60, color: "Red", season: "ordinary",
+    rank: 40, color: "Red", season: "ordinary",
     info_en: "The 'Apostle of Germany.' An English missionary and martyr who evangelized Germany and was beheaded by pagans.",
     info_sw: "Mtume wa Ujerumani.' Mmisionari Mingleza aliyehubiri Ujerumani na kuuawa shahidi."
   },
@@ -743,7 +796,7 @@ const LIT_FIXED_DATA = {
   "8-4": {
     name_en: "St. John Vianney",
     name_sw: "Mt. Yohane Vianney, Padri",
-    rank: 60, color: "White", season: "ordinary",
+    rank: 40, color: "White", season: "ordinary",
     info_en: "The Cure of Ars. Patron saint of parish priests. He struggled with Latin in seminary but became a master of souls, spending up to 16 hours a day hearing confessions.",
     info_sw: "Paroko wa Ars. Msimamizi wa mapadri wa parokia. Alipata shida kimasomo lakini akawa mtaalamu wa roho, akikaa hadi saa 16 kila siku kuungamisha."
   },
@@ -928,7 +981,7 @@ const LIT_FIXED_DATA = {
   "9-23": {
     name_en: "St. Pius of Pietrelcina (Padre Pio)",
     name_sw: "Mt. Pio wa Pietrelcina, Padre",
-    rank: 60, color: "White", season: "ordinary",
+    rank: 40, color: "White", season: "ordinary",
     info_en: "Italian Capuchin priest who bore the Stigmata (wounds of Christ) for 50 years. Famous for his gifts of reading souls in confession, healing, and bi-location.",
     info_sw: "Padri Mkapuchini aliyekuwa na Stigmata (majeraha ya Kristo) kwa miaka 50. Maarufu kwa karama ya kusoma roho katika maungamo na uponyaji."
   },
@@ -1751,8 +1804,7 @@ function updateLiturgicalDisplay() {
   const engine = new LiturgicalEngine();
   const today = new Date();
   const anchors = engine.getAnchors(today.getFullYear());
-  const key = `${today.getMonth() + 1}-${today.getDate()}`;
-  const fixed = LIT_FIXED_DATA[key];
+  const fixed = LIT_FIXED_DATA[engine.getFixedFeastKey(today)];
 
   const result = engine.getPrecedence(today, anchors, fixed);
   const lang = localStorage.getItem('language') || 'sw';
@@ -2028,8 +2080,7 @@ async function scheduleDailyPrayerNotifications(options) {
           const when = new Date(now.getFullYear(), now.getMonth(), now.getDate() + dayOffset, SAINT_HOUR, SAINT_MINUTE, 0, 0);
           if (when <= now) continue; // today's 8:00 AM has already passed
           const anchors = engine.getAnchors(when.getFullYear());
-          const key = `${when.getMonth() + 1}-${when.getDate()}`;
-          const feast = engine.getPrecedence(when, anchors, LIT_FIXED_DATA[key]);
+          const feast = engine.getPrecedence(when, anchors, LIT_FIXED_DATA[engine.getFixedFeastKey(when)]);
           if (!feast) continue;
           notificationsToSchedule.push(prayerNotificationPayload(
             SAINT_SLOT,
