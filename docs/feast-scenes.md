@@ -11,8 +11,8 @@ No flags or banners are used.
 - Holy Trinity: the Son at the right hand of the Father, the Holy Spirit as a dove.
 - Annunciation: the dove on a ray of light, the lily, and Mary with the Scriptures.
 - Assumption: Mary carried up by angels above the empty tomb. Immaculate Conception: sun, moon, twelve stars and the serpent (Rev 12:1; Gen 3:15).
-- St Peter has the keys, St Paul a small cross and the book of his letters.
-- St Joseph holds the Child Jesus and the lily staff, with his tools beside him.
+- St Peter has the keys, St Paul a sword and the book of his letters.
+- St Joseph holds the Child Jesus on his arm and a plain staff, with lilies and his tools beside him.
 - Palm Sunday: the Lord on the donkey, the crowd with palms, and cloaks on the road (Mt 21:7-9).
 - Easter, Ascension and Sacred Heart: Jesus with both arms open, and the wounds in His hands.
 - Holy Trinity: the Father has a round halo.
