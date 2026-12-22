@@ -18,6 +18,12 @@
     });
   }
 
+  // From a CSS url(...); null when there is none
+  function loadImageOf(css) {
+    const url = (css.match(/url\(["']?([^"')]+)/) || [])[1];
+    return url ? loadImage(url) : null;
+  }
+
   // "linear-gradient(135deg, #a 0%, #b)" from the theme, as a canvas gradient
   function cloth(ctx, css) {
     const angle = (parseFloat(css.match(/(-?[\d.]+)deg/)?.[1]) || 180) * Math.PI / 180;
@@ -84,8 +90,8 @@
       document.fonts.load("italic 400 60px Gentium")
     ]);
     const [edge, scene] = await Promise.all([
-      loadImage((value("--kanga").match(/url\(["']?([^"')]+)/) || [])[1]),
-      christmas ? loadImage("kanga/bethlehem.svg") : null
+      loadImageOf(value("--kanga")),
+      loadImageOf(document.querySelector(".kanga").style.getPropertyValue("--scene"))
     ]);
 
     const canvas = document.createElement("canvas");
@@ -96,12 +102,12 @@
 
     let floor = H - EDGE - 24;
     if (scene) {
-      const h = 400, w = h * scene.width / scene.height;
+      const h = 380, foot = H - EDGE - 66, w = h * scene.width / scene.height;
       ctx.save();
       ctx.beginPath(); ctx.rect(EDGE, EDGE, W - 2 * EDGE, H - 2 * EDGE); ctx.clip();
-      ctx.drawImage(scene, (W - w) / 2, H - EDGE - h, w, h);
+      ctx.drawImage(scene, (W - w) / 2, foot - h, w, h);
       ctx.restore();
-      floor = H - EDGE - h + 10;
+      floor = foot - h;
     }
     border(ctx, edge);
 
@@ -114,7 +120,7 @@
     const app = document.querySelector("header h1")?.innerText.trim() || "Sala za Kikatoliki";
     let y = EDGE + 78;
     ctx.font = "700 34px Andika, sans-serif";
-    ctx.fillText(app, W / 2, scene ? H - EDGE - 22 : floor - 20);
+    ctx.fillText(app, W / 2, scene ? H - EDGE - 20 : floor - 20);
     if (christmas) ctx.fillStyle = "#ffe45c";
     const day = fit(ctx, text("lit-feast"), s => `700 ${s}px Andika, sans-serif`, inside, 150, 60, 38, 1.2);
     day.lines.forEach(line => { ctx.fillText(line, W / 2, y); y += day.step; });
@@ -202,6 +208,7 @@
   document.addEventListener("DOMContentLoaded", () => {
     const dialog = document.getElementById("shareDialog");
     document.getElementById("todaysVerse").addEventListener("click", open);
+    document.getElementById("shareVerse").addEventListener("click", open);
     document.getElementById("shareBtn").addEventListener("click", share);
     document.getElementById("saveImageBtn").addEventListener("click", save);
     document.getElementById("closeShare").addEventListener("click", () => dialog.close());

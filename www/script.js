@@ -1496,12 +1496,40 @@ function getCurrentThemeBase() {
   return `${theme}-${isDark ? "dark" : "light"}`;
 }
 
+// The scene drawn at the foot of the kanga on the great days of the Church
+const FEAST_SCENES = {
+  "Epiphany": "epiphany", "Baptism of the Lord": "baptism", "Palm Sunday": "palm-sunday",
+  "Holy Thursday": "holy-thursday", "Good Friday": "good-friday", "Holy Saturday": "easter-vigil",
+  "Easter Sunday": "easter", "Divine Mercy Sunday": "easter", "Ascension": "ascension",
+  "Pentecost": "pentecost", "Holy Trinity": "trinity", "Corpus Christi": "corpus-christi",
+  "Sacred Heart": "sacred-heart", "Christ the King": "christ-king",
+  "3-19": "joseph", "3-25": "annunciation", "6-24": "john-baptist", "6-29": "peter-paul",
+  "8-15": "assumption", "11-1": "all-saints", "11-2": "all-souls", "12-8": "immaculate"
+};
+
+// feastKey is the dated feast kept today, e.g. "8-15", or null
+function sceneOfDay(result, feastKey) {
+  return FEAST_SCENES[feastKey] || FEAST_SCENES[result.name_en] ||
+    (/Octave of Easter/.test(result.name_en) ? "easter" : "") ||
+    (result.season === "Christmas" ? "bethlehem" : "");
+}
+
+let todaysScene = "";
+function showScene() {
+  const scene = todaysScene || (document.getElementById("theme").value === "Christmas" ? "bethlehem" : "");
+  const kanga = document.querySelector(".kanga");
+  kanga.classList.toggle("has-scene", !!scene);
+  if (scene) kanga.style.setProperty("--scene", `url(scenes/${scene}.svg)`);
+  else kanga.style.removeProperty("--scene");
+}
+
 function changeTheme(theme) {
   const select = document.getElementById("theme");
   select.value = theme;
   syncAppSelect(select);
   document.body.className = getCurrentThemeBase();
   localStorage.setItem("theme", theme);
+  showScene();
 }
 
 function toggleDarkMode() {
@@ -1820,9 +1848,11 @@ function updateLiturgicalDisplay() {
   const engine = new LiturgicalEngine();
   const today = new Date();
   const anchors = engine.getAnchors(today.getFullYear());
-  const fixed = LIT_FIXED_DATA[engine.getFixedFeastKey(today)];
+  const fixedKey = engine.getFixedFeastKey(today);
+  const fixed = LIT_FIXED_DATA[fixedKey];
 
   const result = engine.getPrecedence(today, anchors, fixed);
+  todaysScene = sceneOfDay(result, fixed && result === fixed ? fixedKey : null);
   const lang = localStorage.getItem('language') || 'sw';
 
   // --- CALCULATE CYCLE (Year A, B, C) ---
