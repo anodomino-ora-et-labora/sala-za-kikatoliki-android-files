@@ -2383,13 +2383,29 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   const setupModal = document.getElementById("setupModal");
   const releaseNotesModal = document.getElementById("releaseNotesModal");
-  const releaseNotesSeenKey = "releaseNotesVersion4_4Seen";
-  // This update is about English content, so only English users are told
+  // The notice and who sees it come from release.js (npm run release)
+  const release = window.RELEASE;
+  const releaseNotesSeenKey = release
+    ? "releaseNotesVersion" + release.version.replace(/\./g, "_") + "Seen" : "";
+
   const showReleaseNotes = () => {
-    if (releaseNotesModal && localStorage.getItem("language") === "en"
-        && localStorage.getItem(releaseNotesSeenKey) !== "true") {
-      releaseNotesModal.classList.add("show");
-    }
+    const lang = localStorage.getItem("language") === "sw" ? "sw" : "en";
+    if (!releaseNotesModal || !release) return;
+    if (release.audience !== "both" && release.audience !== lang) return;
+    if (localStorage.getItem(releaseNotesSeenKey) === "true") return;
+
+    const fill = (el, en, sw) => {
+      el.dataset.en = en;
+      el.dataset.sw = sw;
+      el.textContent = lang === "sw" ? sw : en;
+      return el;
+    };
+    fill(document.getElementById("releaseNotesTitle"),
+      "What's New in Version " + release.version,
+      "Mambo mapya katika Toleo la " + release.version);
+    releaseNotesModal.querySelector(".release-notes-list").replaceChildren(
+      ...release.notes.map(note => fill(document.createElement("li"), note.en, note.sw)));
+    releaseNotesModal.classList.add("show");
   };
 
   document.getElementById("dismissReleaseNotesBtn")?.addEventListener("click", () => {
