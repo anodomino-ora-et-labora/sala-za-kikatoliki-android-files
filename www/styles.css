@@ -106,13 +106,13 @@ header :focus-visible { outline-color: currentColor; }
 .lit-day { display: block; margin-top: 0.35rem; font-size: 0.9rem; }
 #lit-color-dot { display: inline-block; width: 14px; height: 14px; margin-right: 0.45rem; vertical-align: -2px; border-radius: 50%; border: 2px solid currentColor; }
 .kanga :focus-visible { outline-color: currentColor; }
-.verse-block { width: 100%; color: inherit; align-items: center; min-height: 6rem; display: flex; flex-direction: column; justify-content: center; padding: 0.5rem 0.25rem 0; }
-/* The reference and the share icon share a line, so the icon never covers the picture */
-.verse-foot { display: flex; align-items: center; justify-content: center; gap: 0.15rem; padding-left: 0.25rem; }
-#shareVerse { flex: none; width: 48px; height: 48px; display: grid; place-items: center; color: inherit; }
-#shareVerse span { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; border: 1.5px solid currentColor; }
-#shareVerse .ico { width: 16px; height: 16px; }
-#shareVerse:active { opacity: 0.6; }
+.verse-block { width: 100%; color: inherit; align-items: center; min-height: 8.5rem; display: flex; flex-direction: column; justify-content: center; padding: 0.5rem 0.25rem 0.75rem; }
+/* The share icon sits on the bottom border, so it never covers the picture */
+.kanga { position: relative; }
+#shareVerse { position: absolute; left: calc(50% - 24px); bottom: -44px; width: 48px; height: 48px; display: grid; place-items: center; }
+#shareVerse span { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--strong); color: var(--on-strong); box-shadow: 0 0 0 2px var(--on-cloth); }
+#shareVerse .ico { width: 18px; height: 18px; }
+#shareVerse:active span { opacity: 0.8; }
 
 .share-dialog { width: min(92vw, 26rem); max-height: 94vh; margin: auto; padding: 0; border: 0; border-radius: 24px; background: var(--bg); color: var(--ink); overflow: auto; }
 .share-dialog::backdrop { background: rgba(0, 0, 0, 0.6); }
@@ -130,11 +130,11 @@ header :focus-visible { outline-color: currentColor; }
 .share-actions button:disabled { opacity: 0.5; }
 
 /* The great feasts have a scene at the foot of the cloth */
-.kanga.has-scene { padding-bottom: 142px; background: var(--scene) bottom center / 840px 150px no-repeat padding-box, var(--cloth) border-box; }
+.kanga.has-scene { padding-bottom: 134px; background: var(--scene) bottom center / 840px 150px no-repeat padding-box, var(--cloth) border-box; }
 .has-scene .verse-block { min-height: 0; }
 body.Christmas-light #lit-feast, body.Christmas-dark #lit-feast { color: #ffe45c; }
 #verseText { font: italic 400 1.2rem/1.45 var(--read); transition: opacity 0.3s; }
-#verseReference { font-size: 0.9rem; font-weight: 700; transition: opacity 0.3s; }
+#verseReference { margin-top: 0.5rem; font-size: 0.9rem; font-weight: 700; transition: opacity 0.3s; }
 
 #daily-verse h3 { margin: 1.25rem 0 0.6rem; font-size: 1rem; }
 .verse-chips, .verse-theme-selector { display: flex; flex-wrap: wrap; gap: 0.5rem; }
