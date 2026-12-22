@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [ios]
-    paths: ["www/**", "ios/**", "package.json", "package-lock.json", "capacitor.config.json", ".github/workflows/ios.yml"]
+    paths: ["www/**", "scripts/**", "ios/**", "package.json", "package-lock.json", "capacitor.config.json", ".github/workflows/ios.yml"]
 
 concurrency:
   group: ios
