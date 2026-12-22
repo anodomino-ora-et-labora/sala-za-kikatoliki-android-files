@@ -12,3 +12,7 @@ No flags or banners are used.
 - Annunciation: the dove on a ray of light, the lily, and Mary with the Scriptures.
 - Assumption: Mary carried up by angels above the empty tomb. Immaculate Conception: sun, moon, twelve stars and the serpent (Rev 12:1; Gen 3:15).
 - St Peter has the keys, St Paul the sword and the book, St Joseph the lily.
+- Easter, Ascension and Sacred Heart: Jesus with both arms open, and the wounds in His hands.
+- Holy Trinity: the Father has a round halo.
+- All Souls: angels lift the souls from the cleansing fire to Christ, while Our Lady prays for them. No graves.
+- Body and Blood of Christ: the Blessed Sacrament with wheat and grapes, no candles.
