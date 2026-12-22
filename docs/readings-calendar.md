@@ -23,7 +23,7 @@ come from the public reader on bible.com:
 - Biblia Kiswahili with the deuterocanonical books (RSUVDC), same publishers: Bar 3:9-15, 32-4:4
 
 Evening Vigils are stored under `vigils`: Christmas, Pentecost, St John the Baptist,
-Saints Peter and Paul, and the Assumption. The app then offers Asubuhi and Mkesha.
+Saints Peter and Paul, and the Assumption. In Swahili the app then offers Asubuhi and Mkesha. English shows one set a day.
 None is offered when that evening is itself a solemnity of the Lord.
 The Christmas Vigil has no Alleluia verse yet. The 9th Sunday, Year B, does not occur before 2057.
 

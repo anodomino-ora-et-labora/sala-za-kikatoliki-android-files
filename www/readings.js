@@ -23444,7 +23444,6 @@ const LITURGICAL_DATA = {
   "vigils": {
     "christmas": {
       "title": "Mkesha wa Noeli",
-      "title_en": "Christmas Vigil",
       "url": "https://mkatolikileo.com/masomo-ya-misa",
       "readings": [
         {
@@ -23471,7 +23470,6 @@ const LITURGICAL_DATA = {
     },
     "pentecost": {
       "title": "Mkesha wa Pentekoste",
-      "title_en": "Pentecost Vigil",
       "url": "https://mkatolikileo.com/masomo-ya-misa",
       "readings": [
         {
@@ -23503,7 +23501,6 @@ const LITURGICAL_DATA = {
     },
     "baptist": {
       "title": "Mkesha wa Kuzaliwa Mt. Yohane Mbatizaji",
-      "title_en": "Vigil of the Nativity of John the Baptist",
       "url": "https://mkatolikileo.com/masomo-ya-misa",
       "readings": [
         {
@@ -23535,7 +23532,6 @@ const LITURGICAL_DATA = {
     },
     "peter-paul": {
       "title": "Mkesha wa Watakatifu Petro na Paulo",
-      "title_en": "Vigil of Saints Peter and Paul",
       "url": "https://mkatolikileo.com/masomo-ya-misa",
       "readings": [
         {
@@ -23567,7 +23563,6 @@ const LITURGICAL_DATA = {
     },
     "assumption": {
       "title": "Mkesha wa Kupalizwa Bikira Maria",
-      "title_en": "Vigil of the Assumption",
       "url": "https://mkatolikileo.com/masomo-ya-misa",
       "readings": [
         {
