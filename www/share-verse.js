@@ -192,6 +192,7 @@
       picture = await draw();
       preview.src = picture;
       buttons.forEach(b => { b.disabled = false; });
+      document.getElementById("shareBtn").focus({ focusVisible: false });
     } catch (err) {
       console.warn("[Share]", err);
       tell(say("Imeshindikana kutengeneza picha. Jaribu tena.", "Could not make the picture. Please try again."));
