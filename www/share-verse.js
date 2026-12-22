@@ -9,12 +9,15 @@
   const say  = (sw, en) => lang() === "sw" ? sw : en;
   const text = id => (document.getElementById(id)?.innerText || "").trim();
 
-  function loadImage(url) {
+  // The drawings are read as text first: an iPhone does not let a canvas be saved
+  // after an image from the app's own address has been drawn on it.
+  async function loadImage(url) {
+    const svg = await (await fetch(url)).text();
     return new Promise((resolve, reject) => {
       const img = new Image();
       img.onload = () => resolve(img);
       img.onerror = () => reject(new Error("Could not load " + url));
-      img.src = url;
+      img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
     });
   }
 
