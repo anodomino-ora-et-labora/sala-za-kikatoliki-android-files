@@ -1237,7 +1237,7 @@ const LITURGICAL_DATA = {
               {
                 "title": "Injili",
                 "reference": "Mt 1:18-25",
-                "text": "Kuzaliwa kwake Yesu Kristo kulikuwa hivi. Mariamu mama yake alipokuwa ameposwa na Yusufu, kabla hawajakaribiana, alionekana ana mimba kwa uweza wa Roho Mtakatifu. Naye Yusufu, mumewe, kwa vile alivyokuwa mtu wa haki, asitake kumwaibisha, aliazimu kumwacha kwa siri. Basi alipokuwa akifikiri hayo, tazama, malaika wa Bwana alimtokea katika ndoto, akisema, Yusufu, mwana wa Daudi, usihofu kumchukua Mariamu mkeo, maana mimba yake ni kwa uweza wa Roho Mtakatifu. Naye atazaa mwana, nawe utamwita jina lake Yesu, maana, yeye ndiye atakayewaokoa watu wake na dhambi zao. Hayo yote yamekuwa, ili litimie neno lililonenwa na Bwana kwa ujumbe wa nabii akisema, Tazama, bikira atachukua mimba, Naye atazaa mwana; Nao watamwita jina lake Imanueli; Yaani, Mungu pamoja nasi. Naye Yusufu alipoamka katika usingizi, alifanya kama malaika wa Bwana alivyomwagiza; akamchukua mkewe;"
+                "text": "Kuzaliwa kwake Yesu Kristo kulikuwa hivi. Mariamu mama yake alipokuwa ameposwa na Yusufu, kabla hawajakaribiana, alionekana ana mimba kwa uweza wa Roho Mtakatifu. Naye Yusufu, mumewe, kwa vile alivyokuwa mtu wa haki, asitake kumwaibisha, aliazimu kumwacha kwa siri. Basi alipokuwa akifikiri hayo, tazama, malaika wa Bwana alimtokea katika ndoto, akisema, Yusufu, mwana wa Daudi, usihofu kumchukua Mariamu mkeo, maana mimba yake ni kwa uweza wa Roho Mtakatifu. Naye atazaa mwana, nawe utamwita jina lake Yesu, maana, yeye ndiye atakayewaokoa watu wake na dhambi zao. Hayo yote yamekuwa, ili litimie neno lililonenwa na Bwana kwa ujumbe wa nabii akisema, Tazama, bikira atachukua mimba, Naye atazaa mwana; Nao watamwita jina lake Imanueli; Yaani, Mungu pamoja nasi. Naye Yusufu alipoamka katika usingizi, alifanya kama malaika wa Bwana alivyomwagiza; akamchukua mkewe; asimjue kamwe hata alipomzaa mwanawe; akamwita jina lake Yesu."
               }
             ],
             "url": "https://mkatolikileo.com/masomo-ya-misa/2535/jumapili-desemba-18-2022",
@@ -4844,8 +4844,8 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Somo la 3",
-                "reference": "Kut 14:15-18, 21-31; 15:1",
-                "text": "Bwana akamwambia Musa, Mbona unanililia mimi? Waambie wana wa Israeli waendelee mbele. Nawe inua fimbo yako, ukanyoshe mkono wako juu ya bahari, na kuigawanya; nao wana wa Israeli watapita kati ya bahari katika nchi kavu. Nami, tazama, nitaifanya mioyo ya Wamisri kuwa migumu, nao wataingia na kuwafuatia, nami nitajipatia utukufu kwa Farao, na kwa jeshi lake lote, kwa magari yake na kwa wapanda farasi wake. Na Wamisri watajua ya kuwa mimi ndimi Bwana, nitakapokwisha kujipatia utukufu kwa Farao, na magari yake, na farasi zake. Musa alinyosha mkono wake juu ya bahari; Bwana akaifanya bahari irudi nyuma kwa upepo wa nguvu utokao mashariki, usiku kucha, akaifanya bahari kuwa nchi kavu, maji yakagawanyika Wana wa Israeli wakaenda ndani kati ya bahari katika nchi kavu; nayo maji yalikuwa ukuta kwao mono wa kuume, na mkono wa kushoto. Na wale Wamisri wakawafuatia, wakaingia ndani kati ya bahari, farasi zote za Farao, na magari yake, na wapanda farasi wake. Ikawa katika zamu ya alfajiri, Bwana akalichungulia jeshi la Wamisri katika ile nguzo ya moto na ya wingu, akalifadhaisha jeshi la Wamisri. Akayaondoa magurudumu ya magari yao, hata yakaenda kwa uzito; na Wamisri wakasema, Na tukimbie mbele ya Israeli; kwa kuwa Bwana anawapigania, kinyume cha Wamisri. Bwana akamwambia Musa, Nyosha mkono wako juu ya bahari, ili maji yarudi tena juu ya Wamisri, juu ya magari yao, na juu ya farasi zao. Musa akaunyosha mkoon wake juu ya bahari, na kulippambazuka, bahari ikarudi kwa nguvu zake; Wamisri wakakimbia mbele yake; na Bwana akawakukutia mbali hao Wamisri kati ya bahari. Yale maji yakarudi yakafunikiza magari na wapanda farasi, hata jeshi lote la Farao lililoingia katika bahari nyuma yao; hakusalia hata mtu mmoja. Lakini wana wa Israeli wakaenda katika nchi kavu katikati ya bahari; na hayo maji yalikuwa ni makuta upande wao wa kuume, na upande wao wa kushoto. Ndivyo Bwana alivyowaokoa Israeli siku ile mikononi mwa Wamisri; Waisraeli wakawaona Wamisri ufuoni kwa bahari, wamekufa. Israeli akaiona ile kazi kubwa aliyoifanya Bwana juu ya Wamisri, ndipo hao watu wakamcha Bwana, wakamwamini Bwana, na Musa mtumishi wake. Ndipo Musa na wana wa Israeli wakamwimbia Bwana wimbo huu wakanena, na kusema, Nitamwimbia Bwana, kwa maana ametukuka sana; Farasi na mpanda farasi amewatupa baharini."
+                "reference": "Kut 14:15-15:1",
+                "text": "Bwana akamwambia Musa, Mbona unanililia mimi? Waambie wana wa Israeli waendelee mbele. Nawe inua fimbo yako, ukanyoshe mkono wako juu ya bahari, na kuigawanya; nao wana wa Israeli watapita kati ya bahari katika nchi kavu. Nami, tazama, nitaifanya mioyo ya Wamisri kuwa migumu, nao wataingia na kuwafuatia, nami nitajipatia utukufu kwa Farao, na kwa jeshi lake lote, kwa magari yake na kwa wapanda farasi wake. Na Wamisri watajua ya kuwa mimi ndimi Bwana, nitakapokwisha kujipatia utukufu kwa Farao, na magari yake, na farasi zake. Kisha malaika wa Mungu, aliyetangulia mbele ya jeshi la Israeli, akaondoka akaenda nyuma yao; na ile nguzo ya wingu ikaondoka hapo mbele yao, ikasimama nyuma yao; ikafika kati ya jeshi la Misri na jeshi la Israeli; napo palikuwa na lile wingu na lile giza, lakini lilitoa nuru wakati wa usiku; na hawa hawakuwakaribia hawa usiku kucha. Musa alinyosha mkono wake juu ya bahari; Bwana akaifanya bahari irudi nyuma kwa upepo wa nguvu utokao mashariki, usiku kucha, akaifanya bahari kuwa nchi kavu, maji yakagawanyika Wana wa Israeli wakaenda ndani kati ya bahari katika nchi kavu; nayo maji yalikuwa ukuta kwao mono wa kuume, na mkono wa kushoto. Na wale Wamisri wakawafuatia, wakaingia ndani kati ya bahari, farasi zote za Farao, na magari yake, na wapanda farasi wake. Ikawa katika zamu ya alfajiri, Bwana akalichungulia jeshi la Wamisri katika ile nguzo ya moto na ya wingu, akalifadhaisha jeshi la Wamisri. Akayaondoa magurudumu ya magari yao, hata yakaenda kwa uzito; na Wamisri wakasema, Na tukimbie mbele ya Israeli; kwa kuwa Bwana anawapigania, kinyume cha Wamisri. Bwana akamwambia Musa, Nyosha mkono wako juu ya bahari, ili maji yarudi tena juu ya Wamisri, juu ya magari yao, na juu ya farasi zao. Musa akaunyosha mkoon wake juu ya bahari, na kulippambazuka, bahari ikarudi kwa nguvu zake; Wamisri wakakimbia mbele yake; na Bwana akawakukutia mbali hao Wamisri kati ya bahari. Yale maji yakarudi yakafunikiza magari na wapanda farasi, hata jeshi lote la Farao lililoingia katika bahari nyuma yao; hakusalia hata mtu mmoja. Lakini wana wa Israeli wakaenda katika nchi kavu katikati ya bahari; na hayo maji yalikuwa ni makuta upande wao wa kuume, na upande wao wa kushoto. Ndivyo Bwana alivyowaokoa Israeli siku ile mikononi mwa Wamisri; Waisraeli wakawaona Wamisri ufuoni kwa bahari, wamekufa. Israeli akaiona ile kazi kubwa aliyoifanya Bwana juu ya Wamisri, ndipo hao watu wakamcha Bwana, wakamwamini Bwana, na Musa mtumishi wake. Ndipo Musa na wana wa Israeli wakamwimbia Bwana wimbo huu wakanena, na kusema, Nitamwimbia Bwana, kwa maana ametukuka sana; Farasi na mpanda farasi amewatupa baharini."
               },
               {
                 "title": "Wimbo wa Katikati",
@@ -4854,8 +4854,8 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Somo la 4",
-                "reference": "Isa 54:5-10",
-                "text": "Kwa sababu Muumba wako ni mume wako; Bwana wa majeshi ndilo jina lake; na Mtakatifu wa Israeli ndiye Mkombozi wako; Yeye ataitwa Mungu wa dunia yote. Maana Bwana amekuita kama mke aliyeachwa na kuhuzunishwa rohoni, kama mke wakati wa ujana, atupwapo, asema Mungu wako. Kwa kitambo kidogo nimekuacha; lakini kwa rehema nyingi nitakukusanya. Kwa ghadhabu ifurikayo nalikuficha uso wangu dakika moja; lakini kwa fadhili za milele nitakurehemu, asema Bwana, Mkombozi wako. Kwa maana jambo hili limekuwa kama maji ya Nuhu kwangu; maana kama nilivyoapa ya kwamba maji ya Nuhu hayatapita juu ya dunia tena, kadhalika nimeapa ya kwamba sitakuonea hasira, wala kukukemea. Maana milima itaondoka, na vilima vitaondolewa; bali wema wangu hautaondoka kwako, wala agano langu la amani halitaondolewa; asema Bwana akurehemuye."
+                "reference": "Isa 54:5-14",
+                "text": "Kwa sababu Muumba wako ni mume wako; Bwana wa majeshi ndilo jina lake; na Mtakatifu wa Israeli ndiye Mkombozi wako; Yeye ataitwa Mungu wa dunia yote. Maana Bwana amekuita kama mke aliyeachwa na kuhuzunishwa rohoni, kama mke wakati wa ujana, atupwapo, asema Mungu wako. Kwa kitambo kidogo nimekuacha; lakini kwa rehema nyingi nitakukusanya. Kwa ghadhabu ifurikayo nalikuficha uso wangu dakika moja; lakini kwa fadhili za milele nitakurehemu, asema Bwana, Mkombozi wako. Kwa maana jambo hili limekuwa kama maji ya Nuhu kwangu; maana kama nilivyoapa ya kwamba maji ya Nuhu hayatapita juu ya dunia tena, kadhalika nimeapa ya kwamba sitakuonea hasira, wala kukukemea. Maana milima itaondoka, na vilima vitaondolewa; bali wema wangu hautaondoka kwako, wala agano langu la amani halitaondolewa; asema Bwana akurehemuye. Ewe uliyeteswa, uliyerushwa na tufani, usiyetulizwa, tazama, nitaweka mawe yako kwa rangi nzuri, nitaweka misingi yako kwa yakuti samawi. Nami nitaifanya minara yako ya akiki nyekundu, na malango yako ya almasi, na mipaka yako yote ya mawe yapendezayo. Na watoto wako wote watafundishwa na Bwana; na amani ya watoto wako itakuwa nyingi. Utathibitika katika haki; utakuwa mbali na kuonewa, kwa maana hutaogopa; na mbali na hofu, kwa maana haitakukaribia."
               },
               {
                 "title": "Wimbo wa Katikati",
@@ -4864,8 +4864,8 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Somo la 5",
-                "reference": "Isa 55:1-3, 6-11",
-                "text": "Haya, kila aonaye kiu, njoni majini, Naye asiye na fedha; njoni, nunueni mle; Naam, njoni, nunueni divai na maziwa, Bila fedha na bila thamani. Kwani kutoa fedha kwa ajili ya kitu ambacho si chakula? Na mapato yenu kwa kitu kisichoshibisha? Nisikilizeni kwa bidii, mle kilicho chema, Na kujifurahisha nafsi zenu kwa unono. Tegeni masikio yenu, na kunijia; Sikieni, na nafsi zenu zitaishi; Nami nitafanya nanyi agano la milele, Naam, rehema za Daudi zilizo imara. Mtafuteni Bwana, maadamu anapatikana, Mwiteni, maadamu yu karibu. Mtu mbaya na aache njia yake, Na mtu asiye haki aache njia yake, Na mtu asiye haki aache mawazo yake; na amrudie Bwana. Naye atamrehemu; Na arejee kwa Mungu wetu, Naye atamsamehe kabisa. Maana mawazo yangu si mawazo yenu, wala njia zenu si njia zangu; asema Bwana. Kwa maana kwa vile mbingu zilivyo juu sana kuliko nchi, kadhalika njia zangu zi juu sana kuliko nchi, kadhalika njia zangu zi juu sana kuliko njia zenu, na mawazo yangu kuliko mawazo yenu. Bwana asema: Kama vile mvua ishukavyo, na theluji, kutoka mbinguni, wala hairudi huko: bali huinywesha ardhi, na kuizalisha na kuichipuza ikampa mtu apandaye mbegu, na mtu alaye chakula; ndivyo litakavyokuwa neno langu, litokalo katika kinywa changu; halitanirudia bure, bali litatimiza mapenzi yangu, nalo litafanikiwa katika mambo yale niliyolituma."
+                "reference": "Isa 55:1-11",
+                "text": "Haya, kila aonaye kiu, njoni majini, Naye asiye na fedha; njoni, nunueni mle; Naam, njoni, nunueni divai na maziwa, Bila fedha na bila thamani. Kwani kutoa fedha kwa ajili ya kitu ambacho si chakula? Na mapato yenu kwa kitu kisichoshibisha? Nisikilizeni kwa bidii, mle kilicho chema, Na kujifurahisha nafsi zenu kwa unono. Tegeni masikio yenu, na kunijia; Sikieni, na nafsi zenu zitaishi; Nami nitafanya nanyi agano la milele, Naam, rehema za Daudi zilizo imara. Angalieni, nimemweka kuwa shahidi kwa kabila za watu; kuwa kiongozi na jemadari kwa kabila za watu. Tazama, utaita taifa usilolijua, na taifa lisilokujua wewe litakukimbilia, kwa sababu ya Bwana, Mungu wako, na kwa ajili yake Mtakatifu wa Israeli; maana amekutukuza. Mtafuteni Bwana, maadamu anapatikana, Mwiteni, maadamu yu karibu. Mtu mbaya na aache njia yake, Na mtu asiye haki aache njia yake, Na mtu asiye haki aache mawazo yake; na amrudie Bwana. Naye atamrehemu; Na arejee kwa Mungu wetu, Naye atamsamehe kabisa. Maana mawazo yangu si mawazo yenu, wala njia zenu si njia zangu; asema Bwana. Kwa maana kwa vile mbingu zilivyo juu sana kuliko nchi, kadhalika njia zangu zi juu sana kuliko nchi, kadhalika njia zangu zi juu sana kuliko njia zenu, na mawazo yangu kuliko mawazo yenu. Bwana asema: Kama vile mvua ishukavyo, na theluji, kutoka mbinguni, wala hairudi huko: bali huinywesha ardhi, na kuizalisha na kuichipuza ikampa mtu apandaye mbegu, na mtu alaye chakula; ndivyo litakavyokuwa neno langu, litokalo katika kinywa changu; halitanirudia bure, bali litatimiza mapenzi yangu, nalo litafanikiwa katika mambo yale niliyolituma."
               },
               {
                 "title": "Wimbo wa Katikati",
@@ -4874,13 +4874,18 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Somo la 6",
-                "reference": "Bar 3:9-15, 32; 4:1-4",
-                "text": ""
+                "reference": "Bar 3:9-15, 32-4:4",
+                "text": "Sikia, Ee Israeli, amri za uzima, Tega sikio lako kujua hekima. Imekuwaje, Ee Israeli, Uko katika nchi ya adui zako, Ukizeeka katika nchi ya kigeni? Umetiwa unajisi na wafu, Umehesabiwa nao washukao shimoni? Umeiacha chemchemi ya uzima. Maana kama ungaliifuata njia ya Mungu Ungalikaa kwa amani siku zote. Itafute hekima ilipo, na nguvu, na maarifa, Ili ujue ulipo wingi wa siku, na uzima. Ilipo nuru ya macho na amani. Ni nani aliyeona mahali pake? Na kuingia katika ghala zake? Lakini Yeye ajuaye yote anaijua, Aliitambua kwa ufahamu wake. Yeye aliyeweka dunia milele Na kuijaza wanyama wenye miguu minne. Yeye aitumaye nuru ikaenda, Akaiita ikamtii kwa kicho. Nyota zikang'aa katika majira yake zikafurahi. Alipoziita zilisema, Tupo hapa! Na kwa furaha zikamng'aria Muumba wao. Huyu ndiye Mungu wetu, wala hakuna afananaye naye. Ameivumbua njia yote ya hekima Akampa Yakobo mtumishi wake na Israeli mpendwa wake. Baadaye hekima ikaonekana duniani Ikakaa na watu. Hiki ni kitabu cha amri za Mungu Na sheria idumuyo milele. Wote waishikao wataona uzima, Lakini waiachao watakufa. Rudi, Ee Yakobo, uishike; uiendee nuru yake katika mwangaza wake. Usimpe mwingine utukufu wako, Wala mataifa ya kigeni manufaa yako. Ee Israeli, tu heri sisi, Maana mambo yampendezayo Mungu yamejulishwa kwetu."
+              },
+              {
+                "title": "Wimbo wa Katikati",
+                "reference": "Zab 19:7-10",
+                "text": "Sheria ya Bwana ni kamilifu, \rHuiburudisha nafsi. \rUshuhuda wa Bwana ni amini, \rHumtia mjinga hekima. \r(K) Bwana, unayo maneno ya uzima wa milele.\nMaagizo ya Bwana ni ya adili, \rHuufurahisha moyo. \rAmri ya Bwana ni safi, \rHuyatia macho nuru.\r(K) Bwana, unayo maneno ya uzima wa milele.\nKicho cha Bwana ni kitakatifu, \rKinadumu milele. \rHukumu za Bwana ni kweli, \rZina haki kabisa.\r(K) Bwana, unayo maneno ya uzima wa milele.\nNi za kutamanika kuliko dhahabu, \rKuliko wingi wa dhahabu safi. \rNazo ni tamu kuliko asali, \rKuliko sega la asali. \r(K) Bwana, unayo maneno ya uzima wa milele."
               },
               {
                 "title": "Somo la 7",
-                "reference": "Eze 36:23-28",
-                "text": "Neno la Bwana linifikia hivi: Nitalitakasa jina langu kuu, lililotiwa unajisi katika mataifa, mlilolitia unajisi kati yao; nao mataifa watajua ya kuwa mimi ndimi Bwana, asema Bwana Mungu, nitakapotakaswa kati yenu mbele ya macho yao. Maana nitawatwaa kati ya mataifa, nami nitawakusanya na kuwatoa katika nchi zote, na kuwarudisha katika nchi yenu wenyewe. Nami nitawanyunyizia maji safi, nayi mtakuwa safi; nitawatakaseni na uchafu wenu wote, na vinyago vyenu vyote. Nami nitawapa ninyi moyo mpya, nami nitatia roho mpya ndani yenu, nami nitatoa moyo wa jiwe uliomo ndani ya mwili wenu, nami nitawapa moyo wa nyama. Nami nitatia rohoyangu ndani yenu, na kuwaendesha katika sheria zangu, nanyi mtazishika hukumu zangu, na kuzitenda. Nayi mtakaa katika nchi ile niliyowapa baba zenu, nanyi mtakuwa watu wangu, nami nitakuwa Mungu wenu."
+                "reference": "Eze 36:16-17a, 18-28",
+                "text": "Tena, neno la Bwana likanijia, kusema, Mwanadamu, nyumba ya Israeli walipokaa katika nchi yao wenyewe, waliitia uchafu kwa njia yao na kwa matendo yao. Kwa hiyo nalimwaga hasira yangu juu yao, kwa ajili ya damu waliyoimwaga juu ya nchi, na kwa sababu wameitia uchafu kwa vinyago vyao. Nikawatawanya katika mataifa, wakatapanyika katika nchi nyingi; kwa kadiri ya njia yao, na kwa kadiri ya matendo yao, naliwahukumu. Nao walipoyafikilia mataifa yale waliyoyaendea, walilitia unajisi jina langu takatifu; kwa kuwa watu waliwanena, wakisema, Watu hawa ni watu wa Bwana, nao wametoka katika nchi yake. Lakini, naliwahurumia kwa ajili ya jina langu takatifu, ambalo nyumba ya Israeli walikuwa wamelitia unajisi katika mataifa waliyoyaendea. Kwa hiyo waambieni nyumba ya Israeli, Bwana Mungu asema hivi; Sitendi hili kwa ajili yenu, Ee nyumba ya Israeli, bali kwa ajili ya jina langu takatifu, mlilolitia unajisi katika mataifa mliyoyaendea. Nami nitalitakasa jina langu kuu, lililotiwa unajisi katika mataifa, mlilolitia unajisi kati yao; nao mataifa watajua ya kuwa mimi ndimi Bwana, asema Bwana Mungu, nitakapotakaswa kati yenu mbele ya macho yao. Maana nitawatwaa kati ya mataifa, nami nitawakusanya na kuwatoa katika nchi zote, na kuwarudisha katika nchi yenu wenyewe. Nami nitawanyunyizia maji safi, nayi mtakuwa safi; nitawatakaseni na uchafu wenu wote, na vinyago vyenu vyote. Nami nitawapa ninyi moyo mpya, nami nitatia roho mpya ndani yenu, nami nitatoa moyo wa jiwe uliomo ndani ya mwili wenu, nami nitawapa moyo wa nyama. Nami nitatia rohoyangu ndani yenu, na kuwaendesha katika sheria zangu, nanyi mtazishika hukumu zangu, na kuzitenda. Nayi mtakaa katika nchi ile niliyowapa baba zenu, nanyi mtakuwa watu wangu, nami nitakuwa Mungu wenu."
               },
               {
                 "title": "Wimbo wa Katikati",
@@ -4889,18 +4894,18 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Waraka",
-                "reference": "Rum 6:3-6, 8-11",
-                "text": "Hamfahamu ya kuwa sisi sote tuliobatizwa katika Kristo Yesu tulibatizwa katika mauti yake? Basi tulizikwa pamoja naye kwa njia ya ubatizo katika mauti yake, kusudi kama Kristo alivyofufuka katika wafu kwa njia ya utukufu wa Baba, vivyo hivyo na sisi tuenende katika upya wa uzima. Kwa maana kama mlivyounganika naye katika mfano wa mauti yake, kadhalika mtaunganika kwa mfano wa kufufuka kwake; mkijua neno hili, ya kuwa utu wetu wa kale ulisulibishwa pamoja naye, ili mwili wa dhambi ubatilike, tusitumikie dhambi tena. Lakini tukiwa tulikufa pamoja na Kristo, twaamini ya kuwa tutaishi pamoja naye; tukijua ya kuwa Kristo akiisha kufufuka katika wafu hafi tena, wala mauti haimtawali tena. Maana kwa kule kufa kwake, aliifia dhambi mara moja tu; lakini kwa kule kuishi kwake, amwishia Mungu. Vivyo hivyo ninyi nanyi jihesabuni kuwa wafu kwa dhambi, na walio hai kwa Mungu katika Kristo Yesu."
+                "reference": "Rum 6:3-11",
+                "text": "Hamfahamu ya kuwa sisi sote tuliobatizwa katika Kristo Yesu tulibatizwa katika mauti yake? Basi tulizikwa pamoja naye kwa njia ya ubatizo katika mauti yake, kusudi kama Kristo alivyofufuka katika wafu kwa njia ya utukufu wa Baba, vivyo hivyo na sisi tuenende katika upya wa uzima. Kwa maana kama mlivyounganika naye katika mfano wa mauti yake, kadhalika mtaunganika kwa mfano wa kufufuka kwake; mkijua neno hili, ya kuwa utu wetu wa kale ulisulibishwa pamoja naye, ili mwili wa dhambi ubatilike, tusitumikie dhambi tena; kwa kuwa yeye aliyekufa amehesabiwa haki mbali na dhambi. Lakini tukiwa tulikufa pamoja na Kristo, twaamini ya kuwa tutaishi pamoja naye; tukijua ya kuwa Kristo akiisha kufufuka katika wafu hafi tena, wala mauti haimtawali tena. Maana kwa kule kufa kwake, aliifia dhambi mara moja tu; lakini kwa kule kuishi kwake, amwishia Mungu. Vivyo hivyo ninyi nanyi jihesabuni kuwa wafu kwa dhambi, na walio hai kwa Mungu katika Kristo Yesu."
               },
               {
                 "title": "Wimbo wa Katikati",
                 "reference": "Zab 118:1-2, 16-17, 22-23",
-                "text": "Aleluya.\rMshukuruni Bwana kwa kuwa ni mwema\rkwa maana fadhili zake ni za milele.\rIsraeli na aseme sasa,\rYa kwamba fadhili zake ni za milele. (K)\rK. Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia.\nMkono wa kuume wa Bwana umetukuzwa;\rMkono wa kuume wa Bwana hutenda makuu.\rSitakufa bali nitaishi,\rNami nitayasimulia matendo ya Bwana. (K)\rK. Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia.\nJiwe walilolikataa waashi\rLimekuwa jiwe kuu la Pembeni.\rNeno hili limetoka kwa Bwana,\rNalo ni ajabu machoni petu (K)\rK. Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia."
+                "text": "Aleluya.\rMshukuruni Bwana kwa kuwa ni mwema\rkwa maana fadhili zake ni za milele.\rIsraeli na aseme sasa,\rYa kwamba fadhili zake ni za milele.\r(K) Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia.\nMkono wa kuume wa Bwana umetukuzwa;\rMkono wa kuume wa Bwana hutenda makuu.\rSitakufa bali nitaishi,\rNami nitayasimulia matendo ya Bwana.\r(K) Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia.\nJiwe walilolikataa waashi\rLimekuwa jiwe kuu la Pembeni.\rNeno hili limetoka kwa Bwana,\rNalo ni ajabu machoni petu\r(K) Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia."
               },
               {
                 "title": "Injili",
                 "reference": "Mt 28:1-10",
-                "text": ""
+                "text": "Hata sabato ilipokwisha, ikipambazuka siku ya kwanza ya juma, Mariamu Magdalene, na Mariamu yule wa pili, walikwenda kulitazama kaburi. Na tazama, palikuwa na tetemeko kubwa la nchi; kwa sababu malaika wa Bwana alishuka kutoka mbinguni, akaja akalivingirisha lile jiwe akalikalia. Na sura yake ilikuwa kama umeme, na mavazi yake meupe kama theluji. Na kwa kumwogopa, wale walinzi wakatetemeka, wakawa kama wafu. Malaika akajibu, akawaambia wale wanawake, Msiogope ninyi; kwa maana najua ya kuwa mnamtafuta Yesu aliyesulibiwa. Hayupo hapa; kwani amefufuka kama alivyosema. Njoni, mpatazame mahali alipolazwa. Nanyi nendeni upesi, mkawaambie wanafunzi wake, Amefufuka katika wafu. Tazama, awatangulia kwenda Galilaya; ndiko mtakakomwona. Haya, nimekwisha waambia. Wakaondoka upesi kutoka kaburini, kwa hofu na furaha nyingi, wakaenda mbio kuwapasha wanafunzi wake habari. Na tazama, Yesu akakutana nao, akisema, Salamu! Wakakaribia wakamshika miguu, wakamsujudia. Kisha Yesu akawaambia, Msiogope; enendeni, mkawaambie ndugu zangu waende Galilaya, ndiko watakakoniona."
               }
             ],
             "url": "https://mkatolikileo.com/masomo-ya-misa",
@@ -4930,8 +4935,8 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Somo la 3",
-                "reference": "Kut 14:15-18, 21-31; 15:1",
-                "text": "Bwana akamwambia Musa, Mbona unanililia mimi? Waambie wana wa Israeli waendelee mbele. Nawe inua fimbo yako, ukanyoshe mkono wako juu ya bahari, na kuigawanya; nao wana wa Israeli watapita kati ya bahari katika nchi kavu. Nami, tazama, nitaifanya mioyo ya Wamisri kuwa migumu, nao wataingia na kuwafuatia, nami nitajipatia utukufu kwa Farao, na kwa jeshi lake lote, kwa magari yake na kwa wapanda farasi wake. Na Wamisri watajua ya kuwa mimi ndimi Bwana, nitakapokwisha kujipatia utukufu kwa Farao, na magari yake, na farasi zake. Musa alinyosha mkono wake juu ya bahari; Bwana akaifanya bahari irudi nyuma kwa upepo wa nguvu utokao mashariki, usiku kucha, akaifanya bahari kuwa nchi kavu, maji yakagawanyika Wana wa Israeli wakaenda ndani kati ya bahari katika nchi kavu; nayo maji yalikuwa ukuta kwao mono wa kuume, na mkono wa kushoto. Na wale Wamisri wakawafuatia, wakaingia ndani kati ya bahari, farasi zote za Farao, na magari yake, na wapanda farasi wake. Ikawa katika zamu ya alfajiri, Bwana akalichungulia jeshi la Wamisri katika ile nguzo ya moto na ya wingu, akalifadhaisha jeshi la Wamisri. Akayaondoa magurudumu ya magari yao, hata yakaenda kwa uzito; na Wamisri wakasema, Na tukimbie mbele ya Israeli; kwa kuwa Bwana anawapigania, kinyume cha Wamisri. Bwana akamwambia Musa, Nyosha mkono wako juu ya bahari, ili maji yarudi tena juu ya Wamisri, juu ya magari yao, na juu ya farasi zao. Musa akaunyosha mkoon wake juu ya bahari, na kulippambazuka, bahari ikarudi kwa nguvu zake; Wamisri wakakimbia mbele yake; na Bwana akawakukutia mbali hao Wamisri kati ya bahari. Yale maji yakarudi yakafunikiza magari na wapanda farasi, hata jeshi lote la Farao lililoingia katika bahari nyuma yao; hakusalia hata mtu mmoja. Lakini wana wa Israeli wakaenda katika nchi kavu katikati ya bahari; na hayo maji yalikuwa ni makuta upande wao wa kuume, na upande wao wa kushoto. Ndivyo Bwana alivyowaokoa Israeli siku ile mikononi mwa Wamisri; Waisraeli wakawaona Wamisri ufuoni kwa bahari, wamekufa. Israeli akaiona ile kazi kubwa aliyoifanya Bwana juu ya Wamisri, ndipo hao watu wakamcha Bwana, wakamwamini Bwana, na Musa mtumishi wake. Ndipo Musa na wana wa Israeli wakamwimbia Bwana wimbo huu wakanena, na kusema, Nitamwimbia Bwana, kwa maana ametukuka sana; Farasi na mpanda farasi amewatupa baharini."
+                "reference": "Kut 14:15-15:1",
+                "text": "Bwana akamwambia Musa, Mbona unanililia mimi? Waambie wana wa Israeli waendelee mbele. Nawe inua fimbo yako, ukanyoshe mkono wako juu ya bahari, na kuigawanya; nao wana wa Israeli watapita kati ya bahari katika nchi kavu. Nami, tazama, nitaifanya mioyo ya Wamisri kuwa migumu, nao wataingia na kuwafuatia, nami nitajipatia utukufu kwa Farao, na kwa jeshi lake lote, kwa magari yake na kwa wapanda farasi wake. Na Wamisri watajua ya kuwa mimi ndimi Bwana, nitakapokwisha kujipatia utukufu kwa Farao, na magari yake, na farasi zake. Kisha malaika wa Mungu, aliyetangulia mbele ya jeshi la Israeli, akaondoka akaenda nyuma yao; na ile nguzo ya wingu ikaondoka hapo mbele yao, ikasimama nyuma yao; ikafika kati ya jeshi la Misri na jeshi la Israeli; napo palikuwa na lile wingu na lile giza, lakini lilitoa nuru wakati wa usiku; na hawa hawakuwakaribia hawa usiku kucha. Musa alinyosha mkono wake juu ya bahari; Bwana akaifanya bahari irudi nyuma kwa upepo wa nguvu utokao mashariki, usiku kucha, akaifanya bahari kuwa nchi kavu, maji yakagawanyika Wana wa Israeli wakaenda ndani kati ya bahari katika nchi kavu; nayo maji yalikuwa ukuta kwao mono wa kuume, na mkono wa kushoto. Na wale Wamisri wakawafuatia, wakaingia ndani kati ya bahari, farasi zote za Farao, na magari yake, na wapanda farasi wake. Ikawa katika zamu ya alfajiri, Bwana akalichungulia jeshi la Wamisri katika ile nguzo ya moto na ya wingu, akalifadhaisha jeshi la Wamisri. Akayaondoa magurudumu ya magari yao, hata yakaenda kwa uzito; na Wamisri wakasema, Na tukimbie mbele ya Israeli; kwa kuwa Bwana anawapigania, kinyume cha Wamisri. Bwana akamwambia Musa, Nyosha mkono wako juu ya bahari, ili maji yarudi tena juu ya Wamisri, juu ya magari yao, na juu ya farasi zao. Musa akaunyosha mkoon wake juu ya bahari, na kulippambazuka, bahari ikarudi kwa nguvu zake; Wamisri wakakimbia mbele yake; na Bwana akawakukutia mbali hao Wamisri kati ya bahari. Yale maji yakarudi yakafunikiza magari na wapanda farasi, hata jeshi lote la Farao lililoingia katika bahari nyuma yao; hakusalia hata mtu mmoja. Lakini wana wa Israeli wakaenda katika nchi kavu katikati ya bahari; na hayo maji yalikuwa ni makuta upande wao wa kuume, na upande wao wa kushoto. Ndivyo Bwana alivyowaokoa Israeli siku ile mikononi mwa Wamisri; Waisraeli wakawaona Wamisri ufuoni kwa bahari, wamekufa. Israeli akaiona ile kazi kubwa aliyoifanya Bwana juu ya Wamisri, ndipo hao watu wakamcha Bwana, wakamwamini Bwana, na Musa mtumishi wake. Ndipo Musa na wana wa Israeli wakamwimbia Bwana wimbo huu wakanena, na kusema, Nitamwimbia Bwana, kwa maana ametukuka sana; Farasi na mpanda farasi amewatupa baharini."
               },
               {
                 "title": "Wimbo wa Katikati",
@@ -4940,8 +4945,8 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Somo la 4",
-                "reference": "Isa 54:5-10",
-                "text": "Kwa sababu Muumba wako ni mume wako; Bwana wa majeshi ndilo jina lake; na Mtakatifu wa Israeli ndiye Mkombozi wako; Yeye ataitwa Mungu wa dunia yote. Maana Bwana amekuita kama mke aliyeachwa na kuhuzunishwa rohoni, kama mke wakati wa ujana, atupwapo, asema Mungu wako. Kwa kitambo kidogo nimekuacha; lakini kwa rehema nyingi nitakukusanya. Kwa ghadhabu ifurikayo nalikuficha uso wangu dakika moja; lakini kwa fadhili za milele nitakurehemu, asema Bwana, Mkombozi wako. Kwa maana jambo hili limekuwa kama maji ya Nuhu kwangu; maana kama nilivyoapa ya kwamba maji ya Nuhu hayatapita juu ya dunia tena, kadhalika nimeapa ya kwamba sitakuonea hasira, wala kukukemea. Maana milima itaondoka, na vilima vitaondolewa; bali wema wangu hautaondoka kwako, wala agano langu la amani halitaondolewa; asema Bwana akurehemuye."
+                "reference": "Isa 54:5-14",
+                "text": "Kwa sababu Muumba wako ni mume wako; Bwana wa majeshi ndilo jina lake; na Mtakatifu wa Israeli ndiye Mkombozi wako; Yeye ataitwa Mungu wa dunia yote. Maana Bwana amekuita kama mke aliyeachwa na kuhuzunishwa rohoni, kama mke wakati wa ujana, atupwapo, asema Mungu wako. Kwa kitambo kidogo nimekuacha; lakini kwa rehema nyingi nitakukusanya. Kwa ghadhabu ifurikayo nalikuficha uso wangu dakika moja; lakini kwa fadhili za milele nitakurehemu, asema Bwana, Mkombozi wako. Kwa maana jambo hili limekuwa kama maji ya Nuhu kwangu; maana kama nilivyoapa ya kwamba maji ya Nuhu hayatapita juu ya dunia tena, kadhalika nimeapa ya kwamba sitakuonea hasira, wala kukukemea. Maana milima itaondoka, na vilima vitaondolewa; bali wema wangu hautaondoka kwako, wala agano langu la amani halitaondolewa; asema Bwana akurehemuye. Ewe uliyeteswa, uliyerushwa na tufani, usiyetulizwa, tazama, nitaweka mawe yako kwa rangi nzuri, nitaweka misingi yako kwa yakuti samawi. Nami nitaifanya minara yako ya akiki nyekundu, na malango yako ya almasi, na mipaka yako yote ya mawe yapendezayo. Na watoto wako wote watafundishwa na Bwana; na amani ya watoto wako itakuwa nyingi. Utathibitika katika haki; utakuwa mbali na kuonewa, kwa maana hutaogopa; na mbali na hofu, kwa maana haitakukaribia."
               },
               {
                 "title": "Wimbo wa Katikati",
@@ -4950,8 +4955,8 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Somo la 5",
-                "reference": "Isa 55:1-3, 6-11",
-                "text": "Haya, kila aonaye kiu, njoni majini, Naye asiye na fedha; njoni, nunueni mle; Naam, njoni, nunueni divai na maziwa, Bila fedha na bila thamani. Kwani kutoa fedha kwa ajili ya kitu ambacho si chakula? Na mapato yenu kwa kitu kisichoshibisha? Nisikilizeni kwa bidii, mle kilicho chema, Na kujifurahisha nafsi zenu kwa unono. Tegeni masikio yenu, na kunijia; Sikieni, na nafsi zenu zitaishi; Nami nitafanya nanyi agano la milele, Naam, rehema za Daudi zilizo imara. Mtafuteni Bwana, maadamu anapatikana, Mwiteni, maadamu yu karibu. Mtu mbaya na aache njia yake, Na mtu asiye haki aache njia yake, Na mtu asiye haki aache mawazo yake; na amrudie Bwana. Naye atamrehemu; Na arejee kwa Mungu wetu, Naye atamsamehe kabisa. Maana mawazo yangu si mawazo yenu, wala njia zenu si njia zangu; asema Bwana. Kwa maana kwa vile mbingu zilivyo juu sana kuliko nchi, kadhalika njia zangu zi juu sana kuliko nchi, kadhalika njia zangu zi juu sana kuliko njia zenu, na mawazo yangu kuliko mawazo yenu. Bwana asema: Kama vile mvua ishukavyo, na theluji, kutoka mbinguni, wala hairudi huko: bali huinywesha ardhi, na kuizalisha na kuichipuza ikampa mtu apandaye mbegu, na mtu alaye chakula; ndivyo litakavyokuwa neno langu, litokalo katika kinywa changu; halitanirudia bure, bali litatimiza mapenzi yangu, nalo litafanikiwa katika mambo yale niliyolituma."
+                "reference": "Isa 55:1-11",
+                "text": "Haya, kila aonaye kiu, njoni majini, Naye asiye na fedha; njoni, nunueni mle; Naam, njoni, nunueni divai na maziwa, Bila fedha na bila thamani. Kwani kutoa fedha kwa ajili ya kitu ambacho si chakula? Na mapato yenu kwa kitu kisichoshibisha? Nisikilizeni kwa bidii, mle kilicho chema, Na kujifurahisha nafsi zenu kwa unono. Tegeni masikio yenu, na kunijia; Sikieni, na nafsi zenu zitaishi; Nami nitafanya nanyi agano la milele, Naam, rehema za Daudi zilizo imara. Angalieni, nimemweka kuwa shahidi kwa kabila za watu; kuwa kiongozi na jemadari kwa kabila za watu. Tazama, utaita taifa usilolijua, na taifa lisilokujua wewe litakukimbilia, kwa sababu ya Bwana, Mungu wako, na kwa ajili yake Mtakatifu wa Israeli; maana amekutukuza. Mtafuteni Bwana, maadamu anapatikana, Mwiteni, maadamu yu karibu. Mtu mbaya na aache njia yake, Na mtu asiye haki aache njia yake, Na mtu asiye haki aache mawazo yake; na amrudie Bwana. Naye atamrehemu; Na arejee kwa Mungu wetu, Naye atamsamehe kabisa. Maana mawazo yangu si mawazo yenu, wala njia zenu si njia zangu; asema Bwana. Kwa maana kwa vile mbingu zilivyo juu sana kuliko nchi, kadhalika njia zangu zi juu sana kuliko nchi, kadhalika njia zangu zi juu sana kuliko njia zenu, na mawazo yangu kuliko mawazo yenu. Bwana asema: Kama vile mvua ishukavyo, na theluji, kutoka mbinguni, wala hairudi huko: bali huinywesha ardhi, na kuizalisha na kuichipuza ikampa mtu apandaye mbegu, na mtu alaye chakula; ndivyo litakavyokuwa neno langu, litokalo katika kinywa changu; halitanirudia bure, bali litatimiza mapenzi yangu, nalo litafanikiwa katika mambo yale niliyolituma."
               },
               {
                 "title": "Wimbo wa Katikati",
@@ -4960,13 +4965,18 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Somo la 6",
-                "reference": "Bar 3:9-15, 32; 4:1-4",
-                "text": ""
+                "reference": "Bar 3:9-15, 32-4:4",
+                "text": "Sikia, Ee Israeli, amri za uzima, Tega sikio lako kujua hekima. Imekuwaje, Ee Israeli, Uko katika nchi ya adui zako, Ukizeeka katika nchi ya kigeni? Umetiwa unajisi na wafu, Umehesabiwa nao washukao shimoni? Umeiacha chemchemi ya uzima. Maana kama ungaliifuata njia ya Mungu Ungalikaa kwa amani siku zote. Itafute hekima ilipo, na nguvu, na maarifa, Ili ujue ulipo wingi wa siku, na uzima. Ilipo nuru ya macho na amani. Ni nani aliyeona mahali pake? Na kuingia katika ghala zake? Lakini Yeye ajuaye yote anaijua, Aliitambua kwa ufahamu wake. Yeye aliyeweka dunia milele Na kuijaza wanyama wenye miguu minne. Yeye aitumaye nuru ikaenda, Akaiita ikamtii kwa kicho. Nyota zikang'aa katika majira yake zikafurahi. Alipoziita zilisema, Tupo hapa! Na kwa furaha zikamng'aria Muumba wao. Huyu ndiye Mungu wetu, wala hakuna afananaye naye. Ameivumbua njia yote ya hekima Akampa Yakobo mtumishi wake na Israeli mpendwa wake. Baadaye hekima ikaonekana duniani Ikakaa na watu. Hiki ni kitabu cha amri za Mungu Na sheria idumuyo milele. Wote waishikao wataona uzima, Lakini waiachao watakufa. Rudi, Ee Yakobo, uishike; uiendee nuru yake katika mwangaza wake. Usimpe mwingine utukufu wako, Wala mataifa ya kigeni manufaa yako. Ee Israeli, tu heri sisi, Maana mambo yampendezayo Mungu yamejulishwa kwetu."
+              },
+              {
+                "title": "Wimbo wa Katikati",
+                "reference": "Zab 19:7-10",
+                "text": "Sheria ya Bwana ni kamilifu, \rHuiburudisha nafsi. \rUshuhuda wa Bwana ni amini, \rHumtia mjinga hekima. \r(K) Bwana, unayo maneno ya uzima wa milele.\nMaagizo ya Bwana ni ya adili, \rHuufurahisha moyo. \rAmri ya Bwana ni safi, \rHuyatia macho nuru.\r(K) Bwana, unayo maneno ya uzima wa milele.\nKicho cha Bwana ni kitakatifu, \rKinadumu milele. \rHukumu za Bwana ni kweli, \rZina haki kabisa.\r(K) Bwana, unayo maneno ya uzima wa milele.\nNi za kutamanika kuliko dhahabu, \rKuliko wingi wa dhahabu safi. \rNazo ni tamu kuliko asali, \rKuliko sega la asali. \r(K) Bwana, unayo maneno ya uzima wa milele."
               },
               {
                 "title": "Somo la 7",
-                "reference": "Eze 36:23-28",
-                "text": "Neno la Bwana linifikia hivi: Nitalitakasa jina langu kuu, lililotiwa unajisi katika mataifa, mlilolitia unajisi kati yao; nao mataifa watajua ya kuwa mimi ndimi Bwana, asema Bwana Mungu, nitakapotakaswa kati yenu mbele ya macho yao. Maana nitawatwaa kati ya mataifa, nami nitawakusanya na kuwatoa katika nchi zote, na kuwarudisha katika nchi yenu wenyewe. Nami nitawanyunyizia maji safi, nayi mtakuwa safi; nitawatakaseni na uchafu wenu wote, na vinyago vyenu vyote. Nami nitawapa ninyi moyo mpya, nami nitatia roho mpya ndani yenu, nami nitatoa moyo wa jiwe uliomo ndani ya mwili wenu, nami nitawapa moyo wa nyama. Nami nitatia rohoyangu ndani yenu, na kuwaendesha katika sheria zangu, nanyi mtazishika hukumu zangu, na kuzitenda. Nayi mtakaa katika nchi ile niliyowapa baba zenu, nanyi mtakuwa watu wangu, nami nitakuwa Mungu wenu."
+                "reference": "Eze 36:16-17a, 18-28",
+                "text": "Tena, neno la Bwana likanijia, kusema, Mwanadamu, nyumba ya Israeli walipokaa katika nchi yao wenyewe, waliitia uchafu kwa njia yao na kwa matendo yao. Kwa hiyo nalimwaga hasira yangu juu yao, kwa ajili ya damu waliyoimwaga juu ya nchi, na kwa sababu wameitia uchafu kwa vinyago vyao. Nikawatawanya katika mataifa, wakatapanyika katika nchi nyingi; kwa kadiri ya njia yao, na kwa kadiri ya matendo yao, naliwahukumu. Nao walipoyafikilia mataifa yale waliyoyaendea, walilitia unajisi jina langu takatifu; kwa kuwa watu waliwanena, wakisema, Watu hawa ni watu wa Bwana, nao wametoka katika nchi yake. Lakini, naliwahurumia kwa ajili ya jina langu takatifu, ambalo nyumba ya Israeli walikuwa wamelitia unajisi katika mataifa waliyoyaendea. Kwa hiyo waambieni nyumba ya Israeli, Bwana Mungu asema hivi; Sitendi hili kwa ajili yenu, Ee nyumba ya Israeli, bali kwa ajili ya jina langu takatifu, mlilolitia unajisi katika mataifa mliyoyaendea. Nami nitalitakasa jina langu kuu, lililotiwa unajisi katika mataifa, mlilolitia unajisi kati yao; nao mataifa watajua ya kuwa mimi ndimi Bwana, asema Bwana Mungu, nitakapotakaswa kati yenu mbele ya macho yao. Maana nitawatwaa kati ya mataifa, nami nitawakusanya na kuwatoa katika nchi zote, na kuwarudisha katika nchi yenu wenyewe. Nami nitawanyunyizia maji safi, nayi mtakuwa safi; nitawatakaseni na uchafu wenu wote, na vinyago vyenu vyote. Nami nitawapa ninyi moyo mpya, nami nitatia roho mpya ndani yenu, nami nitatoa moyo wa jiwe uliomo ndani ya mwili wenu, nami nitawapa moyo wa nyama. Nami nitatia rohoyangu ndani yenu, na kuwaendesha katika sheria zangu, nanyi mtazishika hukumu zangu, na kuzitenda. Nayi mtakaa katika nchi ile niliyowapa baba zenu, nanyi mtakuwa watu wangu, nami nitakuwa Mungu wenu."
               },
               {
                 "title": "Wimbo wa Katikati",
@@ -4975,18 +4985,18 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Waraka",
-                "reference": "Rum 6:3-6, 8-11",
-                "text": "Hamfahamu ya kuwa sisi sote tuliobatizwa katika Kristo Yesu tulibatizwa katika mauti yake? Basi tulizikwa pamoja naye kwa njia ya ubatizo katika mauti yake, kusudi kama Kristo alivyofufuka katika wafu kwa njia ya utukufu wa Baba, vivyo hivyo na sisi tuenende katika upya wa uzima. Kwa maana kama mlivyounganika naye katika mfano wa mauti yake, kadhalika mtaunganika kwa mfano wa kufufuka kwake; mkijua neno hili, ya kuwa utu wetu wa kale ulisulibishwa pamoja naye, ili mwili wa dhambi ubatilike, tusitumikie dhambi tena. Lakini tukiwa tulikufa pamoja na Kristo, twaamini ya kuwa tutaishi pamoja naye; tukijua ya kuwa Kristo akiisha kufufuka katika wafu hafi tena, wala mauti haimtawali tena. Maana kwa kule kufa kwake, aliifia dhambi mara moja tu; lakini kwa kule kuishi kwake, amwishia Mungu. Vivyo hivyo ninyi nanyi jihesabuni kuwa wafu kwa dhambi, na walio hai kwa Mungu katika Kristo Yesu."
+                "reference": "Rum 6:3-11",
+                "text": "Hamfahamu ya kuwa sisi sote tuliobatizwa katika Kristo Yesu tulibatizwa katika mauti yake? Basi tulizikwa pamoja naye kwa njia ya ubatizo katika mauti yake, kusudi kama Kristo alivyofufuka katika wafu kwa njia ya utukufu wa Baba, vivyo hivyo na sisi tuenende katika upya wa uzima. Kwa maana kama mlivyounganika naye katika mfano wa mauti yake, kadhalika mtaunganika kwa mfano wa kufufuka kwake; mkijua neno hili, ya kuwa utu wetu wa kale ulisulibishwa pamoja naye, ili mwili wa dhambi ubatilike, tusitumikie dhambi tena; kwa kuwa yeye aliyekufa amehesabiwa haki mbali na dhambi. Lakini tukiwa tulikufa pamoja na Kristo, twaamini ya kuwa tutaishi pamoja naye; tukijua ya kuwa Kristo akiisha kufufuka katika wafu hafi tena, wala mauti haimtawali tena. Maana kwa kule kufa kwake, aliifia dhambi mara moja tu; lakini kwa kule kuishi kwake, amwishia Mungu. Vivyo hivyo ninyi nanyi jihesabuni kuwa wafu kwa dhambi, na walio hai kwa Mungu katika Kristo Yesu."
               },
               {
                 "title": "Wimbo wa Katikati",
                 "reference": "Zab 118:1-2, 16-17, 22-23",
-                "text": "Aleluya.\rMshukuruni Bwana kwa kuwa ni mwema\rkwa maana fadhili zake ni za milele.\rIsraeli na aseme sasa,\rYa kwamba fadhili zake ni za milele. (K)\rK. Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia.\nMkono wa kuume wa Bwana umetukuzwa;\rMkono wa kuume wa Bwana hutenda makuu.\rSitakufa bali nitaishi,\rNami nitayasimulia matendo ya Bwana. (K)\rK. Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia.\nJiwe walilolikataa waashi\rLimekuwa jiwe kuu la Pembeni.\rNeno hili limetoka kwa Bwana,\rNalo ni ajabu machoni petu (K)\rK. Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia."
+                "text": "Aleluya.\rMshukuruni Bwana kwa kuwa ni mwema\rkwa maana fadhili zake ni za milele.\rIsraeli na aseme sasa,\rYa kwamba fadhili zake ni za milele.\r(K) Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia.\nMkono wa kuume wa Bwana umetukuzwa;\rMkono wa kuume wa Bwana hutenda makuu.\rSitakufa bali nitaishi,\rNami nitayasimulia matendo ya Bwana.\r(K) Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia.\nJiwe walilolikataa waashi\rLimekuwa jiwe kuu la Pembeni.\rNeno hili limetoka kwa Bwana,\rNalo ni ajabu machoni petu\r(K) Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia."
               },
               {
                 "title": "Injili",
                 "reference": "Mk 16:1-7",
-                "text": ""
+                "text": "Hata sabato ilipokwisha kupita, Mariamu Magdalene na Mariamu mamaye Yakobo, na Salome walinunua manukato wapate kwenda kumpaka. Hata alfajiri mapema, siku ya kwanza ya juma, wakaenda kaburini, jua lilipoanza kuchomoza; wakasemezana wao kwa wao, Ni nani atakayetuvingirishia lile jiwe mlangoni pa kaburi? Hata walipotazama, waliona ya kuwa lile jiwe limekwisha kuvingirishwa; nalo lilikuwa kubwa mno. Wakaingia kaburini wakaona kijana ameketi upande wa kuume, amevaa vazi jeupe; wakastaajabu. Naye akawaambia, Msistaajabu; mnamtafuta Yesu Mnazareti, aliyesulibiwa; amefufuka; hayupo hapa; patazameni mahali walipomweka. Lakini enendeni zenu, mkawaambie wanafunzi wake, na Petro, ya kwamba awatangulia kwenda Galilaya; huko mtamwona, kama alivyowaambia."
               }
             ],
             "url": "https://mkatolikileo.com/masomo-ya-misa",
@@ -5016,8 +5026,8 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Somo la 3",
-                "reference": "Kut 14:15-18, 21-31; 15:1",
-                "text": "Bwana akamwambia Musa, Mbona unanililia mimi? Waambie wana wa Israeli waendelee mbele. Nawe inua fimbo yako, ukanyoshe mkono wako juu ya bahari, na kuigawanya; nao wana wa Israeli watapita kati ya bahari katika nchi kavu. Nami, tazama, nitaifanya mioyo ya Wamisri kuwa migumu, nao wataingia na kuwafuatia, nami nitajipatia utukufu kwa Farao, na kwa jeshi lake lote, kwa magari yake na kwa wapanda farasi wake. Na Wamisri watajua ya kuwa mimi ndimi Bwana, nitakapokwisha kujipatia utukufu kwa Farao, na magari yake, na farasi zake. Musa alinyosha mkono wake juu ya bahari; Bwana akaifanya bahari irudi nyuma kwa upepo wa nguvu utokao mashariki, usiku kucha, akaifanya bahari kuwa nchi kavu, maji yakagawanyika Wana wa Israeli wakaenda ndani kati ya bahari katika nchi kavu; nayo maji yalikuwa ukuta kwao mono wa kuume, na mkono wa kushoto. Na wale Wamisri wakawafuatia, wakaingia ndani kati ya bahari, farasi zote za Farao, na magari yake, na wapanda farasi wake. Ikawa katika zamu ya alfajiri, Bwana akalichungulia jeshi la Wamisri katika ile nguzo ya moto na ya wingu, akalifadhaisha jeshi la Wamisri. Akayaondoa magurudumu ya magari yao, hata yakaenda kwa uzito; na Wamisri wakasema, Na tukimbie mbele ya Israeli; kwa kuwa Bwana anawapigania, kinyume cha Wamisri. Bwana akamwambia Musa, Nyosha mkono wako juu ya bahari, ili maji yarudi tena juu ya Wamisri, juu ya magari yao, na juu ya farasi zao. Musa akaunyosha mkoon wake juu ya bahari, na kulippambazuka, bahari ikarudi kwa nguvu zake; Wamisri wakakimbia mbele yake; na Bwana akawakukutia mbali hao Wamisri kati ya bahari. Yale maji yakarudi yakafunikiza magari na wapanda farasi, hata jeshi lote la Farao lililoingia katika bahari nyuma yao; hakusalia hata mtu mmoja. Lakini wana wa Israeli wakaenda katika nchi kavu katikati ya bahari; na hayo maji yalikuwa ni makuta upande wao wa kuume, na upande wao wa kushoto. Ndivyo Bwana alivyowaokoa Israeli siku ile mikononi mwa Wamisri; Waisraeli wakawaona Wamisri ufuoni kwa bahari, wamekufa. Israeli akaiona ile kazi kubwa aliyoifanya Bwana juu ya Wamisri, ndipo hao watu wakamcha Bwana, wakamwamini Bwana, na Musa mtumishi wake. Ndipo Musa na wana wa Israeli wakamwimbia Bwana wimbo huu wakanena, na kusema, Nitamwimbia Bwana, kwa maana ametukuka sana; Farasi na mpanda farasi amewatupa baharini."
+                "reference": "Kut 14:15-15:1",
+                "text": "Bwana akamwambia Musa, Mbona unanililia mimi? Waambie wana wa Israeli waendelee mbele. Nawe inua fimbo yako, ukanyoshe mkono wako juu ya bahari, na kuigawanya; nao wana wa Israeli watapita kati ya bahari katika nchi kavu. Nami, tazama, nitaifanya mioyo ya Wamisri kuwa migumu, nao wataingia na kuwafuatia, nami nitajipatia utukufu kwa Farao, na kwa jeshi lake lote, kwa magari yake na kwa wapanda farasi wake. Na Wamisri watajua ya kuwa mimi ndimi Bwana, nitakapokwisha kujipatia utukufu kwa Farao, na magari yake, na farasi zake. Kisha malaika wa Mungu, aliyetangulia mbele ya jeshi la Israeli, akaondoka akaenda nyuma yao; na ile nguzo ya wingu ikaondoka hapo mbele yao, ikasimama nyuma yao; ikafika kati ya jeshi la Misri na jeshi la Israeli; napo palikuwa na lile wingu na lile giza, lakini lilitoa nuru wakati wa usiku; na hawa hawakuwakaribia hawa usiku kucha. Musa alinyosha mkono wake juu ya bahari; Bwana akaifanya bahari irudi nyuma kwa upepo wa nguvu utokao mashariki, usiku kucha, akaifanya bahari kuwa nchi kavu, maji yakagawanyika Wana wa Israeli wakaenda ndani kati ya bahari katika nchi kavu; nayo maji yalikuwa ukuta kwao mono wa kuume, na mkono wa kushoto. Na wale Wamisri wakawafuatia, wakaingia ndani kati ya bahari, farasi zote za Farao, na magari yake, na wapanda farasi wake. Ikawa katika zamu ya alfajiri, Bwana akalichungulia jeshi la Wamisri katika ile nguzo ya moto na ya wingu, akalifadhaisha jeshi la Wamisri. Akayaondoa magurudumu ya magari yao, hata yakaenda kwa uzito; na Wamisri wakasema, Na tukimbie mbele ya Israeli; kwa kuwa Bwana anawapigania, kinyume cha Wamisri. Bwana akamwambia Musa, Nyosha mkono wako juu ya bahari, ili maji yarudi tena juu ya Wamisri, juu ya magari yao, na juu ya farasi zao. Musa akaunyosha mkoon wake juu ya bahari, na kulippambazuka, bahari ikarudi kwa nguvu zake; Wamisri wakakimbia mbele yake; na Bwana akawakukutia mbali hao Wamisri kati ya bahari. Yale maji yakarudi yakafunikiza magari na wapanda farasi, hata jeshi lote la Farao lililoingia katika bahari nyuma yao; hakusalia hata mtu mmoja. Lakini wana wa Israeli wakaenda katika nchi kavu katikati ya bahari; na hayo maji yalikuwa ni makuta upande wao wa kuume, na upande wao wa kushoto. Ndivyo Bwana alivyowaokoa Israeli siku ile mikononi mwa Wamisri; Waisraeli wakawaona Wamisri ufuoni kwa bahari, wamekufa. Israeli akaiona ile kazi kubwa aliyoifanya Bwana juu ya Wamisri, ndipo hao watu wakamcha Bwana, wakamwamini Bwana, na Musa mtumishi wake. Ndipo Musa na wana wa Israeli wakamwimbia Bwana wimbo huu wakanena, na kusema, Nitamwimbia Bwana, kwa maana ametukuka sana; Farasi na mpanda farasi amewatupa baharini."
               },
               {
                 "title": "Wimbo wa Katikati",
@@ -5026,8 +5036,8 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Somo la 4",
-                "reference": "Isa 54:5-10",
-                "text": "Kwa sababu Muumba wako ni mume wako; Bwana wa majeshi ndilo jina lake; na Mtakatifu wa Israeli ndiye Mkombozi wako; Yeye ataitwa Mungu wa dunia yote. Maana Bwana amekuita kama mke aliyeachwa na kuhuzunishwa rohoni, kama mke wakati wa ujana, atupwapo, asema Mungu wako. Kwa kitambo kidogo nimekuacha; lakini kwa rehema nyingi nitakukusanya. Kwa ghadhabu ifurikayo nalikuficha uso wangu dakika moja; lakini kwa fadhili za milele nitakurehemu, asema Bwana, Mkombozi wako. Kwa maana jambo hili limekuwa kama maji ya Nuhu kwangu; maana kama nilivyoapa ya kwamba maji ya Nuhu hayatapita juu ya dunia tena, kadhalika nimeapa ya kwamba sitakuonea hasira, wala kukukemea. Maana milima itaondoka, na vilima vitaondolewa; bali wema wangu hautaondoka kwako, wala agano langu la amani halitaondolewa; asema Bwana akurehemuye."
+                "reference": "Isa 54:5-14",
+                "text": "Kwa sababu Muumba wako ni mume wako; Bwana wa majeshi ndilo jina lake; na Mtakatifu wa Israeli ndiye Mkombozi wako; Yeye ataitwa Mungu wa dunia yote. Maana Bwana amekuita kama mke aliyeachwa na kuhuzunishwa rohoni, kama mke wakati wa ujana, atupwapo, asema Mungu wako. Kwa kitambo kidogo nimekuacha; lakini kwa rehema nyingi nitakukusanya. Kwa ghadhabu ifurikayo nalikuficha uso wangu dakika moja; lakini kwa fadhili za milele nitakurehemu, asema Bwana, Mkombozi wako. Kwa maana jambo hili limekuwa kama maji ya Nuhu kwangu; maana kama nilivyoapa ya kwamba maji ya Nuhu hayatapita juu ya dunia tena, kadhalika nimeapa ya kwamba sitakuonea hasira, wala kukukemea. Maana milima itaondoka, na vilima vitaondolewa; bali wema wangu hautaondoka kwako, wala agano langu la amani halitaondolewa; asema Bwana akurehemuye. Ewe uliyeteswa, uliyerushwa na tufani, usiyetulizwa, tazama, nitaweka mawe yako kwa rangi nzuri, nitaweka misingi yako kwa yakuti samawi. Nami nitaifanya minara yako ya akiki nyekundu, na malango yako ya almasi, na mipaka yako yote ya mawe yapendezayo. Na watoto wako wote watafundishwa na Bwana; na amani ya watoto wako itakuwa nyingi. Utathibitika katika haki; utakuwa mbali na kuonewa, kwa maana hutaogopa; na mbali na hofu, kwa maana haitakukaribia."
               },
               {
                 "title": "Wimbo wa Katikati",
@@ -5036,8 +5046,8 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Somo la 5",
-                "reference": "Isa 55:1-3, 6-11",
-                "text": "Haya, kila aonaye kiu, njoni majini, Naye asiye na fedha; njoni, nunueni mle; Naam, njoni, nunueni divai na maziwa, Bila fedha na bila thamani. Kwani kutoa fedha kwa ajili ya kitu ambacho si chakula? Na mapato yenu kwa kitu kisichoshibisha? Nisikilizeni kwa bidii, mle kilicho chema, Na kujifurahisha nafsi zenu kwa unono. Tegeni masikio yenu, na kunijia; Sikieni, na nafsi zenu zitaishi; Nami nitafanya nanyi agano la milele, Naam, rehema za Daudi zilizo imara. Mtafuteni Bwana, maadamu anapatikana, Mwiteni, maadamu yu karibu. Mtu mbaya na aache njia yake, Na mtu asiye haki aache njia yake, Na mtu asiye haki aache mawazo yake; na amrudie Bwana. Naye atamrehemu; Na arejee kwa Mungu wetu, Naye atamsamehe kabisa. Maana mawazo yangu si mawazo yenu, wala njia zenu si njia zangu; asema Bwana. Kwa maana kwa vile mbingu zilivyo juu sana kuliko nchi, kadhalika njia zangu zi juu sana kuliko nchi, kadhalika njia zangu zi juu sana kuliko njia zenu, na mawazo yangu kuliko mawazo yenu. Bwana asema: Kama vile mvua ishukavyo, na theluji, kutoka mbinguni, wala hairudi huko: bali huinywesha ardhi, na kuizalisha na kuichipuza ikampa mtu apandaye mbegu, na mtu alaye chakula; ndivyo litakavyokuwa neno langu, litokalo katika kinywa changu; halitanirudia bure, bali litatimiza mapenzi yangu, nalo litafanikiwa katika mambo yale niliyolituma."
+                "reference": "Isa 55:1-11",
+                "text": "Haya, kila aonaye kiu, njoni majini, Naye asiye na fedha; njoni, nunueni mle; Naam, njoni, nunueni divai na maziwa, Bila fedha na bila thamani. Kwani kutoa fedha kwa ajili ya kitu ambacho si chakula? Na mapato yenu kwa kitu kisichoshibisha? Nisikilizeni kwa bidii, mle kilicho chema, Na kujifurahisha nafsi zenu kwa unono. Tegeni masikio yenu, na kunijia; Sikieni, na nafsi zenu zitaishi; Nami nitafanya nanyi agano la milele, Naam, rehema za Daudi zilizo imara. Angalieni, nimemweka kuwa shahidi kwa kabila za watu; kuwa kiongozi na jemadari kwa kabila za watu. Tazama, utaita taifa usilolijua, na taifa lisilokujua wewe litakukimbilia, kwa sababu ya Bwana, Mungu wako, na kwa ajili yake Mtakatifu wa Israeli; maana amekutukuza. Mtafuteni Bwana, maadamu anapatikana, Mwiteni, maadamu yu karibu. Mtu mbaya na aache njia yake, Na mtu asiye haki aache njia yake, Na mtu asiye haki aache mawazo yake; na amrudie Bwana. Naye atamrehemu; Na arejee kwa Mungu wetu, Naye atamsamehe kabisa. Maana mawazo yangu si mawazo yenu, wala njia zenu si njia zangu; asema Bwana. Kwa maana kwa vile mbingu zilivyo juu sana kuliko nchi, kadhalika njia zangu zi juu sana kuliko nchi, kadhalika njia zangu zi juu sana kuliko njia zenu, na mawazo yangu kuliko mawazo yenu. Bwana asema: Kama vile mvua ishukavyo, na theluji, kutoka mbinguni, wala hairudi huko: bali huinywesha ardhi, na kuizalisha na kuichipuza ikampa mtu apandaye mbegu, na mtu alaye chakula; ndivyo litakavyokuwa neno langu, litokalo katika kinywa changu; halitanirudia bure, bali litatimiza mapenzi yangu, nalo litafanikiwa katika mambo yale niliyolituma."
               },
               {
                 "title": "Wimbo wa Katikati",
@@ -5046,13 +5056,18 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Somo la 6",
-                "reference": "Bar 3:9-15, 32; 4:1-4",
-                "text": ""
+                "reference": "Bar 3:9-15, 32-4:4",
+                "text": "Sikia, Ee Israeli, amri za uzima, Tega sikio lako kujua hekima. Imekuwaje, Ee Israeli, Uko katika nchi ya adui zako, Ukizeeka katika nchi ya kigeni? Umetiwa unajisi na wafu, Umehesabiwa nao washukao shimoni? Umeiacha chemchemi ya uzima. Maana kama ungaliifuata njia ya Mungu Ungalikaa kwa amani siku zote. Itafute hekima ilipo, na nguvu, na maarifa, Ili ujue ulipo wingi wa siku, na uzima. Ilipo nuru ya macho na amani. Ni nani aliyeona mahali pake? Na kuingia katika ghala zake? Lakini Yeye ajuaye yote anaijua, Aliitambua kwa ufahamu wake. Yeye aliyeweka dunia milele Na kuijaza wanyama wenye miguu minne. Yeye aitumaye nuru ikaenda, Akaiita ikamtii kwa kicho. Nyota zikang'aa katika majira yake zikafurahi. Alipoziita zilisema, Tupo hapa! Na kwa furaha zikamng'aria Muumba wao. Huyu ndiye Mungu wetu, wala hakuna afananaye naye. Ameivumbua njia yote ya hekima Akampa Yakobo mtumishi wake na Israeli mpendwa wake. Baadaye hekima ikaonekana duniani Ikakaa na watu. Hiki ni kitabu cha amri za Mungu Na sheria idumuyo milele. Wote waishikao wataona uzima, Lakini waiachao watakufa. Rudi, Ee Yakobo, uishike; uiendee nuru yake katika mwangaza wake. Usimpe mwingine utukufu wako, Wala mataifa ya kigeni manufaa yako. Ee Israeli, tu heri sisi, Maana mambo yampendezayo Mungu yamejulishwa kwetu."
+              },
+              {
+                "title": "Wimbo wa Katikati",
+                "reference": "Zab 19:7-10",
+                "text": "Sheria ya Bwana ni kamilifu, \rHuiburudisha nafsi. \rUshuhuda wa Bwana ni amini, \rHumtia mjinga hekima. \r(K) Bwana, unayo maneno ya uzima wa milele.\nMaagizo ya Bwana ni ya adili, \rHuufurahisha moyo. \rAmri ya Bwana ni safi, \rHuyatia macho nuru.\r(K) Bwana, unayo maneno ya uzima wa milele.\nKicho cha Bwana ni kitakatifu, \rKinadumu milele. \rHukumu za Bwana ni kweli, \rZina haki kabisa.\r(K) Bwana, unayo maneno ya uzima wa milele.\nNi za kutamanika kuliko dhahabu, \rKuliko wingi wa dhahabu safi. \rNazo ni tamu kuliko asali, \rKuliko sega la asali. \r(K) Bwana, unayo maneno ya uzima wa milele."
               },
               {
                 "title": "Somo la 7",
-                "reference": "Eze 36:23-28",
-                "text": "Neno la Bwana linifikia hivi: Nitalitakasa jina langu kuu, lililotiwa unajisi katika mataifa, mlilolitia unajisi kati yao; nao mataifa watajua ya kuwa mimi ndimi Bwana, asema Bwana Mungu, nitakapotakaswa kati yenu mbele ya macho yao. Maana nitawatwaa kati ya mataifa, nami nitawakusanya na kuwatoa katika nchi zote, na kuwarudisha katika nchi yenu wenyewe. Nami nitawanyunyizia maji safi, nayi mtakuwa safi; nitawatakaseni na uchafu wenu wote, na vinyago vyenu vyote. Nami nitawapa ninyi moyo mpya, nami nitatia roho mpya ndani yenu, nami nitatoa moyo wa jiwe uliomo ndani ya mwili wenu, nami nitawapa moyo wa nyama. Nami nitatia rohoyangu ndani yenu, na kuwaendesha katika sheria zangu, nanyi mtazishika hukumu zangu, na kuzitenda. Nayi mtakaa katika nchi ile niliyowapa baba zenu, nanyi mtakuwa watu wangu, nami nitakuwa Mungu wenu."
+                "reference": "Eze 36:16-17a, 18-28",
+                "text": "Tena, neno la Bwana likanijia, kusema, Mwanadamu, nyumba ya Israeli walipokaa katika nchi yao wenyewe, waliitia uchafu kwa njia yao na kwa matendo yao. Kwa hiyo nalimwaga hasira yangu juu yao, kwa ajili ya damu waliyoimwaga juu ya nchi, na kwa sababu wameitia uchafu kwa vinyago vyao. Nikawatawanya katika mataifa, wakatapanyika katika nchi nyingi; kwa kadiri ya njia yao, na kwa kadiri ya matendo yao, naliwahukumu. Nao walipoyafikilia mataifa yale waliyoyaendea, walilitia unajisi jina langu takatifu; kwa kuwa watu waliwanena, wakisema, Watu hawa ni watu wa Bwana, nao wametoka katika nchi yake. Lakini, naliwahurumia kwa ajili ya jina langu takatifu, ambalo nyumba ya Israeli walikuwa wamelitia unajisi katika mataifa waliyoyaendea. Kwa hiyo waambieni nyumba ya Israeli, Bwana Mungu asema hivi; Sitendi hili kwa ajili yenu, Ee nyumba ya Israeli, bali kwa ajili ya jina langu takatifu, mlilolitia unajisi katika mataifa mliyoyaendea. Nami nitalitakasa jina langu kuu, lililotiwa unajisi katika mataifa, mlilolitia unajisi kati yao; nao mataifa watajua ya kuwa mimi ndimi Bwana, asema Bwana Mungu, nitakapotakaswa kati yenu mbele ya macho yao. Maana nitawatwaa kati ya mataifa, nami nitawakusanya na kuwatoa katika nchi zote, na kuwarudisha katika nchi yenu wenyewe. Nami nitawanyunyizia maji safi, nayi mtakuwa safi; nitawatakaseni na uchafu wenu wote, na vinyago vyenu vyote. Nami nitawapa ninyi moyo mpya, nami nitatia roho mpya ndani yenu, nami nitatoa moyo wa jiwe uliomo ndani ya mwili wenu, nami nitawapa moyo wa nyama. Nami nitatia rohoyangu ndani yenu, na kuwaendesha katika sheria zangu, nanyi mtazishika hukumu zangu, na kuzitenda. Nayi mtakaa katika nchi ile niliyowapa baba zenu, nanyi mtakuwa watu wangu, nami nitakuwa Mungu wenu."
               },
               {
                 "title": "Wimbo wa Katikati",
@@ -5061,18 +5076,18 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Waraka",
-                "reference": "Rum 6:3-6, 8-11",
-                "text": "Hamfahamu ya kuwa sisi sote tuliobatizwa katika Kristo Yesu tulibatizwa katika mauti yake? Basi tulizikwa pamoja naye kwa njia ya ubatizo katika mauti yake, kusudi kama Kristo alivyofufuka katika wafu kwa njia ya utukufu wa Baba, vivyo hivyo na sisi tuenende katika upya wa uzima. Kwa maana kama mlivyounganika naye katika mfano wa mauti yake, kadhalika mtaunganika kwa mfano wa kufufuka kwake; mkijua neno hili, ya kuwa utu wetu wa kale ulisulibishwa pamoja naye, ili mwili wa dhambi ubatilike, tusitumikie dhambi tena. Lakini tukiwa tulikufa pamoja na Kristo, twaamini ya kuwa tutaishi pamoja naye; tukijua ya kuwa Kristo akiisha kufufuka katika wafu hafi tena, wala mauti haimtawali tena. Maana kwa kule kufa kwake, aliifia dhambi mara moja tu; lakini kwa kule kuishi kwake, amwishia Mungu. Vivyo hivyo ninyi nanyi jihesabuni kuwa wafu kwa dhambi, na walio hai kwa Mungu katika Kristo Yesu."
+                "reference": "Rum 6:3-11",
+                "text": "Hamfahamu ya kuwa sisi sote tuliobatizwa katika Kristo Yesu tulibatizwa katika mauti yake? Basi tulizikwa pamoja naye kwa njia ya ubatizo katika mauti yake, kusudi kama Kristo alivyofufuka katika wafu kwa njia ya utukufu wa Baba, vivyo hivyo na sisi tuenende katika upya wa uzima. Kwa maana kama mlivyounganika naye katika mfano wa mauti yake, kadhalika mtaunganika kwa mfano wa kufufuka kwake; mkijua neno hili, ya kuwa utu wetu wa kale ulisulibishwa pamoja naye, ili mwili wa dhambi ubatilike, tusitumikie dhambi tena; kwa kuwa yeye aliyekufa amehesabiwa haki mbali na dhambi. Lakini tukiwa tulikufa pamoja na Kristo, twaamini ya kuwa tutaishi pamoja naye; tukijua ya kuwa Kristo akiisha kufufuka katika wafu hafi tena, wala mauti haimtawali tena. Maana kwa kule kufa kwake, aliifia dhambi mara moja tu; lakini kwa kule kuishi kwake, amwishia Mungu. Vivyo hivyo ninyi nanyi jihesabuni kuwa wafu kwa dhambi, na walio hai kwa Mungu katika Kristo Yesu."
               },
               {
                 "title": "Wimbo wa Katikati",
                 "reference": "Zab 118:1-2, 16-17, 22-23",
-                "text": "Aleluya.\rMshukuruni Bwana kwa kuwa ni mwema\rkwa maana fadhili zake ni za milele.\rIsraeli na aseme sasa,\rYa kwamba fadhili zake ni za milele. (K)\rK. Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia.\nMkono wa kuume wa Bwana umetukuzwa;\rMkono wa kuume wa Bwana hutenda makuu.\rSitakufa bali nitaishi,\rNami nitayasimulia matendo ya Bwana. (K)\rK. Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia.\nJiwe walilolikataa waashi\rLimekuwa jiwe kuu la Pembeni.\rNeno hili limetoka kwa Bwana,\rNalo ni ajabu machoni petu (K)\rK. Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia."
+                "text": "Aleluya.\rMshukuruni Bwana kwa kuwa ni mwema\rkwa maana fadhili zake ni za milele.\rIsraeli na aseme sasa,\rYa kwamba fadhili zake ni za milele.\r(K) Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia.\nMkono wa kuume wa Bwana umetukuzwa;\rMkono wa kuume wa Bwana hutenda makuu.\rSitakufa bali nitaishi,\rNami nitayasimulia matendo ya Bwana.\r(K) Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia.\nJiwe walilolikataa waashi\rLimekuwa jiwe kuu la Pembeni.\rNeno hili limetoka kwa Bwana,\rNalo ni ajabu machoni petu\r(K) Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia."
               },
               {
                 "title": "Injili",
                 "reference": "Lk 24:1-12",
-                "text": ""
+                "text": "Hata siku ya kwanza ya juma, ilipoanza kupambazuka, walikwenda kaburini, wakiyaleta manukato waliyoweka tayari. Wakalikuta lile jiwe limevingirishwa mbali na kaburi, Wakaingia, wasiuone mwili wa Bwana Yesu. Ikawa walipokuwa wakifadhaika kwa ajili ya neno hilo, tazama, watu wawili walisimama karibu nao, wamevaa nguo za kumeta-meta; nao walipoingiwa na hofu na kuinama kifudifudi hata nchi, hao waliwaambia, Kwa nini mnamtafuta aliye hai katika wafu? Hayupo hapa, amefufuka. Kumbukeni alivyosema nanyi alipokuwa akaliko Galilaya, akisema, Imempasa Mwana wa Adamu kutiwa mikononi mwa wenye dhambi, na kusulibiwa, na kufufuka siku ya tatu. Wakayakumbuka maneno yake. Wakaondoka kaburini, wakarudi; wakawaarifu wale kumi na mmoja na wengine wote habari za mambo hayo yote. Nao ni Mariamu Magdalene, na Yoana, na Mariamu mamaye Yakobo, na wale wanawake wengine waliokuwa pamoja nao; hao waliwaambia mitume habari ya mambo hayo. Maneno yao yakaonekana kuwa kama upuzi kwao, wala hawakuwasadiki. Lakini Petro aliondoka akaenda mbio hata kaburini, akainama akachungulia ndani, akaviona vile vitambaa vya sanda tu; akaenda zake akiyastaajabia yaliyotukia."
               }
             ],
             "url": "https://mkatolikileo.com/masomo-ya-misa",
@@ -5094,7 +5109,7 @@ const LITURGICAL_DATA = {
               {
                 "title": "Wimbo wa Katikati",
                 "reference": "Zab 118:1-2, 16-17, 22-23",
-                "text": "Aleluya.\rMshukuruni Bwana kwa kuwa ni mwema\rkwa maana fadhili zake ni za milele.\rIsraeli na aseme sasa,\rYa kwamba fadhili zake ni za milele. (K)\rK. Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia.\nMkono wa kuume wa Bwana umetukuzwa;\rMkono wa kuume wa Bwana hutenda makuu.\rSitakufa bali nitaishi,\rNami nitayasimulia matendo ya Bwana. (K)\rK. Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia.\nJiwe walilolikataa waashi\rLimekuwa jiwe kuu la Pembeni.\rNeno hili limetoka kwa Bwana,\rNalo ni ajabu machoni petu (K)\rK. Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia."
+                "text": "Aleluya.\rMshukuruni Bwana kwa kuwa ni mwema\rkwa maana fadhili zake ni za milele.\rIsraeli na aseme sasa,\rYa kwamba fadhili zake ni za milele.\r(K) Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia.\nMkono wa kuume wa Bwana umetukuzwa;\rMkono wa kuume wa Bwana hutenda makuu.\rSitakufa bali nitaishi,\rNami nitayasimulia matendo ya Bwana.\r(K) Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia.\nJiwe walilolikataa waashi\rLimekuwa jiwe kuu la Pembeni.\rNeno hili limetoka kwa Bwana,\rNalo ni ajabu machoni petu\r(K) Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia."
               },
               {
                 "title": "Somo la 2",
@@ -5125,7 +5140,7 @@ const LITURGICAL_DATA = {
               {
                 "title": "Wimbo wa Katikati",
                 "reference": "Zab 118:1-2, 16-17, 22-23",
-                "text": "Aleluya.\rMshukuruni Bwana kwa kuwa ni mwema\rkwa maana fadhili zake ni za milele.\rIsraeli na aseme sasa,\rYa kwamba fadhili zake ni za milele. (K)\rK. Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia.\nMkono wa kuume wa Bwana umetukuzwa;\rMkono wa kuume wa Bwana hutenda makuu.\rSitakufa bali nitaishi,\rNami nitayasimulia matendo ya Bwana. (K)\rK. Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia.\nJiwe walilolikataa waashi\rLimekuwa jiwe kuu la Pembeni.\rNeno hili limetoka kwa Bwana,\rNalo ni ajabu machoni petu (K)\rK. Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia."
+                "text": "Aleluya.\rMshukuruni Bwana kwa kuwa ni mwema\rkwa maana fadhili zake ni za milele.\rIsraeli na aseme sasa,\rYa kwamba fadhili zake ni za milele.\r(K) Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia.\nMkono wa kuume wa Bwana umetukuzwa;\rMkono wa kuume wa Bwana hutenda makuu.\rSitakufa bali nitaishi,\rNami nitayasimulia matendo ya Bwana.\r(K) Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia.\nJiwe walilolikataa waashi\rLimekuwa jiwe kuu la Pembeni.\rNeno hili limetoka kwa Bwana,\rNalo ni ajabu machoni petu\r(K) Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia."
               },
               {
                 "title": "Somo la 2",
@@ -5156,7 +5171,7 @@ const LITURGICAL_DATA = {
               {
                 "title": "Wimbo wa Katikati",
                 "reference": "Zab 118:1-2, 16-17, 22-23",
-                "text": "Aleluya.\rMshukuruni Bwana kwa kuwa ni mwema\rkwa maana fadhili zake ni za milele.\rIsraeli na aseme sasa,\rYa kwamba fadhili zake ni za milele. (K)\rK. Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia.\nMkono wa kuume wa Bwana umetukuzwa;\rMkono wa kuume wa Bwana hutenda makuu.\rSitakufa bali nitaishi,\rNami nitayasimulia matendo ya Bwana. (K)\rK. Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia.\nJiwe walilolikataa waashi\rLimekuwa jiwe kuu la Pembeni.\rNeno hili limetoka kwa Bwana,\rNalo ni ajabu machoni petu (K)\rK. Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia."
+                "text": "Aleluya.\rMshukuruni Bwana kwa kuwa ni mwema\rkwa maana fadhili zake ni za milele.\rIsraeli na aseme sasa,\rYa kwamba fadhili zake ni za milele.\r(K) Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia.\nMkono wa kuume wa Bwana umetukuzwa;\rMkono wa kuume wa Bwana hutenda makuu.\rSitakufa bali nitaishi,\rNami nitayasimulia matendo ya Bwana.\r(K) Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia.\nJiwe walilolikataa waashi\rLimekuwa jiwe kuu la Pembeni.\rNeno hili limetoka kwa Bwana,\rNalo ni ajabu machoni petu\r(K) Siku hii ndiyo aliyoifanya Bwana, Tutashangilia na kuifurahia."
               },
               {
                 "title": "Somo la 2",
@@ -11950,17 +11965,22 @@ const LITURGICAL_DATA = {
               {
                 "title": "Somo la 1",
                 "reference": "Kum 11:18, 26-28, 32",
-                "text": ""
+                "text": "Kwa hiyo yawekeni maneno yangu mioyoni mwenu na rohoni mwenu; yafungeni yawe dalili juu ya mikono yenu, nayo yatakuwa kama utepe katikati ya macho yenu. Angalieni, nawawekea mbele yenu hivi leo baraka na laana; baraka ni hapo mtakapoyasikiza maagizo ya Bwana, Mungu wenu, niwaagizayo leo; na laana ni hapo msiposikiza maagizo ya Bwana, Mungu wenu, mkikengeuka katika njia niwaagizayo leo, kwa kuandama miungu mingine msiyoijua. Nanyi angalieni mzifanye amri na hukumu zote niwawekeazo leo mbele yenu."
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "Zab 31:2-3, 5, 7, 16, 20",
-                "text": "Uwe kwangu mwamba wa nguvu,\rNyumba yenye maboma ya kunionkoa.\rNdiwe genge langu na ngome yangu;\rKwa ajili ya jina lako uniongoze, unichunge. \r(K) Mikononi mwako naiweka roho yangu, ee Bwana.\nMikononi mwako naiweka roho yangu;\rUmenikomboa, Ee Bwana, Mungu wa kweli.\rBali mimi namtumaini Bwana.\rNa nishangilie, nizifurahie fadhili zako. \r(K) Mikononi mwako naiweka roho yangu, ee Bwana.\nUmwangaze mtumishi wako,\rKwa nuru ya uso wako;\rUniokoe kwa ajili ya fadhili zako.\rUtawaficha katika hema\rNa mashindano ya ndimi.\r(K) Mikononi mwako naiweka roho yangu, ee Bwana."
+                "reference": "Zab 31:1-3, 16, 24",
+                "text": "Nimekukimbilia Wewe, Bwana,\rNisiaibike milele.\rKwa haki yako uniponye,\rUnitegee sikio lako, uniokoe hima.\r(K) Uwe kwangu mwamba wa nguvu.\nUwe kwangu mwamba wa nguvu,\rNyumba yenye maboma ya kuniokoa.\rNdiwe genge langu na ngome yangu;\rKwa ajili ya jina lako uniongoze, unichunge.\r(K) Uwe kwangu mwamba wa nguvu.\nUmwangaze mtumishi wako\rKwa nuru ya uso wako;\rUniokoe kwa ajili ya fadhili zako.\rIweni hodari, mpige moyo konde,\rNinyi nyote mnaomngoja Bwana.\r(K) Uwe kwangu mwamba wa nguvu."
               },
               {
                 "title": "Somo la 2",
                 "reference": "Rum 3:21-30",
                 "text": "Haki ya Mungu imedhihirika pasipo sheria; ina shuhudiwa na torati na manabii; ni haki ya Mungu iliyo kwa njia ya Imani katika yesu Kristo kwa wote waaminio. Maana hakuna tofauti; kwa sababu wote wamefanya dhambi, na kupungukiwa na utukufu wa Mungu; wanahesabiwa haki bure kwa neema yake, kwa njia ya ukombozi ulio katika Kristo Yesu; ambaye Mungu amekwisha kumweka awe upatanisho kwa njia ya Imani katika damu yake, ili aonyeshe haki yake, kwa sababu ya kuziachilia katika ustahimili wa Mungu dhambi zote zilizotangulia kufanywa; apate kuonyesha haki yake wakati huu, ili awe mwenye haki na mwenye kumhesabia haki yeye amwaminiye Yesu. Ku wapi, basi, kujisifu? Kumefungiwa nje. Kwa sheria ya namna gani? Kwa sheria ya matendo? La! Bali kwa sheria ya Imani. Basi, twaona ya kuwa mwanadamu huhesabiwa haki kwa Imani pasipo matendo ya sheria. Au je! Mungu ni Mungu wa Wayahudi tu? Siye Mungu wa Mataifa pia? Naam, ni Mungu wa Mataifa pia; kama kwa kweli Mungu ni mmoja."
+              },
+              {
+                "title": "Shangilio",
+                "reference": "Yn 15:5",
+                "text": "Aleluya, aleluya,\rMimi ni mzabibu; ninyi ni matawi, akaaye ndani yangu nami ndani yake, huyo huzaa sana; maana pasipo mimi ninyi hamwezi kufanya neno lo lote.\rAleluya."
               },
               {
                 "title": "Injili",
@@ -11976,7 +11996,7 @@ const LITURGICAL_DATA = {
               {
                 "title": "Somo la 1",
                 "reference": "1Fal 8:41-43",
-                "text": ""
+                "text": "Hata na mgeni naye, asiyekuwa mmoja wa watu wako Israeli, atakapokuja kutoka nchi iliyo mbali sana kwa ajili ya jina lako; (maana watasikia habari za jina lako kuu, na za mkono wako ulio hodari, na za mkono wako ulionyoshwa); atakapokuja na kuomba kuielekea nyumba hii; basi, usikie huko mbinguni, makao yako, ukatende kwa kadiri ya yote atakayokuomba mgeni huyo; ili watu wote wa dunia wapate kulijua jina lako, na kukucha wewe kama watu wako Israeli, nao wajue ya kuwa nyumba hii, niliyoijenga, imeitwa kwa jina lako."
               },
               {
                 "title": "Wimbo wa Katikati",
@@ -11985,8 +12005,13 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Somo la 2",
-                "reference": "Gal 1:6-10",
-                "text": "Nastaajabu kwa kuwa mnamwacha upesi hivi yeye aliyewaita katika neema ya Kristo, na kugeukia injili ya namna nyingine. Wala si nyingine; lakini wapo watu wawataabishao na kutaka kuigeuza injili ya Kristo. Lakini ijapokuwa sisi au malaika wa mbinguni atawahubiri ninyi injili yoyote isipokuwa hiyo tuliyowahubiri, na alaaniwe. Kama tulivyotangulia kusema, na sasa nasema tena, mtu awaye yote akiwahubiri ninyi injili yoyote isipokuwa hiyo mliyoipokea, na alaaniwe. Maana, sasa je! Ni wanadamu ninaowashawishi au Mungu? Au nataka kuwapendeza wanadamu? Kama ningekuwa hata sasa nawapendeza wanadamu, singekuwa mtumwa wa Kristo."
+                "reference": "Gal 1:1-2, 6-10",
+                "text": "Paulo, mtume, (si mtume wa wanadamu, wala kutumwa na mwanadamu, bali na Yesu Kristo, na Mungu Baba aliyemfufua kutoka kwa wafu), na ndugu wote walio pamoja nami, kwa makanisa ya Galatia; Nastaajabu kwa kuwa mnamwacha upesi hivi yeye aliyewaita katika neema ya Kristo, na kugeukia injili ya namna nyingine. Wala si nyingine; lakini wapo watu wawataabishao na kutaka kuigeuza injili ya Kristo. Lakini ijapokuwa sisi au malaika wa mbinguni atawahubiri ninyi injili yoyote isipokuwa hiyo tuliyowahubiri, na alaaniwe. Kama tulivyotangulia kusema, na sasa nasema tena, mtu awaye yote akiwahubiri ninyi injili yoyote isipokuwa hiyo mliyoipokea, na alaaniwe. Maana, sasa je! Ni wanadamu ninaowashawishi au Mungu? Au nataka kuwapendeza wanadamu? Kama ningekuwa hata sasa nawapendeza wanadamu, singekuwa mtumwa wa Kristo."
+              },
+              {
+                "title": "Shangilio",
+                "reference": "Yn 3:16",
+                "text": "Aleluya, aleluya,\rKwa maana jinsi hii Mungu aliupenda ulimwengu, hata akamtoa Mwanawe pekee, ili kila mtu amwaminiye asipotee, bali awe na uzima wa milele.\rAleluya."
               },
               {
                 "title": "Injili",
@@ -23414,6 +23439,163 @@ const LITURGICAL_DATA = {
         "url": "https://mkatolikileo.com/masomo-ya-misa/2175/jumanne-desemba-28-2021",
         "title": "Sikukuu ya Watoto Watakatifu Mashahidi"
       }
+    }
+  },
+  "vigils": {
+    "christmas": {
+      "title": "Mkesha wa Noeli",
+      "title_en": "Christmas Vigil",
+      "url": "https://mkatolikileo.com/masomo-ya-misa",
+      "readings": [
+        {
+          "title": "Somo la 1",
+          "reference": "Isa 62:1-5",
+          "text": "Kwa ajili ya Sayuni sitanyamaza, na kwa ajili ya Yerusalemu sitatulia, hata haki yake itakapotokea kama mwangaza, na wokovu wake kama taa iwakayo. Na mataifa wataiona haki yako, na wafalme wote watauona utukufu wako; nawe utaitwa jina jipya, litakalotajwa na kinywa cha Bwana. Nawe utakuwa taji ya uzuri katika mkono wa Bwana, na kilemba cha kifalme mkononi mwa Mungu wako. Hutaitwa tena Aliyeachwa, wala nchi yako haitaitwa tena, Ukiwa; bali utaitwa Hefsiba; na nchi yako Beula;kwa kuwa Bwana anakufurahia ,na nchi yako itaolewa. Maana kama vile kijana amwoavyo mwanamwali, ndivyo wana wako watakavyokuoa wewe; na kama vile bwana arusi amfurahiavyo bibi arusi, ndivyo Mungu wako atakavyokufurahia wewe."
+        },
+        {
+          "title": "Wimbo wa Katikati",
+          "reference": "Zab 89:3-4, 15-16, 26, 28",
+          "text": "Nimefanya agano na mteule wangu,\rNimemuapia Daudi, mtumishi wangu.\rWazao wako nitawafanya imara milele,\rNitakijenga kiti chako cha enzi hata milele.\r(K) Fadhili za Bwana nitaziimba milele.\nHeri watu wale waijuao sauti ya shangwe,\rEe Bwana, huenenda katika nuru ya uso wako.\rKwa jina lako hufurahi mchana kutwa,\rNa kwa haki yako hutukuzwa.\r(K) Fadhili za Bwana nitaziimba milele.\nYeye ataniita, Wewe baba yangu,\rMungu wangu na mwamba wa wokovu wangu.\rHata milele nitamwekea fadhili zangu,\rNa agano langu litafanyika amini kwake.\r(K) Fadhili za Bwana nitaziimba milele."
+        },
+        {
+          "title": "Somo la 2",
+          "reference": "Mdo 13:16-17, 22-25",
+          "text": "Paulo akasimama, akawapungia mkono, akasema, Enyi waume wa Israeli, nanyi mnaomcha Mungu, sikilizeni. Mungu wa watu hawa Israeli aliwachagua baba zetu, akawatukuza watu hao, walipokuwa wakikaa kama wageni katika nchi ya Misri, na kwa mkono ulioinuliwa akawatoa, akawaongoza. Na alipokwisha kumwondoa huyo, akamwinua Daudi awe mfalme wao ambaye alimshuhudia, akisema, Nimemwona Daudi, mwana wa Yese, mtu anayeupendeza moyo wangu, atakayefanya mapenzi yangu yote. Katika uzao wake mtu huyo Mungu amewaletea Israeli Mwokozi, yaani, Yesu, kama alivyoahidi; Yohana alipokuwa amekwisha kuwahubiri watu wote wa Israeli habari za ubatizo wa toba, kabla ya kuja kwake. Naye Yohana alipokuwa akimaliza mwendo wake alinena, Mwanidhani mimi kuwa nani? Mimi siye. Lakini, angalieni, anakuja mmoja nyuma yangu ambaye mimi sistahili kumlegezea viatu vya miguu yake."
+        },
+        {
+          "title": "Injili",
+          "reference": "Mt 1:1-25",
+          "text": "Kitabu cha ukoo wa Yesu Kristo, mwana wa Daudi, mwana wa Ibrahimu. Ibrahimu alimzaa Isaka; Isaka akamzaa Yakobo; Yakobo akamzaa Yuda na ndugu zake; Yuda akamzaa Peresi na Zera kwa Tamari; Peresi akamzaa Esromu; Esromu akamzaa Aramu; Aramu akamzaa Aminadabu; Aminadabu akamzaa Nashoni; Nashoni akamzaa Salmoni; Salmoni akamzaa Boazi kwa Rahabu; Boazi akamzaa Obedi kwa Ruthu; Obedi akamzaa Yese; Yese akamzaa mfalme Daudi. Sulemani akamzaa Rehoboamu; Rehoboamu akamzaa Abiya; Abiya akamzaa Asa; Asa akamzaa Yehoshafati; Yehoshafati akamzaa Yoramu; Yoramu akamzaa Uzia; Uzia akamzaa Yothamu; Yothamu akamzaa Ahazi; Ahazi akamzaa Hezekia; Hezekia akamzaa Manase; Manase akamzaa Amoni; Amoni akamzaa Yosia; Yosia akamzaa Yekonia na ndugu zake, wakati wa ule uhamisho wa Babeli. Na baada ya ule uhamisho wa Babeli, Yekonia akamzaa Shealtieli; Shealtieli akamzaa Zerubabeli; Zerubabeli akamzaa Abihudi; Abihudi akamzaa Eliakimu; Eliakimu akamzaa Azori; Azori akamzaa Sadoki; Sadoki akamzaa Akimu; Akimu akamzaa Eliudi; Eliudi akamzaa Eleazari; Eleazari akamzaa Matani; Matani akamzaa Yakobo; Yakobo akamzaa Yusufu mumewe Mariamu aliyemzaa Yesu aitwaye Kristo. Basi vizazi vyote tangu Ibrahimu hata Daudi ni vizazi kumi na vinne; na tangu Daudi hata ule uhamisho wa Babeli ni vizazi kumi na vinne; na tangu ule uhamisho wa Babeli hata Kristo ni vizazi kumi na vinne. Kuzaliwa kwake Yesu Kristo kulikuwa hivi. Mariamu mama yake alipokuwa ameposwa na Yusufu, kabla hawajakaribiana, alionekana ana mimba kwa uweza wa Roho Mtakatifu. Naye Yusufu, mumewe, kwa vile alivyokuwa mtu wa haki, asitake kumwaibisha, aliazimu kumwacha kwa siri. Basi alipokuwa akifikiri hayo, tazama, malaika wa Bwana alimtokea katika ndoto, akisema, Yusufu, mwana wa Daudi, usihofu kumchukua Mariamu mkeo, maana mimba yake ni kwa uweza wa Roho Mtakatifu. Naye atazaa mwana, nawe utamwita jina lake Yesu, maana, yeye ndiye atakayewaokoa watu wake na dhambi zao. Hayo yote yamekuwa, ili litimie neno lililonenwa na Bwana kwa ujumbe wa nabii akisema, Tazama, bikira atachukua mimba, Naye atazaa mwana; Nao watamwita jina lake Imanueli; Yaani, Mungu pamoja nasi. Naye Yusufu alipoamka katika usingizi, alifanya kama malaika wa Bwana alivyomwagiza; akamchukua mkewe; asimjue kamwe hata alipomzaa mwanawe; akamwita jina lake Yesu."
+        }
+      ]
+    },
+    "pentecost": {
+      "title": "Mkesha wa Pentekoste",
+      "title_en": "Pentecost Vigil",
+      "url": "https://mkatolikileo.com/masomo-ya-misa",
+      "readings": [
+        {
+          "title": "Somo la 1",
+          "reference": "Mwa 11:1–9",
+          "text": "Nchi yote ilikuwa na lugha moja na usemi mmoja. Ikawa watu waliposafiri pande za mashariki waliona nchi tambarare katika nchi ya Shinari; ;wakakaa huko. Wakaambiana, Haya, na tufanye matofali tukayachome moto. Walikuwa na matofali badala yam awe, na lami badala ya chokaa. Wakasema, Haya, na tujijengee mji, na mnara, na kilelel chake kifike mbinguni, tujifanyie jina; ili tusipate kutawanyika usoni pa nchi yote. Bwana akashuka ili auone mji na mnara waliokuwa wakiujenga wanadamu. Bwana akasema, Tazama, watu hawa ni taifa moja, na lugha yao ni moja; na hayo ndiyo wanayoanza kuyafanya, wala sasa hawatazuiliwa neno wanalokusudia kulifanya. Haya, na tushuke huko, tuwachafulie usemi wao ili wasisikilizane maneno wao kwa wao. Basi Bwana akawatawanya kutoka huko waende usoni pa nchi yote; wakaacha kuujenga ule mji. Kwa sababu hiyo jina lake likaitwa Babeli; maana hapo ndipo Bwana alipoichafua lugha ya dunia yote; na kutoka huko Bwana akawatawanya waende usoni pa nchi yote."
+        },
+        {
+          "title": "Wimbo wa Katikati",
+          "reference": "Zab 104:1-2, 24, 27-30",
+          "text": "Ee nafsi yangu, umhimidi Bwana.\rWewe, Bwana, Mungu wangu,\rUmejifanya mkuu sana;\rUmejivika heshima na adhama.\rUmejivika nuru kama vazi;\rUmezitandika mbingu kama pazia;\r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi.\nEe Bwana, jinsi yalivyo mengi matendo yako!\rKwa hekima umevifanya vyote pia.\rDunia imejaa mali zako.\r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi.\nHao wote wanakungoja Wewe,\rUwape chakula chao kwa wakati wake.\rWewe huwapa,\rWao wanakiokota;\rWewe waukunjua mkono wako,\rWao wanashiba mema;\rWewe wauficha uso wako,\rWao wanafadhaika;\rWaiondoa pumzi yao, wanakufa,\rNa kuyarudia mavumbi yao,\rWaipeleka roho yako, wanaumbwa,\rNawe waufanya upya uso wa nchi.\r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi."
+        },
+        {
+          "title": "Somo la 2",
+          "reference": "Rum 8:22-27",
+          "text": "Kwa maana twajua ya kuwa viumbe vyote pia vinaugua pamoja, navyo vina utungu pamoja hata sasa. Wala si hivyo tu; ila na sisi wenyewe tulio na malimbuko ya Roho, sisi pia tunaugua katika nafsi zetu, tukikutazamia kufanywa wana, yaani, ukombozi wa mwili wetu. Kwa maana tuliokolewa kwa taraja; lakini kitu kilichotarajiwa kikionekana, hakuna taraja tena. Kwa maana ni nani anayekitarajia kile akionacho? Bali tukikitarajia kitu tusichokiona, twakingojea kwa saburi. Kadhalika Roho naye hutusaidia udhaifu wetu, kwa maana hatujui kuomba jinsi itupasavyo, lakini Roho mwenyewe hutuombea kwa kuugua kusikoweza kutamkwa. Na yeye aichunguzaye mioyo aijua nia ya Roho ilivyo, kwa kuwa huwaombea watakatifu kama apendavyo Mungu."
+        },
+        {
+          "title": "Shangilio",
+          "reference": "Shangilio",
+          "text": "Aleluya, aleluya\rUje Roho Mtakatifu, uzienee nyoyo za waamini wako uwatie mapendo yako.\rAleluya"
+        },
+        {
+          "title": "Injili",
+          "reference": "Yn 7:37-39",
+          "text": "Hata siku ya mwisho, siku ile kubwa ya sikukuu, Yesu akasimama, akapaza sauti yake akisema, Mtu akiona kiu, na aje kwangu anywe. Aniaminiye mimi, kama vile maandiko yalivyonena, mito ya maji yaliyo hai itatoka ndani yake. Na neno hilo alilisema katika habari ya Roho, ambaye wale wamwaminio watampokea baadaye; kwa maana Roho alikuwa hajaja, kwa sababu Yesu alikuwa hajatukuzwa."
+        }
+      ]
+    },
+    "baptist": {
+      "title": "Mkesha wa Kuzaliwa Mt. Yohane Mbatizaji",
+      "title_en": "Vigil of the Nativity of John the Baptist",
+      "url": "https://mkatolikileo.com/masomo-ya-misa",
+      "readings": [
+        {
+          "title": "Somo la 1",
+          "reference": "Yer 1:4-10",
+          "text": "Neno la Bwana lilinijia, kusema, Kabla sijakuumba katika tumbo nalikujua, na kabla hujatoka tumboni, nalikutakasa; nimekuweka kuwa nabii wa mataifa. Ndipo niliposema, Aa, Bwana Mungu! Tazama, siwezi kusema; maana mimi ni mtoto. Lakini Bwana akaniambia, Usiseme, Mimi ni mtoto; maana utakwenda kwa kila mtu nitakayekutuma kwake, nawe utasema kila neno nitakalokuamuru. Usiogope kwa sababu ya hao maana mimi nipo pamoja nawe nikuokoe, asema Bwana. Ndipo Bwana akaunyosha mkono wake, akanigusa kinywa changu; Bwana akaniambia, Tazama, nimetia maneno yangu kinywani mwako; angalia, nimekuweka leo juu ya mataifa na juu ya falme, ili kung’oa, na kubomoa, na kuharibu, na kuangamiza; ili kujenga na kupanda."
+        },
+        {
+          "title": "Wimbo wa Katikati",
+          "reference": "Zab 71:1-6,15,17",
+          "text": "Nimekukimbilia Wewe, Bwana,\rNisiaibike milele.\rKwa haki yako uniponye, uniopoe,\rUnitegee sikio lako, uniokoe.\r(K) Kinywa changu kitasimulia haki yako.\nUwe kwangu mwamba wa makazi yangu,\rNitakakokwenda sikuzote.\rUmeamuru niokolewe,\rNdiwe genge langu na ngome yangu.\rEe Mungu wangu, uniopoe mkononi mwa mkorofi.\r(K) Kinywa changu kitasimulia haki yako.\nMaana ndiwe taraja langu, Ee Bwana Mungu,\rTumaini langu tokea ujana wangu.\rNimekutegemea Wewe tangu kuzaliwa,\rNdiwe uliyenitoa tumboni mwa mama yangu,\rNinakusifu Wewe daima.\r(K) Kinywa changu kitasimulia haki yako.\nKinywa changu kitasimulia haki na wokovu wako,\rMchana kutwa; maana sijui hesabu yake.\rEe Mungu, umenifundisha tokea ujana wangu,\rNimekuwa nikitangaza miujiza yako hata milele.\r(K) Kinywa changu kitasimulia haki yako."
+        },
+        {
+          "title": "Somo la 2",
+          "reference": "1Pet 1:8-12",
+          "text": "Naye mwampenda, ijapokuwa hamkumwona; ambaye ijapokuwa hamwoni sasa, mnamwamini; na kufurahi sana, kwa furaha isiyoneneka, yenye utukufu, katika kuupokea mwisho wa imani yenu, yaani, wokovu wa roho zenu. Katika habari ya wokovu huo manabii walitafuta-tafuta na kuchunguza-chunguza, ambao walitabiri habari za neema itakayowafikia ninyi. Wakatafuta ni wakati upi, na wakati wa namna gani ulioonywa na Roho wa Kristo aliyekuwa ndani yao, ambaye alitangulia kuyashuhudia mateso yatakayompata Kristo, na utukufu utakaokuwako baada ya hayo. Wakafunuliwa ya kuwa si kwa ajili yao wenyewe, bali kwa ajili yenu walihudumu katika mambo hayo, ambayo sasa yamehubiriwa kwenu na wale waliowahubiri ninyi Injili kwa Roho Mtakatifu aliyetumwa kutoka mbinguni. Mambo hayo malaika wanatamani kuyachungulia."
+        },
+        {
+          "title": "Shangilio",
+          "reference": "Yn 1:7",
+          "text": "Aleluya, aleluya,\rHuyo alikuja kwa ushuhuda, ili aishuhudie ile nuru, wote wapate kuamini kwa yeye.\rAleluya."
+        },
+        {
+          "title": "Injili",
+          "reference": "Lk 1:5-17",
+          "text": "Zamani za Herode, mfalme wa Uyahudi, palikuwa na kuhani mmoja, jina lake Zakaria, wa zamu ya Abiya, na mkewe alikuwa mmojawapo wa uzao wa Haruni, jina lake Elisabeti. Na wote wawili walikuwa wenye haki mbele za Mungu, wakiendelea katika amri zote za Bwana na maagizo yake bila lawama. Nao walikuwa hawana mtoto, maana Elisabeti alikuwa tasa, na wote wawili ni wazee sana. Basi ikawa, alipokuwa akifanya kazi ya ukuhani katika taratibu ya zamu yake mbele za Mungu, kama ilivyokuwa desturi ya ukuhani, kura ilimwangukia kuingia katika hekalu la Bwana ili kufukiza uvumba. Na makutano yote ya watu walikuwa wakisali nje saa ya kufukiza uvumba. Akatokewa na malaika wa Bwana, amesimama upande wa kuume wa madhabahu ya kufukizia. Zakaria alipomwona alifadhaika, hofu ikamwingia. Lakini yule malaika akamwambia, Usiogope, Zakaria, maana dua yako imesikiwa, na mkeo Elisabeti atakuzalia mtoto mwanamume, na jina lake utamwita Yohana. Nawe utakuwa na furaha na shangwe, na watu wengi watakufurahia kuzaliwa kwake. Kwa sababu atakuwa mkuu mbele za Bwana; hatakunywa divai wala kileo; naye atajazwa Roho Mtakatifu hata tangu tumboni mwa mamaye. Na wengi katika Waisraeli atawarejeza kwa Bwana Mungu wao. Naye atatangulia mbele zake katika roho ya Eliya, na nguvu zake, ili kuigeuza mioyo ya baba iwaelekee watoto, na kuwatilia waasi akili za wenye haki, na kumwekea Bwana tayari watu waliotengenezwa."
+        }
+      ]
+    },
+    "peter-paul": {
+      "title": "Mkesha wa Watakatifu Petro na Paulo",
+      "title_en": "Vigil of Saints Peter and Paul",
+      "url": "https://mkatolikileo.com/masomo-ya-misa",
+      "readings": [
+        {
+          "title": "Somo la 1",
+          "reference": "Mdo 3:1-10",
+          "text": "Petro na Yohane walikuwa wakikwea pamoja kwenda hekaluni, saa ya kusali, saa tisa. Na mtu mmoja aliyekuwa kiwete toka tumboni mwa mamaye alichukuliwa na watu, ambaye walimweka kila siku katika mlango wa hekalu uitwao Mzuri, ili aombe sadaka kwa watu waingiao ndani ya hekalu. Mtu huyu akiwaona Petro na Yohane wakiingia hekaluni aliomba apewe sadaka. Na Petro, akimkazia macho, pamoja na Yohane, akasema, Tutazame sisi. Akawaangalia, akitaraji kupata kitu kwao. Lakini Petro akasema, Mimi sina fedha, wala dhahabu, lakini nilicho nacho ndicho nikupacho. Kwa jina la Yesu Kristo wa Nazareti, simama uende. Akamshika mkono wa kuume, akamwinua, mara nyayo zake na vifundo vya miguu yake vikatiwa nguvu. Akaondoka upesi akasimama, akaanza kwenda; akaingia ndani ya hekalu pamoja nao, akienda, akiruka-ruka, na kumsifu Mungu. Watu wote wakamwona akienda, akimsifu Mungu. Wakamtambua, ya kuwa yeye ndiye aliyekuwa akiketi na kuomba sadaka penye mlango Mzuri wa hekalu; wakajaa ushangao wakastaajabia mambo yale yaliyompata."
+        },
+        {
+          "title": "Wimbo wa Katikati",
+          "reference": "Zab 19:1-4",
+          "text": "Mbingu zauhubiri utukufu wa Mungu,\rNa anga laitangaza kazi ya mikono yake.\rMchana husemezana na mchana,\rUsiku hutolea usiku maarifa. \r(K) Mbingu zauhubiri utukufu wa Mungu.\nHakuna lugha wala maneno,\rSauti yao haisikilikani.\rSauti yao imeenea duniani mwote,\rNa maneno yao hata miisho ya ulimwengu. \r(K) Mbingu zauhubiri utukufu wa Mungu."
+        },
+        {
+          "title": "Somo la 2",
+          "reference": "Gal 1:11-20",
+          "text": "Kwa maana, ndugu zangu, injili hiyo niliyowahubiri, nawajulisha ya kuwa siyo ya namna ya kibinadamu. Kwa kuwa sikuipokea kwa mwanadamu wala sikufundishwa na mwanadamu, bali kwa ufunuo wa Yesu Kristo. Maana mmesikia habari za mwenendo wangu zamani katika dini ya Kiyahudi, kwamba naliliudhi kanisa la Mungu kupita kiasi, nikaliharibu. Nami naliendelea katika dini ya Kiyahudi kuliko wengi walio hirimu zangu katika kabila yangu, nikajitahidi sana katika kuyashika mapokeo ya baba zangu. Lakini Mungu, aliyenitenga tangu tumboni mwa mama yangu, akaniita kwa neema yake, alipoona vema kumdhihirisha Mwanawe ndani yangu, ili niwahubiri Mataifa habari zake; mara sikufanya shauri na watu wenye mwili na damu; wala sikupanda kwenda Yerusalemu kwa hao waliokuwa mitume kabla yangu; bali nalikwenda zangu Arabuni, kisha nikarudi tena Dameski. Kisha, baada ya miaka mitatu, nalipanda kwenda Yerusalemu ili nionane na Kefa, nikakaa kwake siku kumi na tano. Lakini sikumwona mtume mwingine, ila Yakobo, ndugu yake Bwana. Na hayo ninayowaandikia, angalieni, mbele za Mungu, sisemi uongo."
+        },
+        {
+          "title": "Shangilio",
+          "reference": "Yn 21:17",
+          "text": "Aleluya, aleluya,\rBwana, wewe wajua yote; wewe umetambua ya kuwa nakupenda.\rAleluya."
+        },
+        {
+          "title": "Injili",
+          "reference": "Yn 21:15-19",
+          "text": "Walipokwisha kula, Yesu akamwambia Simoni Petro, Je! Simoni wa Yohane, wewe wanipenda kuliko hawa? Akamwambia, Naam, Bwana, wewe wajua kuwa nakupenda. Akamwambia, Lisha wanakondoo wangu. Akamwambia tena mara ya pili. Simoni na Yohane wanipenda? Akamwambia, Ndiyo, Bwana, wewe wajua kuwa nakupenda. Akamwambia, Chunga kondoo zangu. Akamwambia mara ya tatu, Simoni wa Yohane, wanipenda? Petro alihuzunika kwa vile alivyomwambia mara ya tatu, Wanipenda? Akamwambia, Bwana, wewe wajua yote; wewe umetambua ya kuwa nakupenda. Yesu akamwambia, Lisha kondoo zangu. Akasema, Amin, amin, nakuambia, Wakati ulipokuwa kijana, ulikuwa ukijifunga mwenyewe na kwenda utakako; lakini utakapokuwa mzee, utainyosha mikono yako, na mwingine atakufunga na kukuchukua usikotaka. Akasema neno hilo kwa kuonyesha ni kwa mauti gani atakayomtukuza Mungu. Naye akiisha kusema hayo, akamwambia, Nifuate."
+        }
+      ]
+    },
+    "assumption": {
+      "title": "Mkesha wa Kupalizwa Bikira Maria",
+      "title_en": "Vigil of the Assumption",
+      "url": "https://mkatolikileo.com/masomo-ya-misa",
+      "readings": [
+        {
+          "title": "Somo la 1",
+          "reference": "1Nya 15:3-4, 15-16; 16:1-2",
+          "text": "Basi Daudi akawakusanya Israeli wote huko Yerusalemu, ili kulipandisha sanduku la Bwana, mpaka mahali pake alipoliwekea tayari. Daudi akawakutanisha wana wa Haruni, na Walawi. Na wana wa Walawi wakalichukua sanduku la Mungu mabegani mwao kwa miti yake, kama vile Musa alivyoamuru, sawasawa na neno la Bwana. Kisha Daudi akamwambia mkuu wa Walawi, kwamba awaagize ndugu zao waimbaji, pamoja na vyombo vyao vya kupigia ngoma, vinanda, na vinubi, na matoazi, wavipige na kupaza sauti kwa furaha. Wakaliingiza sanduku la Mungu, na kuliweka katikati ya hema aliyoipiga Daudi kwa ajili yake; wakatoa sadaka za kuteketezwa na sadaka za amani mbele za Mungu. Na Daudi alipokwisha kuitoa sadaka ya kuteketezwa na sadaka za amani, akawabariki watu kwa jina la Bwana."
+        },
+        {
+          "title": "Wimbo wa Katikati",
+          "reference": "Zab 132:6-7, 9-10, 13-14",
+          "text": "Tazama, tulisikia habari zake katika Efrata,\rKatika konde la Yearimu tuliiona.\rNa tuingie katika maskani yake,\rTusujudu penye kiti cha kuwekea miguu yake.\r(K) Ee Bwana, uinuke, uende kwenye raha yako, wewe na sanduku la nguvu zako.\nMakuhani wako na wavikwe haki,\rWatauwa wako na washangilie.\rKwa ajili ya Daudi, mtumishi wako,\rUsiurudishe nyuma uso wa masihi wako.\r(K) Ee Bwana, uinuke, uende kwenye raha yako, wewe na sanduku la nguvu zako.\nKwa kuwa Bwana ameichagua Sayuni,\rAmeitamani akae ndani yake.\rHapo ndipo mahali pangu pa raha milele,\rHapo nitakaa kwa maana nimepatamani.\r(K) Ee Bwana, uinuke, uende kwenye raha yako, wewe na sanduku la nguvu zako."
+        },
+        {
+          "title": "Somo la 2",
+          "reference": "1Kor 15:54-57",
+          "text": "Basi huu uharibikao utakapovaa kutokuharibika, na huu wa kufa utakapovaa kutokufa, hapo ndipo litakapokuwa lile neno lililoandikwa, Mauti imemezwa kwa kushinda. Ku wapi, Ewe mauti, kushinda kwako? U wapi, Ewe mauti, uchungu wako? Uchungu wa mauti ni dhambi, na nguvu za dhambi ni torati. Lakini Mungu na ashukuriwe atupaye kushinda kwa Bwana wetu Yesu Kristo."
+        },
+        {
+          "title": "Shangilio",
+          "reference": "Lk 11:28",
+          "text": "Aleluya, aleluya,\rHeri walisikiao neno la Mungu na kulishika.\rAleluya."
+        },
+        {
+          "title": "Injili",
+          "reference": "Lk 11:27-28",
+          "text": "Ikawa Yesu alipokuwa akisema maneno hayo, mwanamke mmoja katika mkutano alipaza sauti yake, akamwambia, Heri tumbo lililokuzaa, na matiti uliyonyonya. Lakini yeye alisema, Afadhali, heri walisikiao neno la Mungu na kulishika."
+        }
+      ]
     }
   }
 }

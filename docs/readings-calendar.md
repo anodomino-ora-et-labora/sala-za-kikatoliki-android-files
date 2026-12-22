@@ -1,7 +1,7 @@
 # Mass readings: calendar rules and sources
 
-All Swahili texts come from mkatolikileo.com. Each entry in `www/readings.js`
-keeps the address of its page.
+Swahili texts come from mkatolikileo.com. Each entry in `www/readings.js` keeps the
+address of its page. The few passages that site never printed are listed below.
 
 ## Rules
 - Epiphany is on the Sunday from 2 to 8 January. The Baptism of the Lord is the next Sunday, or the next day when Epiphany falls on 7 or 8 January.
@@ -10,15 +10,22 @@ keeps the address of its page.
 - On an ordinary Sunday only solemnities, All Souls and feasts of the Lord replace the Sunday.
 - St Joseph, the Annunciation, the Birth of John the Baptist and the Immaculate Conception move when they meet a greater day. See `getFixedFeastKey` in `www/script.js`.
 
-## Easter Vigil and 9th Sunday
-The site has no page for these, so they are put together from the same passages
-printed on other days. The reference shown names only the verses that are present.
+## Easter Vigil, 9th Sunday and evening Vigils
+The site has no page for these. The choice of passages follows the Catholic
+lectionary. Passages the site prints on other days were taken from there. The rest
+come from the public reader on bible.com:
 
-Still without Swahili text (the app shows the reference and asks the user to read it in the Bible):
-- Easter Vigil: Bar 3:9-15, 32; 4:1-4, and the Gospel (A Mt 28:1-10, B Mk 16:1-7, C Lk 24:1-12)
-- 9th Sunday A: Kum 11:18, 26-28, 32 (first needed 3 June 2035)
-- 9th Sunday C: 1Fal 8:41-43 (first needed 3 June 2046)
-- 9th Sunday B has no entry; it does not occur before 2057
+- Swahili Union Version (SUV), (c) Bible Society of Tanzania and Bible Society of Kenya, 1952, 1997. It is the translation the site itself prints for Mass.
+  - Easter Vigil: Kut 14:19-20; Isa 54:11-14; Isa 55:4-5; Eze 36:16-23; Rum 6:7; the Gospels Mt 28:1-10, Mk 16:1-7, Lk 24:1-12
+  - 9th Sunday: Kum 11:18, 26-28, 32; Zab 31; Yn 15:5; 1Fal 8:41-43; Gal 1:1-2; Yn 3:16
+  - Evening Vigils: Zab 89; Mdo 13:16-17, 22-25; Zab 104; Rum 8:22-27; Yn 7:37-39; Yer 1:4-10; 1Pet 1:8-12; Yn 1:7; Lk 1:5-17; Gal 1:11-20; Yn 21:17; 1Nya 15-16; Zab 132; 1Kor 15:54-57; Lk 11:28
+  - Mt 1:25, which the site leaves off the 4th Sunday of Advent, Year A
+- Biblia Kiswahili with the deuterocanonical books (RSUVDC), same publishers: Bar 3:9-15, 32-4:4
+
+Evening Vigils are stored under `vigils`: Christmas, Pentecost, St John the Baptist,
+Saints Peter and Paul, and the Assumption. The app then offers Asubuhi and Mkesha.
+None is offered when that evening is itself a solemnity of the Lord.
+The Christmas Vigil has no Alleluia verse yet. The 9th Sunday, Year B, does not occur before 2057.
 
 ## Check
 Every day from 2027 to 2056 was compared with the General Roman Calendar (romcal).

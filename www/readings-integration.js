@@ -34,6 +34,8 @@
   let drIsOpen      = false;
   let drRequest     = 0;      // only the newest request may draw
   let drWaiting     = false;  // showing Swahili while English is wanted
+  let drSet = "day";         // which readings are shown: "day" or "vigil"
+  let drSetDay = "";         // the day drSet was chosen for
   let drInitialized = false;
   let drOpenRequested = false;
 
@@ -323,6 +325,28 @@
     }
   }
 
+  /* ── EVENING VIGILS ───────────────────────────────────────────────── */
+  // Five feasts have their own readings for Mass on the evening before.
+  // Returns that set when `date` is such an evening, otherwise null.
+  function drGetVigil(date) {
+    if (typeof LITURGICAL_DATA === "undefined" || typeof LiturgicalEngine === "undefined") return null;
+    const anchors = new LiturgicalEngine().getAnchors(date.getFullYear());
+    const same    = function (d) { return drStripTime(d).getTime() === drStripTime(date).getTime(); };
+    const next    = drAddDays(date, 1);
+
+    let name = { "6-24": "baptist", "6-29": "peter-paul", "8-15": "assumption" }[drWinningFeastKey(next)];
+    if (same(drAddDays(anchors.christmas, -1))) name = "christmas";
+    if (same(drAddDays(anchors.pentecost, -1))) name = "pentecost";
+    // A solemnity of the Lord keeps its own evening Mass
+    if ([anchors.pentecost, anchors.holyTrinity, anchors.corpusChristi, anchors.sacredHeart].some(same)) return null;
+    return (name && LITURGICAL_DATA.vigils[name]) || null;
+  }
+
+  function drIsHolySaturday(date) {
+    const easter = new LiturgicalEngine().getAnchors(date.getFullYear()).easter;
+    return drStripTime(drAddDays(easter, -1)).getTime() === drStripTime(date).getTime();
+  }
+
   /* ── 9. ENGLISH READINGS (online) ─────────────────────────────────── */
   // Only the date and the language code are sent. The feed refuses dates more
   // than 30 days ahead. It follows the United States calendar.
@@ -450,12 +474,6 @@
       .replace(/>/g,"&gt;").replace(/"/g,"&quot;");
   }
 
-  // A few passages (Easter Vigil, 9th Sunday) have no published Swahili text yet
-  function drNoText() {
-    return drT("Maandishi ya somo hili bado hayapo kwenye app. Tafadhali lisome katika Biblia yako.",
-               "The text of this reading is not in the app yet. Please read it in your Bible.");
-  }
-
   function drRenderReadings(container, arr, notice, source) {
     let html = notice ? '<p class="dr-notice" role="status">' + escHtml(notice) + "</p>" : "";
 
@@ -471,7 +489,7 @@
         '<div class="dr-reading-block">' +
           '<div class="dr-reading-label">'  + escHtml(r.label     || "") + "</div>" +
           '<div class="dr-reading-ref">'    + escHtml(r.reference || "") + "</div>" +
-          '<div class="dr-reading-text">'   + escHtml(r.text      || drNoText()).replace(/\r\n|\r|\n/g,"<br>") + "</div>" +
+          '<div class="dr-reading-text">'   + escHtml(r.text      || "").replace(/\r\n|\r|\n/g,"<br>") + "</div>" +
         "</div>";
     });
 
@@ -490,6 +508,17 @@
            "English readings will appear when you are online.";
   }
 
+  // "Asubuhi | Mkesha", shown only on the eve of a feast that has a Vigil
+  function drShowSets(vigil) {
+    const box = document.getElementById("drSets");
+    if (!box) return;
+    box.hidden = !vigil;
+    box.setAttribute("aria-label", drT("Chagua masomo", "Choose readings"));
+    box.querySelectorAll(".dr-set").forEach(function (btn) {
+      btn.setAttribute("aria-pressed", String(btn.dataset.set === drSet));
+    });
+  }
+
   /* ── 13. MAIN UPDATE ──────────────────────────────────────────────── */
   async function drUpdate(date) {
     const request = ++drRequest;
@@ -498,9 +527,28 @@
     const container = document.getElementById("drReadingsContainer");
     if (!container) return;
 
+    if (drSetDay !== drDateKey(date)) {   // a new day opens on its own readings
+      drSetDay = drDateKey(date);
+      drSet = "day";
+    }
+    const vigil = drGetVigil(date);
+    drShowSets(vigil);
     drSetMeta(date, cycle);
-    drSetLoading(container);
     drWaiting = false;
+
+    if (vigil && drSet === "vigil") {
+      const feast = document.getElementById("drFeastName");
+      if (feast) feast.textContent = drT(vigil.title, vigil.title_en);
+      drRenderReadings(container, drExtractReadings(vigil),
+        drT("", "The Vigil readings are available in Swahili only."));
+      return;
+    }
+
+    const holySaturday = drIsHolySaturday(date)
+      ? drT("Leo hakuna Misa ya mchana. Haya ni masomo ya Mkesha wa Pasaka, usiku wa leo.",
+            "There is no daytime Mass today. These are the readings of the Easter Vigil tonight.")
+      : "";
+    drSetLoading(container);
 
     try {
       if (localStorage.getItem("language") === "en") {
@@ -510,13 +558,14 @@
           // The downloaded day names its own celebration
           const feast = document.getElementById("drFeastName");
           if (feast && day.title) feast.textContent = day.title;
-          drRenderReadings(container, day.readings, "", "Source: evangelizo.org");
+          drRenderReadings(container, day.readings, holySaturday, "Source: evangelizo.org");
         } else {
           drWaiting = true;
-          drRenderReadings(container, drFindLocalReadings(date, cycle), drFallbackNotice(date));
+          drRenderReadings(container, drFindLocalReadings(date, cycle),
+            (holySaturday + " " + drFallbackNotice(date)).trim());
         }
       } else {
-        drRenderReadings(container, drFindLocalReadings(date, cycle));
+        drRenderReadings(container, drFindLocalReadings(date, cycle), holySaturday);
       }
     } catch (err) {
       console.error("[DailyReadings]", err);
@@ -567,6 +616,12 @@
     drSetMeta(drCurrentDate, drCurrentDate.getDay() === 0 ? sunday : weekday);
 
     toggleBtn.addEventListener("click",   drToggle);
+    document.querySelectorAll(".dr-set").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        drSet = btn.dataset.set;
+        drUpdate(drCurrentDate);
+      });
+    });
 
     const prevBtn  = document.getElementById("drPrevBtn");
     const todayBtn = document.getElementById("drTodayBtn");
