@@ -508,12 +508,11 @@
            "English readings will appear when you are online.";
   }
 
-  // "Asubuhi | Mkesha", shown only on the eve of a feast that has a Vigil
+  // "Asubuhi | Mkesha", shown only in Swahili on the eve of a feast that has a Vigil
   function drShowSets(vigil) {
     const box = document.getElementById("drSets");
     if (!box) return;
     box.hidden = !vigil;
-    box.setAttribute("aria-label", drT("Chagua masomo", "Choose readings"));
     box.querySelectorAll(".dr-set").forEach(function (btn) {
       btn.setAttribute("aria-pressed", String(btn.dataset.set === drSet));
     });
@@ -531,16 +530,16 @@
       drSetDay = drDateKey(date);
       drSet = "day";
     }
-    const vigil = drGetVigil(date);
+    // English shows one set a day, the one its feed sends
+    const vigil = localStorage.getItem("language") === "en" ? null : drGetVigil(date);
     drShowSets(vigil);
     drSetMeta(date, cycle);
     drWaiting = false;
 
     if (vigil && drSet === "vigil") {
       const feast = document.getElementById("drFeastName");
-      if (feast) feast.textContent = drT(vigil.title, vigil.title_en);
-      drRenderReadings(container, drExtractReadings(vigil),
-        drT("", "The Vigil readings are available in Swahili only."));
+      if (feast) feast.textContent = vigil.title;
+      drRenderReadings(container, drExtractReadings(vigil));
       return;
     }
 
