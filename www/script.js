@@ -127,7 +127,7 @@ class LiturgicalEngine {
     }
 
     if (dt === anchors.christmas.getTime()) return {
-      name_en: "Christmas", name_sw: "Sikukuu Ya Noeli (Krismasi)", color: "White", season: "Christmas",
+      name_en: "Christmas", name_sw: "Sikukuu ya Noeli (Krismasi)", color: "White", season: "Christmas",
       info_en: "The Nativity of our Lord Jesus Christ.",
       info_sw: "Kuzaliwa kwa Bwana wetu Yesu Kristo."
     };
@@ -1335,7 +1335,12 @@ const rosarySets = {
 
 // === 3.4 TRANSLATIONS & MESSAGES ===
 const translations = {
-  greeting: { en: (name) => `Welcome, ${name}!`, sw: (name) => `Karibu, ${name}!` }
+  greeting: { en: (name) => `Welcome, ${name}!`, sw: (name) => `Karibu, ${name}!` },
+  // 25 December to 1 January
+  christmas: {
+    en: (name) => `Merry Christmas, ${name}!`, sw: (name) => `Heri ya Noeli, ${name}!`,
+    line_en: "Christ is born! Come, let us adore Him.", line_sw: "Kristo amezaliwa! Njoni tumwabudu."
+  }
 };
 
 // ==========================================
@@ -1519,6 +1524,7 @@ function updateLanguage(lang) {
   settingsLanguage.value = lang;
   syncAppSelect(setupLanguage);
   syncAppSelect(settingsLanguage);
+  syncAppSelect(document.getElementById("theme"));
 }
 
 function changeLanguage(lang) {
@@ -1541,10 +1547,19 @@ function changeLanguage(lang) {
 
 function updateGreeting(name, lang) {
   const greetingElement = document.getElementById("personalizedGreeting");
+  const today = new Date(), day = `${today.getMonth() + 1}-${today.getDate()}`;
+  const christmas = (today.getMonth() === 11 && today.getDate() >= 25) || day === "1-1";
   if (name) {
-    greetingElement.textContent = translations.greeting[lang](name);
-    greetingElement.dataset.en = translations.greeting.en(name);
-    greetingElement.dataset.sw = translations.greeting.sw(name);
+    const greeting = christmas ? translations.christmas : translations.greeting;
+    greetingElement.textContent = greeting[lang](name);
+    greetingElement.dataset.en = greeting.en(name);
+    greetingElement.dataset.sw = greeting.sw(name);
+  }
+  if (christmas) {
+    const line = greetingElement.nextElementSibling;
+    line.dataset.en = translations.christmas.line_en;
+    line.dataset.sw = translations.christmas.line_sw;
+    line.textContent = line.dataset[lang];
   }
 }
 

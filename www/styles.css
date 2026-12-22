@@ -36,8 +36,8 @@ body.advent-dark { --cloth: #452a80; --strong: #6a49b5; --accent: #c5b1f2; --kan
 body.lent-light { --cloth: #6b1f58; --strong: #6b1f58; --accent: #6b1f58; --kanga: url(kanga/lent.svg); --bg: #fcf8fb; --tint: #f2e3ed; --line: #dfc4d6; --ink: #2f1127; --muted: #6f5066; }
 body.lent-dark { --cloth: #611c50; --strong: #92407c; --accent: #e7abd4; --kanga: url(kanga/lent.svg); --bg: #22101d; --tint: #38202f; --line: #5b3a4f; --ink: #f8ebf4; --muted: #c8a9bd; }
 
-body.Christmas-light { --cloth: #ffffff; --on-cloth: #0d4a35; --strong: #0f5a40; --accent: #0f5a40; --kanga: url(kanga/christmas.svg); --bg: #eff5f1; --tint: #dbe9e1; --line: #b9d1c4; --ink: #10271e; --muted: #48635a; }
-body.Christmas-dark { --cloth: #f6f3e8; --on-cloth: #0d4a35; --strong: #1f7a59; --accent: #e6c364; --kanga: url(kanga/christmas.svg); --bg: #0d1f19; --tint: #18332a; --line: #315347; --ink: #edf5f0; --muted: #a7bfb5; }
+body.Christmas-light { --cloth: #14255f; --on-cloth: #ffffff; --strong: #b01c2e; --accent: #a3182a; --kanga: url(kanga/christmas.svg); --bg: #fffaf0; --tint: #fbecc8; --line: #ebd29a; --ink: #2a1a10; --muted: #6d5433; }
+body.Christmas-dark { --cloth: #14255f; --on-cloth: #ffffff; --strong: #c4283b; --accent: #f6c945; --kanga: url(kanga/christmas.svg); --bg: #0b1130; --tint: #1a2450; --line: #354176; --ink: #f7f1e1; --muted: #b9bcd6; }
 
 body.easter-light { --cloth: #f2b91d; --on-cloth: #3a2400; --strong: #7a4e00; --accent: #7a4e00; --kanga: url(kanga/easter.svg); --bg: #fffdf6; --tint: #fbefcb; --line: #ead69a; --ink: #2f2002; --muted: #6b5626; }
 body.easter-dark { --cloth: #dfa512; --on-cloth: #2f1d00; --strong: #f2b91d; --on-strong: #2f1d00; --accent: #f7cf5d; --kanga: url(kanga/easter.svg); --bg: #211a0b; --tint: #362b14; --line: #5b4a25; --ink: #fbf3de; --muted: #cbbb93; }
@@ -105,6 +105,10 @@ header h1 { font-size: min(1.25rem, 24px); white-space: nowrap; overflow: hidden
 #lit-color-dot { display: inline-block; width: 14px; height: 14px; margin-right: 0.45rem; vertical-align: -2px; border-radius: 50%; border: 2px solid currentColor; }
 .kanga :focus-visible { outline-color: currentColor; }
 .verse-block { min-height: 8.5rem; display: flex; flex-direction: column; justify-content: center; padding: 0.5rem 0.25rem 0.75rem; }
+/* Christmas: the night of Bethlehem at the foot of the cloth */
+body.Christmas-light .kanga, body.Christmas-dark .kanga { padding-bottom: 134px; background: url(kanga/bethlehem.svg) bottom center / 840px 150px no-repeat padding-box, linear-gradient(var(--cloth), var(--cloth)) border-box; }
+body.Christmas-light .verse-block, body.Christmas-dark .verse-block { min-height: 0; }
+body.Christmas-light #lit-feast, body.Christmas-dark #lit-feast { color: #ffd96b; }
 #verseText { font: italic 400 1.2rem/1.45 var(--read); transition: opacity 0.3s; }
 #verseReference { margin-top: 0.5rem; font-size: 0.9rem; font-weight: 700; transition: opacity 0.3s; }
 
