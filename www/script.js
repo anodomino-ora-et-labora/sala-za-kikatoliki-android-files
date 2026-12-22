@@ -1572,8 +1572,8 @@ function prayerHtml(text, headings = true) {
       !/(\.\.|…)$/.test(line) && !/^AMINA\b/.test(line);
     const number = /^The \w+ Station$/.test(line) || /^KITUO CHA /.test(line);
     if (station && line) { flush(); html += `<strong class="part-name">${safe(line)}</strong>`; station = false; }
-    else if (number || capitals || /^Prayer before making the Way/.test(line)) { flush(); html += `<strong class="part">${safe(line)}</strong>`; station = number; }
-    else if (line.length < 90 && PRAYER_CUE.test(line)) { flush(); html += `<strong class="cue">${safe(line)}</strong>`; }
+    else if (number || capitals || /^Prayer before making the Way/.test(line)) { flush(); html += `<strong class="part${html ? "" : " first"}">${safe(line)}</strong>`; station = number; }
+    else if (line.length < 90 && PRAYER_CUE.test(line)) { flush(); html += `<strong class="cue${html ? "" : " first"}">${safe(line)}</strong>`; }
     else plain.push(safe(line).replace(/^([VRKW]\.)\s*/, '<span class="voice">$1</span> '));
   });
   flush();
@@ -2558,7 +2558,9 @@ document.addEventListener("DOMContentLoaded", async () => {
     fill(document.getElementById("releaseNotesTitle"),
       "What's New in Version " + release.version,
       "Mambo mapya katika Toleo la " + release.version);
-    releaseNotesModal.querySelector(".release-notes-list").replaceChildren(
+    const list = releaseNotesModal.querySelector(".release-notes-list");
+    list.textContent = "";
+    list.append(
       ...release.notes.map(note => fill(document.createElement("li"), note.en, note.sw)));
     releaseNotesModal.classList.add("show");
   };

@@ -164,11 +164,10 @@ body.Christmas-light #lit-feast, body.Christmas-dark #lit-feast { color: #ffe45c
 .content p + p { margin-top: 0.8em; }
 .content .break { white-space: pre-line; }
 .content .part { display: block; margin: 1.6em 0 0.5em; text-align: center; font: 700 1.05em/1.35 var(--ui); color: var(--accent); }
-.content .part:first-child { margin-top: 0; }
 .content .part + .part-name { margin-top: -0.35em; }
 .content .part-name { display: block; margin: 0 0 0.7em; text-align: center; font-weight: 700; }
 .content .cue { display: block; margin: 1em 0 0.2em; font-weight: 700; color: var(--accent); }
-.content .cue:first-child { margin-top: 0; }
+.content .first { margin-top: 0; }
 .content .voice { font-weight: 700; color: var(--accent); }
 @keyframes appear { from { opacity: 0; } }
 
