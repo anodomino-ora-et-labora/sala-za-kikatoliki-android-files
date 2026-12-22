@@ -2119,6 +2119,10 @@ function openReminder(id) {
     const title = document.querySelector(`[id="Basic Prayers"] .prayer-button [data-en="${REMINDER_PRAYERS[slot]}"]`);
     const button = title.closest(".prayer-button");
     showCategory("Basic Prayers");
+    // Prayers left open from before are closed, so this one stands alone
+    document.querySelectorAll('[id="Basic Prayers"] .content.active').forEach(content => {
+      if (content.previousElementSibling !== button) togglePrayer(content.previousElementSibling);
+    });
     if (!button.nextElementSibling.classList.contains("active")) togglePrayer(button);
     button.scrollIntoView({ block: "start" });
   }
