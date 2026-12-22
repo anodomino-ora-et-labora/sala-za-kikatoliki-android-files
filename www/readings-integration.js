@@ -453,7 +453,17 @@
       { weekday:"long", year:"numeric", month:"long", day:"numeric" });
   }
 
+  // On a weekday the great feasts still follow the Sunday year (A, B, C), as on the kanga
+  function drGreatFeast(date) {
+    const eng = new LiturgicalEngine(), key = drWinningFeastKey(date);
+    const day = eng.getPrecedence(date, eng.getAnchors(date.getFullYear()));
+    return !!FEAST_SCENES[key] || !!(day && (FEAST_SCENES[day.name_en] || day.name_en === "Christmas"));
+  }
+
   function drSetMeta(date, cycle) {
+    if (/^I+$/.test(cycle) && drGreatFeast(date)) {
+      cycle = drSundayCycle(drGetLitYear(date, new LiturgicalEngine().getAnchors(date.getFullYear())));
+    }
     const feast = drGetFeastName(date);
     const elD   = document.getElementById("drDateDisplay");
     const elF   = document.getElementById("drFeastName");

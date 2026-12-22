@@ -1530,25 +1530,62 @@ function showScene() {
   else kanga.style.removeProperty("--scene");
 }
 
+// The clock and battery are drawn over the header, so they follow its colour
+function matchSystemBars() {
+  const bars = window.Capacitor && Capacitor.Plugins && Capacitor.Plugins.SystemBars;
+  if (!bars || !Capacitor.isNativePlatform()) return;
+  const theme = getCurrentThemeBase();
+  const setup = document.getElementById("setupModal").style.display === "flex";
+  const set = (bar, darkBehind) => bars.setStyle({ bar, style: darkBehind ? "DARK" : "LIGHT" }).catch(() => {});
+  if (Capacitor.getPlatform() === "android") set("NavigationBar", theme.endsWith("-dark"));
+  set("StatusBar", setup ? theme.endsWith("-dark") : theme !== "easter-light");
+}
+
 function changeTheme(theme) {
   const select = document.getElementById("theme");
   select.value = theme;
   syncAppSelect(select);
   document.body.className = getCurrentThemeBase();
+  matchSystemBars();
   localStorage.setItem("theme", theme);
   showScene();
 }
 
 function toggleDarkMode() {
   document.body.className = getCurrentThemeBase();
+  matchSystemBars();
   localStorage.setItem("darkMode", document.getElementById("darkMode").checked);
 }
 
 // === 4.2 LANGUAGE & LOCALIZATION ===
+// A long prayer is stored as plain lines. This gives its headings, the names of the
+// stations, short directions and the V./R. (K./W.) marks a look of their own.
+const PRAYER_CUE = /^(let us pray|tuombe|mbele ya altare|wimbo|or|closing prayer.*|optional opening prayers|st\. faustina.s prayer.*|on the (large|small) beads.*|conclude with.*|kwenye punje.*|kila penye punje.*|mwisho wa rozari.*)\s*[:.]?$/i;
+
+// Novenas mark their own headings, so capitals there are just words (headings = false).
+function prayerHtml(text, headings = true) {
+  const safe = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  let html = "", plain = [], station = false;
+  const flush = () => { html += plain.join("\n").trim(); plain = []; };
+  text.split("\n").map(l => l.trim()).forEach(line => {
+    const capitals = headings && line.length > 4 && line.length < 90 && line === line.toUpperCase() && /[A-Z]{3}/.test(line) &&
+      !/(\.\.|…)$/.test(line) && !/^AMINA\b/.test(line);
+    const number = /^The \w+ Station$/.test(line) || /^KITUO CHA /.test(line);
+    if (station && line) { flush(); html += `<strong class="part-name">${safe(line)}</strong>`; station = false; }
+    else if (number || capitals || /^Prayer before making the Way/.test(line)) { flush(); html += `<strong class="part">${safe(line)}</strong>`; station = number; }
+    else if (line.length < 90 && PRAYER_CUE.test(line)) { flush(); html += `<strong class="cue">${safe(line)}</strong>`; }
+    else plain.push(safe(line).replace(/^([VRKW]\.)\s*/, '<span class="voice">$1</span> '));
+  });
+  flush();
+  return html;
+}
+
 function updateLanguage(lang) {
   document.querySelectorAll("[data-en]").forEach(el => {
     if (el.tagName === 'INPUT' && el.hasAttribute('placeholder')) {
       el.placeholder = el.dataset[lang];
+    } else if (el.dataset[lang] && el.matches(".content .break")) {
+      el.innerHTML = prayerHtml(el.dataset[lang]);
     } else if (el.dataset[lang]) {
       el.textContent = el.dataset[lang];
     }
@@ -2533,6 +2570,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   if (!userName || !language) {
     if (setupModal) setupModal.style.display = "flex";
+    matchSystemBars();
   } else {
     const langSelect = document.getElementById("languageSelect");
     if (langSelect) langSelect.value = language;
@@ -2550,6 +2588,14 @@ document.addEventListener("DOMContentLoaded", async () => {
   updateMysteryButtons();
 
   // === 7.5 EVENT LISTENERS - USER SETUP ===
+  window.addEventListener("scroll", () => document.documentElement.classList.toggle("scrolled", scrollY > 10), { passive: true });
+
+  // While the name is typed, keep the Save button above the keyboard; Enter saves too
+  const nameInput = document.getElementById("userNameInput"), saveName = document.getElementById("saveUserDetailsBtn");
+  const showSave = () => { if (document.activeElement === nameInput) saveName.scrollIntoView({ block: "end" }); };
+  window.addEventListener("resize", showSave);
+  nameInput.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); nameInput.blur(); saveName.click(); } });
+
   document.getElementById('saveUserDetailsBtn').addEventListener('click', async () => {
     const name = document.getElementById("userNameInput").value.trim();
     const selectedLanguage = document.getElementById("languageSelectSetup").value;
@@ -2574,6 +2620,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       updateLanguage(language);
       updateGreeting(name, language);
       setupModal.style.display = "none";
+      matchSystemBars();
       updateLiturgicalDisplay();
 
       // === SCHEDULE NOTIFICATIONS AFTER USER SETUP ===
