@@ -6,12 +6,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Sala za Kikatoliki - Catholic Prayers</title>
   <link rel="manifest" href="manifest.json">
+  <script>
+    // Room for the clock and the buttons, told by the Android app
+    function setScreenEdges(top, bottom, keyboard) {
+      const page = document.documentElement;
+      page.style.setProperty('--safe-top', top + 'px');
+      page.style.setProperty('--safe-bottom', bottom + 'px');
+      page.classList.toggle('keyboard', !!keyboard);
+    }
+    if (window.ScreenEdges) setScreenEdges(ScreenEdges.top(), ScreenEdges.bottom());
+  </script>
   <link rel="stylesheet" href="styles.css">
   <script src="capacitor.js"></script>
   <script src="readings.js" defer></script>
   <script src="novenas-en.js" defer></script>
   <script src="novenas.js" defer></script>
   <script src="release.js" defer></script>
+  <script src="saints.js" defer></script>
   <script src="script.js" defer></script>
   <script src="readings-integration.js" defer></script>
   <script src="share-verse.js" defer></script>
@@ -152,6 +163,7 @@
       <h2 id="feastPopupTitle">
       </h2>
       <p id="feastPopupDesc"></p>
+      <p id="feastPopupStory"></p>
     </div>
   </div>
 
@@ -574,7 +586,7 @@
             I confess to Almighty God, and to you, my brothers, that I have sinned greatly, in thought, in word, in deed, and in failing to fulfill my duty, I have sinned, I have sinned, I have sinned greatly. That is why I ask you, Blessed Mary, ever Virgin, the angels and all the saints, and to you, my brothers, pray for me to the Lord our God.
             +May Almighty God have mercy on us, forgive us our sins and bring us to eternal life, Amina.
 
-            DO THE GROWTH.
+            ACT OF CONTRITION.
             My God, I have greatly repented of my sins against you. For you are good, you are pleasant. You are disgusted with sin, so I do not want to sin again. I will repent, I ask for your grace so that I may return. Amina.
             O merciful God, send down your blessings upon our Holy Father {name of the Pope} and upon the bishops, priests, deacons, farmers, all workers, students and the entire community that you make your people. Save the savages, comfort the sick, guide the fainting to see the eternal light, Amina."
             data-sw="Na tuwaze katika moyo makosa yote ya leo tuliyomkosea Mungu,
@@ -1102,7 +1114,8 @@ Kama alivyowaambia baba zetu, Ibrahimu na uzao wake hata milele.</p>
 
 Lord Jesus Christ, Redeemer of the world, I want to walk again this way of the cross with You and with our holy Mother, Mary. Help me, I pray You, to learn the lessons that You want me to learn on this holy way. Help me to see the love of Your Sacred Heart for me, that from it I may learn to love You as I should. Help me to learn from this way of the cross the true value of suffering. Help me to understand that I must work out my love of You by doing, humbly and patiently, from day to day, what I know You want me to do. Mother Mary, teach me to know and love and serve your Son, our Lord Jesus Christ, Redeemer of the world.
 
-The First Station JESUS IS CONDEMNED TO DEATH
+The First Station
+JESUS IS CONDEMNED TO DEATH
 
 V. We adore You, O Christ, and we bless You.
 R. Because by Your holy cross You have redeemed the world.
@@ -1114,7 +1127,8 @@ R. That we may ever love You more and more.
 V. May the souls of the faithful departed through the mercy of God rest in peace.
 R. Amen.
 
-The Second Station JESUS TAKES THE CROSS UPON HIS SHOULDERS
+The Second Station
+JESUS TAKES THE CROSS UPON HIS SHOULDERS
 
 V. We adore You, O Christ, and we bless you,
 R. Because by Your holy cross You have redeemed the world.
@@ -1126,7 +1140,8 @@ R. That we may ever love You more and more.
 V. May the souls of the faithful departed through the mercy of God rest in peace.
 R. Amen.
 
-The Third Station JESUS FALLS THE FIRST TIME UNDER THE CROSS
+The Third Station
+JESUS FALLS THE FIRST TIME UNDER THE CROSS
 
 V. We adore You, O Christ, and we bless You,
 R. Because by Your holy cross You have redeemed the world.
@@ -1138,7 +1153,8 @@ R. That we may ever love You more and more.
 V. May the souls of the faithful departed through the mercy of God rest in peace.
 R. Amen.
 
-The Fourth Station JESUS MEETS HIS BLESSED MOTHER
+The Fourth Station
+JESUS MEETS HIS BLESSED MOTHER
 
 V. We adore You, O Christ, and we bless You,
 R. Because by Your holy cross You have redeemed the world.
@@ -1150,7 +1166,8 @@ R. That we may ever love You more and more.
 V. May the souls of the faithful departed through the mercy of God rest in peace.
 R. Amen.
 
-The Fifth Station SIMON OF CYRENE HELPS JESUS CARRY THE CROSS
+The Fifth Station
+SIMON OF CYRENE HELPS JESUS CARRY THE CROSS
 
 V. We adore You, O Christ, and we bless you,
 R. Because by Your holy cross You have redeemed the world.
@@ -1162,7 +1179,8 @@ R. That we may ever love You more and more.
 V. May the souls of the faithful departed through the mercy of God rest in peace.
 R. Amen.
 
-The Sixth Station VERONICA WIPES THE FACE OF JESUS
+The Sixth Station
+VERONICA WIPES THE FACE OF JESUS
 
 V. We adore You, O Christ, and we bless You,
 R. Because by Your holy cross You have redeemed the world.
@@ -1173,7 +1191,8 @@ R. That we may ever love You more and more.
 V. May the souls of the faithful departed through the mercy of God rest in peace.
 R. Amen.
 
-The Seventh Station JESUS FALLS THE SECOND TIME UNDER THE CROSS
+The Seventh Station
+JESUS FALLS THE SECOND TIME UNDER THE CROSS
 
 V. We adore you, O Christ, and we bless You,
 R. Because by Your holy cross You have redeemed the world.
@@ -1185,7 +1204,8 @@ R. That we may ever love You more and more.
 V. May the souls of the faithful departed through the mercy of God rest in peace.
 R. Amen.
 
-The Eighth Station JESUS MEETS THE WOMEN OF JERUSALEM
+The Eighth Station
+JESUS MEETS THE WOMEN OF JERUSALEM
 
 V. We adore You, O Christ, and we bless You,
 R. Because by Your holy cross You have redeemed the world.
@@ -1197,7 +1217,8 @@ R. That we may ever love You more and more.
 V. May the souls of the faithful departed through the mercy of God rest in peace.
 R. Amen.
 
-The Ninth Station JESUS FALLS THE THIRD TIME BENEATH THE CROSS
+The Ninth Station
+JESUS FALLS THE THIRD TIME BENEATH THE CROSS
 
 V. We adore You, O Christ, and we bless You,
 R. Because by Your holy cross You have redeemed the world.
@@ -1209,7 +1230,8 @@ R. That we may ever love You more and more.
 V. May the souls of the faithful departed through the mercy of God rest in peace.
 R. Amen.
 
-The Tenth Station JESUS IS STRIPPED OF HIS GARMENTS
+The Tenth Station
+JESUS IS STRIPPED OF HIS GARMENTS
 
 V. We adore You, O Christ, and we bless You,
 R. Because by Your holy cross You have redeemed the world.
@@ -1221,7 +1243,8 @@ R. That we may ever love You more and more.
 V. May the souls of the faithful departed through the mercy of God rest in peace.
 R. Amen.
 
-The Eleventh Station JESUS IS NAILED TO THE CROSS
+The Eleventh Station
+JESUS IS NAILED TO THE CROSS
 
 V. We adore You, O Christ, and we bless You,
 R. Because by Your holy cross You have redeemed the world.
@@ -1233,7 +1256,8 @@ R. That we may ever love You more and more.
 V. May the souls of the faithful departed through the mercy of God rest in peace.
 R. Amen.
 
-The Twelfth Station JESUS DIES ON THE CROSS
+The Twelfth Station
+JESUS DIES ON THE CROSS
 
 V. We adore You, O Christ, and we bless You,
 R. Because by Your holy cross You have redeemed the world.
@@ -1245,7 +1269,8 @@ R. That we may ever love You more and more.
 V. May the souls of the faithful departed through the mercy of God rest in peace.
 R. Amen.
 
-The Thirteenth Station JESUS IS TAKEN DOWN FROM THE CROSS
+The Thirteenth Station
+JESUS IS TAKEN DOWN FROM THE CROSS
 
 V. We adore You, O Christ, and we bless You,
 R. Because by Your holy cross You have redeemed the world.
@@ -1257,7 +1282,8 @@ R. That we may ever love You more and more.
 V. May the souls of the faithful departed through the mercy of God rest in peace.
 R. Amen.
 
-The Fourteenth Station JESUS IS LAID IN THE TOMB
+The Fourteenth Station
+JESUS IS LAID IN THE TOMB
 
 V. We adore You, O Christ, and we bless You,
 R. Because by Your holy cross You have redeemed the world.
@@ -1889,7 +1915,7 @@ Amina.</p>
 
       <article class="prayer">
         <button class="prayer-button">
-          <span data-en="Prayer for a our Parents." data-sw="Sala ya kuwaombea Wazazi">Sala ya kuombea Wazazi</span>
+          <span data-en="Prayer for our Parents." data-sw="Sala ya kuwaombea Wazazi">Sala ya kuombea Wazazi</span>
           <span class="toggle-icon">▼</span>
         </button>
         <div class="content">
@@ -2692,7 +2718,7 @@ Kwa mimi mwenyewe Ee Yesu mpendelevu, naomba unijalie roho ya imani na utii mnye
 
         <article class="prayer">
           <button class="prayer-button">
-            <span data-en="The beginning of the Rosary" data-sw="Mwanzo wa Rozari">Mwanzo wa Rozari</span>
+            <span data-en="Prayers on the Rosary beads" data-sw="Sala kwenye punje za Rozari">Sala kwenye punje za Rozari</span>
             <span class="toggle-icon">▼</span>
           </button>
 

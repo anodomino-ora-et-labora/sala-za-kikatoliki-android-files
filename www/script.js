@@ -499,7 +499,7 @@ const LIT_FIXED_DATA = {
     name_sw: "Mt. Blasi, Askofu na Shahidi",
     rank: 40, color: "Red", season: "ordinary",
     info_en: "Bishop of Sebaste and martyr. He is famous for the 'Blessing of Throats' because he miraculously saved a boy who was choking on a fishbone.",
-    info_sw: "Askofu na shahidi. Anajulikana kwa 'Baraka ya Kooni' kwa sababu alimwokoa mtoto aliyekuwa akiaibika na mfupa wa samaki."
+    info_sw: "Askofu na shahidi. Anajulikana kwa 'Baraka ya Kooni' kwa sababu alimwokoa mtoto aliyekuwa akisongwa na mfupa wa samaki."
   },
   "2-5": {
     name_en: "St. Agatha",
@@ -674,15 +674,15 @@ const LIT_FIXED_DATA = {
     name_en: "St. Charles Lwanga & Companions",
     name_sw: "Kumbukumbu ya Mt. Karoli Lwanga na Wenzake",
     rank: 60, color: "Red", season: "ordinary",
-    info_en: "The Uganda Martyrs (1885-1887). Charles Lwanga protected the royal pages from the King's immorality. 22 Catholic converts were burned alive for refusing to renounce their faith.",
-    info_sw: "Wafiadini wa Uganda. Karoli Lwanga aliwalinda vijana wa mfalme dhidi ya uchafu. Wakatoliki 22 walichomwa moto kwa kukataa kukana imani yao."
+    info_en: "The Uganda Martyrs (1885-1887). Charles Lwanga protected the royal pages from the King's immorality. 22 Catholics were killed for refusing to renounce their faith, many of them burned alive.",
+    info_sw: "Wafiadini wa Uganda. Karoli Lwanga aliwalinda vijana wa mfalme dhidi ya uchafu. Wakatoliki 22 waliuawa kwa kukataa kukana imani yao, wengi wao kwa kuchomwa moto."
   },
   "6-5": {
     name_en: "St. Boniface",
     name_sw: "Kumbukumbu ya Mt. Bonifasi",
     rank: 40, color: "Red", season: "ordinary",
     info_en: "The 'Apostle of Germany.' An English missionary and martyr who evangelized Germany and was beheaded by pagans.",
-    info_sw: "Mtume wa Ujerumani.' Mmisionari Mingleza aliyehubiri Ujerumani na kuuawa shahidi."
+    info_sw: "'Mtume wa Ujerumani.' Mmisionari Mingleza aliyehubiri Ujerumani na kuuawa shahidi."
   },
   "6-11": {
     name_en: "St. Barnabas, Apostle",
@@ -791,7 +791,7 @@ const LIT_FIXED_DATA = {
     name_sw: "Kumbukumbu ya Mt. Alfonsi Maria wa Liguori",
     rank: 40, color: "White", season: "ordinary",
     info_en: "Bishop and Doctor of the Church. Known for his pastoral approach to confession and moral theology.",
-    info_sw: "Askofu na Mwalimu wa Kanisa. Anajulikana kwa njia yake ya karimu ya kuusambazia dhambi."
+    info_sw: "Askofu na Mwalimu wa Kanisa. Anajulikana kwa huruma yake kwa waungamao na mafundisho yake ya maadili."
   },
   "8-4": {
     name_en: "St. John Vianney",
@@ -969,7 +969,7 @@ const LIT_FIXED_DATA = {
     name_sw: "Kumbukumbu ya Wat. Andrea Kim Padre, Paulo  Chong na Wenzake Mashahidi",
     rank: 40, color: "Red", season: "ordinary",
     info_en: "Korean martyrs. They were part of the first Christian community in Korea and died for their faith.",
-    info_sw: "Wafiadini wa Korio. Walikufa kwa ajili ya imani yao."
+    info_sw: "Wafiadini wa Korea. Walikufa kwa ajili ya imani yao."
   },
   "9-21": {
     name_en: "St. Matthew, Evangelist",
@@ -1076,7 +1076,7 @@ const LIT_FIXED_DATA = {
     name_sw: "Kumbukumbu ya Watakatifu John de Brébeuf na Isaac Jogues , Mapadre na Wafiadini",
     rank: 40, color: "Red", season: "ordinary",
     info_en: "Jesuit missionaries and martyrs. They were killed while serving among Native Americans.",
-    info_sw: "Wamisionari Mjesuiti na wafiadini. Waliuawa wakitumikia Native Americans."
+    info_sw: "Wamisionari Mjesuiti na wafiadini. Waliuawa wakiwahudumia wenyeji wa Amerika Kaskazini."
   },
   "10-20": {
     name_en: "Bl. Daudi Okelo and Jildo Irwa",
@@ -1519,6 +1519,17 @@ function sceneOfDay(result, feastKey) {
     (result.season === "Christmas" ? "bethlehem" : "");
 }
 
+// The short introduction of a feast, with its longer story from saints.js when there is one
+function openFeast(title, intro, key) {
+  const story = typeof SAINT_STORIES !== "undefined" && SAINT_STORIES[key];
+  document.getElementById("feastPopupTitle").textContent = title;
+  document.getElementById("feastPopupDesc").textContent = intro;
+  document.getElementById("feastPopupStory").textContent = story ? story[localStorage.getItem("language") === "en" ? 0 : 1] : "";
+  const modal = document.getElementById("feastModal");
+  modal.style.display = "flex";
+  modal.querySelector(".modal-content").scrollTop = 0;
+}
+
 let todaysScene = "";
 function showScene() {
   const scene = todaysScene || (document.getElementById("theme").value === "Christmas" ? "bethlehem" : "");
@@ -1531,12 +1542,16 @@ function showScene() {
 }
 
 const IS_IOS = !!(window.Capacitor && Capacitor.getPlatform && Capacitor.getPlatform() === "ios");
-if (IS_IOS) document.documentElement.classList.add("ios");
 
-// On an iPhone the header reaches behind the clock, so the clock follows its colour
-function matchStatusBar() {
-  const bars = IS_IOS && Capacitor.Plugins && Capacitor.Plugins.SystemBars;
-  if (bars) bars.setStyle({ style: getCurrentThemeBase() === "easter-light" ? "LIGHT" : "DARK" }).catch(() => {});
+// The clock and battery are drawn over the header, so they follow its colour
+function matchSystemBars() {
+  const bars = window.Capacitor && Capacitor.Plugins && Capacitor.Plugins.SystemBars;
+  if (!bars || !Capacitor.isNativePlatform()) return;
+  const theme = getCurrentThemeBase();
+  const setup = document.getElementById("setupModal").style.display === "flex";
+  const set = (bar, darkBehind) => bars.setStyle({ bar, style: darkBehind ? "DARK" : "LIGHT" }).catch(() => {});
+  if (Capacitor.getPlatform() === "android") set("NavigationBar", theme.endsWith("-dark"));
+  set("StatusBar", setup ? theme.endsWith("-dark") : theme !== "easter-light");
 }
 
 function changeTheme(theme) {
@@ -1544,22 +1559,46 @@ function changeTheme(theme) {
   select.value = theme;
   syncAppSelect(select);
   document.body.className = getCurrentThemeBase();
-  matchStatusBar();
+  matchSystemBars();
   localStorage.setItem("theme", theme);
   showScene();
 }
 
 function toggleDarkMode() {
   document.body.className = getCurrentThemeBase();
-  matchStatusBar();
+  matchSystemBars();
   localStorage.setItem("darkMode", document.getElementById("darkMode").checked);
 }
 
 // === 4.2 LANGUAGE & LOCALIZATION ===
+// A long prayer is stored as plain lines. This gives its headings, the names of the
+// stations, short directions and the V./R. (K./W.) marks a look of their own.
+const PRAYER_CUE = /^(let us pray|tuombe|mbele ya altare|wimbo|or|closing prayer.*|optional opening prayers|st\. faustina.s prayer.*|on the (large|small) beads.*|conclude with.*|kwenye punje.*|kila penye punje.*|mwisho wa rozari.*)\s*[:.]?$/i;
+
+// Novenas mark their own headings, so capitals there are just words (headings = false).
+function prayerHtml(text, headings = true) {
+  const safe = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  let html = "", plain = [], station = false;
+  const flush = () => { html += plain.join("\n").trim(); plain = []; };
+  text.split("\n").map(l => l.trim()).forEach(line => {
+    const capitals = headings && line.length > 4 && line.length < 90 && line === line.toUpperCase() && /[A-Z]{3}/.test(line) &&
+      !/(\.\.|…)$/.test(line) && !/^AMINA\b/.test(line);
+    const number = /^The \w+ Station$/.test(line) || /^KITUO CHA /.test(line);
+    if (station && line) { flush(); html += `<strong class="part-name">${safe(line)}</strong>`; station = false; }
+    else if (number || capitals || /^Prayer before making the Way/.test(line)) { flush(); html += `<strong class="part${html ? "" : " first"}">${safe(line)}</strong>`; station = number; }
+    else if (line.length < 90 && PRAYER_CUE.test(line)) { flush(); html += `<strong class="cue${html ? "" : " first"}">${safe(line)}</strong>`; }
+    else plain.push(safe(line).replace(/^([VRKW]\.)\s*/, '<span class="voice">$1</span> '));
+  });
+  flush();
+  return html;
+}
+
 function updateLanguage(lang) {
   document.querySelectorAll("[data-en]").forEach(el => {
     if (el.tagName === 'INPUT' && el.hasAttribute('placeholder')) {
       el.placeholder = el.dataset[lang];
+    } else if (el.dataset[lang] && el.matches(".content .break")) {
+      el.innerHTML = prayerHtml(el.dataset[lang]);
     } else if (el.dataset[lang]) {
       el.textContent = el.dataset[lang];
     }
@@ -1767,11 +1806,7 @@ function searchPrayers() {
         const title = lang === 'sw' ? feast.name_sw : feast.name_en;
 
         // Populate Modal
-        document.getElementById('feastPopupTitle').textContent = title;
-        document.getElementById('feastPopupDesc').textContent = desc;
-
-        // Show Modal
-        document.getElementById('feastModal').style.display = 'flex';
+        openFeast(title, desc, match.dateKey);
       }
 
       resultsBox.classList.add("hidden");
@@ -1903,6 +1938,7 @@ function updateLiturgicalDisplay() {
     if (litInfoDiv) {
       litInfoDiv.dataset.titleEn = result.name_en;
       litInfoDiv.dataset.titleSw = result.name_sw;
+      litInfoDiv.dataset.story = fixed && result === fixed ? fixedKey : { Christmas: "12-25", Epiphany: "1-6" }[result.name_en] || "";
       litInfoDiv.dataset.infoEn = result.info_en || "";
       litInfoDiv.dataset.infoSw = result.info_sw || "";
     }
@@ -2534,7 +2570,9 @@ document.addEventListener("DOMContentLoaded", async () => {
     fill(document.getElementById("releaseNotesTitle"),
       "What's New in Version " + release.version,
       "Mambo mapya katika Toleo la " + release.version);
-    releaseNotesModal.querySelector(".release-notes-list").replaceChildren(
+    const list = releaseNotesModal.querySelector(".release-notes-list");
+    list.textContent = "";
+    list.append(
       ...release.notes.map(note => fill(document.createElement("li"), note.en, note.sw)));
     releaseNotesModal.classList.add("show");
   };
@@ -2546,6 +2584,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   if (!userName || !language) {
     if (setupModal) setupModal.style.display = "flex";
+    matchSystemBars();
   } else {
     const langSelect = document.getElementById("languageSelect");
     if (langSelect) langSelect.value = language;
@@ -2563,6 +2602,20 @@ document.addEventListener("DOMContentLoaded", async () => {
   updateMysteryButtons();
 
   // === 7.5 EVENT LISTENERS - USER SETUP ===
+  window.addEventListener("scroll", () => document.documentElement.classList.toggle("scrolled", scrollY > 10), { passive: true });
+
+  // While the name is typed, keep the Save button above the keyboard; Enter saves too
+  const nameInput = document.getElementById("userNameInput"), saveName = document.getElementById("saveUserDetailsBtn");
+  const showSave = () => { if (document.activeElement === nameInput) saveName.scrollIntoView({ block: "end" }); };
+  window.addEventListener("resize", showSave);
+  // An iPhone lays the keyboard over the page, so lift the name screen by its height
+  if (IS_IOS && window.visualViewport) visualViewport.addEventListener("resize", () => {
+    const keys = Math.max(0, innerHeight - visualViewport.height);
+    document.getElementById("setupModal").style.bottom = keys + "px";
+    showSave();
+  });
+  nameInput.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); nameInput.blur(); saveName.click(); } });
+
   document.getElementById('saveUserDetailsBtn').addEventListener('click', async () => {
     const name = document.getElementById("userNameInput").value.trim();
     const selectedLanguage = document.getElementById("languageSelectSetup").value;
@@ -2587,6 +2640,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       updateLanguage(language);
       updateGreeting(name, language);
       setupModal.style.display = "none";
+      matchSystemBars();
       updateLiturgicalDisplay();
 
       // === SCHEDULE NOTIFICATIONS AFTER USER SETUP ===
@@ -2835,9 +2889,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       const desc = currentLang === 'sw' ? litInfoDiv.dataset.infoSw : litInfoDiv.dataset.infoEn;
 
       if (title) {
-        document.getElementById('feastPopupTitle').textContent = title;
-        document.getElementById('feastPopupDesc').textContent = desc || (currentLang === 'sw' ? "Hakuna maelezo." : "No details available.");
-        feastModal.style.display = 'flex';
+        openFeast(title, desc || (currentLang === 'sw' ? "Hakuna maelezo." : "No details available."), litInfoDiv.dataset.story);
       }
     });
   }

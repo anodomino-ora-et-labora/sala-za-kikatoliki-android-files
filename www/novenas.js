@@ -3556,7 +3556,7 @@ window.Novenas = (function () {
     return String(text).split(/\n\s*\n/).map(function (p) {
       var t = p.replace(/^\n+/, '').replace(/\s+$/, '');
       if (!t.trim()) return '';
-      return '<p class="break">' + esc(t) + '</p>';
+      return '<p class="break">' + (typeof prayerHtml === 'function' ? prayerHtml(t, false) : esc(t)) + '</p>';
     }).join('');
   }
 
