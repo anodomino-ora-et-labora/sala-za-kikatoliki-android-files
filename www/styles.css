@@ -191,7 +191,6 @@ body.Christmas-light #lit-feast, body.Christmas-dark #lit-feast { color: #ffe45c
 .dr-open .dr-chevron { transform: rotate(180deg); }
 .dr-panel { display: none; }
 .dr-open .dr-panel { display: block; padding: 1rem 0 0; }
-#daily-readings-section { scroll-margin-top: calc(48px + 1.25rem + var(--safe-top) + 8px); }
 .dr-open .dr-header { position: sticky; top: calc(48px + 1.25rem + var(--safe-top)); z-index: 5; }
 .dr-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; margin-bottom: 1rem; color: var(--muted); font-size: 0.95rem; }
 .dr-sets { display: flex; margin-bottom: 1.25rem; padding: 4px; background: var(--tint); border-radius: 26px; }
