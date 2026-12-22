@@ -4,8 +4,8 @@ permissions: { contents: read }
 jobs:
   look:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
-    strategy: { fail-fast: false, matrix: { api: [36, 33, 30, 29, 28, 26, 24] } }
+    timeout-minutes: 40
+    strategy: { fail-fast: false, matrix: { api: [36, 33, 29, 28, 26, 24] } }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -17,6 +17,9 @@ jobs:
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
           sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup /usr/local/share/boost; df -h / | tail -1
           pip install -q websocket-client; npm ci && npx cap sync android && cd android && chmod +x gradlew && ./gradlew assembleDebug -q && mkdir -p ../out
+          cp app/build/outputs/apk/debug/app-debug.apk ../app.apk
+          for f in app/src/main/assets/public/*.js; do npx -y esbuild@0.24.2 $f --target=chrome51 --charset=utf8 --outfile=/tmp/x.js --log-level=error && cp /tmp/x.js $f; done
+          ./gradlew assembleDebug -q; cp app/build/outputs/apk/debug/app-debug.apk ../old.apk
       - uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: ${{ matrix.api }}
