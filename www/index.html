@@ -9,7 +9,9 @@
   <link rel="stylesheet" href="styles.css">
   <script src="capacitor.js"></script>
   <script src="readings.js" defer></script>
+  <script src="novenas-en.js" defer></script>
   <script src="novenas.js" defer></script>
+  <script src="release.js" defer></script>
   <script src="script.js" defer></script>
   <script src="readings-integration.js" defer></script>
 </head>
@@ -109,20 +111,13 @@
     </div>
   </div>
 
-  <!-- Version 4 Release Notes -->
+  <!-- Release Notes (change the key in script.js when this text changes) -->
   <div id="releaseNotesModal" class="welcomeModal" role="dialog" aria-modal="true"
     aria-labelledby="releaseNotesTitle">
     <div class="modal-content">
-      <h2 id="releaseNotesTitle" data-en="What's New in Version 4"
-        data-sw="Mambo mapya katika Toleo la 4">What's New in Version 4</h2>
-      <ul class="release-notes-list">
-        <li data-en="Daily Mass readings are now available."
-          data-sw="Tumeongeza Masomo ya Misa ya kila siku.">Daily Mass readings are now available.</li>
-        <li data-en="We've added a variety of novenas to support your prayer."
-          data-sw="Tumeongeza novena mbalimbali za watakatifu.">We've added a variety of novenas to various saints.</li>
-        <li data-en="We've improved the app's appearance and speed."
-          data-sw="Tumeboresha muonekano na ubora ya programu.">We've improved the app's appearance and quality.</li>
-      </ul>
+      <h2 id="releaseNotesTitle"></h2>
+      <!-- Filled from release.js -->
+      <ul class="release-notes-list"></ul>
       <p class="release-notes-blessing" data-en="Wishing you continued spiritual growth!"
         data-sw="Tunakutakia ukuaji mzuri wa kiroho!">Wishing you continued spiritual growth!</p>
       <section class="release-notes-contact" aria-labelledby="releaseContactTitle">
@@ -178,7 +173,7 @@
       <section id="daily-readings-section" class="daily-verse dr-section">
         <button class="dr-header" id="drToggleBtn" type="button" aria-expanded="false" aria-controls="drPanel">
           <span class="dr-heading">
-            <span class="dr-title" data-en="Daily Mass Readings (In Swahili)" data-sw="Masomo ya Misa ya Leo">Masomo ya Misa ya Leo</span>
+            <span class="dr-title" data-en="Daily Mass Readings" data-sw="Masomo ya Misa ya Leo">Masomo ya Misa ya Leo</span>
           </span>
           <span class="dr-header-side">
             <span id="drDateDisplay" class="dr-date dr-header-date"></span>

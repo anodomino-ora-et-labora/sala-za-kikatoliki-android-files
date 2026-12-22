@@ -23,6 +23,18 @@ them into the APK/AAB.
 
 ---
 
+## Preparing a new update
+
+```bash
+npm run release
+```
+
+It asks for the version, whether the update is for English users, Swahili users or both,
+and what is new. It writes `www/release.js` and updates the version in
+`android/app/build.gradle`. `npm run setup` offers the same questions before building.
+
+Contact details are always shown to new users only; no question is needed for that.
+
 ## 0. Quick start — get running fast (cross-platform)
 
 Everything below is run **from the project root** and works on **macOS, Linux

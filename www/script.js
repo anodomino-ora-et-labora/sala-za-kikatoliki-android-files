@@ -1471,6 +1471,7 @@ function updateLanguage(lang) {
 function changeLanguage(lang) {
   localStorage.setItem("language", lang);
   updateLanguage(lang);
+  if (window.Novenas) Novenas.refresh();
   updateMysteryLabel();
   updateMysteryButtons();
   if (document.getElementById('mysteries-content').classList.contains('active')) {
@@ -2371,13 +2372,40 @@ document.addEventListener("DOMContentLoaded", async () => {
   updateAboutLabel();
 
   // === 7.3 SETUP USER & MODAL ===
+  // Decided once, on the first launch of this version: a saved name means the
+  // app was already in use. Contact details are shown to new users only.
+  if (!localStorage.getItem("installType")) {
+    localStorage.setItem("installType", userName ? "existing" : "new");
+  }
+  if (localStorage.getItem("installType") === "existing") {
+    document.documentElement.classList.add("existing-user");
+  }
+
   const setupModal = document.getElementById("setupModal");
   const releaseNotesModal = document.getElementById("releaseNotesModal");
-  const releaseNotesSeenKey = "releaseNotesVersion4Seen";
+  // The notice and who sees it come from release.js (npm run release)
+  const release = window.RELEASE;
+  const releaseNotesSeenKey = release
+    ? "releaseNotesVersion" + release.version.replace(/\./g, "_") + "Seen" : "";
+
   const showReleaseNotes = () => {
-    if (releaseNotesModal && localStorage.getItem(releaseNotesSeenKey) !== "true") {
-      releaseNotesModal.classList.add("show");
-    }
+    const lang = localStorage.getItem("language") === "sw" ? "sw" : "en";
+    if (!releaseNotesModal || !release) return;
+    if (release.audience !== "both" && release.audience !== lang) return;
+    if (localStorage.getItem(releaseNotesSeenKey) === "true") return;
+
+    const fill = (el, en, sw) => {
+      el.dataset.en = en;
+      el.dataset.sw = sw;
+      el.textContent = lang === "sw" ? sw : en;
+      return el;
+    };
+    fill(document.getElementById("releaseNotesTitle"),
+      "What's New in Version " + release.version,
+      "Mambo mapya katika Toleo la " + release.version);
+    releaseNotesModal.querySelector(".release-notes-list").replaceChildren(
+      ...release.notes.map(note => fill(document.createElement("li"), note.en, note.sw)));
+    releaseNotesModal.classList.add("show");
   };
 
   document.getElementById("dismissReleaseNotesBtn")?.addEventListener("click", () => {
@@ -2681,386 +2709,3 @@ document.addEventListener("DOMContentLoaded", async () => {
     });
   }
 });
-
-/* ═══════════════════════════════════════════════════════════════
-   DAILY READINGS SYSTEM — GLOBAL SCOPE
-   (Outside DOMContentLoaded so it's accessible to all scripts)
-   ═══════════════════════════════════════════════════════════════ */
-
-// Global variables for readings system
-let liturgicalDatabase = null;
-let currentReadingsDate = new Date();
-let readingsCache = {};
-
-// === HELPER: Get Liturgical Year ===
-function getLiturgicalYear(date) {
-  const engine = new LiturgicalEngine();
-  const anchors = engine.getAnchors(date.getFullYear());
-  return (date.getTime() >= anchors.advent1.getTime()) ? date.getFullYear() + 1 : date.getFullYear();
-}
-
-// === HELPER: Get Sunday Cycle (A, B, or C) ===
-function getSundayCycle(year) {
-  return ["C", "A", "B"][year % 3];
-}
-
-// === HELPER: Get Weekday Cycle (I or II) ===
-function getWeekdayCycle(year) {
-  return (year % 2 === 0) ? "II" : "I";
-}
-
-// === MAIN: Find readings from database ===
-function findReadingInDatabase(targetTitle, date, targetCycle) {
-  if (!liturgicalDatabase) {
-    console.warn('[Readings System] No database loaded');
-    return null;
-  }
-
-  const searchString = targetTitle.toLowerCase().trim();
-  
-  if (!searchString) {
-    console.warn('[Readings System] Empty search string for', targetTitle);
-    return null;
-  }
-
-  console.log(`[Readings System] Searching for: "${targetTitle}" (${targetCycle})`);
-
-  // Helper function: recursively search through a node
-  function searchTree(node, depth = 0, path = '') {
-    if (!node || typeof node !== 'object') return null;
-
-    // Check if this node has a title (leaf node)
-    if (node.title) {
-      const nodeTitle = (node.title || "").toLowerCase();
-      // Exact match or close match
-      if (nodeTitle.includes(searchString) || searchString.includes(nodeTitle)) {
-        // Check if readings exist
-        if (node.readings && Array.isArray(node.readings) && node.readings.length > 0) {
-          console.log(`[Readings System] ✓ Found at ${path}: "${node.title}" with ${node.readings.length} reading(s)`);
-          return node;
-        }
-      }
-    }
-
-    // Recursively search through object keys
-    for (let key in node) {
-      if (key === 'readings' || key === 'title' || key === 'reference' || key === 'text' || key === 'url') {
-        continue; // Skip data fields
-      }
-
-      if (typeof node[key] === 'object' && node[key] !== null) {
-        // Check if this is a cycle level (I, II, A, B, C, fixed)
-        const isCycleKey = ['I', 'II', 'A', 'B', 'C', 'fixed'].includes(key);
-
-        // Only search relevant cycles
-        if (isCycleKey) {
-          if (key === targetCycle || key === 'fixed') {
-            const result = searchTree(node[key], depth + 1, path + '/' + key);
-            if (result) return result;
-          }
-        } else {
-          // Search other branches
-          const result = searchTree(node[key], depth + 1, path + '/' + key);
-          if (result) return result;
-        }
-      }
-    }
-
-    return null;
-  }
-
-  // Special handling for major feasts FIRST before generic search
-  if (searchString.includes('noeli') || searchString.includes('krismasi')) {
-    // Christmas: try "SHEREHE YA KUZALIWA BWANA"
-    const christmasPath = liturgicalDatabase.temporal_cycle?.christmas?.['01-nativity'];
-    if (christmasPath && christmasPath.fixed?.fixed?.readings) {
-      console.log('[Readings System] ✓ Found Christmas reading');
-      return christmasPath.fixed.fixed.readings;
-    }
-  }
-
-  // Epiphany handling (Epifania, Tokeo la Bwana)
-  if (searchString.includes('epifania') || searchString.includes('tokeo')) {
-    const epiphanyPath = liturgicalDatabase.temporal_cycle?.christmas?.['06-epiphany'];
-    if (epiphanyPath) {
-      // Try Sunday first if it's Sunday
-      if (date.getDay() === 0 && epiphanyPath.sunday && epiphanyPath.sunday[targetCycle]) {
-        if (epiphanyPath.sunday[targetCycle].readings) {
-          console.log('[Readings System] ✓ Found Epiphany Sunday reading');
-          return epiphanyPath.sunday[targetCycle].readings;
-        }
-      }
-      // Try weekday entries
-      const dayNames = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'];
-      const currentDayName = dayNames[date.getDay()];
-      if (epiphanyPath[currentDayName]) {
-        const dayNode = epiphanyPath[currentDayName];
-        if (dayNode.fixed?.readings) {
-          console.log(`[Readings System] ✓ Found Epiphany weekday reading: ${currentDayName}`);
-          return dayNode.fixed.readings;
-        }
-        // Try cycles
-        if (dayNode[targetCycle]?.readings) {
-          console.log(`[Readings System] ✓ Found Epiphany reading: ${currentDayName} (${targetCycle})`);
-          return dayNode[targetCycle].readings;
-        }
-      }
-    }
-  }
-
-  if (searchString.includes('pasaka') && (date.getDay() === 0 || searchString.includes('dominika'))) {
-    // Easter Sunday: try "Dominika ya Pasaka"
-    const easterPath = liturgicalDatabase.temporal_cycle?.easter?.['00-easter-sunday']?.sunday;
-    if (easterPath && easterPath[targetCycle]) {
-      if (easterPath[targetCycle].readings) {
-        console.log('[Readings System] ✓ Found Easter Sunday reading');
-        return easterPath[targetCycle].readings;
-      }
-    }
-  }
-
-  // Easter octave weekdays (Jumanne/Jumatatu/etc ndani ya Oktava ya Pasaka)
-  if (searchString.includes('oktava') && searchString.includes('pasaka')) {
-    const octavePath = liturgicalDatabase.temporal_cycle?.easter?.['01-easter-octave'];
-    if (octavePath) {
-      const dayOfWeek = date.getDay();
-      const dayNames = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'];
-      const currentDayName = dayNames[dayOfWeek];
-      
-      if (octavePath[currentDayName]) {
-        const dayNode = octavePath[currentDayName];
-        
-        // Try the correct cycle
-        if (dayNode[targetCycle] && dayNode[targetCycle].readings) {
-          console.log(`[Readings System] ✓ Found Easter octave reading: ${currentDayName} (${targetCycle})`);
-          return dayNode[targetCycle].readings;
-        }
-        
-        // Fallback to any available cycle
-        for (let cycle in dayNode) {
-          if (['I', 'II', 'A', 'B', 'C', 'fixed'].includes(cycle) && dayNode[cycle] && dayNode[cycle].readings) {
-            console.log(`[Readings System] ✓ Found Easter octave reading (fallback): ${currentDayName} (${cycle})`);
-            return dayNode[cycle].readings;
-          }
-        }
-      }
-    }
-  }
-
-  // Search temporal cycle first (seasons)
-  if (liturgicalDatabase.temporal_cycle) {
-    console.log('[Readings System] Searching temporal_cycle...');
-    let bestMatch = searchTree(liturgicalDatabase.temporal_cycle, 0, 'temporal_cycle');
-    if (bestMatch && bestMatch.readings) {
-      return bestMatch.readings;
-    }
-  }
-
-  // Smart weekday lookup for all seasons
-  // Patterns:
-  // - "Juma la 9 Kipindi cha Kawaida" → ordinary.week-09.[dayname]
-  // - "Juma la X la Majilio" → advent.week-X.[dayname]
-  // - "Juma la X la Kwaresima" → lent.week-X or after-ash-wednesday.[dayname]
-  // - "Juma la X la Pasaka" → easter.week-X.[dayname]
-  
-  const dayOfWeek = date.getDay();
-  const dayNames = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'];
-  const currentDayName = dayNames[dayOfWeek];
-  
-  const swahiliPatterns = {
-    'kipindi cha kawaida': { path: 'ordinary', format: 'week-{num}' },
-    'majilio': { path: 'advent', format: 'week-{num}' },
-    'kwaresima': { path: 'lent', format: 'week-{num}' },
-    'pasaka': { path: 'easter', format: 'week-{num}' }
-  };
-  
-  // Try to extract season and week number
-  for (const [pattern, config] of Object.entries(swahiliPatterns)) {
-    if (searchString.includes(pattern)) {
-      const weekMatch = searchString.match(/(\d+)/);
-      if (weekMatch) {
-        const weekNum = weekMatch[1];
-        const weekKey = config.format.replace('{num}', String(weekNum).padStart(2, '0'));
-        
-        const seasonPath = liturgicalDatabase.temporal_cycle[config.path];
-        if (seasonPath && seasonPath[weekKey]) {
-          const weekData = seasonPath[weekKey];
-          
-          // Try exact day name first
-          if (weekData[currentDayName]) {
-            const dayNode = weekData[currentDayName];
-            
-            // Try the correct cycle
-            if (dayNode[targetCycle] && dayNode[targetCycle].readings) {
-              console.log(`[Readings System] ✓ Found ${config.path} reading: ${currentDayName} of week ${weekNum} (${targetCycle})`);
-              return dayNode[targetCycle].readings;
-            }
-            
-            // Fallback to any available cycle
-            for (let cycle in dayNode) {
-              if (['I', 'II', 'A', 'B', 'C', 'fixed'].includes(cycle) && dayNode[cycle] && dayNode[cycle].readings) {
-                console.log(`[Readings System] ✓ Found ${config.path} reading (fallback cycle): ${currentDayName} of week ${weekNum} (${cycle})`);
-                return dayNode[cycle].readings;
-              }
-            }
-          }
-        }
-      }
-    }
-  }
-
-  // Special handling for Lent: check after-ash-wednesday section
-  if (searchString.includes('kwaresima')) {
-    const lentPath = liturgicalDatabase.temporal_cycle.lent;
-    if (lentPath && lentPath['after-ash-wednesday']) {
-      const afterAshWed = lentPath['after-ash-wednesday'];
-      if (afterAshWed[currentDayName]) {
-        const dayNode = afterAshWed[currentDayName];
-        for (let cycle in dayNode) {
-          if (['I', 'II', 'A', 'B', 'C', 'fixed'].includes(cycle) && dayNode[cycle] && dayNode[cycle].readings) {
-            console.log(`[Readings System] ✓ Found Lent reading in after-ash-wednesday: ${currentDayName} (${cycle})`);
-            return dayNode[cycle].readings;
-          }
-        }
-      }
-    }
-  }
-
-  // If not found in temporal, search sanctoral cycle (saints & fixed celebrations)
-  if (liturgicalDatabase.sanctoral_cycle) {
-    console.log('[Readings System] Searching sanctoral_cycle...');
-    let bestMatch = searchTree(liturgicalDatabase.sanctoral_cycle, 0, 'sanctoral_cycle');
-    if (bestMatch && bestMatch.readings) {
-      return bestMatch.readings;
-    }
-  }
-
-  console.warn(`[Readings System] ✗ Not found: "${targetTitle}"`);
-  return null;
-}
-
-// === MAIN: Render readings to page ===
-function renderReadings(readingsObj) {
-  const container = document.getElementById('drReadingsContainer');
-  if (!container) return;
-
-  // Clear loading state
-  container.innerHTML = '';
-
-  if (!readingsObj) {
-    container.innerHTML = '<p class="dr-error">Masomo hayajapatikana</p>';
-    return;
-  }
-
-  // Convert to array if object
-  const readingsArray = Array.isArray(readingsObj) ? readingsObj : Object.values(readingsObj || {});
-
-  if (readingsArray.length === 0) {
-    container.innerHTML = '<p class="dr-error">Masomo hayajapatikana kwa siku hii</p>';
-    return;
-  }
-
-  let html = '';
-  readingsArray.forEach(reading => {
-    if (!reading || !reading.reference || !reading.text) return;
-
-    const title = reading.title || 'Somo';
-    const reference = reading.reference || '';
-    const text = (reading.text || '').replace(/\n/g, '<br><br>');
-
-    html += `
-      <div class="dr-reading-block">
-        <div class="dr-reading-label">${title}</div>
-        <div class="dr-reading-ref">${reference}</div>
-        <div class="dr-reading-text">${text}</div>
-      </div>`;
-  });
-
-  container.innerHTML = html || '<p class="dr-error">Masomo hayajapatikana</p>';
-}
-
-// === MAIN: Update readings for a given date ===
-function updateReadingsDisplay(date) {
-  try {
-    const engine = new LiturgicalEngine();
-    const event = engine.getPrecedence(date);
-    const litYear = getLiturgicalYear(date);
-    const isSunday = date.getDay() === 0;
-    const cycle = isSunday ? getSundayCycle(litYear) : getWeekdayCycle(litYear);
-
-    console.log(`[Readings System] Date: ${date.toDateString()}, Event: ${event.name_sw}, Cycle: ${cycle}`);
-
-    // Try to find readings in database
-    const readings = findReadingInDatabase(event.name_sw, date, cycle);
-    renderReadings(readings);
-  } catch (err) {
-    console.error('[Readings System] Error in updateReadingsDisplay:', err);
-    const container = document.getElementById('drReadingsContainer');
-    if (container) {
-      container.innerHTML = '<p class="dr-error">Kosa: ' + err.message + '</p>';
-    }
-  }
-}
-
-// === INITIALIZATION: Load readings data and set up UI ===
-function initializeReadingsSystem() {
-  try {
-    // Load the LITURGICAL_DATA from readings.js (must be loaded first)
-    if (typeof LITURGICAL_DATA !== 'undefined') {
-      liturgicalDatabase = LITURGICAL_DATA;
-    } else {
-      console.warn('[Readings System] LITURGICAL_DATA not found. Readings will not be available.');
-      return;
-    }
-
-    // Set up event listeners for date navigation
-    const prevBtn = document.getElementById('drPrevBtn');
-    const todayBtn = document.getElementById('drTodayBtn');
-    const nextBtn = document.getElementById('drNextBtn');
-
-    if (prevBtn) {
-      prevBtn.addEventListener('click', () => {
-        currentReadingsDate = addDays(currentReadingsDate, -1);
-        updateReadingsDisplay(currentReadingsDate);
-      });
-    }
-
-    if (todayBtn) {
-      todayBtn.addEventListener('click', () => {
-        currentReadingsDate = new Date();
-        updateReadingsDisplay(currentReadingsDate);
-      });
-    }
-
-    if (nextBtn) {
-      nextBtn.addEventListener('click', () => {
-        currentReadingsDate = addDays(currentReadingsDate, 1);
-        updateReadingsDisplay(currentReadingsDate);
-      });
-    }
-
-    // Initial load
-    updateReadingsDisplay(currentReadingsDate);
-
-  } catch (error) {
-    console.error('[Readings System] Error:', error);
-  }
-}
-
-// Defer initialization until readings.js is loaded
-function waitForLiturgicalData() {
-  if (typeof LITURGICAL_DATA !== 'undefined') {
-    console.log('[Readings System] LITURGICAL_DATA found, initializing...');
-    initializeReadingsSystem();
-  } else {
-    console.log('[Readings System] Waiting for LITURGICAL_DATA...');
-    setTimeout(waitForLiturgicalData, 100);
-  }
-}
-
-// Start waiting for data when DOM is ready
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', waitForLiturgicalData);
-} else {
-  setTimeout(waitForLiturgicalData, 100);
-}

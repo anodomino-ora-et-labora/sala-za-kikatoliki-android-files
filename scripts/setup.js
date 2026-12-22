@@ -11,6 +11,7 @@
  *      — no machine-specific file needs to travel with the project.
  *   2. Locates a Java runtime >= 21 (JAVA_HOME / Android Studio JBR / Adoptium /
  *      system JVMs / `java` on PATH) and exports JAVA_HOME for the build.
+ *   0. Offers to prepare a new update notice and version (scripts/release.js).
  *   3. Runs `npm install`, sets the gradlew executable bit (macOS/Linux),
  *      runs `cap sync android`, then asks what to build:
  *        1) APK   (debug — quick install & test)
@@ -261,6 +262,12 @@ async function ensureSigningEnv() {
   process.env.JAVA_HOME = path.dirname(path.dirname(java.bin)); // .../bin/java -> <home>
   ok('Using Java ' + java.major + ' at: ' + java.bin);
   ok('JAVA_HOME=' + process.env.JAVA_HOME + ' (exported for this session only)');
+
+  // Before the sync, so the new notice and version go into this build
+  if (process.stdin.isTTY && !resolveBuildTarget()) {
+    const ans = await question('\nIs this a new update with a "What\'s New" notice? (y/N): ');
+    if (/^y(es)?$/i.test(ans)) await require('./release')();
+  }
 
   // 3) npm install + gradlew exec bit + cap sync
   log('\n[3/4] Dependencies & native sync\n');

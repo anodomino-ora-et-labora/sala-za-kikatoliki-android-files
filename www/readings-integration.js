@@ -12,8 +12,12 @@
  *  • Properly calls getPrecedence(date, anchors, fixed) with all 3 args
  *  • Checks sanctoral cycle (saints' days) by month+day key
  *  • Checks temporal cycle by season → week → weekday → cycle (I/II/A/B/C)
- *  • Only falls back to Anthropic API when the reading is genuinely absent
- *    in the local database
+ *
+ *  Languages:
+ *  • Swahili always comes from the local database (works offline).
+ *  • English is downloaded from evangelizo.org and kept on the device.
+ *    If it can't be downloaded, the Swahili readings are shown with a
+ *    notice, and English replaces them once the phone is back online.
  * ═══════════════════════════════════════════════════════════════════════
  */
 
@@ -28,10 +32,10 @@
   /* ── 2. STATE ─────────────────────────────────────────────────────── */
   let drCurrentDate = new Date();
   let drIsOpen      = false;
-  let drIsLoading   = false;
+  let drRequest     = 0;      // only the newest request may draw
+  let drWaiting     = false;  // showing Swahili while English is wanted
   let drInitialized = false;
   let drOpenRequested = false;
-  const drCache     = {};   // key → readings[]
 
   window.addEventListener("open-daily-readings", function () {
     if (!drInitialized) {
@@ -324,40 +328,78 @@
     }
   }
 
-  /* ── 9. API FALLBACK ──────────────────────────────────────────────── */
-  async function drFetchFromAPI(date, cycle) {
-    const isSunday  = date.getDay() === 0;
-    const dateStr   = date.toISOString().split("T")[0];
-    const lang      = localStorage.getItem("language") || "sw";
-    const feastName = drGetFeastName(date);
+  /* ── 9. ENGLISH READINGS (online) ─────────────────────────────────── */
+  // Only the date and the language code are sent. The feed refuses dates more
+  // than 30 days ahead. It follows the United States calendar.
+  const DR_FEED      = "https://feed.evangelizo.org/v2/reader.php";
+  const DR_STORE     = "drEnglish:";
+  const DR_STORE_MAX = 40;    // days kept on the device
+  const DR_TIMEOUT   = 10000;
 
-    const prompt =
-      `You are a Catholic liturgical assistant.\n` +
-      `Provide the Roman Rite Mass readings for:\n` +
-      `Date: ${dateStr}\n` +
-      `Feast: ${feastName || "(Ordinary Time)"}\n` +
-      `Lectionary cycle: ${isSunday ? "Sunday Year " + cycle : "Weekday Year " + cycle}\n` +
-      `Language: ${lang === "sw" ? "Swahili (Kiswahili)" : "English"}\n\n` +
-      `Return ONLY a valid JSON array — no markdown, no preamble.\n` +
-      `Each object: { "label": "...", "reference": "...", "text": "..." }\n` +
-      `Include: First Reading, Responsorial Psalm, (Second Reading on Sundays), Gospel Acclamation, Gospel.`;
+  function drDateKey(date) {   // local date, never toISOString() (that is UTC)
+    return date.getFullYear() + drPad2(date.getMonth() + 1) + drPad2(date.getDate());
+  }
 
-    const response = await fetch("https://api.anthropic.com/v1/messages", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        model: "claude-sonnet-4-20250514",
-        max_tokens: 1000,
-        messages: [{ role: "user", content: prompt }]
-      })
+  function drReadStored(date) {
+    try { return JSON.parse(localStorage.getItem(DR_STORE + drDateKey(date))); }
+    catch (e) { return null; }
+  }
+
+  function drStore(date, day) {
+    try {
+      localStorage.setItem(DR_STORE + drDateKey(date), JSON.stringify(day));
+      Object.keys(localStorage)
+        .filter(function (k) { return k.indexOf(DR_STORE) === 0; })
+        .sort()
+        .slice(0, -DR_STORE_MAX)
+        .forEach(function (k) { localStorage.removeItem(k); });
+    } catch (e) { console.warn("[DailyReadings] Could not store:", e); }
+  }
+
+  function drParseFeed(xml) {
+    const doc = new DOMParser().parseFromString(xml, "application/xml");
+    function field(tag) {
+      const el = doc.getElementsByTagName(tag)[0];
+      return el ? el.textContent.trim() : "";
+    }
+    const readings = [];
+    [["reading_text1", "First Reading"],
+     ["reading_text2", "Responsorial Psalm"],
+     ["reading_text3", "Second Reading"],
+     ["reading_gospel", "Gospel"]].forEach(function (part) {
+      const text = field(part[0]);
+      if (text) readings.push({
+        label: part[1],
+        reference: field(part[0] + "_st").replace(/\.$/, ""),
+        text: text
+      });
     });
+    // An error page or an empty day must not be shown or stored as readings
+    const complete = field("reading_text1") && field("reading_gospel");
+    return complete ? { title: field("litugic_t"), readings: readings } : null;
+  }
 
-    if (!response.ok) throw new Error("API " + response.status);
+  async function drFetchEnglish(date) {
+    const stored = drReadStored(date);
+    if (stored) return stored;
+    if (navigator.onLine === false) return null;
 
-    const data    = await response.json();
-    const rawText = (data.content || []).filter(b => b.type === "text").map(b => b.text).join("");
-    const clean   = rawText.replace(/```json|```/gi, "").trim();
-    return JSON.parse(clean);
+    const abort = new AbortController();
+    const timer = setTimeout(function () { abort.abort(); }, DR_TIMEOUT);
+    try {
+      const response = await fetch(
+        DR_FEED + "?date=" + drDateKey(date) + "&lang=AM&type=xml",
+        { signal: abort.signal });
+      if (!response.ok) return null;
+      const day = drParseFeed(await response.text());
+      if (day) drStore(date, day);
+      return day;
+    } catch (err) {
+      console.warn("[DailyReadings] English download failed:", err);
+      return null;
+    } finally {
+      clearTimeout(timer);
+    }
   }
 
   /* ── 10. FEAST NAME HELPER ────────────────────────────────────────── */
@@ -375,28 +417,6 @@
         : eng.getPrecedence(date);
       return lang === "sw" ? result.name_sw : result.name_en;
     } catch (e) { return ""; }
-  }
-
-  /* ── 11. CACHE + ORCHESTRATOR ─────────────────────────────────────── */
-  function drCacheKey(date, cycle) {
-    return date.getFullYear() + "-" + date.getMonth() + "-" + date.getDate() + "|" + cycle;
-  }
-
-  async function drFetchReadings(date, cycle) {
-    const key = drCacheKey(date, cycle);
-    if (drCache[key]) return drCache[key];
-
-    // Try local first
-    const local = drFindLocalReadings(date, cycle);
-    if (local && local.length > 0) {
-      drCache[key] = local;
-      return local;
-    }
-
-    // Fall back to API
-    const apiResult = await drFetchFromAPI(date, cycle);
-    drCache[key] = apiResult;
-    return apiResult;
   }
 
   /* ── 12. UI HELPERS ───────────────────────────────────────────────── */
@@ -436,73 +456,73 @@
       .replace(/>/g,"&gt;").replace(/"/g,"&quot;");
   }
 
-  function drRenderReadings(container, arr, fromAPI) {
+  function drRenderReadings(container, arr, notice, source) {
+    let html = notice ? '<p class="dr-notice" role="status">' + escHtml(notice) + "</p>" : "";
+
     if (!arr || arr.length === 0) {
-      drSetError(container, drT("Masomo hayajapatikana kwa siku hii.",
-                                "No readings found for this day."));
+      container.innerHTML = html + '<p class="dr-error">⚠️ ' +
+        drT("Masomo hayajapatikana kwa siku hii.",
+            "No readings found for this day.") + "</p>";
       return;
     }
 
-    let html = "";
     arr.forEach(function (r) {
       html +=
         '<div class="dr-reading-block">' +
           '<div class="dr-reading-label">'  + escHtml(r.label     || "") + "</div>" +
           '<div class="dr-reading-ref">'    + escHtml(r.reference || "") + "</div>" +
-          '<div class="dr-reading-text">'   + escHtml(r.text      || "").replace(/\r?\n/g,"<br>") + "</div>" +
+          '<div class="dr-reading-text">'   + escHtml(r.text      || "").replace(/\r\n|\r|\n/g,"<br>") + "</div>" +
         "</div>";
     });
 
-    if (fromAPI) {
-      html += '<p class="dr-ai-notice">' +
-        drT("Masomo haya yanatolewa na AI kwa mwongozo. Tafadhali thibitisha na chanzo rasmi.",
-            "Readings are AI-generated for guidance. Please verify with an official source.") +
-        "</p>";
-    }
+    if (source) html += '<p class="dr-source">' + escHtml(source) + "</p>";
 
     container.innerHTML = html;
   }
 
+  function drFallbackNotice(date) {
+    const lastDay = drAddDays(drStripTime(new Date()), 30);
+    if (drStripTime(date) > lastDay) {
+      return "English readings are not published this far ahead. " +
+             "Showing the Swahili readings.";
+    }
+    return "You are seeing the Swahili readings. " +
+           "English readings will appear when you are online.";
+  }
+
   /* ── 13. MAIN UPDATE ──────────────────────────────────────────────── */
   async function drUpdate(date) {
-    if (drIsLoading) return;
-    drIsLoading = true;
-
+    const request = ++drRequest;
     const { sunday, weekday } = drGetCycles(date);
-    const cycle    = date.getDay() === 0 ? sunday : weekday;
-    const cacheKey = drCacheKey(date, cycle);
+    const cycle     = date.getDay() === 0 ? sunday : weekday;
     const container = document.getElementById("drReadingsContainer");
-    if (!container) { drIsLoading = false; return; }
+    if (!container) return;
 
     drSetMeta(date, cycle);
     drSetLoading(container);
+    drWaiting = false;
 
     try {
-      // Check if local data is present (avoids unnecessary API call for cached results)
-      const local = drFindLocalReadings(date, cycle);
-      if (local && local.length > 0) {
-        drCache[cacheKey] = local;
-        drRenderReadings(container, local, false);
-      } else {
-        // API fallback
-        try {
-          const apiReads = await drFetchFromAPI(date, cycle);
-          drCache[cacheKey] = apiReads;
-          drRenderReadings(container, apiReads, true);
-        } catch (apiErr) {
-          console.error("[DailyReadings] API:", apiErr);
-          drSetError(container,
-            drT("Imeshindwa kupakia masomo. Angalia muunganiko wa mtandao.",
-                "Could not load readings. Check your internet connection."));
+      if (localStorage.getItem("language") === "en") {
+        const day = await drFetchEnglish(date);
+        if (request !== drRequest) return;   // date or language changed meanwhile
+        if (day) {
+          // The downloaded day names its own celebration
+          const feast = document.getElementById("drFeastName");
+          if (feast && day.title) feast.textContent = day.title;
+          drRenderReadings(container, day.readings, "", "Source: evangelizo.org");
+        } else {
+          drWaiting = true;
+          drRenderReadings(container, drFindLocalReadings(date, cycle), drFallbackNotice(date));
         }
+      } else {
+        drRenderReadings(container, drFindLocalReadings(date, cycle));
       }
     } catch (err) {
       console.error("[DailyReadings]", err);
       drSetError(container,
         drT("Kosa la ndani katika kupakia masomo.",
             "Internal error loading readings."));
-    } finally {
-      drIsLoading = false;
     }
   }
 
@@ -577,8 +597,18 @@
         const { sunday, weekday } = drGetCycles(drCurrentDate);
         const cycle = drCurrentDate.getDay() === 0 ? sunday : weekday;
         drSetMeta(drCurrentDate, cycle);
+        // script.js saves the new language first; then redraw the readings
+        setTimeout(function () {
+          if (drIsOpen) drUpdate(drCurrentDate);
+          else document.getElementById("drReadingsContainer").innerHTML = "";
+        }, 0);
       });
     }
+
+    // Back online: swap the Swahili stand-in for the English readings
+    window.addEventListener("online", function () {
+      if (drIsOpen && drWaiting) drUpdate(drCurrentDate);
+    });
 
     drInitialized = true;
     if (drOpenRequested) {

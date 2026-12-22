@@ -3535,7 +3535,8 @@ const NOVENAS = [
 window.Novenas = (function () {
   'use strict';
 
-  var cache = new Map();          // id -> rendered HTML (lazy)
+  var cache = new Map();          // id + language -> rendered HTML (lazy)
+  var currentId = null;           // novena in the detail view
   var BY_ID = new Map();          // id -> novena object
 
   function esc(s) {
@@ -3584,19 +3585,32 @@ window.Novenas = (function () {
       '</article>';
   }
 
-  function buildDetail(n) {
-    // days and extras are stored separately (schema), but the SOURCE order is
-    // what the reader follows: a preamble/intro extra comes before day 1.
-    var all = n.days.concat(n.extras);
-    all.sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
+  // English text lives in novenas-en.js, keyed by the same id. It is a different
+  // published text with its own sections, so it replaces the whole day list.
+  function englishUnits(n) {
+    var units = typeof NOVENAS_EN !== 'undefined' && NOVENAS_EN[n.id];
+    return units && units.map(function (u) {
+      return { label_en: u.label, label_sw: u.label, blocks: u.blocks };
+    });
+  }
+
+  function buildDetail(n, l) {
+    var all = l === 'en' && englishUnits(n);
+    if (!all) {
+      // days and extras are stored separately (schema), but the SOURCE order is
+      // what the reader follows: a preamble/intro extra comes before day 1.
+      all = n.days.concat(n.extras);
+      all.sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
+    }
     var html = '';
     for (var i = 0; i < all.length; i++) html += unitHtml(all[i]);
     return html;
   }
 
   function detailHtml(n) {
-    var html = cache.get(n.id);
-    if (html === undefined) { html = buildDetail(n); cache.set(n.id, html); }
+    var l = lang();
+    var html = cache.get(n.id + ':' + l);
+    if (html === undefined) { html = buildDetail(n, l); cache.set(n.id + ':' + l, html); }
     return html;
   }
 
@@ -3622,6 +3636,7 @@ window.Novenas = (function () {
   function render(id) {
     var n = BY_ID.get(id);
     if (!n) return false;
+    currentId = id;
     var titleEl = document.getElementById('novenaDetailTitle');
     var bodyEl = document.getElementById('novenaDetailBody');
     if (titleEl) {
@@ -3635,6 +3650,11 @@ window.Novenas = (function () {
       localise(bodyEl);
     }
     return true;
+  }
+
+  // Swap the open novena's text after a language change.
+  function refresh() {
+    if (currentId !== null) render(currentId);
   }
 
   // Show the detail view for one novena (same page, different novena).
@@ -3732,6 +3752,7 @@ window.Novenas = (function () {
     list: list,
     render: render,
     open: open,
+    refresh: refresh,
     back: back,
     data: NOVENAS
   };

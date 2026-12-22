@@ -2126,13 +2126,20 @@ body.easter-dark .saints-categories .category.active {
 }
 
 /* ── AI-generated readings notice ── */
-.dr-ai-notice {
+.dr-notice {
+  font-size: 0.9rem;
+  text-align: center;
+  margin: 0 0 0.75rem;
+  padding: 0.6rem 0.75rem;
+  border: 1px dashed currentColor;
+  border-radius: 8px;
+}
+
+.dr-source {
   font-size: 0.78rem;
   opacity: 0.55;
   text-align: center;
-  margin-top: 0.5rem;
-  margin-bottom: 0.75rem;
-  font-style: italic;
+  margin: 0.5rem 0 0.75rem;
 }
 
 /* ── Navigation buttons row ── */
@@ -2394,4 +2401,10 @@ body.easter-dark .saints-categories .category.active {
     max-width: 6rem;
     font-size: 0.68rem;
   }
+}
+
+/* Contact details are for new users only (see script.js, 7.3) */
+.existing-user .about-contact,
+.existing-user .release-notes-contact {
+  display: none !important;
 }
