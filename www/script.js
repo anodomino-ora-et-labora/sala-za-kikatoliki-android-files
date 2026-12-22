@@ -1541,6 +1541,8 @@ function showScene() {
   else kanga.style.removeProperty("--scene");
 }
 
+const IS_IOS = !!(window.Capacitor && Capacitor.getPlatform && Capacitor.getPlatform() === "ios");
+
 // The clock and battery are drawn over the header, so they follow its colour
 function matchSystemBars() {
   const bars = window.Capacitor && Capacitor.Plugins && Capacitor.Plugins.SystemBars;
@@ -1996,7 +1998,8 @@ const READINGS_SLOT = 3;
 const SAINT_HOUR = 8;
 const SAINT_MINUTE = 0;
 // How many days of reminders are pre-scheduled; opening the app rolls the window on.
-const PRAYER_DAYS_AHEAD = 14;
+// An iPhone keeps at most 64 waiting reminders per app: 6 a day for 10 days.
+const PRAYER_DAYS_AHEAD = IS_IOS ? 10 : 14;
 // Ids used by earlier versions of this file (repeating "on" alarms + saint ids).
 const LEGACY_PRAYER_IDS = [1, 2, 3, 4, 5, 100, 101, 102, 103, 104, 105, 106];
 // Minimum interval between automatic re-schedules (app resumes can be frequent).
@@ -2108,7 +2111,7 @@ async function requestNotificationPermission() {
 // for hours, which is why reminders arrived late and then in one batch.
 async function ensureExactAlarmPermission(force) {
   const LocalNotifications = getLocalNotifications();
-  if (!LocalNotifications) return false;
+  if (!LocalNotifications || IS_IOS) return false;
   try {
     const state = await LocalNotifications.checkExactNotificationSetting();
     if (state && state.exact_alarm === 'granted') return true;
@@ -2402,6 +2405,7 @@ function setAlarmPermissionLabel(button, en, sw, disabled) {
 async function refreshAlarmPermissionButton() {
   const button = document.getElementById('alarmPermissionBtn');
   if (!button) return;
+  if (IS_IOS) { button.style.display = 'none'; return; }   // an Android-only permission
   const LocalNotifications = getLocalNotifications();
   if (!LocalNotifications) {
     // Browser preview / build without the plugin.
@@ -2604,6 +2608,12 @@ document.addEventListener("DOMContentLoaded", async () => {
   const nameInput = document.getElementById("userNameInput"), saveName = document.getElementById("saveUserDetailsBtn");
   const showSave = () => { if (document.activeElement === nameInput) saveName.scrollIntoView({ block: "end" }); };
   window.addEventListener("resize", showSave);
+  // An iPhone lays the keyboard over the page, so lift the name screen by its height
+  if (IS_IOS && window.visualViewport) visualViewport.addEventListener("resize", () => {
+    const keys = Math.max(0, innerHeight - visualViewport.height);
+    document.getElementById("setupModal").style.bottom = keys + "px";
+    showSave();
+  });
   nameInput.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); nameInput.blur(); saveName.click(); } });
 
   document.getElementById('saveUserDetailsBtn').addEventListener('click', async () => {
