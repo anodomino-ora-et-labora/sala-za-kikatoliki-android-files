@@ -1,5 +1,18 @@
-import json, re, subprocess, sys, time, urllib.request
+"""Taps real prayer reminders on an Android emulator and checks that each opens its prayer.
+
+Run by .github/workflows/android-test.yml. By hand, with an emulator running and the debug
+app at app.apk (from the root of the repository):
+
+    pip install websocket-client
+    python3 tests/android/tap.py 36        # 36 is the emulator's API level
+
+It ends with an error when a tap fails. Pictures are saved in out/.
+"""
+import json, os, re, subprocess, sys, time, urllib.request
 import websocket
+os.makedirs("out", exist_ok=True)
+VERSION = re.search(r'"version": "([^"]+)"', open("www/release.js", encoding="utf8").read())[1]
+SEEN = "releaseNotesVersion" + VERSION.replace(".", "_") + "Seen"   # its notice is closed
 API, P = sys.argv[1], "com.salazakikatoliki.oraetlabora"
 def adb(*a, out=False):
     try: r = subprocess.run(["adb", *a], capture_output=True, timeout=90)
@@ -36,7 +49,7 @@ sh(f"appops set {P} SCHEDULE_EXACT_ALARM allow")
 sh(f"am start -n {P}/.MainActivity"); time.sleep(15)
 print("web engine", page("(navigator.userAgent.match(/Chrome\\/[0-9]+/)||[''])[0]"), "| app script runs:", page("typeof showCategory", 3))
 shot("0-first")
-page("localStorage.userName='Maria';localStorage.language='sw';localStorage.releaseNotesVersion5_0Seen='true';setTimeout(()=>location.reload(),200);1"); time.sleep(8); shot("1-home")
+page(f"localStorage.userName='Maria';localStorage.language='sw';localStorage['{SEEN}']='true';setTimeout(()=>location.reload(),200);1"); time.sleep(8); shot("1-home")
 want = {1: ("Sala ya Asubuhi", "Morning Prayer"), 2: ("Malaika wa Bwana (Mchana)", "The Angelus Prayer."), 3: ("Masomo ya Misa", None), 4: ("Malaika wa Bwana (Jioni)", "The Angelus Prayer."), 5: ("Sala ya Jioni", "Evening Prayer"), 6: ("Mtakatifu wa Leo", None)}
 for cold in (True, False):
     for slot, (title, prayer) in want.items():
