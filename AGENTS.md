@@ -382,10 +382,12 @@ the app by hand **over** the version from Google Play.
 **5. On iPhone.** The tests are in the iPhone repository, in `tests/ios/`. They install the app on two
 simulated iPhones (the newest Pro and an iPhone SE), tap real buttons and reminders, and take
 pictures.
-- Start: GitHub > Actions > **Test the iPhone app** > Run workflow > `main`. It takes about 18 minutes,
-  and Mac minutes count ten times, so run it before a release.
+- Start: GitHub > Actions > **Test the iPhone app** > Run workflow > `main`. It takes about 10 minutes
+  on two phones side by side, and Mac minutes count ten times. The free minutes of a month ran out
+  once and GitHub then stopped every run, so run it only before a release.
 - A failure gives the run a red cross. The step "Tap through the app" says what went wrong, such as
-  `CHECK FAILED: button Endelea can be pressed`. The artifact `test-results` has the logs and pictures.
+  `CHECK FAILED: button Endelea can be pressed`. The artifacts `test-results-big` and
+  `test-results-small` have the logs and pictures.
 - When the words of a button or prayer change, change them in `TapTests.swift` too.
 - Not covered: English, Easter time, sharing, and a real update from version 4 (it is imitated).
 
@@ -418,7 +420,8 @@ git rev-parse HEAD:www
 - iPhone differences: no exact alarm permission, 10 days of reminders, the keyboard lies over the
   page, and sharing uses the Swift `VerseImage` plugin.
 - iPhone test copies may have a higher number so that the notice shows again. Put the number back
-  before a merge into `main`.
+  before a merge into `main`. The branch `new-year-test` there pretends that it is January; never
+  merge it.
 
 ## 11. Mistakes already made: do not repeat them
 
