@@ -29,9 +29,14 @@ them into the APK/AAB.
 npm run release
 ```
 
-It asks for the version, whether the update is for English users, Swahili users or both,
-and what is new. It writes `www/release.js` and updates the version in
-`android/app/build.gradle`. `npm run setup` offers the same questions before building.
+It shows the notice in `www/release.js` and asks:
+
+1. **Use these points** (just press Enter): nothing is typed again. If `www/release.js` has a new
+   version, `android/app/build.gradle` gets it too, with the next version code.
+2. **Write new points**: it asks for the version, whether the update is for English users, Swahili
+   users or both, and what is new, and writes both files.
+
+`npm run setup` (`./setup.sh`) asks the same before building.
 
 Contact details are always shown to new users only; no question is needed for that.
 
