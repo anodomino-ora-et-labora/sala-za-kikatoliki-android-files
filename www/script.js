@@ -2205,14 +2205,14 @@ function getPrayerNotificationContent(language, date) {
   const content = {
     en: [
       { title: "Morning Prayer 🌅", body: "6:00 AM - Time for Morning Prayer." },
-      { title: "Midday Prayer ☀️", body: `12:00 PM - Time for ${angelus}.` },
+      { title: `${easter ? "Queen of Heaven" : "Angelus"} (Noon) ☀️`, body: `12:00 PM - Time for ${angelus}.` },
       { title: "Daily Mass Readings 📖", body: "7:00 AM - Read today's Mass readings." },
       { title: `${easter ? "Queen of Heaven" : "Angelus"} (Evening) 🌆`, body: `6:00 PM - Time for ${angelus}.` },
       { title: "Evening Prayer 🌙", body: "9:00 PM - Evening Prayer before you sleep." }
     ],
     sw: [
       { title: "Sala ya Asubuhi 🌅", body: "Saa 12:00 Asubuhi - Ni wakati wa Sala ya Asubuhi." },
-      { title: "Sala ya Mchana ☀️", body: `Saa 6:00 Mchana - Ni wakati wa kusali ${angelus}.` },
+      { title: `${angelus} (Mchana) ☀️`, body: `Saa 6:00 Mchana - Ni wakati wa kusali ${angelus}.` },
       { title: "Masomo ya Misa ya Kila Siku 📖", body: "Saa 1:00 Asubuhi - Soma masomo ya Misa ya leo." },
       { title: `${angelus} (Jioni) 🌆`, body: `Saa 12:00 Jioni - Ni wakati wa kusali ${angelus}.` },
       { title: "Sala ya Jioni 🌙", body: "Saa 3:00 Usiku - Ni wakati wa Sala ya Jioni kabla ya kulala." }

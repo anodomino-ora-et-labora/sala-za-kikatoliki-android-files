@@ -5849,8 +5849,8 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "Zab 104:1, 24, 29-31, 34",
-                "text": "Ee nafsi yangu, umhimidi Bwana. \rWewe, Bwana, Mungu wangu, \rUmejifanya mkuu sana; \rUmejivika heshima na adhama. \rEe Bwana, jinsi yalivyo mengi matendo yako! \rKwa hekima umevifanya vyote pia. \rDunia imejaa mali zako. \r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi.\nWewe wauficha uso wako, \rWao wanafadhaika; \rWaiondoa pumzi yao, wanakufa, \rNa kuyarudia mavumbi yao, \rWaipeleka roho yako, wanaumbwa, \rNawe waufanya upya uso wa nchi.\r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi.\nUtukufu wa Bwana na udumu milele; \rBwana na ayafurahie matendo yake.\rKutafakari kwangu na kuwe kutamu kwake; \rMimi nitamfurahia Bwana. \r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi."
+                "reference": "Zab 104:1-2, 5-6, 10, 12-14, 24, 35",
+                "text": "Ee nafsi yangu, umhimidi Bwana.\rWewe, Bwana, Mungu wangu,\rUmejifanya mkuu sana;\rUmejivika heshima na adhama.\rUmejivika nuru kama vazi;\rUmezitandika mbingu kama pazia; \r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi.\nUliiweka nchi juu ya misingi yake,\rIsitikisike milele.\rUliifunika kwa vilindi kama kwa vazi,\rMaji yalikuwa yakisimama juu ya milima. \r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi.\nHupeleka chemchemi katika mabonde;\rZapita kati ya milima;\rKandokando hukaa ndege wa angani;\rKati ya matawi hutoa sauti zao. \r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi.\nHuinywesha milima toka orofa zake;\rNchi imeshiba mazao ya kazi zako.\rHuyameesha majani kwa makundi,\rNa maboga kwa matumizi ya mwanadamu;\rIli atoe chakula katika nchi. \r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi.\nEe Bwana, jinsi yalivyo mengi matendo yako!\rKwa hekima umevifanya vyote pia.\rDunia imejaa mali zako.\rEe nafsi yangu, umhimidi Bwana. \r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi."
               },
               {
                 "title": "Somo la 2",
@@ -5869,8 +5869,8 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "Kut 15:1-6",
-                "text": "Nitamwimbia Bwana, kwa maana ametukuka sana; \rFarasi na mpanda farasi amewatupa baharini.\rBwana ni nguvu zangu, na wimbo wangu;\rNaye amekuwa wokovu wangu.\rYeye ni Mungu wangu, nami nitamsifu;\rNi Mungu wa baba yangu, nami nitamtukuza. \r(K) Nitamwimbia Bwana, kwa maana ametukuka sana.\nBwana ni mtu wa vita,\rBwana ndilo jina lake.\rMagari ya Farao na jeshi lake amewatupa baharini, \rMaakida yake wateule wamezama katika bahari ya Shamu. \r(K) Nitamwimbia Bwana, kwa maana ametukuka sana.\nVilindi vimewafunikiza,\rWalizama vilindini kama jiwe.\rBwana, mkono wako wa kuume \rumepata fahari ya uwezo,\rBwana, mkono wako wa kuume wawasetaseta adui.\r(K) Nitamwimbia Bwana, kwa maana ametukuka sana."
+                "reference": "Kut 15:1-6, 17-18",
+                "text": "Nitamwimbia Bwana, kwa maana ametukuka sana; \rFarasi na mpanda farasi amewatupa baharini.\rBwana ni nguvu zangu, na wimbo wangu;\rNaye amekuwa wokovu wangu.\rYeye ni Mungu wangu, nami nitamsifu;\rNi Mungu wa baba yangu, nami nitamtukuza. \r(K) Nitamwimbia Bwana, kwa maana ametukuka sana.\nBwana ni mtu wa vita,\rBwana ndilo jina lake.\rMagari ya Farao na jeshi lake amewatupa baharini, \rMaakida yake wateule wamezama katika bahari ya Shamu. \r(K) Nitamwimbia Bwana, kwa maana ametukuka sana.\nVilindi vimewafunikiza,\rWalizama vilindini kama jiwe.\rBwana, mkono wako wa kuume \rumepata fahari ya uwezo,\rBwana, mkono wako wa kuume wawasetaseta adui.\r(K) Nitamwimbia Bwana, kwa maana ametukuka sana.\nUtawaingiza, na kuwapanda katika mlima wa urithi wako,\rMahali pale ulipojifanyia, Ee Bwana, ili upakae,\rPale patakatifu ulipopaweka imara, Bwana, kwa mikono yako.\rBwana atatawala milele na milele. \r(K) Nitamwimbia Bwana, kwa maana ametukuka sana."
               },
               {
                 "title": "Somo la 4",
@@ -5946,8 +5946,8 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "Zab 104:1, 24, 29-31, 34",
-                "text": "Ee nafsi yangu, umhimidi Bwana. \rWewe, Bwana, Mungu wangu, \rUmejifanya mkuu sana; \rUmejivika heshima na adhama. \rEe Bwana, jinsi yalivyo mengi matendo yako! \rKwa hekima umevifanya vyote pia. \rDunia imejaa mali zako. \r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi.\nWewe wauficha uso wako, \rWao wanafadhaika; \rWaiondoa pumzi yao, wanakufa, \rNa kuyarudia mavumbi yao, \rWaipeleka roho yako, wanaumbwa, \rNawe waufanya upya uso wa nchi.\r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi.\nUtukufu wa Bwana na udumu milele; \rBwana na ayafurahie matendo yake.\rKutafakari kwangu na kuwe kutamu kwake; \rMimi nitamfurahia Bwana. \r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi."
+                "reference": "Zab 104:1-2, 5-6, 10, 12-14, 24, 35",
+                "text": "Ee nafsi yangu, umhimidi Bwana.\rWewe, Bwana, Mungu wangu,\rUmejifanya mkuu sana;\rUmejivika heshima na adhama.\rUmejivika nuru kama vazi;\rUmezitandika mbingu kama pazia; \r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi.\nUliiweka nchi juu ya misingi yake,\rIsitikisike milele.\rUliifunika kwa vilindi kama kwa vazi,\rMaji yalikuwa yakisimama juu ya milima. \r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi.\nHupeleka chemchemi katika mabonde;\rZapita kati ya milima;\rKandokando hukaa ndege wa angani;\rKati ya matawi hutoa sauti zao. \r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi.\nHuinywesha milima toka orofa zake;\rNchi imeshiba mazao ya kazi zako.\rHuyameesha majani kwa makundi,\rNa maboga kwa matumizi ya mwanadamu;\rIli atoe chakula katika nchi. \r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi.\nEe Bwana, jinsi yalivyo mengi matendo yako!\rKwa hekima umevifanya vyote pia.\rDunia imejaa mali zako.\rEe nafsi yangu, umhimidi Bwana. \r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi."
               },
               {
                 "title": "Somo la 2",
@@ -5966,8 +5966,8 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "Kut 15:1-6",
-                "text": "Nitamwimbia Bwana, kwa maana ametukuka sana; \rFarasi na mpanda farasi amewatupa baharini.\rBwana ni nguvu zangu, na wimbo wangu;\rNaye amekuwa wokovu wangu.\rYeye ni Mungu wangu, nami nitamsifu;\rNi Mungu wa baba yangu, nami nitamtukuza. \r(K) Nitamwimbia Bwana, kwa maana ametukuka sana.\nBwana ni mtu wa vita,\rBwana ndilo jina lake.\rMagari ya Farao na jeshi lake amewatupa baharini, \rMaakida yake wateule wamezama katika bahari ya Shamu. \r(K) Nitamwimbia Bwana, kwa maana ametukuka sana.\nVilindi vimewafunikiza,\rWalizama vilindini kama jiwe.\rBwana, mkono wako wa kuume \rumepata fahari ya uwezo,\rBwana, mkono wako wa kuume wawasetaseta adui.\r(K) Nitamwimbia Bwana, kwa maana ametukuka sana."
+                "reference": "Kut 15:1-6, 17-18",
+                "text": "Nitamwimbia Bwana, kwa maana ametukuka sana; \rFarasi na mpanda farasi amewatupa baharini.\rBwana ni nguvu zangu, na wimbo wangu;\rNaye amekuwa wokovu wangu.\rYeye ni Mungu wangu, nami nitamsifu;\rNi Mungu wa baba yangu, nami nitamtukuza. \r(K) Nitamwimbia Bwana, kwa maana ametukuka sana.\nBwana ni mtu wa vita,\rBwana ndilo jina lake.\rMagari ya Farao na jeshi lake amewatupa baharini, \rMaakida yake wateule wamezama katika bahari ya Shamu. \r(K) Nitamwimbia Bwana, kwa maana ametukuka sana.\nVilindi vimewafunikiza,\rWalizama vilindini kama jiwe.\rBwana, mkono wako wa kuume \rumepata fahari ya uwezo,\rBwana, mkono wako wa kuume wawasetaseta adui.\r(K) Nitamwimbia Bwana, kwa maana ametukuka sana.\nUtawaingiza, na kuwapanda katika mlima wa urithi wako,\rMahali pale ulipojifanyia, Ee Bwana, ili upakae,\rPale patakatifu ulipopaweka imara, Bwana, kwa mikono yako.\rBwana atatawala milele na milele. \r(K) Nitamwimbia Bwana, kwa maana ametukuka sana."
               },
               {
                 "title": "Somo la 4",
@@ -6043,8 +6043,8 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "Zab 104:1, 24, 29-31, 34",
-                "text": "Ee nafsi yangu, umhimidi Bwana. \rWewe, Bwana, Mungu wangu, \rUmejifanya mkuu sana; \rUmejivika heshima na adhama. \rEe Bwana, jinsi yalivyo mengi matendo yako! \rKwa hekima umevifanya vyote pia. \rDunia imejaa mali zako. \r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi.\nWewe wauficha uso wako, \rWao wanafadhaika; \rWaiondoa pumzi yao, wanakufa, \rNa kuyarudia mavumbi yao, \rWaipeleka roho yako, wanaumbwa, \rNawe waufanya upya uso wa nchi.\r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi.\nUtukufu wa Bwana na udumu milele; \rBwana na ayafurahie matendo yake.\rKutafakari kwangu na kuwe kutamu kwake; \rMimi nitamfurahia Bwana. \r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi."
+                "reference": "Zab 104:1-2, 5-6, 10, 12-14, 24, 35",
+                "text": "Ee nafsi yangu, umhimidi Bwana.\rWewe, Bwana, Mungu wangu,\rUmejifanya mkuu sana;\rUmejivika heshima na adhama.\rUmejivika nuru kama vazi;\rUmezitandika mbingu kama pazia; \r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi.\nUliiweka nchi juu ya misingi yake,\rIsitikisike milele.\rUliifunika kwa vilindi kama kwa vazi,\rMaji yalikuwa yakisimama juu ya milima. \r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi.\nHupeleka chemchemi katika mabonde;\rZapita kati ya milima;\rKandokando hukaa ndege wa angani;\rKati ya matawi hutoa sauti zao. \r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi.\nHuinywesha milima toka orofa zake;\rNchi imeshiba mazao ya kazi zako.\rHuyameesha majani kwa makundi,\rNa maboga kwa matumizi ya mwanadamu;\rIli atoe chakula katika nchi. \r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi.\nEe Bwana, jinsi yalivyo mengi matendo yako!\rKwa hekima umevifanya vyote pia.\rDunia imejaa mali zako.\rEe nafsi yangu, umhimidi Bwana. \r(K) Waipeleka roho yako, Ee Bwana, Nawe waufanya upya uso wa nchi."
               },
               {
                 "title": "Somo la 2",
@@ -6063,8 +6063,8 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "Kut 15:1-6",
-                "text": "Nitamwimbia Bwana, kwa maana ametukuka sana; \rFarasi na mpanda farasi amewatupa baharini.\rBwana ni nguvu zangu, na wimbo wangu;\rNaye amekuwa wokovu wangu.\rYeye ni Mungu wangu, nami nitamsifu;\rNi Mungu wa baba yangu, nami nitamtukuza. \r(K) Nitamwimbia Bwana, kwa maana ametukuka sana.\nBwana ni mtu wa vita,\rBwana ndilo jina lake.\rMagari ya Farao na jeshi lake amewatupa baharini, \rMaakida yake wateule wamezama katika bahari ya Shamu. \r(K) Nitamwimbia Bwana, kwa maana ametukuka sana.\nVilindi vimewafunikiza,\rWalizama vilindini kama jiwe.\rBwana, mkono wako wa kuume \rumepata fahari ya uwezo,\rBwana, mkono wako wa kuume wawasetaseta adui.\r(K) Nitamwimbia Bwana, kwa maana ametukuka sana."
+                "reference": "Kut 15:1-6, 17-18",
+                "text": "Nitamwimbia Bwana, kwa maana ametukuka sana; \rFarasi na mpanda farasi amewatupa baharini.\rBwana ni nguvu zangu, na wimbo wangu;\rNaye amekuwa wokovu wangu.\rYeye ni Mungu wangu, nami nitamsifu;\rNi Mungu wa baba yangu, nami nitamtukuza. \r(K) Nitamwimbia Bwana, kwa maana ametukuka sana.\nBwana ni mtu wa vita,\rBwana ndilo jina lake.\rMagari ya Farao na jeshi lake amewatupa baharini, \rMaakida yake wateule wamezama katika bahari ya Shamu. \r(K) Nitamwimbia Bwana, kwa maana ametukuka sana.\nVilindi vimewafunikiza,\rWalizama vilindini kama jiwe.\rBwana, mkono wako wa kuume \rumepata fahari ya uwezo,\rBwana, mkono wako wa kuume wawasetaseta adui.\r(K) Nitamwimbia Bwana, kwa maana ametukuka sana.\nUtawaingiza, na kuwapanda katika mlima wa urithi wako,\rMahali pale ulipojifanyia, Ee Bwana, ili upakae,\rPale patakatifu ulipopaweka imara, Bwana, kwa mikono yako.\rBwana atatawala milele na milele. \r(K) Nitamwimbia Bwana, kwa maana ametukuka sana."
               },
               {
                 "title": "Somo la 4",
