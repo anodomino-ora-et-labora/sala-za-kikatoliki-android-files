@@ -24,7 +24,10 @@ def page(js, tries=20):
             return r["result"].get("value")
         except Exception as e: err = repr(e)[:200]; time.sleep(2)
     print("page error:", err); return None
-def ok(n, c): print(("ok   " if c else "FAIL ") + f"[{API}] {n}", flush=True)
+bad = []
+def ok(n, c):
+    if not c: bad.append(n)
+    print(("ok   " if c else "FAIL ") + f"[{API}] {n}", flush=True)
 STATE = """JSON.stringify({open:[...document.querySelectorAll('.prayer.open .prayer-button')].filter(e=>e.offsetParent).map(e=>e.querySelector('[data-en]').dataset.en),
  readings:document.getElementById('daily-readings-section').classList.contains('dr-open')&&scrollY>50,
  feast:document.getElementById('feastModal').style.display==='flex'?document.getElementById('feastPopupTitle').textContent:''})"""
@@ -34,12 +37,12 @@ sh(f"am start -n {P}/.MainActivity"); time.sleep(15)
 print("web engine", page("(navigator.userAgent.match(/Chrome\\/[0-9]+/)||[''])[0]"), "| app script runs:", page("typeof showCategory", 3))
 shot("0-first")
 page("localStorage.userName='Maria';localStorage.language='sw';localStorage.releaseNotesVersion5_0Seen='true';setTimeout(()=>location.reload(),200);1"); time.sleep(8); shot("1-home")
-want = {1: ("Sala ya Asubuhi", "Morning Prayer"), 2: ("Sala ya Mchana", "The Angelus Prayer."), 3: ("Masomo ya Misa", None), 4: ("Sala ya Jioni", "The Angelus Prayer."), 5: ("Sala ya Usiku", "Evening Prayer"), 6: ("Mtakatifu wa Leo", None)}
+want = {1: ("Sala ya Asubuhi", "Morning Prayer"), 2: ("Sala ya Mchana", "The Angelus Prayer."), 3: ("Masomo ya Misa", None), 4: ("Malaika wa Bwana (Jioni)", "The Angelus Prayer."), 5: ("Sala ya Jioni", "Evening Prayer"), 6: ("Mtakatifu wa Leo", None)}
 for cold in (True, False):
     for slot, (title, prayer) in want.items():
         name = f"{'closed' if cold else 'open'} app, {title}"
         sh(f"am start -n {P}/.MainActivity"); time.sleep(3)
-        page(f"""window.__id=0;Capacitor.Plugins.LocalNotifications.removeAllDeliveredNotifications().then(function(){{var c=getPrayerNotificationContent('sw');var s=PRAYER_SLOTS.find(function(x){{return x.slot==={slot}}});
+        page(f"""window.__id=0;Capacitor.Plugins.LocalNotifications.removeAllDeliveredNotifications().then(function(){{var c=getPrayerNotificationContent('sw',new Date());var s=PRAYER_SLOTS.find(function(x){{return x.slot==={slot}}});
           var n=prayerNotificationPayload({slot},new Date(),s?c[s.index].title:'Mtakatifu wa Leo',s?c[s.index].body:'Leo');n.schedule={{at:new Date(Date.now()+12000),allowWhileIdle:true}};
           showCategory('home');document.getElementById('feastModal').style.display='none';window.__n=n;return Capacitor.Plugins.LocalNotifications.schedule({{notifications:[n]}})}}).then(function(){{window.__id=window.__n.id}},function(e){{window.__id=String(e)}});1""", 5)
         time.sleep(2); print("   planned", page("window.__id", 3))
@@ -67,3 +70,4 @@ for cold in (True, False):
         if not good: print("   ", st)
         if cold: shot(f"3-tapped-{slot}")
 print(sh("logcat -d -s AndroidRuntime:E Capacitor/Console:E")[-900:])
+print("failed:", len(bad)); sys.exit(1 if bad else 0)
