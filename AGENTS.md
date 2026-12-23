@@ -384,9 +384,11 @@ pictures.
 ## 9. Releasing
 
 1. All work is merged into `main` with the owner's yes.
-2. Run `npm run release`. It asks for the version, who the update is for and what is new, then
-   writes `www/release.js` and raises `versionCode` and `versionName`. By hand, change **both**
-   files. Google Play refuses a `versionCode` that was used before.
+2. Write the version, who it is for and the points in `www/release.js`, then run `npm run release`
+   (or `./setup.sh`) and choose **1) Use these points**: it gives `build.gradle` the same version and
+   the next `versionCode`. **2) Write new points** asks for everything and writes both files.
+   Google Play refuses a `versionCode` that is not higher than every one used before; after 4.x
+   (41 to 43), version 5.0 has 50.
 3. Write the notice for users: short, what they can now do, no technical words, both languages.
    People who come from 5.0 or later see only this notice.
 4. Test the update over the version now on Google Play.

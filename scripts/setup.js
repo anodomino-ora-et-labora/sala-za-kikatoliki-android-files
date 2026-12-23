@@ -11,7 +11,8 @@
  *      — no machine-specific file needs to travel with the project.
  *   2. Locates a Java runtime >= 21 (JAVA_HOME / Android Studio JBR / Adoptium /
  *      system JVMs / `java` on PATH) and exports JAVA_HOME for the build.
- *   0. Offers to prepare a new update notice and version (scripts/release.js).
+ *   0. Shows the "What's New" notice in www/release.js: use it, or write new points
+ *      (scripts/release.js).
  *   3. Runs `npm install`, sets the gradlew executable bit (macOS/Linux),
  *      runs `cap sync android`, then asks what to build:
  *        1) APK   (debug — quick install & test)
@@ -168,9 +169,12 @@ function promptHidden(query) {
     stdin.resume();
     stdin.setEncoding('utf8');
     let buf = '';
-    const onData = (char) => {
-      char = String(char);
+    // A pasted password arrives in one piece, so it is read letter by letter
+    let done = false;
+    const onData = (piece) => { for (const char of String(piece)) if (!done) onChar(char); };
+    const onChar = (char) => {
       if (char === '\n' || char === '\r' || char === '\u0004') {
+        done = true;
         stdin.setRawMode(false); stdin.pause(); stdin.removeListener('data', onData);
         process.stdout.write('\n');
         resolve(buf);
@@ -178,7 +182,8 @@ function promptHidden(query) {
         stdin.setRawMode(false); stdin.pause(); stdin.removeListener('data', onData);
         process.exit(130);
       } else if (char === '\u007f' || char === '\b') { // backspace
-        buf = buf.slice(0, -1); process.stdout.write('\b \b');
+        if (buf) process.stdout.write('\b \b');
+        buf = buf.slice(0, -1);
       } else {
         buf += char; process.stdout.write('*');
       }
@@ -265,8 +270,7 @@ async function ensureSigningEnv() {
 
   // Before the sync, so the new notice and version go into this build
   if (process.stdin.isTTY && !resolveBuildTarget()) {
-    const ans = await question('\nIs this a new update with a "What\'s New" notice? (y/N): ');
-    if (/^y(es)?$/i.test(ans)) await require('./release')();
+    await require('./release')().catch((e) => fail(e.message));
   }
 
   // 3) npm install + gradlew exec bit + cap sync
