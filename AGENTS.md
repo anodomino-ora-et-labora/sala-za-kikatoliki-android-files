@@ -82,7 +82,7 @@ readings, the liturgical calendar, saints, novenas, the rosary and prayer remind
 | 1.0 to 3.0 | 1 to 3 | First versions |
 | 4.0 to 4.3 | 4, 41 to 43 | Prayers, readings, novenas, reminders. A 4.x version is the one on Google Play before 5.0 |
 | 4.4 | 44 | English novenas, the "What's New" notice and `npm run release`. Not known to have been published |
-| **5.0** | 45 | The large upgrade below |
+| **5.0** | 50 | The large upgrade below |
 
 5.1 and 5.2 were only numbers on test copies of the iPhone app. They were never released, so
 the next real update after 5.0 may use 5.1.
