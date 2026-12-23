@@ -1701,6 +1701,15 @@ function setTextSize(px) {
   localStorage.setItem("fontSize", px + "px");
 }
 
+// guide.js is read only when somebody opens the guide
+function openGuide() {
+  if (window.showGuide) return showGuide();
+  const file = document.createElement("script");
+  file.src = "guide.js";
+  file.onload = () => showGuide();
+  document.head.append(file);
+}
+
 // Second page of the first start; resolves when Continue is pressed
 function askTextSize() {
   const setup = document.getElementById("setupModal"), buttons = setup.querySelectorAll(".text-sizes button");
@@ -2137,6 +2146,7 @@ function openReminder(id) {
   document.getElementById("notificationModal").classList.remove("show");
   document.querySelectorAll("dialog[open]").forEach(dialog => dialog.close());
   document.getElementById("searchResults").classList.add("hidden");
+  if (window.closeGuide) closeGuide();
 
   const slot = Math.floor(id / PRAYER_ID_BASE);
   if (slot === READINGS_SLOT) {
@@ -2779,7 +2789,9 @@ document.addEventListener("DOMContentLoaded", async () => {
             welcomeModal.classList.add('closing');
             setTimeout(() => {
               welcomeModal.classList.remove('show', 'closing');
-              showReleaseNotes();
+              // New people get the guide in place of the "What's New" notice
+              localStorage.setItem(releaseNotesSeenKey, "true");
+              openGuide();
             }, 800); // duration of exit animation
           }, 3000);
         }
@@ -2864,6 +2876,11 @@ document.addEventListener("DOMContentLoaded", async () => {
   document.getElementById('darkMode').addEventListener('change', toggleDarkMode);
   document.getElementById('fontSizeSlider').addEventListener('input', (e) => {
     setTextSize(e.target.value);
+  });
+
+  document.getElementById('guideBtn').addEventListener('click', () => {
+    document.getElementById('settings').classList.remove('show');
+    openGuide();
   });
 
   // Notification Settings Button
