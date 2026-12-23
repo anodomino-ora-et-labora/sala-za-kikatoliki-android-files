@@ -56,8 +56,9 @@ It uses GitHub Actions minutes of the account, so run it before a release, not a
 
 ## 3. iPhone
 
-The iPhone tests are in the repository `sala-za-kikatoliki-ios-files`, because they need the Swift
-project and a Mac. GitHub lends the Mac.
+The iPhone tests are in the repository `sala-za-kikatoliki-ios-files`, in `tests/ios/`, because they
+need the Swift project and a Mac. GitHub lends the Mac: Actions > **Test the iPhone app** > Run
+workflow > `main`. How to read the result is in section 8 of `AGENTS.md`.
 
 ## 4. What only a person can check
 
