@@ -1,0 +1,14 @@
+{
+  "name": "sala-za-kikatoliki-tests",
+  "private": true,
+  "description": "Tests of the app in www. They are not part of the app.",
+  "scripts": {
+    "test": "node --test",
+    "pictures": "node pictures.js",
+    "compare": "node compare-calendar.js"
+  },
+  "devDependencies": {
+    "acorn": "^8.14.0",
+    "playwright": "^1.50.0"
+  }
+}

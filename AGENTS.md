@@ -146,6 +146,7 @@ the next real update after 5.0 may use 5.1.
 | `android/variables.gradle` | Android versions: minimum 24, target 36 |
 | `android/app/src/main/java/...` | `MainActivity`, `ScreenEdgesPlugin` (room for the bars), `VerseImagePlugin` (share and save) |
 | `scripts/` | `release.js` (new version), `setup.js` (computer setup and build), `gradle.js` |
+| `tests/` | Tests, and how to run them (`tests/README.md`) |
 | `docs/` | Sources and decisions. Update them together with the content |
 | `index.html` (at the root) | The public privacy page, not the app |
 
@@ -338,28 +339,22 @@ page must work without it.
 
 ## 8. Testing
 
-There is no automatic test in this repository; `npm test` is empty. The tests for version 5 were
-scripts kept outside it. So test like this:
+The tests are in `tests/`, and `tests/README.md` explains them.
 
-**1. Old web engines.** Read every file as 2018 JavaScript:
+**1. After every change in `www/`** (about one minute; the first time also run
+`npm install && npx playwright install chromium` in `tests/`):
 
 ```bash
-npx --yes acorn@8 --ecma2018 --silent www/script.js && echo ok
+cd tests && npm test
 ```
 
-Do the same for the other files in `www/`. This finds new syntax such as `?.`, but not new
-functions such as `replaceAll`.
+If a test fails, find out whether the app or the test is wrong. Do not weaken a test to make it
+pass. When behaviour changes because the owner asked, change the test in the same commit.
+After a change in the calendar or readings also run `npm run compare`; after a change in the design
+run `npm run pictures` and look at the pictures.
 
-**2. The app in a browser** (Playwright with Chromium). Serve `www/` over HTTP, block `https:`,
-and set the person before the page loads:
-
-```js
-await page.addInitScript(() => Object.assign(localStorage,
-  { userName: "Maria", language: "sw", releaseNotesVersion5_0Seen: "true" }));
-```
-
-Use the key of the version now in `www/release.js`, or the notice covers the page and clicks fail.
-To test another day, use Playwright's `page.clock`.
+**2. By hand in a browser**, when the tests do not cover your change: `tests/app.js` opens the app
+with any person, day and screen size.
 
 **3. What to check**
 
@@ -371,10 +366,10 @@ To test another day, use Playwright's `page.clock`.
 | Calendar, readings | Every day of several years; Advent, Christmas, Lent, Easter, saints on Sundays |
 | Reminders | Each slot; Easter time; a day with and without a saint |
 
-**4. On Android.** Build with `npm run copy` and `npm run build:android`, and install it **over**
-the older version. A browser cannot test notifications, sharing, saving or the phone's bars. The
-branch `android-check` has a GitHub workflow which taps real notifications on Android 7 to 16
-(`ci/tap.py`). A test must be able to fail: a green job once hid taps which had all failed.
+**4. On Android.** A browser cannot test notifications, sharing, saving or the phone's bars. The
+GitHub workflow **Android test** taps real notifications on Android 7, 8, 9, 10 and 16. Run it before
+a release. A test must be able to fail: a green job once hid taps which had all failed. Also install
+the app by hand **over** the version from Google Play.
 
 **5. On iPhone.** The workflow in the iPhone repository builds the app and opens it on simulators.
 
@@ -441,7 +436,7 @@ Remove a point when it is done.
 - [ ] Swahili and English are both there
 - [ ] No prayer or Scripture text was written or translated by you; sources are in `docs/`
 - [ ] It works at 320 px with the largest text, in light and dark
-- [ ] The old-phone check passes for every changed file in `www/`
+- [ ] `npm test` in `tests/` passes, and a new feature has a test
 - [ ] People who update keep their settings and see the right windows (6.5)
 - [ ] `git diff` shows only what you meant to change
 - [ ] The commit is the owner's, on the right branch, with no AI lines
