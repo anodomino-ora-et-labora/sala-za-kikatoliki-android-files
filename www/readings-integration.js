@@ -258,6 +258,10 @@
     return node;
   }
 
+  function drHasReadings(node) {
+    return node && Array.isArray(node.readings) && node.readings.length > 0 ? node : null;
+  }
+
   function drExtractReadings(node) {
     if (!node) return null;
     if (Array.isArray(node.readings) && node.readings.length > 0) {
@@ -283,47 +287,48 @@
 
   // Only days with readings of their own are stored; other saints' days
   // use the weekday readings.
-  function drGetSantoralReadings(date) {
+  function drGetSantoralDay(date) {
     if (typeof LITURGICAL_DATA === "undefined" || !LITURGICAL_DATA.sanctoral_cycle) return null;
     const key = drWinningFeastKey(date);
     if (!key) return null;
     const [month, day] = key.split("-").map(Number);
     const node = drNavigate(LITURGICAL_DATA.sanctoral_cycle, [DR_MONTH_KEYS[month - 1], drPad2(day)]);
-    return drExtractReadings(node) ||
-           drExtractReadings(drNavigate(node, [drGetCycles(date).sunday]));   // e.g. Transfiguration
+    return drHasReadings(node) ||
+           drHasReadings(drNavigate(node, [drGetCycles(date).sunday]));   // e.g. Transfiguration
   }
 
   /* ── 8. PRIMARY LOCAL LOOKUP ──────────────────────────────────────── */
-  function drFindLocalReadings(date, cycle) {
+  // The stored entry of a day: its readings and its verse
+  function drFindLocalDay(date) {
     if (typeof LITURGICAL_DATA === "undefined") return null;
 
     try {
-      const sanctoral = drGetSantoralReadings(date);
-      if (sanctoral && sanctoral.length > 0) return sanctoral;
+      const feast = drGetSantoralDay(date);
+      if (feast) return feast;
 
       const pathInfo = drBuildPath(date);
+      if (!pathInfo) return null;
+      const root = LITURGICAL_DATA[pathInfo.section];
+      const day  = drHasReadings(drNavigate(root, pathInfo.path));
+      if (day) return day;
 
-      // Use temporal readings unless a higher-ranking fixed celebration has local readings.
-      if (pathInfo) {
-        const node     = drNavigate(LITURGICAL_DATA[pathInfo.section], pathInfo.path);
-        const readings = drExtractReadings(node);
-        if (readings && readings.length > 0) return readings;
-
-        if (pathInfo.path.length > 0) {
-          const altCycle = pathInfo.path[pathInfo.path.length - 1] === "I" ? "II" : "I";
-          const altPath  = pathInfo.path.slice(0, -1).concat(altCycle);
-          const altNode  = drNavigate(LITURGICAL_DATA[pathInfo.section], altPath);
-          const altReads = drExtractReadings(altNode);
-          if (altReads && altReads.length > 0) return altReads;
-        }
-      }
-
-      return null;
+      const altCycle = pathInfo.path[pathInfo.path.length - 1] === "I" ? "II" : "I";
+      return drHasReadings(drNavigate(root, pathInfo.path.slice(0, -1).concat(altCycle)));
     } catch (err) {
       console.warn("[DailyReadings] Local lookup error:", err);
       return null;
     }
   }
+
+  function drFindLocalReadings(date) {
+    return drExtractReadings(drFindLocalDay(date));
+  }
+
+  // Mstari wa Leo: the line chosen from the day's readings (used by script.js)
+  window.drVerseOfTheDay = function (date) {
+    const day = drFindLocalDay(date);
+    return (day && day.verse) || null;
+  };
 
   /* ── EVENING VIGILS ───────────────────────────────────────────────── */
   // Five feasts have their own readings for Mass on the evening before.
@@ -448,7 +453,17 @@
       { weekday:"long", year:"numeric", month:"long", day:"numeric" });
   }
 
+  // On a weekday the great feasts still follow the Sunday year (A, B, C), as on the kanga
+  function drGreatFeast(date) {
+    const eng = new LiturgicalEngine(), key = drWinningFeastKey(date);
+    const day = eng.getPrecedence(date, eng.getAnchors(date.getFullYear()));
+    return !!FEAST_SCENES[key] || !!(day && (FEAST_SCENES[day.name_en] || day.name_en === "Christmas"));
+  }
+
   function drSetMeta(date, cycle) {
+    if (/^I+$/.test(cycle) && drGreatFeast(date)) {
+      cycle = drSundayCycle(drGetLitYear(date, new LiturgicalEngine().getAnchors(date.getFullYear())));
+    }
     const feast = drGetFeastName(date);
     const elD   = document.getElementById("drDateDisplay");
     const elF   = document.getElementById("drFeastName");
@@ -465,7 +480,7 @@
   }
 
   function drSetError(container, msg) {
-    container.innerHTML = '<p class="dr-error">⚠️ ' + msg + "</p>";
+    container.innerHTML = '<p class="dr-error">' + msg + "</p>";
   }
 
   function escHtml(s) {
@@ -478,7 +493,7 @@
     let html = notice ? '<p class="dr-notice" role="status">' + escHtml(notice) + "</p>" : "";
 
     if (!arr || arr.length === 0) {
-      container.innerHTML = html + '<p class="dr-error">⚠️ ' +
+      container.innerHTML = html + '<p class="dr-error">' +
         drT("Masomo hayajapatikana kwa siku hii.",
             "No readings found for this day.") + "</p>";
       return;
@@ -560,11 +575,11 @@
           drRenderReadings(container, day.readings, holySaturday, "Source: evangelizo.org");
         } else {
           drWaiting = true;
-          drRenderReadings(container, drFindLocalReadings(date, cycle),
+          drRenderReadings(container, drFindLocalReadings(date),
             (holySaturday + " " + drFallbackNotice(date)).trim());
         }
       } else {
-        drRenderReadings(container, drFindLocalReadings(date, cycle), holySaturday);
+        drRenderReadings(container, drFindLocalReadings(date), holySaturday);
       }
     } catch (err) {
       console.error("[DailyReadings]", err);
@@ -588,22 +603,29 @@
 
     // Lazy-load on first open
     if (drIsOpen && !document.querySelector(".dr-reading-block")) {
-      drUpdate(drCurrentDate);
+      return drUpdate(drCurrentDate);
     }
   }
 
-  function drOpenFromNotification() {
+  async function drOpenFromNotification() {
     const today = new Date();
     const dateChanged = drCurrentDate.getFullYear() !== today.getFullYear()
       || drCurrentDate.getMonth() !== today.getMonth()
       || drCurrentDate.getDate() !== today.getDate();
     drCurrentDate = today;
 
+    const section = document.getElementById("daily-readings-section");
+    let loading;
     if (!drIsOpen) {
-      drToggle();
+      if (dateChanged) document.getElementById("drReadingsContainer").innerHTML = "";
+      loading = drToggle();
     } else if (dateChanged || !document.querySelector(".dr-reading-block")) {
-      drUpdate(drCurrentDate);
+      loading = drUpdate(drCurrentDate);
     }
+    showAtTop(section);   // in script.js
+    const place = scrollY;
+    await loading;   // the page is long enough only once the readings are in
+    if (Math.abs(scrollY - place) < 5) showAtTop(section);
   }
 
   /* ── 15. INIT ─────────────────────────────────────────────────────── */

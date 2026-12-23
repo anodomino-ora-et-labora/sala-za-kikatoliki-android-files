@@ -29,3 +29,25 @@ The Christmas Vigil has no Alleluia verse yet. The 9th Sunday, Year B, does not 
 
 ## Check
 Every day from 2027 to 2056 was compared with the General Roman Calendar (romcal).
+
+Book, chapter and verses of every day from 2024 to 2030 were compared with the tables of the
+Lectionary for Mass published by Fr Felix Just, SJ (catholic-resources.org). What still differs is
+only verse numbering (Malachi 4:1 is 3:19 in some Bibles) and optional readings.
+Four texts came from another day or year on the site and were replaced: the psalms of Friday of week 8
+(Year II), Saturday of week 9 (Year II) and Wednesday of week 18 (Year I), and the Gospel of 6 January.
+Psalms 71 and 106 are from the SUV.
+The Easter Vigil, All Souls and the evening Vigils were checked too. In the Easter Vigil the first psalm
+(104) and the end of the song of Exodus 15 were completed from the SUV.
+
+## Mstari wa Leo (verse of the day)
+Each entry in `www/readings.js` has a `verse`: one line chosen from that day's own
+readings (first reading, psalm, second reading, acclamation or Gospel) because it
+carries the message the readings share. On a feast it speaks about the feast.
+
+- `sw` is word for word from the reading in the app, one unbroken piece. Only capitals,
+  the final mark and plain typing slips differ; the same slips were corrected in the reading.
+- `en` is the same verse, word for word from the Douay-Rheims Bible (1899, public domain).
+- `ref_sw` and `ref_en` use the usual chapter and verse numbers, which are sometimes one
+  or two away from the printed Douay-Rheims.
+- To change a line, keep both languages on the same verse, keep it under about 140
+  characters in Swahili, and make sure it makes sense on its own.
