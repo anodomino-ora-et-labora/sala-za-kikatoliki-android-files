@@ -66,11 +66,26 @@ test("the Swahili blessing is word for word in the reading of 1 January", () => 
   assert.ok(fs.readFileSync(path.join(WWW, "readings.js"), "utf8").includes(blessing));
 });
 
-test("the largest text on a very small phone: nothing is cut", async () => {
-  const page = await app.open({ day: "2027-01-08", width: 320, height: 480, person: { ...NAME, userName: "Maria Magdalena wa Kilimanjaro", fontSize: "30px" } });
-  assert.ok(await page.evaluate(() => {
-    const card = document.querySelector("#releaseNotesModal .modal-content").getBoundingClientRect();
-    return [...document.querySelectorAll(".new-year, .new-year *")].every(e => e.getBoundingClientRect().right <= card.right && e.scrollWidth <= e.clientWidth + 1 || getComputedStyle(e).display === "inline");
-  }));
-  await page.click("#dismissReleaseNotesBtn");   // can be reached
-});
+for (const [width, height, fontSize, day] of [[320, 480, "30px", "2027-01-08"], [375, 667, "16px", "2027-01-08"],
+  [390, 844, "26px", "2027-01-08"], [320, 480, "30px", "2026-12-23"]]) {
+  test(`notice on ${day}, ${width}x${height}, text ${fontSize}: Sawa is in sight and all the text can be read`, async () => {
+    const page = await app.open({ day, width, height, person: { ...NAME, userName: "Maria Magdalena wa Kilimanjaro", fontSize } });
+    const place = await page.evaluate(() => {
+      const card = document.querySelector("#releaseNotesModal .modal-content").getBoundingClientRect();
+      const button = document.getElementById("dismissReleaseNotesBtn"), box = button.getBoundingClientRect();
+      const body = document.querySelector(".notice-body");
+      const result = {
+        button: box.bottom <= Math.min(card.bottom, innerHeight) &&
+          button.contains(document.elementFromPoint(box.left + box.width / 2, box.top + box.height / 2)),
+        wide: body.scrollWidth > body.clientWidth, room: body.clientHeight
+      };
+      body.scrollTop = body.scrollHeight;
+      result.end = document.querySelector(".release-notes-blessing").getBoundingClientRect().bottom <= box.top + 1;
+      return result;
+    });
+    assert.ok(place.button, "Sawa in sight");
+    assert.ok(!place.wide, "nothing is cut at the side");
+    assert.ok(place.end, "the end of the text can be reached");
+    assert.ok(place.room > 150, "room to read: " + place.room);
+  });
+}
