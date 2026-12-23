@@ -33,9 +33,6 @@ sh(f"appops set {P} SCHEDULE_EXACT_ALARM allow")
 sh(f"am start -n {P}/.MainActivity"); time.sleep(15)
 print("web engine", page("(navigator.userAgent.match(/Chrome\\/[0-9]+/)||[''])[0]"), "| app script runs:", page("typeof showCategory", 3))
 shot("0-first")
-if int(API) < 30:   # the web engine of an old phone that was never updated: go on with the app translated for it
-    adb("install", "-r", "-g", "old.apk"); time.sleep(2); sh(f"am start -n {P}/.MainActivity"); time.sleep(15)
-    print("translated app script runs:", page("typeof showCategory", 4)); shot("0-translated")
 page("localStorage.userName='Maria';localStorage.language='sw';localStorage.releaseNotesVersion5_0Seen='true';setTimeout(()=>location.reload(),200);1"); time.sleep(8); shot("1-home")
 want = {1: ("Sala ya Asubuhi", "Morning Prayer"), 2: ("Sala ya Mchana", "The Angelus Prayer."), 3: ("Masomo ya Misa", None), 4: ("Sala ya Jioni", "The Angelus Prayer."), 5: ("Sala ya Usiku", "Evening Prayer"), 6: ("Mtakatifu wa Leo", None)}
 for cold in (True, False):
