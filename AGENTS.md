@@ -371,7 +371,15 @@ GitHub workflow **Android test** taps real notifications on Android 7, 8, 9, 10 
 a release. A test must be able to fail: a green job once hid taps which had all failed. Also install
 the app by hand **over** the version from Google Play.
 
-**5. On iPhone.** The workflow in the iPhone repository builds the app and opens it on simulators.
+**5. On iPhone.** The tests are in the iPhone repository, in `tests/ios/`. They install the app on two
+simulated iPhones (the newest Pro and an iPhone SE), tap real buttons and reminders, and take
+pictures.
+- Start: GitHub > Actions > **Test the iPhone app** > Run workflow > `main`. It takes about 18 minutes,
+  and Mac minutes count ten times, so run it before a release.
+- A failure gives the run a red cross. The step "Tap through the app" says what went wrong, such as
+  `CHECK FAILED: button Endelea can be pressed`. The artifact `test-results` has the logs and pictures.
+- When the words of a button or prayer change, change them in `TapTests.swift` too.
+- Not covered: English, Easter time, sharing, and a real update from version 4 (it is imitated).
 
 ## 9. Releasing
 
