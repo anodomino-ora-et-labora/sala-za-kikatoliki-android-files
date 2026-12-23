@@ -1788,7 +1788,7 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "1Sam: 2:1, 4-8",
+                "reference": "1Sam 2:1, 4-8",
                 "text": "Naye Hana akaomba, akasema, Moyo wangu wamshangilia Bwana,\rPembe yangu imetukuka katika Bwana,\rKinywa changu kimepanuka juu ya adui zangu;\rKwa kuwa naufurahia wokovu wako;\r(K) Moyo wangu wamshangilia Bwana mwokozi wangu.\nPinde zao mashujaa zimevunjika, Na hao waliojikwaa wamefungiwa nguvu.\rWalioshiba wamejikodisha ili kupata chakula,\rNa hao waliokuwa na njaa wamepata raha.\rNaam, huyo aliyekua tasa amezaa watoto saba,\rNa yeye aliye na wana wengi amedhoofika.\r(K) Moyo wangu wamshangilia Bwana mwokozi wangu.\nBwana huua, naye hufanya kuwa hai;\rHushusha hata kuzimu, tena huleta juu.\rBwana hufukarisha mtu, naye hutajirisha;\rHushusha chini, tena huinua juu.\r(K) Moyo wangu wamshangilia Bwana mwokozi wangu.\nHumwinua mnyonge kutoka mavumbini,\rHumpandisha mhitaji kutoka jaani,\rIli awaketishe pamoja na wakuu,\rWakakirithi kiti cha enzi cha utukufu;\rKwa maana nguzo za dunia zina Bwana,\rNaye ameuweka ulimwengu juu yake.\r(K) Moyo wangu wamshangilia Bwana mwokozi wangu."
               },
               {
@@ -2308,8 +2308,8 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Injili",
-                "reference": "Lk 5:12-16",
-                "text": "Ikawa Yesu alipokuwa katika mmojawapo wa miji ile, tazama, palikuwa na mtu amejaa ukoma; naye alipomwona Yesu alianguka kifudifudi, akamwomba akisema, Bwana, ukitaka, waweza kunitakasa. Naye akaunyosha mkono wake, akamgusa akisema, Nataka; takasika. Na mara ukoma wake ukamwondoka. Akamkataza asimwambie mtu, ila, Nenda ukajionyeshe kwa kuhani; ukatoe kwa ajili ya kutakasika kwako kama Musa alivyoamuru, iwe ushuhuda kwao. Lakini habari zake zikazidi kuenea, wakakutanika makutano mengi wamsikilize na kuponywa magonjwa yao. Lakini yeye alikuwa akijiepua, akaenda mahali pasipokuwa na watu, akaomba."
+                "reference": "Mk 1:7-11",
+                "text": "Siku ile: Yohane alihubiri akisema, Yuaja nyuma yangu aliye na nguvu kuliko mimi, ambaye mimi sistahili kuinama na kuilegeza gidamu ya viatu vyake. Mimi niliwabatiza kwa maji; bali yeye atawabatiza kwa Roho Mtakatifu. Ikawa siku zile, Yesu alikuja kutoka Nazareti ya Galilaya, akabatizwa na Yohane katika Yordani. Mara alipopanda kutoka majini, akaona mbingu zinapasuka, na Roho, kama hua, akishuka juu yake; na sauti ikatoka mbinguni, Wewe ndiwe Mwanangu, mpendwa wangu; nimependezwa nawe."
               }
             ],
             "url": "https://mkatolikileo.com/masomo-ya-misa/2555/ijumaa-januari-06-2023",
@@ -2336,7 +2336,7 @@ const LITURGICAL_DATA = {
               {
                 "title": "Injili",
                 "reference": "Mk 1:7-11",
-                "text": "Siku ile: Yohane alihubiri akisema, Yuaja nyuma yangu aliye na nguvu kuliko mimi, ambaye mimi sistahili kuinama na kuilegeza gidamu ya viatu vyake. Mimi niliwabatiza kwa maji; bali yeye atawabatiza kwa Roho Mtakatifu.Ikawa siku zile, Yesu alikuja kutoka Nazareti ya Galilaya, akabatizwa na Yohane katika Yordani. Mara alipopanda kutoka majini, akaona mbingu zinapasuka, na Roho, kama hua, akishuka juu yake; na sauti ikatoka mbinguni, Wewe ndiwe Mwanangu, mpendwa wangu; nimependezwa nawe."
+                "text": "Siku ile: Yohane alihubiri akisema, Yuaja nyuma yangu aliye na nguvu kuliko mimi, ambaye mimi sistahili kuinama na kuilegeza gidamu ya viatu vyake. Mimi niliwabatiza kwa maji; bali yeye atawabatiza kwa Roho Mtakatifu. Ikawa siku zile, Yesu alikuja kutoka Nazareti ya Galilaya, akabatizwa na Yohane katika Yordani. Mara alipopanda kutoka majini, akaona mbingu zinapasuka, na Roho, kama hua, akishuka juu yake; na sauti ikatoka mbinguni, Wewe ndiwe Mwanangu, mpendwa wangu; nimependezwa nawe."
               }
             ],
             "url": "https://mkatolikileo.com/masomo-ya-misa/2923/jumamosi-januari-06-2024",
@@ -2576,7 +2576,7 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "72:1-2, 3-4, 7-8",
+                "reference": "Zab 72:1-4, 7-8",
                 "text": "Ee Mungu, mpe mfalme hukumu zako.\rNa mwana wa mfalme haki yako.\rAtawaamua watu wako kwa haki,\rNa watu wako walioonewa kwa hukumu.\r(K) Mataifa yote ya dunia watakusujudia, Ee Bwana\nMilima itawazalia watu amani, \rNa vilima navyo kwa haki.\rAtawahukumu walioonewa wa watu,\rAtawaokoa wahitaji, atamseta mwenye kuonea.\r(K) Mataifa yote ya dunia watakusujudia, Ee Bwana\nSiku zake yeye, mtu mwenye haki atasitawi, \rNa wingi wa Amani hata mwezi utakapokoma\rNa awe na enzi toka bahari hata bahari,\rToka mto hata miisho ya dunia\r(K) Mataifa yote ya dunia watakusujudia, Ee Bwana"
               },
               {
@@ -2801,7 +2801,7 @@ const LITURGICAL_DATA = {
               {
                 "title": "Injili",
                 "reference": "Mk 1:7-11",
-                "text": "Siku ile: Yohane alihubiri akisema, Yuaja nyuma yangu aliye na nguvu kuliko mimi, ambaye mimi sistahili kuinama na kuilegeza gidamu ya viatu vyake. Mimi niliwabatiza kwa maji; bali yeye atawabatiza kwa Roho Mtakatifu.Ikawa siku zile, Yesu alikuja kutoka Nazareti ya Galilaya, akabatizwa na Yohane katika Yordani. Mara alipopanda kutoka majini, akaona mbingu zinapasuka, na Roho, kama hua, akishuka juu yake; na sauti ikatoka mbinguni, Wewe ndiwe Mwanangu, mpendwa wangu; nimependezwa nawe."
+                "text": "Siku ile: Yohane alihubiri akisema, Yuaja nyuma yangu aliye na nguvu kuliko mimi, ambaye mimi sistahili kuinama na kuilegeza gidamu ya viatu vyake. Mimi niliwabatiza kwa maji; bali yeye atawabatiza kwa Roho Mtakatifu. Ikawa siku zile, Yesu alikuja kutoka Nazareti ya Galilaya, akabatizwa na Yohane katika Yordani. Mara alipopanda kutoka majini, akaona mbingu zinapasuka, na Roho, kama hua, akishuka juu yake; na sauti ikatoka mbinguni, Wewe ndiwe Mwanangu, mpendwa wangu; nimependezwa nawe."
               }
             ],
             "url": "https://mkatolikileo.com/masomo-ya-misa/2925/jumatatu-januari-08-2024",
@@ -5456,7 +5456,7 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "Zab 150: 4-9",
+                "reference": "Zab 105:4-9",
                 "text": "Mtakeni Bwana na nguvu zake,\rUtafuteni uso wake siku zote.\rZikumbukeni ajabu zake alizozifanya,\rMiujiza yake na hukumu za kinywa chake.\r(K) Analikumbuka agano lake milele.\nEnyi wazao wa Ibrahimu, mtumishi wake;\rEnyi wana wa Yakobo, wateule wake.\rYeye, Bwana, ndiye Mungu wetu;\rDuniani mwote mna hukumu zake.\r(K) Analikumbuka agano lake milele.\nAnalikumbuka agano lake milele;\rNeno lile aliloviamuru vizazi elfu.\rAgano alilofanya na Ibrahimu,\rNa uapo wake kwa Isaka.\r(K) Analikumbuka agano lake milele."
               },
               {
@@ -5488,7 +5488,7 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "Zab 150: 4-9",
+                "reference": "Zab 105:4-9",
                 "text": "Mtakeni Bwana na nguvu zake,\rUtafuteni uso wake siku zote.\rZikumbukeni ajabu zake alizozifanya,\rMiujiza yake na hukumu za kinywa chake.\r(K) Analikumbuka agano lake milele.\nEnyi wazao wa Ibrahimu, mtumishi wake;\rEnyi wana wa Yakobo, wateule wake.\rYeye, Bwana, ndiye Mungu wetu;\rDuniani mwote mna hukumu zake.\r(K) Analikumbuka agano lake milele.\nAnalikumbuka agano lake milele;\rNeno lile aliloviamuru vizazi elfu.\rAgano alilofanya na Ibrahimu,\rNa uapo wake kwa Isaka.\r(K) Analikumbuka agano lake milele."
               },
               {
@@ -7308,7 +7308,7 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "Zab 11:2–4, 13–15, 22–24",
+                "reference": "Zab 118:2-4, 13-15, 22-24",
                 "text": "Israeli na aseme sasa,\rYa kwamba fadhili zake ni za milele.\rMlango wa Haruni na waseme sasa,\rYa kwamba fadhili zake ni za milele. \r(K) Mshukuruni Bwana kwa kuwa ni mwema, kwa maana fadhili zake ni za milele.\nUlinisukuma sana ili nianguke;\rLakini Bwana akanisaidia.\rBwana ni nguvu zangu na wimbo wangu,\rNaye amekuwa wokovu wangu.\rSauti ya furaha na wokovu\rImo hemani mwao wenye haki. \r(K) Mshukuruni Bwana kwa kuwa ni mwema, kwa maana fadhili zake ni za milele.\nJiwe walilolikataa waashi\rLimekuwa jiwe kuu la pembeni.\rNeno hili limetoka kwa Bwana,\rNalo ni ajabu machoni petu.\rSiku hii ndiyo aliyoifanya Bwana,\rTutaishangilia na kuifurahia. \r(K) Mshukuruni Bwana kwa kuwa ni mwema, kwa maana fadhili zake ni za milele."
               },
               {
@@ -8946,7 +8946,7 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "Zab 149:16, 9",
+                "reference": "Zab 149:1-6, 9",
                 "text": "Mwimbieni Bwana wimbo mpya,\rSifa zake katika kusanyiko la watauwa.\rIsraeli na amfurahie Yeye aliyemfanya,\rWana wa Sayuni na wamshangilie mfalme wao.\r(K) Bwana awaridhia watu wake. au Aleluya.\rAu: Aleluya.\nNa walisifu jina lake kwa kucheza,\rKwa matari na kinubi wamwimbie.\rKwa kuwa Bwana awaridhia watu wake,\rHuwapamba wenye upole kwa wokovu. \r(K) Bwana awaridhia watu wake. au Aleluya.\rAu: Aleluya.\nWatauwa na waushangilie utukufu,\rWaimbe kwa sauti kuu vitandani mwao.\rSifa kuu za Mungu na ziwe vinywani mwao,\rHiyo ndiyo heshima ya watauwa wote. \r(K) Bwana awaridhia watu wake. au Aleluya.\rAu: Aleluya."
               },
               {
@@ -8978,7 +8978,7 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "Zab. 149 :16, 9",
+                "reference": "Zab 149:1-6, 9",
                 "text": "Mwimbieni Bwana wimbo mpya,\rSifa zake katika kusanyiko la watauwa.\rIsraeli na amfurahie Yeye aliyemfanya,\rWana wa Sayuni na wamshangilie mfalme wao.\r(K) Bwana awaridhia watu wake. au Aleluya.\rAu: Aleluya.\nNa walisifu jina lake kwa kucheza,\rKwa matari na kinubi wamwimbie.\rKwa kuwa Bwana awaridhia watu wake,\rHuwapamba wenye upole kwa wokovu. \r(K) Bwana awaridhia watu wake. au Aleluya.\rAu: Aleluya.\nWatauwa na waushangilie utukufu,\rWaimbe kwa sauti kuu vitandani mwao.\rSifa kuu za Mungu na ziwe vinywani mwao,\rHiyo ndiyo heshima ya watauwa wote. \r(K) Bwana awaridhia watu wake. au Aleluya.\rAu: Aleluya."
               },
               {
@@ -11442,7 +11442,7 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Injili",
-                "reference": "Mt 4:26-34",
+                "reference": "Mk 4:26-34",
                 "text": "Yesu aliwaambia wanafunzi wake: Ufalme wa Mungu, mfano wake ni kama mtu aliyemwaga mbegu juu ya nchi; akawa akilala na kuondoka, usiku na mchana, nayo mbegu ikamea na kukua, asivyojua yeye. Maana nchi huzaa yenyewe; kwanza jani, tena suke, kisha ngano pevu katika suke. Hata matunda yakiiva, mara atapeleka mundu, kwa kuwa mavuno yamefika. Akasema, Tuulinganishe na nini ufalme wa Mungu? Au tuutie katika mfano gani? Ni kama punje ya haradali, ambayo ipandwapo katika nchi, ingawa ni ndogo kuliko mbegu zote zilizo katika nchi, lakini ikiisha kupandwa hukua, ikawa kubwa kuliko miti yote ya mboga, ikafanya matawi makubwa; hata ndege wa angani waweza kukaa chini ya uvuli wake. Kwa mifano mingi ya namna hii alikuwa akisema nao neno lake, kwa kadiri walivyoweza kulisikia; wala pasipo mfano hakusema nao; lakini akawaeleza wanafunzi wake mwenyewe mambo yote kwa faragha."
               }
             ],
@@ -12060,7 +12060,7 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "Zab 94:1-2, 6-9",
+                "reference": "Zab 95:1-2, 6-9",
                 "text": "Njoni tumwimbie Bwana,\rTumfanyie shangwe mwamba wa wokovu wetu.\rTuje mbele zake kwa shukrani,\rTumfanyie shangwe kwa zaburi.\r(K) Ingekuwa heri leo msikie sauti yake. Msifanye migumu mioyo yenu.\nNjoni, tuabudu, tusujudu,\rTupige magoti mbele za Bwana aliyetuumba.\rKwa maana ndiye Mungu wetu,\rNa sisi tu watu wa malisho yake,\rNa kondoo za mkono wake.\r(K) Ingekuwa heri leo msikie sauti yake. Msifanye migumu mioyo yenu.\nIngekuwa heri leo msikie sauti yake!\rMsifanye migumu mioyo yenu;\rKama vile huko Meriba,\rKama siku ile Masa jangwani.\rHapo waliponijaribu baba zenu,\rWakanipima, wakayaona matendo yangu.\r(K) Ingekuwa heri leo msikie sauti yake. Msifanye migumu mioyo yenu."
               },
               {
@@ -12148,7 +12148,7 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Injili",
-                "reference": "Mt 6:53-56",
+                "reference": "Mk 6:53-56",
                 "text": "Yesu na wanafunzi wake walipokwisha kuvuka walifika nchi ya Genezareti, wakatia nanga. Nao wakiisha kutoka mashuani, mara watu walimtambua, wakaenda mbio, wakizunguka nchi ile yote, wakaanza kuwachukua vitandani walio hawawezi kwenda kila mahali waliposikia kwamba yupo. Na kila alikokwenda, akiingia vijijini, au mijini, au mashambani, wakawaweka wagonjwa sokoni, wakamsihi waguse ngaa pindo la vazi lake; nao wote waliomgusa wakapona."
               }
             ],
@@ -13047,7 +13047,7 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Somo la 2",
-                "reference": "1Kor 10:31-33, 11:1",
+                "reference": "1Kor 10:31-11:1",
                 "text": "Ndugu, mlapo, au mnywapo, au mtendapo neno lolote, fanyeni yote kwa utukufu wa Mungu. Msiwakoseshe Wayahudi wala Wayunani wala kanisa la Mungu; vile vile kama mimi niwapendezavyo watu wote katika mambo yote, nisitake faida yangu mwenyewe, ila faida yao walio wengi, wapate kuokolewa.\rMnifuate mimi kama mimi ninavyomfuata Kristo."
               },
               {
@@ -13631,7 +13631,7 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "Zab 12 :1-2,5-7",
+                "reference": "Zab 32:1-2, 5-7",
                 "text": "Heri aliyesamehewa dhambi,\rNa kusitiriwa makosa yake.\rHeri Bwana asiyemhesabia upotovu.\rAmbaye rohoni mwake hamna hila.\r(K) Mfurahieni Bwana, shangilieni, enyi wenye haki.\nNalikujulisha dhambi yangu,\rWala sikuuficha upotovu wangu.\rNalisema, Nitayakiri maasi yangu kwa Bwana,\rNawe ukanisamehe upotovu wa dhambi yangu.\r(K) Mfurahieni Bwana, shangilieni, enyi wenye haki.\nKwa hiyo kila mtu mtauwa \rAkuombe wakati unapopatikana.\rHakika maji makuu yafurikapo,\rHayatamfikia yeye.\rNdiwe sitara yangu, utanihifadhi na mateso, \rutanizungusha nyimbo za wokovu.\r(K) Mfurahieni Bwana, shangilieni, enyi wenye haki."
               },
               {
@@ -13912,8 +13912,8 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "Zab. 149:1-6,9",
-                "text": "Mwimbieni Bwana wimbo mpya,\rSifa zake katika kusanyiko la watauwa.\rIsraeli na amfurahie Yeye aliyemfanya,\rWana wa Sayuni na wamshangilie mfalme wao. \r(K) Bwana awaridhia watu wake. au: Aleluya.\nNa walisifu jina lake kwa kucheza,\rKwa matari na kinubi wamwimbie.\rKwa kuwa Bwana awaridhia watu wake, \rHuwapamba wenye upole kwa wokovu. \r(K) Bwana awaridhia watu wake. au: Aleluya.\nWatauwa na waushangilie utukufu,\rWaimbe kwa sauti kuu vitandani mwao.\rSifa kuu za Mungu na ziwe vinywani mwao,\rHiyo ndiyo heshima ya watauwa wake wote. \r(K) Bwana awaridhia watu wake. au: Aleluya."
+                "reference": "Zab 96:10-13",
+                "text": "Semeni katika mataifa, Bwana ametamalaki; \rNaam, ulimwengu umethibitika usitikisike, Atawahukumu watu kwa adili.\r(K) Bwana anakuja aihukumu nchi  \nMbingu na zifurahi, nchi na ishangilie, Bahari na ivume na vyote viijazavyo, \rMashamba na yashangilie, na vyote vilivyomo, Ndipo miti yote ya mwituni iimbe kwa furaha; \r(K) Bwana anakuja aihukumu nchi \nMbele za Bwana, kwa maana anakuja, Kwa maana anakuja aihukumu nchi. \rAtauhukumu ulimwengu kwa haki, Na mataifa kwa uaminifu wake.\r(K) Bwana anakuja aihukumu nchi"
               },
               {
                 "title": "Shangilio",
@@ -13973,7 +13973,7 @@ const LITURGICAL_DATA = {
             "readings": [
               {
                 "title": "Somo la 1",
-                "reference": "Yud. 17:20-25",
+                "reference": "Yud 1:17, 20-25",
                 "text": "Wapenzi, yakumbukeni maneno yaliyonenwa zamani na mitume wa Bwana wetu Yesu Kristo,\rBali ninyi, wapenzi, mkijijenga juu ya imani yenu iliyo takatifu sana, na kuomba katika Roho Mtakatifu, jilindeni katika upendo wa Mungu, huku mkingojea rehema ya Bwana wetu Yesu Kristo, hata mpate uzima wa milele. Wahurumieni wengine walio na shaka, na wengine waokoeni kwa kuwanyakua katika moto; na wengine wahurumieni kwa hofu, mkilichukia hata vazi lililotiwa uchafu na mwili.\rYeye awezaye kuwalinda ninyi msijikwae, na kuwasimamisha mbele ya utukufu wake bila mawaa katika furaha kuu; Yeye aliye Mungu pekee, Mwokozi wetu kwa Yesu Kristo Bwana wetu; utukufu una yeye, na ukuu, na uwezo, na nguvu, tangu milele, na sasa, na hata milele. Amina."
               },
               {
@@ -14479,8 +14479,8 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "Tob 13:2, 6",
-                "text": "Hurudi, na kurehemu tena,\rHushusha hata kuzimu, na kuinua tena;\rWala hakuna awezaye kujiepusha na mkono wake. \r(K) Amehimidiwa Mungu aishiye milele.\nMkimgeukia kwa moyo wote na roho yote,\rNa kutenda kweli zake.\rNdipo atakapowageukia ninyi,\rWala hatawaficheni uso wake. \r(K) Amehimidiwa Mungu aishiye milele.\nAngalieni atakavyowatendea:\rMshukuruni kwa vinywa vyenu vyote;\rMhimidini Bwana mwenye haki;\rMtukuzeni Mfalme wa milele. \r(K) Amehimidiwa Mungu aishiye milele.\nKatika nchi ya kufungwa kwangu namshukuru;\rNawahubiri taifa la wakosaji nguvu zake na enzi yake. \r(K) Amehimidiwa Mungu aishiye milele.\nEnyi wakosaji, geukeni, mkatende haki mbele zake;\rNani ajuaye kama atawakubali na kuwarehemu? \r(K) Amehimidiwa Mungu aishiye milele."
+                "reference": "Zab 71:8-9, 14-17, 22",
+                "text": "Kinywa changu kitajazwa sifa zako,\rNa heshima yako mchana kutwa.\rUsinitupe wakati wa uzee,\rNguvu zangu zipungukapo usiniache. \r(K) Kinywa changu kitasimulia haki na wokovu wako.\nNami nitatumaini daima,\rNitazidi kuongeza sifa zake zote.\rKinywa changu kitasimulia haki na wokovu wako\rMchana kutwa; maana sijui hesabu yake. \r(K) Kinywa changu kitasimulia haki na wokovu wako.\nNitakuja na mambo ya ajabu ya Bwana Mungu;\rNitawakumbusha watu haki yako Wewe peke yako.\rEe Mungu, umenifundisha tokea ujana wangu;\rNimekuwa nikitangaza miujiza yako hata leo. \r(K) Kinywa changu kitasimulia haki na wokovu wako.\nNami nitakushukuru kwa kinanda,\rNa kweli yako, Ee Mungu wangu.\rNitakuimbia Wewe kwa kinubi,\rEe Mtakatifu wa Israeli. \r(K) Kinywa changu kitasimulia haki na wokovu wako."
               },
               {
                 "title": "Shangilio",
@@ -15640,7 +15640,7 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Injili",
-                "reference": "Mk 7:1–5",
+                "reference": "Mt 7:1-5",
                 "text": "Yesu aliwaambia wanafunzi wake: Msihukumu msije mkahukumiwa ninyi. Kwa kuwa hukumu mhukumuyo, ndiyo mtakayohukumiwa; na kipimo kile mpimiacho, ndicho mtakachopimiwa. Basi, mbona wakitazama kibanzi kilicho ndani ya jicho la ndugu yako, na boriti iliyo ndani ya jicho lako mwenyewe huiangalii? Au utamwambiaje nduguyo, Niache nikitoe kibanzi katika jicho lako; na kumbe! Mna boriti ndani ya jicho lako mwenyewe? Mnafiki wewe, itoe kwanza ile boriti katika jicho lako mwenyewe; ndipo utakapoona vema kukitoa kile kibanzi katika jicho la ndugu yako."
               }
             ],
@@ -16547,7 +16547,7 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Injili",
-                "reference": "Mk 5:21-4:",
+                "reference": "Mk 5:21-43",
                 "text": "Yesu alipokwisha kuvuka kurudi ng’ambo katika kile chombo, wakamkusanyikia mkutano mkuu; naye alikuwa kando ya bahari. Akaja mtu mmoja katika wakuu wa sinagogi, jina lake Yairo; hata alipomwona, akaanguka miguuni pake, akimsihi sana, akisema, Binti yangu mdogo yu katika kufa; nakuomba uje, uweke mkono wako juu yake, apate kupona, na kuishi. Akaenda pamoja naye. Mkutano mkuu wakamfuata, wakimsonga-songa. Na mwanamke mmoja mwenye kutoka damu muda wa miaka kumi na miwili, na kuteswa mengi kwa mikono ya matabibu wengi, amegharimiwa vitu vyote alivyo navyo, kusimfae hata kidogo, bali hali yake ilizidi kuwa mbaya; aliposikia habari za Yesu, alipita katika mkutano kwa nyuma, akaligusa vazi lake, maana alisema, Nikiyagusa mavazi yake tu, nitapona. Mara chemchemi ya damu yake ikakauka, naye akafahamu mwilini mwake kwamba amepona msiba ule. Mara Yesu, hali akifahamu nafsini mwake kwamba nguvu zimemtoka, akageuka kati ya mkutano, akasema, Ni nani aliyenigusa mavazi yangu? Wanafunzi wake wakamwambia, Je! wawaona makutano  wanavyokusonga-songa, nawe wasema, Ni nani aliyegusa? Akatazama pande zote ili amwone yule aliyelitenda neno hilo. Na yule mwanamke akaingiwa na hofu na kutetemeka, akijua lililompata, akaja akamwangukia, akamweleza kweli yote. Akamwambia, Binti, imani yako imekuponya, enenda zako kwa amani, uwe mzima, usiwe na msiba wako tena. Halipokuwa katika kunena, wakaja watu kutoka kwa yuakole mkuu wa sinagogi, wakisema, Binti yako amekwisha kufa; kwani kuzidi kusumbua mwalimu? Lakini Yesu, alipolisikia lile neno likinenwa, akamwambia mkuu wa sinagogi, Usiogope, amini tu. Wala hakumruhusu mtu afuatane naye, ila Petro, na Yakobo, na Yohane nduguye Yakobo. Wakafika nyumbani kwa yule mkuu wa sinagogi, akaona ghasia, na watu wakilia, wakifanya maombolezo makuu. Alipokwisha kuingia, akawaambia, Mbona mnafanya ghasia na kulia? Kijana hakufa, bali amelala tu. Wakamcheka sana. Naye alipokwisha kuwatoa nje wote, akamtwaa babaye yule kijana na mamaye, na wale walio pamoja naye, akaingia ndani alimokuwamo yule kijana. Akamshika mkono kijana, akamwambia, Talitha, kumi; tafsiri yake, Msichana, nakuambia, Inuka. Mara akasimama yule kijana, akaenda; maana alikuwa amepata umri wa miaka kumi na miwili. Mara wakashangaa mshangao mkuu. Akawaonya sana, mtu asijue habari ile; akaamuru apewe chakula."
               }
             ],
@@ -17586,7 +17586,7 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "Zab 68:13, 16, 29–30, 32–33, 35–36",
+                "reference": "Zab 69:13, 16, 29-30, 32-33, 35-36",
                 "text": "Nami maombi yangu nakuomba Wewe Bwana,\rWakati ukupendezao; Ee Mungu.\rKwa wingi wa fadhili zako unijibu. \rKatika kweli ya wokovu wako.\rEe Bwana, unijibu, maana fadhili zako ni njema, \rKwa kadiri ya rehema zako unielekee. \r(K) Enyi mmtafutao Mungu, mioyo yenu ihuishwe.\nNami niliye maskini na mtu wa huzuni.\rMungu, wokovu wako utaniinua.\rNitalisifu jina la Mungu kwa wimbo,\rNami nitamtukuza kwa shukrani. \r(K) Enyi mmtafutao Mungu, mioyo yenu ihuishwe.\nWalioonewa watakapoona watafurahi;\rEnyi mmtafutao Mungu, mioyo yenu ihuishwe.\rKwa kuwa Bwana huwasikia wahitaji.\rWala hawadharau wafunga wake. \r(K) Enyi mmtafutao Mungu, mioyo yenu ihuishwe.\nMaana Mungu ataiokoa Sayuni, na kuijenga miji ya Yuda,\rWazao wa watumishi wake watairithi,\rNao walipendao jina lake watakaa humo. \r(K) Enyi mmtafutao Mungu, mioyo yenu ihuishwe."
               },
               {
@@ -17693,7 +17693,7 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "Zab 15:8-10, 12, 17",
+                "reference": "Kut 15:8-10, 12, 17",
                 "text": "Kwa upepo wa mianzi ya pua yako maji yalipandishwa,\rMawimbi yakasimama juu wima mfano wa chungu,\rVilindi vikagandamana ndani ya moyo wa bahari.\rAdui akasema Nitafuatia, nitapata nitagawanya nyara,\rNafsi yangu itashibishwa na wao;\rNitaufuta upanga wangu,\rMkono wangu utawaangamiza. \r(K) Nitamwimbia Bwana, kwa maana ametukuka sana.\nUlinyosha mkono wako wa kuume,\rNchi ikawameza.\rUlivuma kwa upepo wako, bahari ikawafunikiza;\rWakazama kama risasi ndani ya maji makuu. \r(K) Nitamwimbia Bwana, kwa maana ametukuka sana.\nUtawaingiza, na kuwapanda\rKatika mlima wa urithi wako,\rMahali pale ulipojifanyia, Ee Bwana, ili upakae,\rPale patakatifu ulipopaweka imara, Bwana,\rKwa mikono yako. \r(K) Nitamwimbia Bwana, kwa maana ametukuka sana."
               },
               {
@@ -18397,7 +18397,7 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "Zab 8:2-5, 9-10",
+                "reference": "Zab 81:2-5, 9-10",
                 "text": "Pazeni zaburi, pigeni matari,\rKinubi chenye sauti nzuri, na kinanda.\rPigeni panda mwandamo wa mwezi,\rWakati wa mbalamwezi, sikukuu yetu. \r(K) Mwimbieni Mungu, nguvu zetu, nyimbo za furaha.\nKwa maana ni sheria kwa Israeli,\rNi hukumu ya Mungu wa Yakobo.\rAliamuru iwe ushuhuda katika Yusufu,\rAlipoondoka juu ya nchi ya Misri;\rManeno yake nisiyemjua naliyasikia. \r(K) Mwimbieni Mungu, nguvu zetu, nyimbo za furaha.\nUsiwe na mungu mgeni ndani yako;\rWala usimsujudie mungu mwingine.\rMimi ndimi Bwana, Mungu wako,\rNiliyekupandisha toka nchi ya Misri;\rFumbua sana kinywa chako nami nitakijaza. \r(K) Mwimbieni Mungu, nguvu zetu, nyimbo za furaha."
               },
               {
@@ -18529,7 +18529,7 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "Zab 118:57, 72, 76-77, 127-130",
+                "reference": "Zab 119:57, 72, 76-77, 127-130",
                 "text": "Bwana ndiye aliye fungu langu,\rNimesema kwamba nitayatii maneno yako.\rSheria ya kinywa chako ni njema kwangu,\rKuliko maelfu ya dhahabu na fedha. \r(K) Sheria yako naipenda mno ajabu.\nNakuomba, fadhili zako ziwe faraja kwangu,\rSawasawa na ahadi yako kwa mtumishi wako.\rRehema zako zinijie nipate kuishi,\rMaana sheria yako ni furaha yangu. \r(K) Sheria yako naipenda mno ajabu.\nNdiyo maana nimeyapenda maagizo yako,\rKuliko dhahabu, naam, dhahabu iliyo safi.\rMaana nayaona mausia yako yote kuwa ya adili,\rKila njia ya uongo naichukia. \r(K) Sheria yako naipenda mno ajabu.\nShuhuda zako ni za ajabu,\rNdiyo maana roho yangu imezishika.\rKufafanusha maneno yako kwatia nuru,\rNa kumfahamisha mjinga. \r(K) Sheria yako naipenda mno ajabu."
               },
               {
@@ -18776,8 +18776,8 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "Zab 95:1-2, 6-9",
-                "text": "Njoni, tumwimbie Bwana,\rTumfanyie shangwe mwamba wa wokovu wetu.\rTuje mbele zake kwa shukrani,\rTumfanyie shangwe kwa zaburi. \r(K) Ingekuwa heri leo msikie sauti yake! Msifanye migumu mioyo yenu.\nKwa maana ndiye Mungu wetu,\rna sisi tu watu wa malisho yake.\rNa kondoo za mkono wake,\rIngekuwa heri leo msikie sauti yake! \r(K) Ingekuwa heri leo msikie sauti yake! Msifanye migumu mioyo yenu.\nMsifanye migumu mioyo yenu,\rKama vile huko Meriba,\rKama siku ya Masa jangwani.\rHapo waliponijaribu baba zenu,\rWakanipima, wakayaona matendo yangu. \r(K) Ingekuwa heri leo msikie sauti yake! Msifanye migumu mioyo yenu."
+                "reference": "Zab 106:6-7, 13-14, 21-23",
+                "text": "Tumetenda dhambi pamoja na baba zetu,\rTumetenda maovu, tumefanya ubaya.\rBaba zetu katika Misri\rHawakufikiri matendo yako ya ajabu. \r(K) Ee Bwana, unikumbuke mimi, kwa kibali uliyonayo kwa watu wako.\nWakayasahau matendo yake kwa haraka,\rHawakulingojea shauri lake.\rBali walitamani sana jangwani,\rWakamjaribu Mungu nyikani. \r(K) Ee Bwana, unikumbuke mimi, kwa kibali uliyonayo kwa watu wako.\nWakamsahau Mungu, mwokozi wao,\rAliyetenda makuu katika Misri.\rMatendo ya ajabu katika nchi ya Hamu,\rMambo ya kutisha penye bahari ya Shamu. \r(K) Ee Bwana, unikumbuke mimi, kwa kibali uliyonayo kwa watu wako.\nAkasema ya kuwa atawaangamiza\rKama Musa, mteule wake, asingalisimama,\rMbele zake kama mahali palipobomoka,\rIli aigeuze hasira yake asije akawaharibu. \r(K) Ee Bwana, unikumbuke mimi, kwa kibali uliyonayo kwa watu wako."
               },
               {
                 "title": "Shangilio",
@@ -19109,7 +19109,7 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "Zab 94:1–2, 6–9",
+                "reference": "Zab 95:1-2, 6-9",
                 "text": "Njoni tumwimbie Bwana, \rTumfanyie shangwe mwamba wa wokovu wetu.\rTuje mbele zake kwa shukrani,\rTumfanyie shangwe kwa zaburi. \r(K) Ingekuwa heri leo msikie sauti yake, Msifanye migumu mioyo yenu.\nNjoni tuabudu tusujudu,\rTupige magoti mbele za Bwana aliyetuumba.\rKwa maana ndiye Mungu wetu,\rNa sisi tu watu wa malisho yake,\rNa kondoo za mkono wake. \r(K) Ingekuwa heri leo msikie sauti yake, Msifanye migumu mioyo yenu.\nIngekuwa heri leo msikie sauti yake!\rMsifanye migumu mioyo yenu;\rKama vile huko Meriba,\rKama siku ya Masa jangwani.\rHapo waliponijaribu baba zenu,\rWakanipima, wakayaona matendo yangu. \r(K) Ingekuwa heri leo msikie sauti yake, Msifanye migumu mioyo yenu."
               },
               {
@@ -20246,7 +20246,7 @@ const LITURGICAL_DATA = {
               {
                 "title": "Wimbo wa Katikati",
                 "reference": "Zab 96:10-13",
-                "text": "Semeni katika mataifa, Bwana ametamalaki; \rNaam, ulimwengu umethibitika usitikisike, Atawahukumu watu kwa adili.\r(K) Bwana anakuja aihukumu nchi  \nMbingu na zifurahi, nchi na ishangilie, Bahari na ivume na vyote viijazavyo, \rMashamba na yashangilie, na vyote vilivyomo, Ndipo miti yote ya mwituni iimbe kwa furaha; \r(K) Bwana anakuja aihukumu nchi \nMbele za Bwana, kwa maana anakuja, Kwa maana anakuja aihukumu nchi. \rAtauhukumu ulimwengu kwa haki, Na mataifa kwa uaminifu wake.\rK) Bwana anakuja aihukumu nchi"
+                "text": "Semeni katika mataifa, Bwana ametamalaki; \rNaam, ulimwengu umethibitika usitikisike, Atawahukumu watu kwa adili.\r(K) Bwana anakuja aihukumu nchi  \nMbingu na zifurahi, nchi na ishangilie, Bahari na ivume na vyote viijazavyo, \rMashamba na yashangilie, na vyote vilivyomo, Ndipo miti yote ya mwituni iimbe kwa furaha; \r(K) Bwana anakuja aihukumu nchi \nMbele za Bwana, kwa maana anakuja, Kwa maana anakuja aihukumu nchi. \rAtauhukumu ulimwengu kwa haki, Na mataifa kwa uaminifu wake.\r(K) Bwana anakuja aihukumu nchi"
               },
               {
                 "title": "Shangilio",
@@ -21196,7 +21196,7 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Injili",
-                "reference": "Lk 6:6–1",
+                "reference": "Lk 6:6-11",
                 "text": "Ilikuwa siku ya sabato nyingine Yesu aliingia katika sinagogi akafundisha; na mlikuwamo mtu ambaye mkono wake wa kuume umepooza. Na waandishi na Mafarisayo walikuwa wakimvizia, ili waone kwamba ataponya siku ya sabato; kusudi wapate neno la kumshitakia. Lakini yeye atakayatambua mawazo yao, akamwambia yule mwenye mkono uliopooza, Ondoka, simama katikati; akaondoka akasimama. Ndipo Yesu akawaambia, Nawauliza ninyi, Je! Ni halali siku ya sabato kutenda mema, au kutenda mabaya; kuponya roho au kuangamiza? Akawakazia macho wote pande zote, akamwambia yule mtu, Nyosha mkono wako. Akaunyosha; mkono wake ukawa mzima tena. Wakajawa na uchungu, wakashauriana wao kwa wao wamtendeje Yesu."
               }
             ],
@@ -21721,7 +21721,7 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "Zab 100: 1-3, 5-6",
+                "reference": "Zab 101:1-3, 5-6",
                 "text": "Rehema na hukumu nitaziimba,\rEe Bwana, nitakuimbia zaburi.\rNitaiangalia njia ya unyofu;\rUtakuja kwangu lini? \r(K) Nitakwenda kwa unyofu wa moyo\nNitakwenda kwa unyofu wa moyo\rNdani ya nyumba yangu.\rSitaweka mbele ya macho yangu\rNeno la uovu. \r(K) Nitakwenda kwa unyofu wa moyo\nAmsingiziaye jirani yake kwa siri,\rHuyo nitamharibu.\rMwenye macho ya kiburi na moyo wa majivuno,\rHuyo sitavumilia naye. \r(K) Nitakwenda kwa unyofu wa moyo\nMacho yangu yatawaelekea waaminifu katika nchi,\rHao wakae nami.\rYeye aendaye katika njia kamilifu,\rNdiye atakayenitumikia. \r(K) Nitakwenda kwa unyofu wa moyo"
               },
               {
@@ -21809,7 +21809,7 @@ const LITURGICAL_DATA = {
             "readings": [
               {
                 "title": "Somo la 1",
-                "reference": "1Kor 12:31 13:13",
+                "reference": "1Kor 12:31-13:13",
                 "text": "Takeni sana karama zilizo kuu. Hata hivyo nawaonyesha njia iliyo bora. Nijaposema kwa lugha za wanadamu na za malaika, kama sina upendo, nimekuwa shaba iliayo na upatu uvumao. Tena nijapokuwa na unabii, na kujua siri zote na maarifa yote, nijapokuwa na imani timilifu kiasi cha kuweza kuhamisha milima, kama sina upendo, si kitu mimi. Tena nikitoa mali zangu zote kuwalisha maskini, tena nikijitoa mwili wangu niungue moto, kama sina upendo, hainifaidii kitu.\rUpendo huvumilia, hufadhili; upendo hauhusudu; upendo hautakabari; haujivuni; haukosi kuwa na adabu; hautafuti mambo yake; hauoni uchungu; hauhesabu mabaya; haufurahii udhalimu, bali hufurahi pamoja na kweli; huvumilia yote; huamini yote; hutumaini yote; hustahimili yote.\rUpendo haupungui neno wakati wowote; bali ukiwapo unabii utabatilika; zikiwapo lugha, zitakoma, yakiwapo maarifa, yatabatilika. Kwa maana tunafahamu kwa sehemu; na tunafanya unabii kwa sehemu; lakini ijapo ile iliyo kamili, iliyo kwa sehemu itabatilika. Nilipokuwa mtoto mchanga, nalisema kama mtoto mchanga, nalifahamu kama mtoto mchanga, nalifikiri kama mtoto mchanga; tokea hapo nilipokuwa mtu mzima, nimeyabatilisha mambo ya kitoto. Maana wakati wa sasa tunaona kwa kioo kwa jinsi ya fumbo; wakati ule tutaona uso kwa uso; wakati wa sasa nafahamu kwa sehemu; wakati wa sasa nafahamu kwa sehemu; wakati ule nitajua sana kama mimi nami ninavyojuliwa sana.\rBasi, sasa inadumu imani, tumaini, upendo, haya matatu; na katika hayo lililo kuu ni upendo."
               },
               {
@@ -22579,7 +22579,7 @@ const LITURGICAL_DATA = {
             "readings": [
               {
                 "title": "Somo la 1",
-                "reference": "Hek. 2:12:17-20",
+                "reference": "Hek 2:12, 17-20",
                 "text": "Zaidi ya hayo tumwotee mtu wa haki, maana hatuna haja naye, naye yu kinyume cha matendo yetu, atukaripia ya kama tumeiasi torati, na kutushitaki ya kama tumekosa adabu. Haya na tuone kama maneno yake ni kweli; tufanye kujaribu yatakayompata wakati wa mwisho wake; mradi mwenye haki akiwa ni mwana wa Mungu, Yeye atamtegemeza na kumwokoa mikononi mwa adui zake. Na tumhakikishe kwa jeuri na maumivu, ili tujifunze upole wake na kuithibitisha saburi yake akidhulumiwa. Hata tumhukumu auawe mauti ya aibu, maana ataangaliwa sawasawa na maneno yake."
               },
               {
@@ -23571,7 +23571,7 @@ const LITURGICAL_DATA = {
             "readings": [
               {
                 "title": "Somo la 1",
-                "reference": "Mwa 2:18:24",
+                "reference": "Mwa 2:18-24",
                 "text": "Bwana Mungu alisema, Si vema huyo mtu awe peke yake, nitamfanya msaidizi wa kufanana naye. Bwana Mungu akafanyiza kutoka katika ardhi kila mnyama wa msituni, na kila ndege wa angani, akamletea Adamu ilia one atawaitaje; kila kiumbe hai, jina alilokiita Adamu likawa ndilo jina lake. Adamu akawapa majina yao kila mnyama wa kufugwa, na ndege wa angani, na kila mnyama wa mwituni; lakini hakuonekana wa kumsaidia Adamu aliyefanana naye. Bwana Mungu akamletea Adamu usingizi mzito, naye akalala; kisha akatwaa ubavu wake mmoja, akafunika nyama mahali pake, na ule ubavu alioutwaa katika Adamu Bwana Mungu akaufanya mwanamke, akamleta kwa Adamu. Adamu akasema, Sasa huyo ni mfupa katika mifupa yangu, na nyama katika nyama yangu, basi ataitwa mwanamke, kwa maana ametwaliwa katika mwanamume. Kwa hiyo mwanamume, atamwacha baba yake na mama yake naye ataambatana na mkewe, nao watakuwa mwili mmoja."
               },
               {
@@ -23681,7 +23681,7 @@ const LITURGICAL_DATA = {
             "readings": [
               {
                 "title": "Somo la 1",
-                "reference": "Gal 4:22-24, 26-27, 31:5:1",
+                "reference": "Gal 4:22-24, 26-27, 31-5:1",
                 "text": "Imeandikwa ya kuwa, Ibrahimu alikuwa na wana wawili.Mmoja alikuwa mjakazi na mwingine alikuwa muungwana. Lakini yule wa mjakazi alizaliwa kwa mwili, yule wa muungwana kwa ahadi. Mambo haya husemwa kwa mfano; kwa maana hawa ndio kama maagano mawili, mmoja kutoka Sinai, lizaalo kwa utumwa, ambalo ni hajiri. Bali Yerusalemu wa juu ni mwungwana naye ndiye mama yetu sisi. Kwa maana imeandikwa, furahi wewe uliye tasa, usiye zaa; paza sauti, ulie, wewe usiye na utungu:maana watoto wake aliyeachwa pekee ni wengi kuliko huyo aliye na mume. Ndiposa, ndugu zangu, sisi si watoto wa mjakazibali tu watoto wa huyo aliye mwungwana. Katika ungwana huo Kristo alituandikia huru; kwa hiyo simameni, wala msinaswe tena chini ya kongwa la utumwa."
               },
               {
@@ -24688,7 +24688,7 @@ const LITURGICAL_DATA = {
               },
               {
                 "title": "Wimbo wa Katikati",
-                "reference": "Zab 68:1, 3, 5–6, 19–20",
+                "reference": "Zab 1:1-4, 6",
                 "text": "Heri mtu yule asiyekwenda \rKatika shauri la wasio haki; wala hakusimama katika njia ya wakosaji;\rWala hakuketi barazani pa wenye mizaha.\rBali sheria ya Bwana ndiyo impendezayo,\rNa sheria yake huitafakari mchana na usiku. \r(K) Mfuateni Mungu, kama watoto wanaopendwa.\nNaye atakuwa kama mti uliopandwa\rKandokando ya vijito vya maji,\rUzaao matunda yake kwa majira yake,\rWala jani lake halinyauki;\rNa kila alitendalo litafanikiwa. \r(K) Mfuateni Mungu, kama watoto wanaopendwa.\nSivyo walivyo wasio haki;\rHao ni kama makapi yapeperushwayo na upepo,\rKwa kuwa Bwana anaijua njia ya wenye haki.\rBali njia ya wasio haki itapotea. \r(K) Mfuateni Mungu, kama watoto wanaopendwa."
               },
               {
@@ -26479,7 +26479,7 @@ const LITURGICAL_DATA = {
             "readings": [
               {
                 "title": "Somo la 1",
-                "reference": "1Mak 6:1:13",
+                "reference": "1Mak 6:1-13",
                 "text": "Mfalme Antioko alipokuwa akisafiri katika nchi za juu alisikia habari za Elimaisi, mji wa Uajemi, uliosifiwa sana kwa utajiri wake, fedha yake na dhahabu yake. Hekalu lake lilikuwa na mali nyingi, na humo mlikuwa na ngao za dhahabu, na dirii, na silaha za vita ambazo ziliwekwa humo na Iskanda, mwana wa Filipo, mfalme wa Makedonia aliyekuwa wa kwanza kuwatawala Wayunani. Basi, alifika huko, akitaka kuutwaa mji na kuuteka nyara. Lakini haikuwezekana, kwa sababu shauri lake lilijulikana kwa watu wa mjini, wakajipanga kufanya vita naye. Akakimbia, akaondoka kwa moyo mzito kurudi Babeli. Akaletewa habari huko Uajemi ya kuwa majeshi waliokwenda kuipiga nchi ya Uyahudi wameshindwa; tena Lisia, aliyekwenda kwao na jeshi la nguvu sana, alikimbizwa mbele yao; nao wamepata nguvu nyingi kwa sababu ya silaha na zana za vita na nyara walizoziteka kwa majeshi waliyoyashinda. Zaidi ya hayo, wamelibomoa lile chukizo alilolijengesha juu ya madhabahu Yerusalemu, na kupazungusha patakatifu kuta ndefu, kama zamani, na mji wake Bethsura pia. Ikawa, mfalme alipoyasikia maneno hayo, alishikwa na bumbuazi akafadhaika mno. Akakaa huko siku nyingi, maana alilemewa na huzuni nyingi hata alidhani atakufa. Akawaita rafiki zake wote, akawaambia, Usingizi umefarakana na macho yangu, hata moyo wangu umevunjika kwa taabu. Nasema ndani yangu, Jinsi nilivyosibiwa! Ninazama katika maji mengi! Katika enzi yangu nalikuwa mstahiki, mwenye kupendwa. Lakini sasa nayakumbuka mabaya niliyoyafanya Yerusalemu, jinsi nilivyovichukua vyombo vyote vya fedha na dhahabu vilivyokuwapo, na kupeleka majeshi kuwaharibu wenyeji wa Yerusalemu bila sababu. Nafahamu ya kuwa kwa sababu hiyo maovu haya yamenipata, hata, tazama, ninakufa kihoro katika nchi ya kigeni."
               },
               {
@@ -28451,7 +28451,7 @@ const LITURGICAL_DATA = {
         "readings": [
           {
             "title": "Somo la 1",
-            "reference": "1Yoh 1:5:2:2",
+            "reference": "1Yoh 1:5-2:2",
             "text": "Hii ndiyo habari tuliyoisikia kwake, na kuihubiri kwenu, ya kwamba Mungu ni nuru, wala giza lolote hamna ndani yake. Tukisema ya kwamba twashirikiana naye, tena tukienenda gizani, twasema uongo, wala hatuifanyi iliyo kweli; bali tukienenda nuruni, kama yeye alivyo katika nuru twashirikiana sisi kwa sisi, na damu yake Yesu Mwana wake, yatusafisha dhambi yote. Tukisema kwamba hatuna dhambi, twajidanganya wenyewe, wala kweli haimo mwetu. Tukizidi ungama dhambi zetu, Yeye ni mwaminifu na wa haki hata atuondolee dhambi zetu, na kutusafisha na udhalimu wote. Tukisema kwamba hatukutenda dhambi, twamfanya Yeye kuwa mwongo wala neno lake halimo mwetu. Watoto wangu wadogo, nawaandikia haya ili kwamba msitende dhambi. Na kama mtu akitenda dhambi tunaye Mwombezi kwa Baba, Yesu Kristo mwenye haki, naye ndiye kipatanisho kwa dhambi zetu; wala si kwa dhambi zetu tu, bali na kwa dhambi za ulimwengu wote."
           },
           {
