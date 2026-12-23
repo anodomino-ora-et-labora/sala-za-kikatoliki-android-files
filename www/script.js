@@ -2221,6 +2221,19 @@ function getPrayerNotificationContent(language, date) {
 
   return content[language] || content.en;
 }
+// The 8:00 reminder: only on a day with a saint or a feast, never for a plain Sunday or weekday
+function saintReminder(date, language) {
+  const engine = new LiturgicalEngine(), fixed = LIT_FIXED_DATA[engine.getFixedFeastKey(date)];
+  const day = engine.getPrecedence(date, engine.getAnchors(date.getFullYear()), fixed);
+  if (day !== fixed && day.rank) return null;   // the days of a season carry a rank, the moving feasts do not
+  const sw = language !== "en";
+  const saint = day === fixed && /\b(Sts?|Bl)\.|Mary|Our Lady|All Saints|Innocents/.test(day.name_en);
+  const quiet = (day !== fixed && day.season === "lent") || day.name_en === "All Souls Day";   // no feast: Good Friday, All Souls
+  const title = saint ? ["Mtakatifu wa Leo", "Saint of the Day"]
+    : quiet ? ["Adhimisho la Leo", "Today in the Church"] : ["Sikukuu ya Leo", "Feast of the Day"];
+  return { title: title[sw ? 0 : 1] + " 🕊️", body: sw ? day.name_sw : day.name_en };
+}
+
 async function scheduleDailyPrayerNotifications(options) {
   const opts = options || {};
   const LocalNotifications = getLocalNotifications();
@@ -2262,15 +2275,8 @@ async function scheduleDailyPrayerNotifications(options) {
         for (let dayOffset = 0; dayOffset < PRAYER_DAYS_AHEAD; dayOffset++) {
           const when = new Date(now.getFullYear(), now.getMonth(), now.getDate() + dayOffset, SAINT_HOUR, SAINT_MINUTE, 0, 0);
           if (when <= now) continue; // today's 8:00 AM has already passed
-          const anchors = engine.getAnchors(when.getFullYear());
-          const feast = engine.getPrecedence(when, anchors, LIT_FIXED_DATA[engine.getFixedFeastKey(when)]);
-          if (!feast) continue;
-          notificationsToSchedule.push(prayerNotificationPayload(
-            SAINT_SLOT,
-            when,
-            language === 'sw' ? "Mtakatifu wa Leo 🕊️" : "Saint of the Day 🕊️",
-            language === 'sw' ? feast.name_sw : feast.name_en
-          ));
+          const saint = saintReminder(when, language);
+          if (saint) notificationsToSchedule.push(prayerNotificationPayload(SAINT_SLOT, when, saint.title, saint.body));
         }
       } catch (err) {
         console.error("Liturgical calculation error:", err);
@@ -2351,7 +2357,8 @@ async function pruneStalePrayerNotifications(LocalNotifications) {
       // the native side serialises dates: an overdue alarm can only come back as a
       // late batch, and it is re-created by the schedule() call below when still wanted.
       const expected = prayerTriggerFromId(pending.id);
-      if (!expected || expected.getTime() <= now) stale.push({ id: pending.id });
+      const noSaint = expected && Math.floor(pending.id / PRAYER_ID_BASE) === SAINT_SLOT && !saintReminder(expected);
+      if (!expected || noSaint || expected.getTime() <= now) stale.push({ id: pending.id });
     }
     if (stale.length > 0) {
       await LocalNotifications.cancel({ notifications: stale });
