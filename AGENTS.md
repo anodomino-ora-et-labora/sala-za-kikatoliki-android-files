@@ -243,6 +243,14 @@ How it is decided:
 - The guide's contacts (WhatsApp and email) appear only in the first setup: `openGuide(true)`.
   The notice never shows them. "Kuhusu app hii" shows them only when `installType` is `new`.
 
+**New Year.** The phone's own date decides, so it comes back every year without an update.
+- All of January: `newYearWish()` in `script.js` puts a wish with the year, the name and the blessing
+  of Numbers 6:24-26 at the top of "What's New" and in the welcome window of new people. In January
+  that window waits for Sawa; in other months it closes after 3 seconds.
+- 1 to 7 January: the greeting on the home page. 25 to 31 December has the Christmas greeting.
+- The Swahili is from the first reading of 1 January in `readings.js`, the English from the
+  Douay-Rheims Bible.
+
 ### 6.6 Reminders
 
 | Slot | Time | Setting | Opens |
@@ -374,10 +382,12 @@ the app by hand **over** the version from Google Play.
 **5. On iPhone.** The tests are in the iPhone repository, in `tests/ios/`. They install the app on two
 simulated iPhones (the newest Pro and an iPhone SE), tap real buttons and reminders, and take
 pictures.
-- Start: GitHub > Actions > **Test the iPhone app** > Run workflow > `main`. It takes about 18 minutes,
-  and Mac minutes count ten times, so run it before a release.
+- Start: GitHub > Actions > **Test the iPhone app** > Run workflow > `main`. It takes about 10 minutes
+  on two phones side by side, and Mac minutes count ten times. The free minutes of a month ran out
+  once and GitHub then stopped every run, so run it only before a release.
 - A failure gives the run a red cross. The step "Tap through the app" says what went wrong, such as
-  `CHECK FAILED: button Endelea can be pressed`. The artifact `test-results` has the logs and pictures.
+  `CHECK FAILED: button Endelea can be pressed`. The artifacts `test-results-big` and
+  `test-results-small` have the logs and pictures.
 - When the words of a button or prayer change, change them in `TapTests.swift` too.
 - Not covered: English, Easter time, sharing, and a real update from version 4 (it is imitated).
 
@@ -412,7 +422,8 @@ git rev-parse HEAD:www
 - iPhone differences: no exact alarm permission, 10 days of reminders, the keyboard lies over the
   page, and sharing uses the Swift `VerseImage` plugin.
 - iPhone test copies may have a higher number so that the notice shows again. Put the number back
-  before a merge into `main`.
+  before a merge into `main`. The branch `new-year-test` there pretends that it is January; never
+  merge it.
 
 ## 11. Mistakes already made: do not repeat them
 
