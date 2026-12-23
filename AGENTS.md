@@ -243,6 +243,14 @@ How it is decided:
 - The guide's contacts (WhatsApp and email) appear only in the first setup: `openGuide(true)`.
   The notice never shows them. "Kuhusu app hii" shows them only when `installType` is `new`.
 
+**New Year.** The phone's own date decides, so it comes back every year without an update.
+- All of January: `newYearWish()` in `script.js` puts a wish with the year, the name and the blessing
+  of Numbers 6:24-26 at the top of "What's New" and in the welcome window of new people. In January
+  that window waits for Sawa; in other months it closes after 3 seconds.
+- 1 to 7 January: the greeting on the home page. 25 to 31 December has the Christmas greeting.
+- The Swahili is from the first reading of 1 January in `readings.js`, the English from the
+  Douay-Rheims Bible.
+
 ### 6.6 Reminders
 
 | Slot | Time | Setting | Opens |

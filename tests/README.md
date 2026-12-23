@@ -26,6 +26,7 @@ came instead.
 | `reminders.test.js` | Texts and days of the reminders, and what opens when one is tapped |
 | `calendar.test.js` | Every day of 2026 to 2030 has readings, a Gospel and a verse that is in them |
 | `layout.test.js` | Small screens, the largest text, contrast in every season, light and dark |
+| `new-year.test.js` | The New Year wish in January: who sees it, and on which days |
 | `use.test.js` | Languages, search, saints' stories, holding the verse to share it |
 
 Two more commands:
