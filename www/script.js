@@ -1702,12 +1702,12 @@ function setTextSize(px) {
 }
 
 // guide.js is read only when somebody opens the guide
-function openGuide() {
+function openGuide(firstTime) {
   localStorage.setItem("newDesignGuideSeen", "true");
-  if (window.showGuide) return showGuide();
+  if (window.showGuide) return showGuide(firstTime);
   const file = document.createElement("script");
   file.src = "guide.js";
-  file.onload = () => showGuide();
+  file.onload = () => showGuide(firstTime);
   document.head.append(file);
 }
 
@@ -2794,7 +2794,7 @@ document.addEventListener("DOMContentLoaded", async () => {
               welcomeModal.classList.remove('show', 'closing');
               // New people get the guide in place of the "What's New" notice
               localStorage.setItem(releaseNotesSeenKey, "true");
-              openGuide();
+              openGuide(true);
             }, 800); // duration of exit animation
           }, 3000);
         }
