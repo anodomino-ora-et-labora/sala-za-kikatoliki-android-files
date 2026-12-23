@@ -36,6 +36,8 @@ only verse numbering (Malachi 4:1 is 3:19 in some Bibles) and optional readings.
 Four texts came from another day or year on the site and were replaced: the psalms of Friday of week 8
 (Year II), Saturday of week 9 (Year II) and Wednesday of week 18 (Year I), and the Gospel of 6 January.
 Psalms 71 and 106 are from the SUV.
+The Easter Vigil, All Souls and the evening Vigils were checked too. In the Easter Vigil the first psalm
+(104) and the end of the song of Exodus 15 were completed from the SUV.
 
 ## Mstari wa Leo (verse of the day)
 Each entry in `www/readings.js` has a `verse`: one line chosen from that day's own
