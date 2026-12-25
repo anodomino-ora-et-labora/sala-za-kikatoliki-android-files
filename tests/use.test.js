@@ -39,6 +39,23 @@ test("the prayers that reminders open are in the page", async () => {
   assert.deepEqual(missing, []);
 });
 
+test("fingers cannot zoom the page, and it still scrolls", async () => {
+  const page = await app.open({ touch: true });
+  await page.evaluate(() => showCategory("Saints"));
+  const phone = await page.context().newCDPSession(page);
+  const scale = () => page.evaluate(() => visualViewport.scale);
+  assert.equal(await scale(), 1);
+  await phone.send("Input.synthesizePinchGesture", { x: 190, y: 400, scaleFactor: 3 });
+  await page.waitForTimeout(300);
+  assert.equal(await scale(), 1, "spreading two fingers");
+  await phone.send("Input.synthesizeTapGesture", { x: 20, y: 700, tapCount: 2 });
+  await page.waitForTimeout(500);
+  assert.equal(await scale(), 1, "tapping twice");
+  await phone.send("Input.synthesizeScrollGesture", { x: 190, y: 600, yDistance: -300 });
+  await page.waitForTimeout(300);
+  assert.ok(await page.evaluate(() => scrollY) > 100, "scrolling");
+});
+
 test("holding the verse opens the share window, a tap does not", async () => {
   const page = await app.open();
   const box = await page.locator("#todaysVerse").boundingBox();

@@ -34,7 +34,7 @@ async function start({ www = WWW, change = (file, text) => text } = {}) {
 
   // A new phone with this person's settings. `errors` collects mistakes of the page.
   async function open({ person = USER, day, width = 390, height = 844, tapped, touch = false } = {}) {
-    const context = await browser.newContext({ viewport: { width, height }, hasTouch: touch });
+    const context = await browser.newContext({ viewport: { width, height }, hasTouch: touch, isMobile: touch });
     const page = await context.newPage();
     page.setDefaultTimeout(8000);
     page.errors = [];
