@@ -276,6 +276,9 @@ How it is decided:
 and downloaded English readings.
 
 ### 6.8 Safe areas and the keyboard
+- The page cannot be zoomed with the fingers, as the owner asked: on iPhone a double tap zoomed it and
+  it stayed so. Both the viewport line in `index.html` and `touch-action` in `styles.css` do this.
+  People who need larger text use the text size, so that must always work.
 - `--safe-top` and `--safe-bottom` hold the room for the clock and the bottom bar. Android sets
   them from `ScreenEdgesPlugin`; the iPhone app sets its own.
 - On iPhone the bottom menu uses 16 points less than the safe area, because the owner found the
