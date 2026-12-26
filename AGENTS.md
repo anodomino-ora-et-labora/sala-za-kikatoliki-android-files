@@ -266,6 +266,9 @@ How it is decided:
   **Do not change this rule**: reminders set by an older version must still open.
 - They are set one by one for 14 days ahead (10 on iPhone, which allows only 64) and renewed when
   the app is opened. Repeating alarms were late on sleeping phones, so they are not used.
+- Vibration: Android vibrates by the settings of the channel. An iPhone vibrates only when the reminder
+  has a sound, so there it gets `vibrate.wav`, a silent file in the iPhone project. Without that file
+  an iPhone plays its usual tone. The owner asked for vibration only.
 - When the app opens, reminders of earlier days that nobody tapped are removed from the phone's list
   quietly; today's stay (`clearOldReminders`). Older versions sent "5 missed reminders" instead. The
   owner asked to remove that message; do not bring it back.
