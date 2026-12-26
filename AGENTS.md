@@ -266,6 +266,9 @@ How it is decided:
   **Do not change this rule**: reminders set by an older version must still open.
 - They are set one by one for 14 days ahead (10 on iPhone, which allows only 64) and renewed when
   the app is opened. Repeating alarms were late on sleeping phones, so they are not used.
+- When the app opens, reminders of earlier days that nobody tapped are removed from the phone's list
+  quietly; today's stay (`clearOldReminders`). Older versions sent "5 missed reminders" instead. The
+  owner asked to remove that message; do not bring it back.
 - Android needs the channel, the exact alarm permission and the overdue clean-up in part 6.5.
   Each solved a real problem; read the comments before you remove anything.
 
