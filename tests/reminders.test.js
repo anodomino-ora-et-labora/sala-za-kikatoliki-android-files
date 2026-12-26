@@ -68,3 +68,19 @@ test("a reminder that is switched off is not set, and numbers are not repeated",
   assert.ok(!ids.some(id => Math.floor(id / 1000000) === 2));
   assert.equal(new Set(ids).size, ids.length);
 });
+
+test("opening the app clears the reminders of earlier days quietly, and keeps today's", async () => {
+  const today = "2026-12-26", old = "2026-12-25";
+  const delivered = [
+    { id: reminderId(1, today), title: "Morning Prayer" }, { id: reminderId(3, today), title: "Masomo" },
+    { id: reminderId(5, old), title: "Evening Prayer" }, { id: reminderId(4, old), title: "Angelus (Evening)" },
+    { id: reminderId(2, "2026-12-20"), title: "Malaika wa Bwana (Mchana)" }, { id: reminderId(6, old), title: "Sikukuu ya Leo" },
+    { id: 7000000, title: "5 missed reminders" }, { id: 101, title: "From an old version" }, { id: 999, title: "Karibu" }];
+  const page = await app.open({ day: today + "T12:30:00", delivered });
+  assert.deepEqual(await page.evaluate(() => window.delivered.map(n => n.id)), [reminderId(1, today), reminderId(3, today), 999]);
+  const planned = await page.evaluate(() => window.planned.map(n => [n.id, n.title]));
+  assert.ok(planned.length > 50, "the coming reminders are still set");
+  assert.deepEqual(planned.filter(([id, title]) => id >= 7000000 || /missed|zilizopita/.test(title)), [], "no new message");
+  await page.evaluate(id => window.tapReminder(id), reminderId(1, today));
+  await check(page, 1, "Morning Prayer");
+});

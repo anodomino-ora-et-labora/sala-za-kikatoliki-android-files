@@ -33,7 +33,7 @@ async function start({ www = WWW, change = (file, text) => text } = {}) {
   const browser = await playwright[process.env.BROWSER || "chromium"].launch();
 
   // A new phone with this person's settings. `errors` collects mistakes of the page.
-  async function open({ person = USER, day, width = 390, height = 844, tapped, touch = false } = {}) {
+  async function open({ person = USER, day, width = 390, height = 844, tapped, delivered = [], touch = false } = {}) {
     const context = await browser.newContext({ viewport: { width, height }, hasTouch: touch, isMobile: touch });
     const page = await context.newPage();
     page.setDefaultTimeout(8000);
@@ -48,8 +48,9 @@ async function start({ www = WWW, change = (file, text) => text } = {}) {
     await page.evaluate(saved => Object.assign(localStorage, saved), person);
 
     // The parts of the phone that the page talks to. `planned` holds the reminders it sets.
-    await page.addInitScript(id => {
+    await page.addInitScript(([id, list]) => {
       window.planned = [];
+      window.delivered = list.slice();   // reminders lying in the notification list
       window.tapReminder = null;
       const none = async () => ({ notifications: [] });
       const LocalNotifications = {
@@ -57,7 +58,12 @@ async function start({ www = WWW, change = (file, text) => text } = {}) {
         requestPermissions: async () => ({ display: "granted" }),
         checkExactNotificationSetting: async () => ({ exact_alarm: "granted" }),
         createChannel: async () => {}, cancel: async () => {},
-        getPending: none, getDeliveredNotifications: none,
+        getPending: none,
+        getDeliveredNotifications: async () => ({ notifications: window.delivered.slice() }),
+        removeDeliveredNotifications: async options => {
+          const gone = options.notifications.map(n => n.id);
+          window.delivered = window.delivered.filter(n => !gone.includes(n.id));
+        },
         schedule: async options => { window.planned.push(...options.notifications); },
         addListener: (name, listener) => {
           window.tapReminder = tapped => listener({ actionId: "tap", notification: { id: tapped } });
@@ -67,7 +73,7 @@ async function start({ www = WWW, change = (file, text) => text } = {}) {
       };
       window.Capacitor = { isNativePlatform: () => true, getPlatform: () => "android",
         Plugins: { LocalNotifications } };
-    }, tapped);
+    }, [tapped, delivered]);
 
     await page.goto(address + "index.html");
     await page.waitForTimeout(800);
