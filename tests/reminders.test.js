@@ -84,3 +84,21 @@ test("opening the app clears the reminders of earlier days quietly, and keeps to
   await page.evaluate(id => window.tapReminder(id), reminderId(1, today));
   await check(page, 1, "Morning Prayer");
 });
+
+// An iPhone vibrates only for a reminder with a sound; Android vibrates by its channel, and a
+// sound file it does not know could make it silent
+for (const [phone, sound] of [["ios", "vibrate.wav"], ["android", undefined]]) {
+  test(`${phone}: every reminder and the welcome message ask for the right alert`, async () => {
+    const page = await app.open({ day: "2026-12-26T05:00:00", phone });
+    const sounds = await page.evaluate(() => window.planned.map(n => n.sound));
+    assert.ok(sounds.length > 40);
+    assert.deepEqual([...new Set(sounds)], [sound]);
+
+    const first = await app.open({ person: {}, phone });
+    await first.fill("#userNameInput", "Maria");
+    await first.click("#saveUserDetailsBtn");
+    await first.click("#textSizeDoneBtn");
+    await first.waitForFunction(() => window.planned.some(n => n.id === 999));
+    assert.equal(await first.evaluate(() => window.planned.find(n => n.id === 999).sound), sound);
+  });
+}

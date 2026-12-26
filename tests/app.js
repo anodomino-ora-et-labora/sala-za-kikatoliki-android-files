@@ -33,7 +33,7 @@ async function start({ www = WWW, change = (file, text) => text } = {}) {
   const browser = await playwright[process.env.BROWSER || "chromium"].launch();
 
   // A new phone with this person's settings. `errors` collects mistakes of the page.
-  async function open({ person = USER, day, width = 390, height = 844, tapped, delivered = [], touch = false } = {}) {
+  async function open({ person = USER, day, width = 390, height = 844, tapped, delivered = [], touch = false, phone = "android" } = {}) {
     const context = await browser.newContext({ viewport: { width, height }, hasTouch: touch, isMobile: touch });
     const page = await context.newPage();
     page.setDefaultTimeout(8000);
@@ -48,7 +48,7 @@ async function start({ www = WWW, change = (file, text) => text } = {}) {
     await page.evaluate(saved => Object.assign(localStorage, saved), person);
 
     // The parts of the phone that the page talks to. `planned` holds the reminders it sets.
-    await page.addInitScript(([id, list]) => {
+    await page.addInitScript(([id, list, phone]) => {
       window.planned = [];
       window.delivered = list.slice();   // reminders lying in the notification list
       window.tapReminder = null;
@@ -71,9 +71,9 @@ async function start({ www = WWW, change = (file, text) => text } = {}) {
           return { remove() {} };
         }
       };
-      window.Capacitor = { isNativePlatform: () => true, getPlatform: () => "android",
+      window.Capacitor = { isNativePlatform: () => true, getPlatform: () => phone,
         Plugins: { LocalNotifications } };
-    }, [tapped, delivered]);
+    }, [tapped, delivered, phone]);
 
     await page.goto(address + "index.html");
     await page.waitForTimeout(800);
