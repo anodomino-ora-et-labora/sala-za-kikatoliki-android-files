@@ -84,3 +84,14 @@ test("Masomo in the menu opens the day's readings, and a button jumps to the Gos
   assert.ok(gap >= 0 && gap < 100, "gap " + gap);
   assert.deepEqual(page.errors, []);
 });
+
+test("Sala in the menu holds both Muhimu and Maalumu", async () => {
+  const page = await app.open();
+  await page.click('.main-nav [data-category-id="Basic Prayers"]');
+  await page.click('[id="Basic Prayers"] [data-prayers="Special prayers"]');
+  assert.ok(await page.locator('[id="Special prayers"]').isVisible());
+  assert.ok(await page.locator('.main-nav [data-category-id="Basic Prayers"].active').isVisible(), "Sala stays marked");
+  await page.click('[id="Special prayers"] [data-prayers="Basic Prayers"]');
+  assert.ok(await page.locator('[id="Basic Prayers"]').isVisible());
+  assert.deepEqual(page.errors, []);
+});

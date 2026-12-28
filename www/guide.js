@@ -6,8 +6,7 @@
     { sw: "Menyu iko chini", en: "The menu is at the bottom",
       list: [
         [NAV("readings"), "Masomo", "masomo ya Misa", "Readings", "Mass readings"],
-        [NAV("Basic Prayers"), "Muhimu", "sala za kila siku", "Basic", "everyday prayers"],
-        [NAV("Special prayers"), "Maalumu", "Njia ya Msalaba na sala nyingine", "Special", "Way of the Cross and other prayers"],
+        [NAV("Basic Prayers"), "Sala", "sala muhimu na maalumu", "Prayers", "basic and special prayers"],
         [NAV("Saints"), "Watakatifu", "sala na novena", "Saints", "prayers and novenas"],
         [NAV("Rosary"), "Rozari", "rozari na litania", "Rosary", "rosary and litanies"]] },
     { icon: NAV("readings"), sw: "Masomo ya Misa", en: "Mass readings",

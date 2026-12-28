@@ -206,6 +206,8 @@ one of these titles, even its full stop, change it there too.
   weekdays have `I` and `II`.
 - The readings have their own page, `#readings`, opened from **Masomo** in the bottom menu. The
   buttons above the first reading jump to each one.
+- The menu has five places. **Sala** holds both `Basic Prayers` and `Special prayers`, with a
+  switch (`.prayers-tab`) at the top of each.
 - One day looks like this:
 
 ```js
