@@ -191,8 +191,8 @@ body.Christmas-light #lit-feast, body.Christmas-dark #lit-feast { color: #ffe45c
 [id="Basic Prayers"] .prayer:not(.open) .toggle-icon { display: none; }
 
 /* ---------- 8 Readings ---------- */
-.dr-section { margin-top: 1.5rem; }
-.dr-header { width: 100%; min-height: 72px; padding: 0.75rem 1rem; display: flex; align-items: center; gap: 0.9rem; text-align: left; background: var(--tint); border-radius: 16px; }
+.dr-section { margin: 0 0 1rem; }
+.dr-header { width: 100%; min-height: 72px; padding: 0.75rem 1rem; display: flex; align-items: center; gap: 0.9rem; text-align: left; background: var(--tint); border: 2px solid var(--accent); border-radius: 16px; }
 .dr-header .ico { color: var(--accent); width: 28px; height: 28px; }
 .dr-heading { flex: 1; min-width: 0; }
 .dr-title { display: block; font-size: 1.1rem; font-weight: 700; line-height: 1.3; }
