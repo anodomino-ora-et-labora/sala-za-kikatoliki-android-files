@@ -72,3 +72,15 @@ test("holding the verse opens the share window, a tap does not", async () => {
   await page.waitForSelector("#shareBtn:not([disabled])");   // the picture is ready
   assert.deepEqual(page.errors, []);
 });
+
+test("Masomo in the menu opens the day's readings, and a button jumps to the Gospel", async () => {
+  const page = await app.open({ day: "2026-12-28" });
+  await page.click('.main-nav [data-category-id="readings"]');
+  await page.click(".dr-jump button:last-child");
+  const gap = await page.evaluate(() => {
+    const gospel = [...document.querySelectorAll(".dr-reading-block")].pop();
+    return gospel.getBoundingClientRect().top - document.querySelector("header").getBoundingClientRect().bottom;
+  });
+  assert.ok(gap >= 0 && gap < 100, "gap " + gap);
+  assert.deepEqual(page.errors, []);
+});

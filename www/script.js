@@ -1709,6 +1709,7 @@ function showCategory(categoryId) {
       }
     }
     window.scrollTo(0, 0);
+    if (categoryId === 'readings') window.dispatchEvent(new Event("open-daily-readings"));
     if (targetSection.classList.contains('sub-section')) {
       targetSection.closest('.section').classList.add('active');
       const parentCategory = targetSection.closest('.section').id;
@@ -2176,8 +2177,7 @@ function openReminder(id) {
 
   const slot = Math.floor(id / PRAYER_ID_BASE);
   if (slot === READINGS_SLOT) {
-    showCategory("home");
-    window.dispatchEvent(new Event("open-daily-readings"));
+    showCategory("readings");
   } else if (slot === SAINT_SLOT) {
     showCategory("home");
     openFeastOf(prayerTriggerFromId(id));
