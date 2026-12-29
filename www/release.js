@@ -14,7 +14,7 @@ window.RELEASE = {
     },
     {
       "en": "A verse for every day. Press and hold it to share it as a picture.",
-      "sw": "Mstari wa kila siku. Bonyeza na ushikilie ili kuushiriki kama picha."
+      "sw": "Mstari wa kila siku. Bonyeza kwa sekunde chache ili kuushiriki (kushare) kama picha."
     },
     {
       "en": "Tap a reminder and it opens its prayer, the readings or the saint.",
