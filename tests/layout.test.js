@@ -9,7 +9,7 @@ test.after(() => app.stop());
 
 const PLACES = {
   "home": () => showCategory("home"),
-  "readings": () => window.dispatchEvent(new Event("open-daily-readings")),
+  "readings": () => showCategory("readings"),
   "a prayer": () => openReminder(1000000 + Math.floor(Date.now() / 86400000)),
   "special prayers": () => showCategory("Special prayers"),
   "saints": () => showCategory("Saints"),

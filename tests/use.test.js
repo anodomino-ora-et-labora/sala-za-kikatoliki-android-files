@@ -72,3 +72,26 @@ test("holding the verse opens the share window, a tap does not", async () => {
   await page.waitForSelector("#shareBtn:not([disabled])");   // the picture is ready
   assert.deepEqual(page.errors, []);
 });
+
+test("Masomo in the menu opens the day's readings, and a button jumps to the Gospel", async () => {
+  const page = await app.open({ day: "2026-12-28" });
+  await page.click('.main-nav [data-category-id="readings"]');
+  await page.click(".dr-jump button:last-child");
+  const gap = await page.evaluate(() => {
+    const gospel = [...document.querySelectorAll(".dr-reading-block")].pop();
+    return gospel.getBoundingClientRect().top - document.querySelector("header").getBoundingClientRect().bottom;
+  });
+  assert.ok(gap >= 0 && gap < 100, "gap " + gap);
+  assert.deepEqual(page.errors, []);
+});
+
+test("Sala in the menu holds both Muhimu and Maalumu", async () => {
+  const page = await app.open();
+  await page.click('.main-nav [data-category-id="Basic Prayers"]');
+  await page.click('[id="Basic Prayers"] [data-prayers="Special prayers"]');
+  assert.ok(await page.locator('[id="Special prayers"]').isVisible());
+  assert.ok(await page.locator('.main-nav [data-category-id="Basic Prayers"].active').isVisible(), "Sala stays marked");
+  await page.click('[id="Special prayers"] [data-prayers="Basic Prayers"]');
+  assert.ok(await page.locator('[id="Basic Prayers"]').isVisible());
+  assert.deepEqual(page.errors, []);
+});

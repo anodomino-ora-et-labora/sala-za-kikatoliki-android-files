@@ -42,7 +42,7 @@ def ok(n, c):
     if not c: bad.append(n)
     print(("ok   " if c else "FAIL ") + f"[{API}] {n}", flush=True)
 STATE = """JSON.stringify({open:[...document.querySelectorAll('.prayer.open .prayer-button')].filter(e=>e.offsetParent).map(e=>e.querySelector('[data-en]').dataset.en),
- readings:document.getElementById('daily-readings-section').classList.contains('dr-open')&&scrollY>50,
+ readings:document.getElementById('daily-readings-section').classList.contains('dr-open')&&document.getElementById('readings').classList.contains('active'),
  feast:document.getElementById('feastModal').style.display==='flex'?document.getElementById('feastPopupTitle').textContent:''})"""
 adb("install", "-g", "app.apk"); time.sleep(2)
 sh(f"appops set {P} SCHEDULE_EXACT_ALARM allow")
