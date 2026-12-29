@@ -99,6 +99,7 @@ header :focus-visible { outline-color: currentColor; }
 @media (min-width: 900px) {
   #prayer-content { max-width: none; padding-left: 2rem; padding-right: 2rem; }
   .header-bar, .header-search { max-width: none; padding-left: 2rem; padding-right: 2rem; }
+  .header-search .ico { left: calc(2rem + 14px); }
   .main-nav .category { max-width: none; }
 }
 /* iPhone: the home bar needs less room than its safe area. Android's buttons need all of it. */
